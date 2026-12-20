@@ -1,0 +1,32 @@
+{
+ "generated_at": "2026-12-20T10:50:23Z",
+ "phase": "closed",
+ "ran": [
+  {
+   "job": "clock",
+   "seconds": 0.1
+  },
+  {
+   "job": "universe",
+   "seconds": 2.5
+  },
+  {
+   "job": "daily",
+   "seconds": 112.0
+  },
+  {
+   "job": "news",
+   "seconds": 1.5
+  },
+  {
+   "job": "congress",
+   "seconds": 6.9
+  }
+ ],
+ "errors": [
+  {
+   "job": "earnings",
+   "message": "SEC_USER_AGENT is not set (a GitHub Actions secret): earnings skipped"
+  }
+ ]
+}

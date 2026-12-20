@@ -1,0 +1,490 @@
+{
+ "universe_at": "2026-12-20T10:50:23Z",
+ "daily_for": "2026-12-20",
+ "daily_at": "2026-12-20T10:50:23Z",
+ "news_at": "2026-12-20T10:50:23Z",
+ "congress_queue": [
+  {
+   "doc_id": "20037936",
+   "name": "Hon. Jonathan Jackson",
+   "district": "IL01",
+   "filed": "2026-12-14",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+  },
+  {
+   "doc_id": "20037991",
+   "name": "Hon. Nancy Pelosi",
+   "district": "CA11",
+   "filed": "2026-12-11",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf"
+  },
+  {
+   "doc_id": "9116437",
+   "name": "Hon. Rohit Khanna",
+   "district": "CA17",
+   "filed": "2026-12-10",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf"
+  },
+  {
+   "doc_id": "20038015",
+   "name": "Hon. David J. Taylor",
+   "district": "OH02",
+   "filed": "2026-12-10",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf"
+  },
+  {
+   "doc_id": "20036867",
+   "name": "Hon. Jake Auchincloss",
+   "district": "MA04",
+   "filed": "2026-12-10",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf"
+  },
+  {
+   "doc_id": "20037975",
+   "name": "Hon. Steve Cohen",
+   "district": "TN09",
+   "filed": "2026-12-08",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037975.pdf"
+  },
+  {
+   "doc_id": "20037974",
+   "name": "Hon. John J Mr McGuire III",
+   "district": "VA05",
+   "filed": "2026-12-08",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
+  },
+  {
+   "doc_id": "20037940",
+   "name": "Hon. Maria Elvira Salazar",
+   "district": "FL27",
+   "filed": "2026-12-08",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
+  },
+  {
+   "doc_id": "20037987",
+   "name": "Hon. Carol Devine Miller",
+   "district": "WV01",
+   "filed": "2026-12-07",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf"
+  },
+  {
+   "doc_id": "20037942",
+   "name": "Hon. Daniel Goldman",
+   "district": "NY10",
+   "filed": "2026-12-07",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf"
+  },
+  {
+   "doc_id": "9116425",
+   "name": "Tony Wied",
+   "district": "WI08",
+   "filed": "2026-12-04",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116425.pdf"
+  },
+  {
+   "doc_id": "20037961",
+   "name": "Hon. Mike Kelly",
+   "district": "PA16",
+   "filed": "2026-12-04",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf"
+  },
+  {
+   "doc_id": "20037960",
+   "name": "Hon. Lloyd Doggett",
+   "district": "TX37",
+   "filed": "2026-12-04",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf"
+  },
+  {
+   "doc_id": "20035057",
+   "name": "Hon. Greg Steube",
+   "district": "FL17",
+   "filed": "2026-12-04",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf"
+  },
+  {
+   "doc_id": "9116423",
+   "name": "Hon. Harold Dallas Rogers",
+   "district": "KY05",
+   "filed": "2026-12-03",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116423.pdf"
+  },
+  {
+   "doc_id": "9116422",
+   "name": "Hon. Harold Dallas Rogers",
+   "district": "KY05",
+   "filed": "2026-12-03",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116422.pdf"
+  },
+  {
+   "doc_id": "9116421",
+   "name": "Hon. Harold Dallas Rogers",
+   "district": "KY05",
+   "filed": "2026-12-03",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116421.pdf"
+  },
+  {
+   "doc_id": "20037958",
+   "name": "Hon. Sam T. Liccardo",
+   "district": "CA16",
+   "filed": "2026-12-03",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037958.pdf"
+  },
+  {
+   "doc_id": "20037956",
+   "name": "Hon. Thomas Suozzi",
+   "district": "NY03",
+   "filed": "2026-12-03",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037956.pdf"
+  },
+  {
+   "doc_id": "20037954",
+   "name": "Hon. Max Miller",
+   "district": "OH07",
+   "filed": "2026-12-03",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037954.pdf"
+  },
+  {
+   "doc_id": "20037952",
+   "name": "Hon. Harriet Hageman",
+   "district": "WY00",
+   "filed": "2026-12-03",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
+  },
+  {
+   "doc_id": "20036879",
+   "name": "Hon. Sheri Biggs",
+   "district": "SC03",
+   "filed": "2026-12-03",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf"
+  },
+  {
+   "doc_id": "20035601",
+   "name": "Hon. Debbie Dingell",
+   "district": "MI06",
+   "filed": "2026-12-02",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf"
+  },
+  {
+   "doc_id": "20035340",
+   "name": "Hon. William R. Keating",
+   "district": "MA09",
+   "filed": "2026-12-01",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
+  },
+  {
+   "doc_id": "9116426",
+   "name": "Hon. Sam T. Liccardo",
+   "district": "CA16",
+   "filed": "2026-11-30",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116426.pdf"
+  },
+  {
+   "doc_id": "20037919",
+   "name": "Hon. David J. Taylor",
+   "district": "OH02",
+   "filed": "2026-11-29",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf"
+  },
+  {
+   "doc_id": "20036857",
+   "name": "Hon. Suzan K. DelBene",
+   "district": "WA01",
+   "filed": "2026-11-27",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036857.pdf"
+  },
+  {
+   "doc_id": "20036908",
+   "name": "Hon. Robert For Onder",
+   "district": "MO03",
+   "filed": "2026-11-24",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf"
+  },
+  {
+   "doc_id": "20036875",
+   "name": "Hon. Kevin Hern",
+   "district": "OK01",
+   "filed": "2026-11-24",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf"
+  },
+  {
+   "doc_id": "20036848",
+   "name": "Hon. Daniel Meuser",
+   "district": "PA09",
+   "filed": "2026-11-24",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036848.pdf"
+  },
+  {
+   "doc_id": "9116430",
+   "name": "Hon. Diana Harshbarger",
+   "district": "TN01",
+   "filed": "2026-11-23",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf"
+  },
+  {
+   "doc_id": "9116429",
+   "name": "Hon. Diana Harshbarger",
+   "district": "TN01",
+   "filed": "2026-11-23",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf"
+  },
+  {
+   "doc_id": "9116428",
+   "name": "Hon. Diana Harshbarger",
+   "district": "TN01",
+   "filed": "2026-11-23",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116428.pdf"
+  },
+  {
+   "doc_id": "9116427",
+   "name": "Hon. Diana Harshbarger",
+   "district": "TN01",
+   "filed": "2026-11-23",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf"
+  },
+  {
+   "doc_id": "20035776",
+   "name": "Hon. Harriet Hageman",
+   "district": "WY00",
+   "filed": "2026-11-23",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "doc_id": "20036891",
+   "name": "Hon. Ed Case",
+   "district": "HI01",
+   "filed": "2026-11-21",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf"
+  },
+  {
+   "doc_id": "20036883",
+   "name": "Hon. Jennifer McClellan",
+   "district": "VA04",
+   "filed": "2026-11-20",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036883.pdf"
+  },
+  {
+   "doc_id": "20036844",
+   "name": "Hon. Thomas H. Kean Jr",
+   "district": "NJ07",
+   "filed": "2026-11-19",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf"
+  },
+  {
+   "doc_id": "20036864",
+   "name": "Hon. Terri A. Sewell",
+   "district": "AL07",
+   "filed": "2026-11-18",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036864.pdf"
+  },
+  {
+   "doc_id": "20036855",
+   "name": "Hon. Michael Rulli",
+   "district": "OH06",
+   "filed": "2026-11-18",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf"
+  },
+  {
+   "doc_id": "20036849",
+   "name": "Hon. Steve Cohen",
+   "district": "TN09",
+   "filed": "2026-11-18",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036849.pdf"
+  },
+  {
+   "doc_id": "20035811",
+   "name": "Hon. Byron Donalds",
+   "district": "FL19",
+   "filed": "2026-11-16",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf"
+  },
+  {
+   "doc_id": "20035807",
+   "name": "Hon. James French Hill",
+   "district": "AR02",
+   "filed": "2026-11-13",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035807.pdf"
+  },
+  {
+   "doc_id": "20035786",
+   "name": "Hon. Scott H. Peters",
+   "district": "CA50",
+   "filed": "2026-11-13",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035786.pdf"
+  },
+  {
+   "doc_id": "20035779",
+   "name": "Hon. Suzan K. DelBene",
+   "district": "WA01",
+   "filed": "2026-11-13",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035779.pdf"
+  },
+  {
+   "doc_id": "20035757",
+   "name": "Hon. Jonathan Jackson",
+   "district": "IL01",
+   "filed": "2026-11-13",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035757.pdf"
+  },
+  {
+   "doc_id": "20035831",
+   "name": "Hon. David J. Taylor",
+   "district": "OH02",
+   "filed": "2026-11-12",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf"
+  },
+  {
+   "doc_id": "20035826",
+   "name": "Hon. Lloyd Doggett",
+   "district": "TX37",
+   "filed": "2026-11-11",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035826.pdf"
+  },
+  {
+   "doc_id": "20035821",
+   "name": "Hon. Richard W. Allen",
+   "district": "GA12",
+   "filed": "2026-11-11",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035821.pdf"
+  },
+  {
+   "doc_id": "9116403",
+   "name": "Hon. Charles J. \"Chuck\" Fleischmann",
+   "district": "TN03",
+   "filed": "2026-11-10",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116403.pdf"
+  },
+  {
+   "doc_id": "20035806",
+   "name": "Hon. Julie Johnson",
+   "district": "TX32",
+   "filed": "2026-11-10",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035806.pdf"
+  },
+  {
+   "doc_id": "20035788",
+   "name": "Hon. Gilbert Cisneros",
+   "district": "CA31",
+   "filed": "2026-11-10",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+  },
+  {
+   "doc_id": "20035014",
+   "name": "Hon. Thomas Suozzi",
+   "district": "NY03",
+   "filed": "2026-11-09",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035014.pdf"
+  },
+  {
+   "doc_id": "20024921",
+   "name": "Hon. David Kustoff",
+   "district": "TN08",
+   "filed": "2026-11-09",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20024921.pdf"
+  },
+  {
+   "doc_id": "20035780",
+   "name": "Hon. Nancy Pelosi",
+   "district": "CA11",
+   "filed": "2026-11-06",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035780.pdf"
+  },
+  {
+   "doc_id": "20035775",
+   "name": "Hon. John J Mr McGuire III",
+   "district": "VA05",
+   "filed": "2026-11-06",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035775.pdf"
+  },
+  {
+   "doc_id": "9116399",
+   "name": "Hon. Rohit Khanna",
+   "district": "CA17",
+   "filed": "2026-11-05",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf"
+  },
+  {
+   "doc_id": "20035778",
+   "name": "Hon. Maria Elvira Salazar",
+   "district": "FL27",
+   "filed": "2026-11-05",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf"
+  },
+  {
+   "doc_id": "20035770",
+   "name": "Hon. Josh Gottheimer",
+   "district": "NJ05",
+   "filed": "2026-11-05",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035770.pdf"
+  },
+  {
+   "doc_id": "20035662",
+   "name": "Hon. Daniel Meuser",
+   "district": "PA09",
+   "filed": "2026-11-05",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035662.pdf"
+  }
+ ],
+ "congress_at": "2026-12-20T10:50:23Z",
+ "last_run": "2026-12-20T10:50:23Z"
+}
