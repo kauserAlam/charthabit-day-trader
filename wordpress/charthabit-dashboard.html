@@ -1,11 +1,47 @@
 <!-- ChartHabit US day-trading desk. Paste this into ONE "Custom HTML" block.
      The script and styles load from github.com/kauserAlam/charthabit-day-trader (wordpress/desk.js, desk.css).
-     The code after @ is the commit the page uses. To ship a new design later, put the new commit (or a tag) in both lines below. -->
+     Each <section data-intro> is the intro its tab shows (edit the words here). The code after @ is the commit the page uses. To ship a new design later, put the new commit (or a tag) in both lines below. -->
 <div id="chdt-app" class="chdt"
      data-src="https://raw.githubusercontent.com/kauserAlam/charthabit-day-trader/data/public/latest.json"
      data-repo="https://github.com/kauserAlam/charthabit-day-trader">
   <p class="chdt-loading">Free US day-trading desk: opening-range breakouts with entry, stop and target, pre-market setups, scored results, news, earnings and Congress trades. Updated every 15 minutes while the US market is open.</p>
   <noscript><p>This dashboard needs JavaScript to load its daily data.</p></noscript>
+  <div class="chdt-intros">
+    <section data-intro="signals">
+      <h2>Free day trading signals today</h2>
+      <p>These are free day trading signals for US stocks, built live from the opening range breakout. When a widely traded stock makes a 5-minute close above the high of its first 15 minutes, the desk shows the entry, a stop at the middle of the opening range, a target at twice the risk and the time to be out, then replays the rest of the day 10,000 times. Unlike most free stock signals and stock alerts, every number is worked out in the open, and every result stays on the Results tab. Long trades only.</p>
+    </section>
+    <section data-intro="breakouts">
+      <h2>Opening range breakout stocks today</h2>
+      <p>The opening range breakout is one of the oldest day trading setups: mark the high of the first 15 minutes of trading, then wait for a 5-minute close above it. This tab lists the breakout stocks today across thousands of US stocks, scanned every 15 minutes until 11:30 AM and every hour until 3:30 PM New York time. The opening range breakout strategy used here buys the break, sets the stop and the target before the entry, and is out by 3:55 PM. Not every break follows through, so the next breakout stocks to watch are on the Pre-market tab, and how past breaks ended is on the Results tab.</p>
+    </section>
+    <section data-intro="setups">
+      <h2>Stocks to watch today: pre-market setups and oversold stocks</h2>
+      <p>Before the open, the desk scans the daily charts of about 2,000 liquid US stocks and sorts the stocks to watch today into five setups: a 20-day closing high, a bull flag, back above the 20-day average, oversold, and an oversold bounce. The most traded names come first, a good place to start if you are asking what are the best stocks to day trade today.</p>
+      <p>These are not the premarket movers today. Lists of the top premarket movers, or the biggest premarket movers, show stocks already gapping before the bell; this list shows names whose chart set up at the last close, which may move next.</p>
+      <p>What are oversold stocks? The usual oversold stocks definition is a 14-day RSI under 30 after a fast drop. The top oversold stocks by trading volume come first. The most oversold stocks today can bounce or keep falling, so use this oversold stocks list as a watchlist, not a buy list.</p>
+    </section>
+    <section data-intro="results">
+      <h2>Day trading signal results</h2>
+      <p>Do day trading signals work? This tab keeps the score. After the close, every featured signal is checked on the day's real 5-minute bars: did it reach the target, the stop, or neither by 3:55 PM? Results are counted in R, where 1R is the money at risk, so every win and every loss is measured on the same scale. Read the running total, losing days included, before you trust any signal, ours too.</p>
+    </section>
+    <section data-intro="news">
+      <h2>Stock market news today</h2>
+      <p>US stock market news today for the stocks on this page: the newest headlines on today's signals, the top pre-market setups and big names such as Apple, Microsoft, Nvidia, Amazon and Tesla, with New York times. Big news sites run a stock market news today live blog of all American stock market news today; this tab keeps only the news behind the stocks you may trade today, each linked to the full story.</p>
+    </section>
+    <section data-intro="earnings">
+      <h2>Earnings snapshot</h2>
+      <p>When a big US company reports, this tab shows its latest quarter straight from SEC EDGAR filings, next to the same quarter a year earlier. It is not a calendar of upcoming earnings this week or of the companies that report earnings this week; it is a quick check of how a company did last time, before you trade its next report.</p>
+    </section>
+    <section data-intro="congress">
+      <h2>Congress stock trades tracker</h2>
+      <p>Members of the US House must report stock trades over $1,000 within 45 days. This congress stock trades tracker reads the House Clerk's public filings a few times a day and lists the newest ones by member: the stock, buy or sell, the amount range and the dates. It is a free way to track congress stock trades, including Pelosi trades, but every filing arrives weeks after the trade, so treat it as history, not a tip.</p>
+    </section>
+    <section data-intro="tools">
+      <h2>Free day trading tools</h2>
+      <p>Four of the 11 tools work with your own money and account, so they run on your computer, not on this page: a stocks position size calculator that turns your max loss per trade into a share count, a risk manager with a daily loss limit, stock alerts for your stop and target, and an order sender that uses paper trading by default. All 11 are free to download below. For forex and gold, use our <a href="https://charthabit.com/lot-size-calculator/">Lot size calculator</a>.</p>
+    </section>
+  </div>
 </div>
-<link id="chdt-css" rel="stylesheet" href="https://cdn.jsdelivr.net/gh/kauserAlam/charthabit-day-trader@987e5e31466969d8c4df3724f30ed6d1a8c21483/wordpress/desk.css">
-<script src="https://cdn.jsdelivr.net/gh/kauserAlam/charthabit-day-trader@987e5e31466969d8c4df3724f30ed6d1a8c21483/wordpress/desk.js" defer></script>
+<link id="chdt-css" rel="stylesheet" href="https://cdn.jsdelivr.net/gh/kauserAlam/charthabit-day-trader@1d8141d439531b6a3f4c577292b04e80ae863686/wordpress/desk.css">
+<script src="https://cdn.jsdelivr.net/gh/kauserAlam/charthabit-day-trader@1d8141d439531b6a3f4c577292b04e80ae863686/wordpress/desk.js" defer></script>
