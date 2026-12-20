@@ -689,8 +689,10 @@ class Run:
         days = hist.get("days") or []
         all_sig = [{"result": {"outcome": x["outcome"], "R": x["R"]}} for d in days for x in d["signals"]
                    if x.get("R") is not None]
+        curve = [{"date": d["date"], "symbol": x["symbol"], "R": x["R"], "outcome": x.get("outcome")}
+                 for d in days for x in d["signals"] if x.get("R") is not None]
         results = {"demo": bool(hist.get("demo")), "totals": totals(all_sig), "days_tracked": len(days),
-                   "recent": list(reversed(days[-st["public_results_days"]:]))}
+                   "recent": list(reversed(days[-st["public_results_days"]:])), "curve": curve[-500:]}
         news = read_json(self.trader / "news.json", {}) or {}
         items = []
         for it in news.get("items") or []:
