@@ -1,7 +1,22 @@
 {
- "checked": "2026-12-20T10:52:17.782711+00:00",
+ "checked": "2026-12-20T11:04:49.915608+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:48451b86-bea9-4267-a7e9-7fcb4f70046b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Export controls are the new hottest issue in AI: What to watch this week",
+   "summary": "The week before Christmas may have a light calendar, but a volatile — if resurgent — stock market still has a lot on its mind. Here's a preview.",
+   "link": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html?.tsrc=rss",
+   "time": "2026-12-20T11:00:00+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:2be02fe0-9679-49ed-9ed2-c19b28a20a82",
    "source": "Yahoo Finance",
@@ -183,6 +198,39 @@
     "NVDA"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:31876e60-8bf4-36e1-a277-edd4aef4d774",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "Opinion: AI Will Be “30, 40% of IT Budgets,” per Dan Ives. Microsoft Collects; Salesforce Has to Fight",
+   "summary": "Key TakeawaysDan Ives said AI will make up 30% to 40% of IT budgets, a shift that favors AI platforms like Microsoft and Snowflake. Microsoft’s revenue rose 19% in its quarter to September, with Azure up 48%, and analysts expect about 20% growth a year through fiscal 2028.",
+   "link": "https://www.tikr.com/blog/opinion-ai-will-be-30-40-of-it-budgets-per-dan-ives-microsoft-collects-salesforce-has-to-fight?ref=yahoofinance&tlnk=yf-261220-r465m5vv&.tsrc=rss",
+   "time": "2026-12-20T08:09:25+00:00",
+   "touches": [
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2670c80a-5d18-311a-8c4c-80072c7623b0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Nvidia Is Trading “Closer to Meme Stocks” Than a Megacap. Its Earnings Estimates Aren’t",
+   "summary": "Key TakeawaysNvidia stock jumped 11. 75% on Dec.",
+   "link": "https://www.tikr.com/blog/nvidia-is-trading-closer-to-meme-stocks-than-a-megacap-its-earnings-estimates-arent?ref=yahoofinance&tlnk=yf-261220-9mmc5x24&.tsrc=rss",
+   "time": "2026-12-20T08:02:00+00:00",
+   "touches": [
+    "AMD",
+    "NVDA"
+   ],
+   "tags": [
+    "earnings"
+   ],
    "new": true
   },
   {
@@ -456,21 +504,6 @@
    "new": true
   },
   {
-   "id": "rss:ceecfff2-c390-3bb0-8378-38cb7eedfee3",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "My Top 5 ETFs for 2027, Ranked. This Year's Biggest Winner Comes in Last.",
-   "summary": "The fund at the top of my list for next year did the worst of the five this year.",
-   "link": "https://www.fool.com/investing/2026/12/19/my-top-5-etfs-for-2027-ranked-this-year-s-biggest-winner-comes-in-last/?.tsrc=rss",
-   "time": "2026-12-20T02:03:02+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:88b62350-4bff-3933-9271-b9aa55c47618",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -480,8 +513,7 @@
    "link": "https://www.thestreet.com/investing/stocks/broadcom-ceo-sends-a-strong-warning-to-nvidia-investors?.tsrc=rss",
    "time": "2026-12-20T02:03:00+00:00",
    "touches": [
-    "AVGO",
-    "NVDA"
+    "AVGO"
    ],
    "tags": [
     "earnings",
@@ -1676,13 +1708,12 @@
    "id": "rss:5ad1fa57-1a8a-3a6a-b594-ec66ec4b876c",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "MSFT",
+   "ticker": "QQQ",
    "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
    "summary": "Cybersecurity stocks were among the top gainers after BofA highlighted a “golden age” for cybersecurity.",
    "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v?.tsrc=rss",
    "time": "2026-12-19T01:02:35+00:00",
    "touches": [
-    "MSFT",
     "QQQ",
     "SPY"
    ],
@@ -2198,21 +2229,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:b1b4437b-aad4-3f49-99d1-a19c12149452",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Is Intel Stock Still Telling You The Same Thing?",
-   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-   "link": "https://www.trefis.com/stock/intc/articles/636848/is-intel-stock-still-telling-you-the-same-thing/2026-12-18?.tsrc=rss",
-   "time": "2026-12-18T16:35:17+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [],
    "new": true
   },
   {
