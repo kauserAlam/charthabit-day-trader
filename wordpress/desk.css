@@ -71,6 +71,9 @@ html[data-theme="dark"] #chdt-app.chdt{--chdt-up:#45C46B;--chdt-up-bg:rgba(69,19
 #chdt-app .chdt-tab[aria-selected="true"]{color:var(--chdt-text);border-bottom-color:var(--chdt-accent)}
 #chdt-app .chdt-tab em{font-style:normal;font-size:11.5px;font-weight:700;color:var(--chdt-muted);background:var(--chdt-tint);border:1px solid var(--chdt-line);border-radius:999px;padding:0 7px;line-height:18px}
 #chdt-app .chdt-tab[aria-selected="true"] em{background:var(--chdt-accent);border-color:var(--chdt-accent);color:#fff}
+/* Narrow screens: show every tab at once (8 in a row, or 4 by 2 on phones) instead of a row that hides tabs off to the side. */
+@media (max-width:980px){#chdt-app .chdt-tabs{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;overflow:visible;padding:8px 0;margin-top:6px;border-bottom:1px solid var(--chdt-line)}#chdt-app .chdt-tab{position:relative;flex-direction:column;justify-content:center;gap:4px;padding:9px 4px 8px;font-size:12.5px;line-height:1.2;text-align:center;white-space:normal;border:1px solid var(--chdt-line);border-radius:var(--chdt-r2);background:var(--chdt-card)}#chdt-app .chdt-tab[aria-selected="true"]{border-color:var(--chdt-accent);box-shadow:inset 0 0 0 1px var(--chdt-accent);background:var(--chdt-accent-soft)}html[data-theme="dark"] #chdt-app .chdt-tab[aria-selected="true"]{background:rgba(61,123,255,.14)}#chdt-app .chdt-tab em{position:absolute;top:4px;right:4px;font-size:10.5px;padding:0 5px;line-height:16px}}
+@media (max-width:660px){#chdt-app .chdt-tabs{position:static;grid-template-columns:repeat(4,minmax(0,1fr))}}
 /* panels */
 #chdt-app .chdt-panel{padding:20px 0 4px}
 #chdt-app .chdt-panel[hidden]{display:none}
