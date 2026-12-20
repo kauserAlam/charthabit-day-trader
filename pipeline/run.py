@@ -737,6 +737,8 @@ class Run:
             "market": market, "scan": {"daily": scan_daily, "orb": scan_orb}, "signals": signals,
             "results": results, "news": news_out, "earnings": earnings, "congress": congress,
             "run": {"jobs": [j["job"] for j in self.ran], "errors": self.errors[:12]},
+            # SEC EDGAR (earnings, 8-K filings) needs the SEC_USER_AGENT secret; the page says so when it is off.
+            "sources": {"sec": bool(self.demo or os.environ.get("SEC_USER_AGENT", "").strip())},
             "credit": {"skills": "day-trader-skill by Jake Schincariol (MIT)",
                        "skills_url": "https://github.com/Jakeschincariol/day-trader-skill",
                        "data": "Prices: Yahoo Finance (free, delayed, unofficial). Filings: SEC EDGAR and the "

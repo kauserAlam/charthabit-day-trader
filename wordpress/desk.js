@@ -282,11 +282,14 @@
   function pSetups(d) {
     var s = d.scan && d.scan.daily;
     if (!s || !s.hits) return head("Pre-market setups", "Daily-chart setups found before the open.") + empty("The pre-market scan runs once a day before the open.");
-    var h = head("Pre-market setups", "Liquid US stocks whose daily chart matches one of five setups, most traded first. Use them as a watchlist for the open.", "From the closes of " + dayLabel(s.as_of)) + '<div class="chdt-setups">';
+    var total = isNum(s.hits_total) ? s.hits_total : s.hits.length;
+    var intro = "US stocks whose daily chart matches one of five setups. " + (total > s.hits.length ? "The " + s.hits.length + " most traded of " + num(total, 0) + " matches are listed." : "Most traded first.") + " Use them as a watchlist for the open.";
+    var h = head("Pre-market setups", intro, "From the closes of " + dayLabel(s.as_of)) + '<div class="chdt-setups">';
     Object.keys(SETUP).forEach(function (k) {
       var list = s.hits.filter(function (x) { return (x.setups || []).indexOf(k) >= 0; });
       if (!list.length) return;
-      h += '<div class="chdt-box chdt-setup"><div class="chdt-setup-h"><span>' + icon(k) + "</span><h4>" + SETUP[k][0] + "</h4><em>" + plural(list.length, "stock") + "</em></div><p>" + SETUP[k][1] +
+      var all = s.setups && isNum(s.setups[k]) ? s.setups[k] : list.length;
+      h += '<div class="chdt-box chdt-setup"><div class="chdt-setup-h"><span>' + icon(k) + "</span><h4>" + SETUP[k][0] + "</h4><em>" + (all > list.length ? list.length + " of " + num(all, 0) : plural(list.length, "stock")) + "</em></div><p>" + SETUP[k][1] +
         '</p><div class="chdt-chips">' + list.map(function (x) {
           var cls = isNum(x.rsi) ? (x.rsi >= 70 ? "hot" : x.rsi <= 30 ? "cold" : "") : "";
           return '<span class="chdt-chip" title="' + esc(x.name || "") + '">' + esc(x.symbol) + (isNum(x.rsi) ? '<small class="' + cls + '">RSI ' + num(x.rsi, 0) + "</small>" : "") + "</span>";
@@ -326,7 +329,8 @@
   }
   function pNews(d) {
     var n = d.news;
-    var intro = "Headlines on today's signals, the top pre-market setups and the biggest names, plus their SEC 8-K filings. Times are New York.";
+    var secOn = !(d.sources && d.sources.sec === false);
+    var intro = "Headlines on today's signals, the top pre-market setups and the biggest names" + (secOn ? ", plus their SEC 8-K filings" : "") + ". Times are New York.";
     if (!n || !n.items || !n.items.length) return head("News", intro) + empty("No fresh headlines on the watched stocks right now.");
     var shown = 12;
     return head("News", intro, n.checked ? "Checked " + nyFmt.format(new Date(n.checked)) + " New York" : null) + '<ul class="chdt-news chdt-box">' + n.items.map(function (it, i) {
@@ -341,7 +345,7 @@
   function pEarnings(d) {
     var e = d.earnings || [];
     var intro = "The latest reported quarter of each company, straight from SEC EDGAR, against the same quarter a year earlier.";
-    if (!e.length) return head("Earnings snapshot", intro) + empty("Company numbers appear after the next daily update.");
+    if (!e.length) return head("Earnings snapshot", intro) + empty(d.sources && d.sources.sec === false ? "This section is not switched on yet. Company numbers will show here once it is." : "Company numbers appear after the next daily update.");
     var bar = function (label, v) { return "<span>" + label + '</span><div><i style="width:' + Math.max(0, Math.min(100, v || 0)) + '%"></i></div><b>' + (isNum(v) ? num(v, 1) + "%" : "–") + "</b>"; };
     var yoy = function (v) { return isNum(v) ? '<span class="chdt-pill chdt-pill--' + (v >= 0 ? "up" : "down") + '">' + signed(v, 1, "%") + " vs a year ago</span>" : ""; };
     return head("Earnings snapshot", intro) + '<div class="chdt-cos">' + e.map(function (c) {
