@@ -2,88 +2,8 @@
  "universe_at": "2026-12-20T10:50:23Z",
  "daily_for": "2026-12-20",
  "daily_at": "2026-12-20T10:50:23Z",
- "news_at": "2026-12-20T11:04:49Z",
+ "news_at": "2026-12-20T17:25:11Z",
  "congress_queue": [
-  {
-   "doc_id": "20037936",
-   "name": "Hon. Jonathan Jackson",
-   "district": "IL01",
-   "filed": "2026-12-14",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
-  },
-  {
-   "doc_id": "20037991",
-   "name": "Hon. Nancy Pelosi",
-   "district": "CA11",
-   "filed": "2026-12-11",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf"
-  },
-  {
-   "doc_id": "9116437",
-   "name": "Hon. Rohit Khanna",
-   "district": "CA17",
-   "filed": "2026-12-10",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf"
-  },
-  {
-   "doc_id": "20038015",
-   "name": "Hon. David J. Taylor",
-   "district": "OH02",
-   "filed": "2026-12-10",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf"
-  },
-  {
-   "doc_id": "20036867",
-   "name": "Hon. Jake Auchincloss",
-   "district": "MA04",
-   "filed": "2026-12-10",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf"
-  },
-  {
-   "doc_id": "20037975",
-   "name": "Hon. Steve Cohen",
-   "district": "TN09",
-   "filed": "2026-12-08",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037975.pdf"
-  },
-  {
-   "doc_id": "20037974",
-   "name": "Hon. John J Mr McGuire III",
-   "district": "VA05",
-   "filed": "2026-12-08",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
-  },
-  {
-   "doc_id": "20037940",
-   "name": "Hon. Maria Elvira Salazar",
-   "district": "FL27",
-   "filed": "2026-12-08",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
-  },
-  {
-   "doc_id": "20037987",
-   "name": "Hon. Carol Devine Miller",
-   "district": "WV01",
-   "filed": "2026-12-07",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf"
-  },
-  {
-   "doc_id": "20037942",
-   "name": "Hon. Daniel Goldman",
-   "district": "NY10",
-   "filed": "2026-12-07",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf"
-  },
   {
    "doc_id": "9116425",
    "name": "Tony Wied",
@@ -485,6 +405,6 @@
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035662.pdf"
   }
  ],
- "congress_at": "2026-12-20T10:50:23Z",
- "last_run": "2026-12-20T11:04:49Z"
+ "congress_at": "2026-12-20T17:25:11Z",
+ "last_run": "2026-12-20T17:25:11Z"
 }
