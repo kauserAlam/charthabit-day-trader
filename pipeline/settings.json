@@ -1,0 +1,39 @@
+{
+  "featured_per_day": 6,
+  "featured_per_run": 3,
+  "featured_min_price": 20,
+  "orb_every_min_early": 15,
+  "orb_early_until": "11:30",
+  "orb_every_min_late": 60,
+  "universe_max_age_days": 7,
+  "news_hours": 36,
+  "news_filing_hours": 168,
+  "news_max_items": 30,
+  "news_max_tickers": 14,
+  "news_core": [
+    "SPY",
+    "QQQ",
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "AMZN",
+    "TSLA"
+  ],
+  "earnings_tickers": [
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "TSLA"
+  ],
+  "earnings_max": 10,
+  "congress_every_hours": 3,
+  "congress_fetch_per_run": 10,
+  "congress_keep": 40,
+  "public_scan_hits": 40,
+  "public_results_days": 20,
+  "results_keep_days": 250,
+  "max_run_seconds": 1080
+}

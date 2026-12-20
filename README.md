@@ -1,0 +1,45 @@
+# ChartHabit US day-trading desk
+
+A free, automatic US day-trading page for [charthabit.com](https://charthabit.com).
+Every US trading day it scans thousands of stock charts, plans each opening-range
+breakout before the entry, replays the rest of the day 10,000 times, and scores
+every signal after the close. It also shows pre-market setups, news and SEC 8-K
+filings, an earnings snapshot and the newest Congress trade reports.
+
+## Credit
+
+The tools are **[day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill)
+by Jake Schincariol**, MIT license, included here unchanged in the `trader-*`
+folders (see `LICENSE` and `README.day-trader-skill.md`). The schedule, the results
+scoring and the WordPress page are this repo's additions.
+
+## How it works
+
+| Part | What it does |
+| --- | --- |
+| `.github/workflows/dashboard.yml` | Runs on a schedule (every 15 minutes on US trading days, every 4 hours on weekends). |
+| `pipeline/run.py` | Decides what to run at that New York time, runs the tools, scores the signals after the close, writes `public/latest.json` to the `data` branch. |
+| `pipeline/settings.json`, `pipeline/focus.txt` | How many signals a day, how often to scan, which stocks are featured first. |
+| `wordpress/charthabit-dashboard.html` | One WordPress "Custom HTML" block. It reads the JSON and draws the page in the site's own fonts, colors and light or dark mode. |
+
+The page uses 7 of the 11 tools: scanner, news, entry timer, exit planner, Time
+Machine, earnings analyst and the Congress (Pelosi) tracker. Budget, risk, broker
+and alerts work on each person's own account and limits, so the page links to
+them for download instead.
+
+## Setup
+
+1. Repo Settings, Secrets and variables, Actions: add the secret `SEC_USER_AGENT`
+   with a name and email, like `Your Name you@example.com`. SEC EDGAR requires it;
+   without it the earnings and 8-K parts are skipped.
+2. Paste `wordpress/charthabit-dashboard.html` into one Custom HTML block on a
+   WordPress page.
+
+## Notes
+
+- Prices come from Yahoo Finance's free, unofficial endpoints. They can lag,
+  change or rate-limit, and their terms are written for personal use.
+- Results: from the bar after the entry, the stop is checked before the target in
+  every 5-minute bar (a bar that touches both counts as the stop), else the price
+  at 3:55 PM New York. A gap through the stop still counts as -1R.
+- Not financial advice. Most people who day trade lose money.

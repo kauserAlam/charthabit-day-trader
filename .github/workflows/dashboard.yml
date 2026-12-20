@@ -1,0 +1,55 @@
+name: Dashboard data
+
+# Runs the tools and publishes public/latest.json on the "data" branch,
+# which the charthabit.com page reads. Times here are UTC.
+on:
+  schedule:
+    - cron: "*/15 12-21 * * 1-5"   # every 15 min, Mon-Fri, covers 7-8 AM to 4:45-5:45 PM New York
+    - cron: "40 22 * * 1-5"        # one more run after the close
+    - cron: "20 */4 * * 0,6"       # weekends: news and Congress filings every 4 hours
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["pipeline/**", ".github/workflows/dashboard.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dashboard-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get the data branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          url="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads "$url" data >/dev/null 2>&1; then
+            git clone --quiet --depth 1 --branch data "$url" data
+          else
+            mkdir data && git -C data init --quiet -b data && git -C data remote add origin "$url"
+          fi
+
+      - name: Install pdftotext (reads the Congress reports)
+        run: command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils >/dev/null)
+
+      - name: Run the tools
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: python3 pipeline/run.py --home data
+
+      - name: Publish the data
+        run: |
+          cd data
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
+          git -c user.name="charthabit-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit --quiet -m "data $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push --quiet origin data

@@ -1,0 +1,687 @@
+<!-- ChartHabit US day-trading desk. Paste this whole file into ONE "Custom HTML" block.
+     Data: updated by GitHub Actions in github.com/kauserAlam/charthabit-day-trader (data branch).
+     Tools: day-trader-skill by Jake Schincariol, MIT license. -->
+<div id="chdt-app" class="chdt"
+     data-src="https://raw.githubusercontent.com/kauserAlam/charthabit-day-trader/data/public/latest.json"
+     data-repo="https://github.com/kauserAlam/charthabit-day-trader">
+  <p class="chdt-loading">Loading today's US day-trading desk…</p>
+  <noscript><p>This dashboard needs JavaScript to load its daily data.</p></noscript>
+</div>
+<style>
+.chdt{--chdt-text:var(--text,#262626);--chdt-text2:var(--text-2,#444);--chdt-muted:var(--muted,#5C5C5C);--chdt-soft:var(--soft,#8A8A8A);
+--chdt-card:var(--card,#fff);--chdt-tint:var(--soft-bg,#F7F7F7);--chdt-line:var(--line-2,#E4E4E4);--chdt-line1:var(--line,#EFEFEF);
+--chdt-accent:var(--blue,#004EFF);--chdt-accent-soft:var(--blue-soft,#F0F4FF);--chdt-brand:var(--brand,#14A38B);
+--chdt-up:#0B7A2B;--chdt-up-bg:#E5F3E8;--chdt-down:#C2141B;--chdt-down-bg:#FBE9E9;--chdt-flat:#8A8A8A;
+--chdt-fan1:.13;--chdt-fan2:.30;--chdt-r:var(--r,3px);--chdt-ff:var(--ff,"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif);
+font-family:var(--chdt-ff);color:var(--chdt-text);font-size:15px;line-height:1.55;position:relative;-webkit-font-smoothing:antialiased}
+html[data-theme="dark"] .chdt{--chdt-fan1:.22;--chdt-fan2:.46;--chdt-up:#45C46B;--chdt-up-bg:rgba(69,196,107,.14);--chdt-down:#FF6B6B;--chdt-down-bg:rgba(255,107,107,.14);--chdt-flat:#9A9A9A}
+.chdt *{box-sizing:border-box}
+.chdt a{color:var(--chdt-accent);text-decoration:none}
+.chdt a:hover{text-decoration:underline}
+.chdt a:focus-visible,.chdt button:focus-visible{outline:2px solid var(--chdt-accent);outline-offset:2px;border-radius:2px}
+.chdt h2{font-size:22px;line-height:1.25;font-weight:700;margin:0 0 6px;letter-spacing:-.01em}
+.chdt h3{font-size:16px;line-height:1.3;font-weight:700;margin:0}
+.chdt p{margin:0}
+.chdt small{font-size:12.5px;color:var(--chdt-muted)}
+.chdt .chdt-num,.chdt td,.chdt dd{font-variant-numeric:tabular-nums}
+.chdt-loading,.chdt-error{padding:28px 0;color:var(--chdt-muted)}
+.chdt-error b{color:var(--chdt-text)}
+.chdt-demo{background:var(--chdt-accent-soft);border-left:3px solid var(--chdt-accent);padding:10px 14px;margin:0 0 18px;font-size:14px}
+/* top */
+.chdt-top{padding:4px 0 18px;border-bottom:1px solid var(--chdt-line)}
+.chdt-title{font-size:30px;line-height:1.15;font-weight:800;letter-spacing:-.02em;margin:0 0 8px}
+.chdt-intro{color:var(--chdt-text2);max-width:68ch;margin:0 0 14px}
+.chdt-status{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:14px}
+.chdt-state{display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:5px 12px 5px 10px;border-radius:999px;background:var(--chdt-tint);border:1px solid var(--chdt-line)}
+.chdt-state i{width:9px;height:9px;border-radius:50%;background:var(--chdt-flat);display:block}
+.chdt-state--open i{background:var(--chdt-brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--chdt-brand) 25%,transparent)}
+.chdt-state--pre i,.chdt-state--range i{background:#C98A00}
+.chdt-upd{color:var(--chdt-muted)}
+/* nav */
+.chdt-nav{position:sticky;top:var(--chdt-sticky,0);z-index:3;background:var(--chdt-card);display:flex;gap:6px;overflow-x:auto;padding:10px 0;margin:0 0 6px;border-bottom:1px solid var(--chdt-line);scrollbar-width:none}
+.chdt-nav::-webkit-scrollbar{display:none}
+.chdt-nav a{flex:0 0 auto;font-size:14px;font-weight:600;color:var(--chdt-text);padding:6px 12px;border-radius:999px;background:var(--chdt-tint);border:1px solid var(--chdt-line);white-space:nowrap}
+.chdt-nav a:hover{text-decoration:none;border-color:var(--chdt-soft)}
+.chdt-nav a span{color:var(--chdt-muted);font-weight:500;margin-left:4px}
+/* sections */
+.chdt-sec{padding:26px 0 8px;scroll-margin-top:calc(var(--chdt-sticky,0px) + 64px)}
+.chdt-sec + .chdt-sec{border-top:1px solid var(--chdt-line)}
+.chdt-lede{color:var(--chdt-text2);max-width:70ch;margin:0 0 16px}
+.chdt-empty{padding:16px;background:var(--chdt-tint);border:1px dashed var(--chdt-line);border-radius:var(--chdt-r);color:var(--chdt-text2)}
+/* signal cards */
+.chdt-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:16px}
+.chdt-cards--1{grid-template-columns:minmax(0,760px)}
+.chdt-card{border:1px solid var(--chdt-line);border-radius:var(--chdt-r);background:var(--chdt-card);padding:16px}
+.chdt-card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:12px}
+.chdt-tk{font-size:22px;font-weight:800;letter-spacing:-.01em;line-height:1}
+.chdt-co{display:block;color:var(--chdt-muted);font-size:13px;margin-top:4px}
+.chdt-badge{font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap;background:var(--chdt-tint);border:1px solid var(--chdt-line);color:var(--chdt-text)}
+.chdt-badge--up{background:var(--chdt-up-bg);border-color:transparent;color:var(--chdt-up)}
+.chdt-badge--down{background:var(--chdt-down-bg);border-color:transparent;color:var(--chdt-down)}
+.chdt-plan{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:0 0 14px;border:1px solid var(--chdt-line1);border-radius:var(--chdt-r)}
+.chdt-plan>div{padding:8px 10px}
+.chdt-plan>div+div{border-left:1px solid var(--chdt-line1)}
+.chdt-plan dt{font-size:12.5px;color:var(--chdt-muted)}
+.chdt-plan dd{margin:2px 0 0;font-weight:700;font-size:15px}
+.chdt-plan dd small{display:block;font-weight:500}
+.chdt-plan .chdt-stop dd{color:var(--chdt-down)}
+.chdt-plan .chdt-target dd{color:var(--chdt-up)}
+@media (max-width:460px){.chdt-plan{grid-template-columns:repeat(2,1fr)}.chdt-plan>div:nth-child(3){border-left:0}.chdt-plan>div:nth-child(n+3){border-top:1px solid var(--chdt-line1)}}
+.chdt-fig{margin:0 0 12px}
+.chdt-fig figcaption{font-size:12.5px;color:var(--chdt-muted);margin-top:2px}
+.chdt-fan,.chdt-rbars{width:100%;position:relative}
+.chdt-fan svg,.chdt-rbars svg{display:block;width:100%;height:auto;overflow:visible}
+.chdt-odds{margin:2px 0 12px}
+.chdt-odds-bar{display:flex;gap:2px;height:12px;border-radius:var(--chdt-r);overflow:hidden;margin-bottom:8px}
+.chdt-odds-bar span{display:block;height:100%;min-width:3px}
+.chdt-k{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13.5px}
+.chdt-k span{display:inline-flex;align-items:center;gap:6px}
+.chdt-k i{width:10px;height:10px;border-radius:2px;display:inline-block}
+.chdt-k b{font-variant-numeric:tabular-nums}
+.chdt-up-bg{background:var(--chdt-up)}.chdt-down-bg{background:var(--chdt-down)}.chdt-flat-bg{background:var(--chdt-flat)}
+.chdt-verdict{font-size:14px;margin:0 0 8px}
+.chdt-hist{font-size:13.5px;color:var(--chdt-text2);margin:0 0 12px}
+.chdt-btn{font:inherit;font-size:14px;font-weight:600;cursor:pointer;color:var(--chdt-text);background:var(--chdt-card);border:1px solid var(--chdt-line);border-radius:var(--chdt-r);padding:7px 14px}
+.chdt-btn:hover{border-color:var(--chdt-soft)}
+.chdt-btn--solid{background:var(--chdt-accent);border-color:var(--chdt-accent);color:#fff}
+.chdt-btn--solid:hover{filter:brightness(.92);text-decoration:none}
+.chdt a.chdt-btn--solid,.chdt a.chdt-btn--solid:hover{color:#fff;text-decoration:none}
+.chdt-tv{margin-top:10px}
+.chdt-tv:empty{display:none}
+.chdt-tv-note{font-size:13px;color:var(--chdt-muted);padding:10px;border:1px dashed var(--chdt-line);border-radius:var(--chdt-r)}
+.chdt-others{margin-top:12px;font-size:13.5px;color:var(--chdt-text2)}
+/* tables */
+.chdt-tw{overflow-x:auto;border:1px solid var(--chdt-line);border-radius:var(--chdt-r)}
+.chdt table{width:100%;border-collapse:collapse;font-size:14px}
+.chdt th{text-align:left;font-weight:600;font-size:12.5px;color:var(--chdt-muted);background:var(--chdt-tint);padding:8px 10px;border-bottom:1px solid var(--chdt-line);white-space:nowrap}
+.chdt td{padding:8px 10px;border-bottom:1px solid var(--chdt-line1);vertical-align:top}
+.chdt tr:last-child td{border-bottom:0}
+.chdt td.r,.chdt th.r{text-align:right;white-space:nowrap}
+.chdt .chdt-t{font-weight:700}
+.chdt .chdt-c{color:var(--chdt-muted);font-size:13px;display:block;max-width:26ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chdt .chdt-pos{color:var(--chdt-up);font-weight:700}
+.chdt .chdt-neg{color:var(--chdt-down);font-weight:700}
+.chdt-more{margin-top:10px}
+.chdt [data-hidden="1"]{display:none}
+/* setups */
+.chdt-setups{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.chdt-setup{border:1px solid var(--chdt-line);border-radius:var(--chdt-r);padding:12px 14px}
+.chdt-setup p{font-size:13px;color:var(--chdt-muted);margin:2px 0 10px}
+.chdt-chips{display:flex;flex-wrap:wrap;gap:6px}
+.chdt-chip{display:inline-flex;align-items:baseline;gap:5px;font-size:13.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--chdt-tint);border:1px solid var(--chdt-line)}
+.chdt-chip small{font-weight:500;font-size:12px}
+/* results */
+.chdt-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:0 0 16px}
+.chdt-tile{border:1px solid var(--chdt-line);border-radius:var(--chdt-r);padding:10px 12px}
+.chdt-tile b{display:block;font-size:24px;line-height:1.2;font-weight:800;font-variant-numeric:tabular-nums}
+.chdt-tile span{font-size:13px;color:var(--chdt-muted)}
+.chdt-rbars{margin:0 0 6px}
+/* news */
+.chdt-news{list-style:none;margin:0;padding:0}
+.chdt-news li{display:grid;grid-template-columns:76px 1fr;gap:4px 12px;padding:10px 0;border-bottom:1px solid var(--chdt-line1)}
+.chdt-news li:last-child{border-bottom:0}
+.chdt-news time{font-size:13px;color:var(--chdt-muted);font-variant-numeric:tabular-nums;padding-top:1px}
+.chdt-news a{color:var(--chdt-text);font-weight:600}
+.chdt-news a:hover{color:var(--chdt-accent)}
+.chdt-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;font-size:12.5px;color:var(--chdt-muted)}
+.chdt-tag{font-size:12px;padding:1px 7px;border-radius:999px;background:var(--chdt-tint);border:1px solid var(--chdt-line);color:var(--chdt-text2)}
+.chdt-tag--sec{background:var(--chdt-accent-soft);border-color:transparent;color:var(--chdt-accent);font-weight:600}
+/* congress */
+.chdt-filing{border:1px solid var(--chdt-line);border-radius:var(--chdt-r);padding:12px 14px;margin:0 0 12px}
+.chdt-filing--p{border-left:3px solid var(--chdt-brand)}
+.chdt-filing-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 12px;align-items:baseline;margin-bottom:8px}
+.chdt-filing .chdt-tw{border-color:var(--chdt-line1)}
+.chdt-quiet{font-size:13.5px;color:var(--chdt-muted)}
+/* tools */
+.chdt-tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin:0 0 16px}
+.chdt-tool{border:1px solid var(--chdt-line);border-radius:var(--chdt-r);padding:12px 14px}
+.chdt-tool p{font-size:13.5px;color:var(--chdt-text2);margin:4px 0 8px}
+.chdt-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.chdt-actions a.chdt-btn{display:inline-block}
+/* foot */
+.chdt-foot{margin-top:28px;padding:16px 0 4px;border-top:1px solid var(--chdt-line);font-size:13px;color:var(--chdt-muted)}
+.chdt-foot p+p{margin-top:8px}
+.chdt-foot b{color:var(--chdt-text)}
+/* tooltip */
+.chdt-tip{position:absolute;z-index:5;pointer-events:none;background:var(--chdt-text);color:var(--chdt-card);font-size:12.5px;line-height:1.4;padding:6px 9px;border-radius:var(--chdt-r);max-width:240px;transform:translate(-50%,calc(-100% - 10px));white-space:normal}
+.chdt-tip[hidden]{display:none}
+.chdt-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:no-preference){.chdt-nav a{transition:border-color .15s}}
+</style>
+<script>
+(function () {
+  "use strict";
+  var root = document.getElementById("chdt-app");
+  if (!root || root.getAttribute("data-ready")) return;
+  root.setAttribute("data-ready", "1");
+  var SRC = root.getAttribute("data-src") || "";
+  var REPO = (root.getAttribute("data-repo") || "").replace(/\/$/, "");
+  var TITLE = root.getAttribute("data-title");
+  var REFRESH = 5 * 60 * 1000;
+  var data = null, lastLoad = 0, shownAt = null, openTV = {}, openMore = {}, tip = null;
+
+  /* ---------- formatting ---------- */
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function url(u) { return /^https?:\/\//i.test(u || "") ? esc(u) : "#"; }
+  function isNum(x) { return typeof x === "number" && isFinite(x); }
+  function num(x, d) {
+    if (!isNum(x)) return "–";
+    return Number(x).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+  }
+  function money(x) { return isNum(x) ? (x < 0 ? "−$" : "$") + num(Math.abs(x), 2) : "–"; }
+  function share(x, d) { return isNum(x) ? num(x * 100, d == null ? 1 : d) + "%" : "–"; }
+  function signed(x, d, unit) {
+    if (!isNum(x)) return "–";
+    var s = num(Math.abs(x), d) + (unit || "");
+    return (x > 0 ? "+" : x < 0 ? "−" : "") + s;
+  }
+  function big(n) {
+    if (!isNum(n)) return "–";
+    var a = Math.abs(n), s = n < 0 ? "−$" : "$";
+    return a >= 1e9 ? s + num(a / 1e9, 1) + "B" : a >= 1e6 ? s + num(a / 1e6, 1) + "M" : s + num(a, 0);
+  }
+  function hm(s) {
+    var m = /^(\d{1,2}):(\d{2})\s*(AM|PM)?$/i.exec(String(s || "").trim());
+    if (!m) return null;
+    var h = +m[1], mi = +m[2], ap = (m[3] || "").toUpperCase();
+    if (ap === "PM" && h !== 12) h += 12;
+    if (ap === "AM" && h === 12) h = 0;
+    return h * 60 + mi;
+  }
+  function t12(min) {
+    var h = Math.floor(min / 60), m = min % 60;
+    return ((h + 11) % 12 + 1) + ":" + (m < 10 ? "0" : "") + m + " " + (h < 12 ? "AM" : "PM");
+  }
+  function dayLabel(d, withYear) {
+    var t = new Date(String(d).slice(0, 10) + "T12:00:00Z");
+    if (isNaN(t)) return esc(d);
+    return t.toLocaleDateString("en-US", { timeZone: "UTC", weekday: "short", month: "short", day: "numeric",
+      year: withYear ? "numeric" : undefined });
+  }
+  function shortDay(d) {
+    var t = new Date(String(d).slice(0, 10) + "T12:00:00Z");
+    return isNaN(t) ? esc(d) : t.toLocaleDateString("en-US", { timeZone: "UTC", month: "short", day: "numeric" });
+  }
+  var nyFmt = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit" });
+  var nyDay = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" });
+  function localClock(date) { return date.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }); }
+  /* New York wall time "YYYY-MM-DD HH:MM" -> a Date, using the offset the data was written with */
+  function nyToDate(d, wall) {
+    var off = (Date.parse(d.generated_ny.replace(" ", "T") + ":00Z") - Date.parse(d.generated_at)) / 60000;
+    var t = Date.parse(String(wall).replace(" ", "T") + ":00Z");
+    return isNaN(t) || isNaN(off) ? null : new Date(t - off * 60000);
+  }
+  function ago(iso) {
+    var s = (Date.now() - Date.parse(iso)) / 1000;
+    if (!isFinite(s)) return "";
+    if (s < 90) return "just now";
+    if (s < 3600) return Math.round(s / 60) + " min ago";
+    if (s < 86400 * 2) return Math.round(s / 3600) + " h ago";
+    return Math.round(s / 86400) + " days ago";
+  }
+  var SETUP = {
+    breakout_20d: ["20-day closing high", "The last close is above every close of the 20 sessions before it."],
+    bull_flag: ["Bull flag", "Up more than 10% over 10 sessions, then 5 quiet closes inside a 5% range."],
+    reclaim_ma20: ["Back above the 20-day average", "Closed under its 20-day average, then closed back above it."],
+    oversold: ["Oversold", "RSI 14 is under 30."],
+    oversold_bounce: ["Oversold bounce", "RSI 14 was under 30 yesterday and today it closed up."]
+  };
+  var OUT = { target: ["Hit target", "up"], stop: ["Hit stop", "down"], close: ["Closed at", "flat"] };
+
+  /* ---------- sections ---------- */
+  function top(d) {
+    var m = d.market || {}, ph = m.phase, nyNow = d.generated_ny.slice(11);
+    var cls = { open: "open", opening_range: "range", premarket: "pre" }[ph] || "closed";
+    var label = { open: "Market open", opening_range: "Opening range forming", premarket: "Pre-market",
+      after_close: "Closed for today", closed: "Market closed" }[ph] || "Market closed";
+    var line = "";
+    function at(wall) { var t = nyToDate(d, wall); return t ? " (" + esc(localClock(t)) + " your time)" : ""; }
+    if (ph === "open") line = "US stocks trade until " + t12(hm(m.closes || "16:00")) + " New York" + at(m.date + " " + (m.closes || "16:00")) + ".";
+    else if (ph === "opening_range") line = "The first 15 minutes set the opening range. Breakouts count from 9:45 AM New York" + at(m.date + " 09:45") + ".";
+    else if (ph === "premarket") line = "The US market opens at 9:30 AM New York" + at(m.date + " 09:30") + ". Breakouts start after 9:45 AM.";
+    else if (ph === "after_close") line = "Today's signals were scored on the real bars. Next session: " + (m.next_open ? dayLabel(m.next_open) + " at 9:30 AM New York" + at(m.next_open) : "the next trading day") + ".";
+    else line = (m.reason && m.reason !== "weekend" ? esc(m.reason.replace(/^NYSE holiday: /, "")) + ". " : "") +
+      "Next session: " + (m.next_open ? dayLabel(m.next_open) + " at 9:30 AM New York" + at(m.next_open) : "the next trading day") + ".";
+    var demo = d.demo ? '<p class="chdt-demo"><b>Demo data.</b> These numbers come from the October 19, 2026 example that ships with the tools. Live data replaces them after the first scheduled update.</p>' : "";
+    return demo + '<header class="chdt-top">' + (TITLE ? '<h2 class="chdt-title">' + esc(TITLE) + "</h2>" : "") +
+      '<p class="chdt-intro">Free and automatic. Every US trading day the scanner checks thousands of stock charts, plans each breakout before the entry, replays the rest of the day 10,000 times, then scores every signal after the close.</p>' +
+      '<div class="chdt-status"><span class="chdt-state chdt-state--' + cls + '"><i aria-hidden="true"></i>' + label + '</span>' +
+      "<span>" + line + "</span></div>" +
+      '<p class="chdt-upd" style="margin-top:8px;font-size:13.5px">Updated ' + (Date.now() - Date.parse(d.generated_at) > 36e5 * 36 ?
+        esc(dayLabel(d.generated_ny)) + " at " + esc(t12(hm(nyNow))) + " New York" : esc(t12(hm(nyNow))) + " New York, " + esc(ago(d.generated_at))) +
+      ". This page refreshes on its own.</p></header>";
+  }
+
+  function nav(d) {
+    var s = d.signals && d.signals.items ? d.signals.items.filter(function (x) { return x.status === "triggered"; }).length : 0;
+    var o = d.scan && d.scan.orb && d.scan.orb.today ? d.scan.orb.hits_total : null;
+    var links = [["signals", "Signals", s || null], ["breakouts", "Breakouts", o], ["setups", "Pre-market setups", null],
+      ["results", "Results", null], ["news", "News", null], ["earnings", "Earnings", null], ["congress", "Congress trades", null],
+      ["tools", "Free tools", null]];
+    return '<nav class="chdt-nav" aria-label="Dashboard sections">' + links.map(function (l) {
+      return '<a href="#chdt-' + l[0] + '">' + l[1] + (l[2] != null ? "<span>" + l[2] + "</span>" : "") + "</a>";
+    }).join("") + "</nav>";
+  }
+
+  function oddsBar(tm) {
+    var parts = [["up", tm.p_target, "Target first"], ["down", tm.p_stop, "Stop first"], ["flat", tm.p_neither, "Neither by 4:00 PM"]];
+    return '<div class="chdt-odds"><div class="chdt-odds-bar" role="img" aria-label="' +
+      esc(parts.map(function (p) { return p[2] + " " + share(p[1]); }).join(", ")) + '">' +
+      parts.map(function (p) { return '<span class="chdt-' + p[0] + '-bg" style="flex:' + Math.max(0, p[1] || 0) + '"></span>'; }).join("") +
+      '</div><div class="chdt-k">' + parts.map(function (p) {
+        return '<span><i class="chdt-' + p[0] + '-bg"></i>' + p[2] + " <b>" + share(p[1]) + "</b></span>";
+      }).join("") + "</div></div>";
+  }
+
+  function resultBadge(r) {
+    if (!r || !r.outcome) return "";
+    var o = OUT[r.outcome] || [r.outcome, "flat"];
+    var cls = r.R > 0 ? "up" : r.R < 0 ? "down" : "";
+    var txt = r.outcome === "close" ? "Closed " + signed(r.R, 2, "R") : o[0] + " " + signed(r.R, 2, "R");
+    return '<span class="chdt-badge' + (cls ? " chdt-badge--" + cls : "") + '">' + esc(txt) + "</span>";
+  }
+
+  function signalCard(s, i) {
+    var p = s.plan || {}, e = s.entry || {}, tm = s.tm;
+    var badge = s.result ? resultBadge(s.result) : '<span class="chdt-badge">Triggered ' + esc(e.time || p.entry_time || "") + "</span>";
+    var risk = isNum(p.entry) && isNum(p.stop) ? p.entry - p.stop : null;
+    var h = '<article class="chdt-card"><div class="chdt-card-head"><div><span class="chdt-tk">' + esc(s.symbol) + "</span>" +
+      (s.name ? '<span class="chdt-co">' + esc(s.name) + "</span>" : "") + "</div>" + badge + "</div>" +
+      '<dl class="chdt-plan"><div><dt>Entry</dt><dd>' + money(p.entry) + "<small>" + esc(p.entry_time || "") + "</small></dd></div>" +
+      '<div class="chdt-stop"><dt>Stop</dt><dd>' + money(p.stop) + "<small>" + (risk != null ? money(-risk) + " a share" : "") + "</small></dd></div>" +
+      '<div class="chdt-target"><dt>Target</dt><dd>' + money(p.target) + "<small>" + (isNum(p.target_r) ? num(p.target_r, p.target_r % 1 ? 1 : 0) + "R" : "") + "</small></dd></div>" +
+      "<div><dt>Out by</dt><dd>" + esc(t12(hm(p.flat_by || "15:55"))) + "<small>New York</small></dd></div></dl>";
+    if (tm && tm.bands && tm.bands.length > 2) {
+      h += '<figure class="chdt-fig"><div class="chdt-fan" data-sig="' + i + '"></div><figcaption>' + num(tm.replays, 0) +
+        " replays of the rest of the day, drawn from " + esc(s.symbol) + "'s own last " + esc(tm.pool_sessions || "") +
+        " sessions. Dark band: the middle half. Light band: 90% of replays.</figcaption></figure>" + oddsBar(tm);
+      if (tm.verdict) h += '<p class="chdt-verdict">' + esc(tm.verdict) + "</p>";
+      var hs = tm.history || {};
+      if (isNum(hs.triggered) && hs.triggered > 0) h += '<p class="chdt-hist">The same rule on ' + esc(s.symbol) + "'s last " + esc(hs.sessions) +
+        " sessions: it fired " + hs.triggered + " times. " + hs.target + " reached the target, " + hs.stop + " hit the stop and " + hs.close +
+        " closed in between. Average " + signed(hs.avg_R, 2, "R") + ".</p>";
+    }
+    if (s.result && s.result.outcome) {
+      var r = s.result;
+      h += '<p class="chdt-hist"><b>Result:</b> ' + (r.outcome === "close" ? "still open at " + esc(r.exit_time) + ", out at " + money(r.exit_price) :
+        (r.outcome === "target" ? "reached the target at " : "hit the stop at ") + esc(r.exit_time)) + " (" + signed(r.R, 2, "R") + ").</p>";
+    }
+    h += '<button type="button" class="chdt-btn" data-tv="' + esc(s.symbol) + '" aria-expanded="false">Show live chart</button>' +
+      '<div class="chdt-tv" data-tv-box="' + esc(s.symbol) + '"></div></article>';
+    return h;
+  }
+
+  function secSignals(d) {
+    var items = (d.signals && d.signals.items || []).filter(function (s) { return s.status === "triggered" && s.plan; });
+    var ph = (d.market || {}).phase;
+    var body;
+    if (items.length) body = '<div class="chdt-cards' + (items.length === 1 ? " chdt-cards--1" : "") + '">' + items.map(signalCard).join("") + "</div>";
+    else if (ph === "premarket" || ph === "opening_range") body = '<p class="chdt-empty">No signals yet. The breakout scan starts at 9:45 AM New York and runs every 15 minutes.</p>';
+    else if (ph === "open") body = '<p class="chdt-empty">No breakout from the watched names has triggered yet today. The scan runs every 15 minutes until 11:30 AM, then every hour until 3:30 PM New York.</p>';
+    else body = '<p class="chdt-empty">The market is closed. New signals appear after 9:45 AM New York on the next trading day. Last results are under Results.</p>';
+    var skipped = (d.signals && d.signals.items || []).filter(function (s) { return s.status === "waiting" || s.status === "expired"; });
+    return '<section class="chdt-sec" id="chdt-signals"><h2>Today\'s signals</h2><p class="chdt-lede">Opening-range breakouts in widely traded stocks. Each one gets its stop and target before the entry, then a replay of how the rest of the day could go. Long trades only.</p>' +
+      body + (skipped.length ? '<p class="chdt-others">Also broke out, but the entry timer did not confirm it: ' + skipped.map(function (s) { return esc(s.symbol); }).join(", ") + ".</p>" : "") + "</section>";
+  }
+
+  function moreBtn(key, total, shown) {
+    if (total <= shown) return "";
+    var open = openMore[key];
+    return '<div class="chdt-more"><button type="button" class="chdt-btn" data-more="' + key + '" aria-expanded="' + (open ? "true" : "false") + '">' +
+      (open ? "Show fewer" : "Show all " + total) + "</button></div>";
+  }
+  function rowAttr(key, idx, shown) { return idx >= shown && !openMore[key] ? ' data-hidden="1" data-more-row="' + key + '"' : ' data-more-row="' + key + '"'; }
+
+  function secBreakouts(d) {
+    var o = d.scan && d.scan.orb, h = '<section class="chdt-sec" id="chdt-breakouts"><h2>Opening-range breakouts</h2>';
+    if (!o || !o.today) {
+      return h + '<p class="chdt-lede">Stocks whose 5-minute close rose above the high of their first 15 minutes of trading.</p><p class="chdt-empty">No breakout scan yet today. It runs from 9:45 AM New York.' +
+        (o && o.as_of ? " The last scan was " + esc(o.as_of) + "." : "") + "</p></section>";
+    }
+    var at = (o.as_of || "").replace(/^\d{4}-\d{2}-\d{2}\s*/, "").replace(/ ET$/, "");
+    h += '<p class="chdt-lede"><b>' + num(o.hits_total, 0) + " of " + num(o.scanned, 0) + "</b> charts closed above the high of their first " + esc(o.or_minutes || 15) +
+      " minutes by " + esc(at ? t12(hm(at)) : "") + " New York. A scan is a list of charts that match a rule, not a list of stocks to buy.</p>";
+    var shown = 12;
+    h += '<div class="chdt-tw"><table><thead><tr><th>Stock</th><th>Broke out</th><th class="r">Above the range</th><th class="r">Opening range</th></tr></thead><tbody>' +
+      o.hits.map(function (x, i) {
+        return "<tr" + rowAttr("orb", i, shown) + '><td><span class="chdt-t">' + esc(x.symbol) + "</span>" + (x.name ? '<span class="chdt-c">' + esc(x.name) + "</span>" : "") +
+          "</td><td>" + esc(x.at) + '</td><td class="r">' + signed(x.pct_over, 2, "%") + '</td><td class="r">' + money(x.or_low) + " to " + money(x.or_high) + "</td></tr>";
+      }).join("") + "</tbody></table></div>" + moreBtn("orb", o.hits.length, shown);
+    if (o.hits_total > o.hits.length) h += '<p class="chdt-quiet" style="margin-top:8px">The list holds the first ' + o.hits.length + " of " + num(o.hits_total, 0) + " by time.</p>";
+    return h + "</section>";
+  }
+
+  function secSetups(d) {
+    var s = d.scan && d.scan.daily, h = '<section class="chdt-sec" id="chdt-setups"><h2>Pre-market setups</h2>';
+    if (!s || !s.hits) return h + '<p class="chdt-empty">The pre-market scan runs once a day before the open.</p></section>';
+    h += '<p class="chdt-lede">From the closes of ' + esc(dayLabel(s.as_of)) + ": <b>" + num(s.hits_total, 0) + " of " + num(s.scanned, 0) +
+      "</b> liquid US stocks match one of five daily-chart setups. Most traded first.</p><div class=\"chdt-setups\">";
+    Object.keys(SETUP).forEach(function (k) {
+      var list = s.hits.filter(function (x) { return (x.setups || []).indexOf(k) >= 0; });
+      if (!list.length) return;
+      h += '<div class="chdt-setup"><h3>' + SETUP[k][0] + ' <small>' + list.length + "</small></h3><p>" + SETUP[k][1] + '</p><div class="chdt-chips">' +
+        list.map(function (x) {
+          return '<span class="chdt-chip" title="' + esc(x.name || "") + '">' + esc(x.symbol) + (isNum(x.rsi) ? "<small>RSI " + num(x.rsi, 0) + "</small>" : "") + "</span>";
+        }).join("") + "</div></div>";
+    });
+    return h + "</div></section>";
+  }
+
+  function secResults(d) {
+    var r = d.results || {}, t = r.totals || {}, h = '<section class="chdt-sec" id="chdt-results"><h2>Results</h2>';
+    var rows = [];
+    (r.recent || []).forEach(function (day) {
+      (day.signals || []).forEach(function (x) { if (isNum(x.R)) rows.push({ date: day.date, s: x }); });
+    });
+    h += '<p class="chdt-lede">' + (r.demo ? "Demo: the same opening-range rule on TSLA's past sessions, scored by the Time Machine. " : "") +
+      "Each signal is scored after the close on the day's real 5-minute bars: the target, the stop, or the price at the out-by time, whichever comes first. A bar that touches both counts as the stop.</p>";
+    if (!t.signals) return h + '<p class="chdt-empty">No signal has been scored yet. The first results appear after the close of the first day with a signal.</p></section>';
+    h += '<div class="chdt-tiles">' +
+      '<div class="chdt-tile"><b>' + num(t.signals, 0) + "</b><span>signals scored" + (r.demo ? "" : " over " + num(r.days_tracked, 0) + " days") + "</span></div>" +
+      '<div class="chdt-tile"><b class="chdt-pos">' + num(t.target, 0) + "</b><span>reached the target (" + share(t.target / t.signals, 0) + ")</span></div>" +
+      '<div class="chdt-tile"><b class="chdt-neg">' + num(t.stop, 0) + "</b><span>hit the stop (" + share(t.stop / t.signals, 0) + ")</span></div>" +
+      '<div class="chdt-tile"><b class="' + (t.avg_R > 0 ? "chdt-pos" : t.avg_R < 0 ? "chdt-neg" : "") + '">' + signed(t.avg_R, 2, "R") + "</b><span>average result per signal</span></div></div>";
+    var chart = rows.slice(0, 30).reverse();
+    h += '<figure class="chdt-fig"><div class="chdt-rbars" role="img" aria-label="Result of each recent signal in R"></div><figcaption>Result of each recent signal, in R (1R = the risk from entry to stop). Oldest on the left.</figcaption></figure>';
+    var shown = 8;
+    h += '<div class="chdt-tw"><table><thead><tr><th>Day</th><th>Stock</th><th class="r">Entry</th><th class="r">Stop</th><th class="r">Target</th><th>Outcome</th><th class="r">Result</th></tr></thead><tbody>' +
+      rows.map(function (x, i) {
+        var s = x.s, o = OUT[s.outcome] || [s.outcome];
+        return "<tr" + rowAttr("res", i, shown) + "><td>" + esc(shortDay(x.date)) + '</td><td class="chdt-t">' + esc(s.symbol) + '</td><td class="r">' + money(s.entry) +
+          '</td><td class="r">' + money(s.stop) + '</td><td class="r">' + money(s.target) + "</td><td>" + esc(s.outcome === "close" ? "Closed between" : o[0]) +
+          '</td><td class="r ' + (s.R > 0 ? "chdt-pos" : s.R < 0 ? "chdt-neg" : "") + '">' + signed(s.R, 2, "R") + "</td></tr>";
+      }).join("") + "</tbody></table></div>" + moreBtn("res", rows.length, shown);
+    secResults.chart = chart;
+    return h + "</section>";
+  }
+
+  function newsTime(iso, d) {
+    var t = new Date(iso);
+    if (isNaN(t)) return "";
+    var same = nyDay.format(t) === d.generated_ny.slice(0, 10);
+    return same ? nyFmt.format(t) : t.toLocaleDateString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric" });
+  }
+  function secNews(d) {
+    var n = d.news, h = '<section class="chdt-sec" id="chdt-news"><h2>News</h2>';
+    if (!n || !n.items || !n.items.length) return h + '<p class="chdt-empty">No fresh headlines on the watched stocks right now.</p></section>';
+    h += '<p class="chdt-lede">Headlines on today\'s signals, the top pre-market setups and the biggest names, plus their SEC 8-K filings. Times are New York.</p><ul class="chdt-news">';
+    var shown = 12;
+    n.items.forEach(function (it, i) {
+      var sec = it.kind === "filing";
+      h += "<li" + rowAttr("news", i, shown) + '><time datetime="' + esc(it.time) + '">' + esc(newsTime(it.time, d)) + '</time><div><a href="' + url(it.link) +
+        '" target="_blank" rel="noopener nofollow">' + esc(it.title) + '</a><div class="chdt-meta"><span class="chdt-tag' + (sec ? " chdt-tag--sec" : "") + '">' +
+        esc((it.touches && it.touches.length ? it.touches : [it.ticker]).join(", ")) + "</span>" +
+        (sec ? '<span class="chdt-tag chdt-tag--sec">SEC ' + esc(it.form || "filing") + "</span>" : "<span>" + esc(it.source || "") + "</span>") +
+        (it.tags || []).map(function (t) { return '<span class="chdt-tag">' + esc(t) + "</span>"; }).join("") + "</div></div></li>";
+    });
+    return h + "</ul>" + moreBtn("news", n.items.length, shown) + "</section>";
+  }
+
+  function secEarnings(d) {
+    var e = d.earnings || [], h = '<section class="chdt-sec" id="chdt-earnings"><h2>Earnings snapshot</h2>';
+    if (!e.length) return h + '<p class="chdt-empty">Company numbers appear after the next daily update.</p></section>';
+    h += '<p class="chdt-lede">The latest reported quarter, straight from SEC EDGAR, against the same quarter a year earlier.</p><div class="chdt-tw"><table><thead><tr><th>Company</th><th>Quarter</th><th class="r">Revenue</th><th class="r">vs a year ago</th><th class="r">Gross margin</th><th class="r">Net margin</th><th class="r">EPS</th><th class="r">EPS vs a year ago</th><th>Filing</th></tr></thead><tbody>';
+    e.forEach(function (c) {
+      var q = (c.quarters || [])[0] || {};
+      h += '<tr><td><span class="chdt-t">' + esc(c.ticker) + '</span><span class="chdt-c">' + esc(c.entity || "") + "</span></td><td>" + esc(q.fiscal || "") +
+        '<span class="chdt-c">to ' + esc(shortDay(q.end || "")) + '</span></td><td class="r">' + big(q.revenue) + '</td><td class="r ' + (q.revenue_yoy > 0 ? "chdt-pos" : q.revenue_yoy < 0 ? "chdt-neg" : "") + '">' +
+        signed(q.revenue_yoy, 1, "%") + '</td><td class="r">' + (isNum(q.gross_margin) ? num(q.gross_margin, 1) + "%" : "–") + '</td><td class="r">' +
+        (isNum(q.net_margin) ? num(q.net_margin, 1) + "%" : "–") + '</td><td class="r">' + money(q.eps_diluted) + '</td><td class="r ' +
+        (q.eps_yoy > 0 ? "chdt-pos" : q.eps_yoy < 0 ? "chdt-neg" : "") + '">' + signed(q.eps_yoy, 1, "%") + "</td><td>" +
+        (c.report ? '<a href="' + url(c.report) + '" target="_blank" rel="noopener nofollow">' + esc(c.report_form || "Report") + "</a>" : "") +
+        (c.press_release ? ' <a href="' + url(c.press_release) + '" target="_blank" rel="noopener nofollow">Press release</a>' : "") + "</td></tr>";
+    });
+    return h + "</tbody></table></div></section>";
+  }
+
+  function tradeText(r) {
+    var t = { purchase: "Buy", sale: "Sell", "partial sale": "Partial sale", exchange: "Exchange" }[r.type_name] || r.type_name || "";
+    var o = r.option;
+    if (o) t += ": " + (o.contracts ? num(o.contracts, 0) + " " : "") + (o.kind || "option") + "s" + (isNum(o.strike) ? ", strike " + money(o.strike) : "") +
+      (o.expires ? ", expire " + shortDay(o.expires) + " " + String(o.expires).slice(0, 4) : "");
+    return t;
+  }
+  function secCongress(d) {
+    var c = d.congress || [], h = '<section class="chdt-sec" id="chdt-congress"><h2>Congress trades</h2>';
+    h += '<p class="chdt-lede">Members of the US House must report stock trades over $1,000 within 45 days. These are the newest reports, read from the House Clerk\'s public filings. Public information, not inside information.</p>';
+    if (!c.length) return h + '<p class="chdt-empty">New reports appear here a few times a day.</p></section>';
+    var withRows = c.filter(function (f) { return f.rows && f.rows.length; }), without = c.filter(function (f) { return !(f.rows && f.rows.length); });
+    withRows.slice(0, 8).forEach(function (f) {
+      h += '<div class="chdt-filing' + (f.pelosi ? " chdt-filing--p" : "") + '"><div class="chdt-filing-head"><h3>' + esc(f.name || "") +
+        (f.district ? " <small>" + esc(f.district) + "</small>" : "") + '</h3><span class="chdt-quiet">Filed ' + esc(dayLabel(f.filed, true)) +
+        (f.url ? ' <a href="' + url(f.url) + '" target="_blank" rel="noopener nofollow">Report (PDF)</a>' : "") + "</span></div>" +
+        '<div class="chdt-tw"><table><thead><tr><th>Stock</th><th>Trade</th><th>Date</th><th>Amount</th><th>Owner</th><th class="r">Reported after</th></tr></thead><tbody>' +
+        f.rows.map(function (r) {
+          return "<tr><td><span class=\"chdt-t\">" + esc(r.ticker || "–") + '</span><span class="chdt-c">' + esc(r.asset || "") + "</span></td><td>" + esc(tradeText(r)) +
+            "</td><td>" + esc(shortDay(r.date || "")) + "</td><td>" + esc(r.amount || "") + "</td><td>" + esc(r.owner_name || "") + '</td><td class="r">' +
+            (isNum(r.days_to_disclose) ? r.days_to_disclose + " days" + (r.late ? " (late)" : "") : "–") + "</td></tr>";
+        }).join("") + "</tbody></table></div></div>";
+    });
+    if (without.length) h += '<p class="chdt-quiet">More new reports: ' + without.slice(0, 10).map(function (f) {
+      return (f.url ? '<a href="' + url(f.url) + '" target="_blank" rel="noopener nofollow">' : "") + esc((f.name || "").replace(/^Hon\. /, "")) + (f.url ? "</a>" : "") +
+        " (" + esc(shortDay(f.filed || "")) + ")";
+    }).join(", ") + ".</p>";
+    return h + "</section>";
+  }
+
+  function secTools() {
+    var tools = [["trader-budget", "Budget Manager", "Sizes a position to your budget and your max loss per trade, and writes one bracket order."],
+      ["trader-risk", "Risk Manager", "Checks a trade against your own limits and blocks anything over them before it reaches a broker."],
+      ["trader-broker", "Order Executor", "Sends an approved order to Alpaca or Interactive Brokers. Paper trading by default, never without your yes."],
+      ["trader-alerts", "Price Alerts", "Rings when your stop, your target or your out-by time hits."]];
+    var gh = REPO || "https://github.com/kauserAlam/charthabit-day-trader";
+    return '<section class="chdt-sec" id="chdt-tools"><h2>Run the tools yourself</h2><p class="chdt-lede">Everything on this page comes from 11 free tools for Claude. Four of them work with your own money and limits, so they are not on this page. Download all 11 free and run them on your own computer.</p>' +
+      '<div class="chdt-tools">' + tools.map(function (t) {
+        return '<div class="chdt-tool"><h3>' + t[1] + "</h3><p>" + t[2] + '</p><a href="' + url(gh + "/tree/main/" + t[0]) + '" target="_blank" rel="noopener">See ' + t[0] + "</a></div>";
+      }).join("") + "</div>" +
+      '<div class="chdt-actions"><a class="chdt-btn chdt-btn--solid" href="' + url(gh + "/archive/refs/heads/main.zip") + '">Download all 11 tools (ZIP)</a>' +
+      '<a href="https://github.com/Jakeschincariol/day-trader-skill" target="_blank" rel="noopener">Original project by Jake Schincariol</a></div></section>';
+  }
+
+  function foot(d) {
+    var errs = (d.run && d.run.errors || []).length;
+    return '<footer class="chdt-foot"><p><b>Not financial advice.</b> This page runs free software on free, delayed and unofficial market data and does arithmetic. It does not know your situation and cannot see the future. The Time Machine is a simulation, not a prediction, and a stop can fill worse than its price in a fast market. Most people who day trade lose money.</p>' +
+      "<p>Tools: day-trader-skill by Jake Schincariol, MIT license. Prices: Yahoo Finance. Filings: SEC EDGAR and the House Clerk. Live charts: TradingView.</p>" +
+      (errs ? "<p>Some sources did not answer on the last update, so a few sections may be older than the time above.</p>" : "") + "</footer>";
+  }
+
+  /* ---------- charts ---------- */
+  function svgEl(w, h, body, label) {
+    return '<svg viewBox="0 0 ' + w + " " + h + '" width="' + w + '" height="' + h + '" role="img" aria-label="' + esc(label) + '">' + body + "</svg>";
+  }
+  function showTip(box, x, y, html) {
+    if (!tip) { tip = document.createElement("div"); tip.className = "chdt-tip"; tip.hidden = true; root.appendChild(tip); }
+    var rb = root.getBoundingClientRect(), bb = box.getBoundingClientRect();
+    tip.innerHTML = html;
+    tip.hidden = false;
+    var left = bb.left - rb.left + x, half = tip.offsetWidth / 2;
+    left = Math.max(half, Math.min(rb.width - half, left));
+    tip.style.left = left + "px";
+    tip.style.top = (bb.top - rb.top + y) + "px";
+  }
+  function hideTip() { if (tip) tip.hidden = true; }
+
+  function drawFan(box, s) {
+    var tm = s.tm, p = s.plan, B = tm.bands, n = B.length;
+    var W = Math.max(260, Math.round(box.clientWidth)), H = W < 420 ? 190 : 220;
+    var padL = 4, padR = W < 420 ? 92 : 108, padT = 10, padB = 24;
+    var lo = Math.min(p.stop, Math.min.apply(null, B.map(function (b) { return b[0]; })));
+    var hi = Math.max(p.target, Math.max.apply(null, B.map(function (b) { return b[4]; })));
+    var pad = (hi - lo) * 0.06; lo -= pad; hi += pad;
+    var iw = W - padL - padR, ih = H - padT - padB;
+    function X(i) { return padL + iw * i / (n - 1); }
+    function Y(v) { return padT + ih * (1 - (v - lo) / (hi - lo)); }
+    function area(a, b) {
+      var up = B.map(function (r, i) { return X(i).toFixed(1) + "," + Y(r[b]).toFixed(1); });
+      var dn = B.map(function (r, i) { return X(i).toFixed(1) + "," + Y(r[a]).toFixed(1); }).reverse();
+      return "M" + up.join("L") + "L" + dn.join("L") + "Z";
+    }
+    var start = hm(p.entry_time) || 600;
+    var g = '<path d="' + area(0, 4) + '" fill="var(--chdt-accent)" style="fill-opacity:var(--chdt-fan1)"/>' +
+      '<path d="' + area(1, 3) + '" fill="var(--chdt-accent)" style="fill-opacity:var(--chdt-fan2)"/>' +
+      '<path d="M' + B.map(function (r, i) { return X(i).toFixed(1) + "," + Y(r[2]).toFixed(1); }).join("L") + '" fill="none" stroke="var(--chdt-accent)" stroke-width="2" stroke-linejoin="round"/>';
+    var refs = [[p.target, "Target", "var(--chdt-up)", "5 4"], [p.entry, "Entry", "var(--chdt-text)", "2 3"], [p.stop, "Stop", "var(--chdt-down)", "5 4"]];
+    var ly = refs.map(function (r) { return Y(r[0]); });
+    for (var k = 1; k < ly.length; k++) if (ly[k] - ly[k - 1] < 30) ly[k] = ly[k - 1] + 30;
+    refs.forEach(function (r, k) {
+      var y = Y(r[0]).toFixed(1);
+      g += '<line x1="' + padL + '" x2="' + (W - padR + 4) + '" y1="' + y + '" y2="' + y + '" stroke="' + r[2] + '" stroke-width="1.5" stroke-dasharray="' + r[3] + '"/>' +
+        '<text x="' + (W - padR + 8) + '" y="' + (ly[k] - 2).toFixed(1) + '" font-size="12" fill="var(--chdt-muted)">' + r[1] + "</text>" +
+        '<text x="' + (W - padR + 8) + '" y="' + (ly[k] + 12).toFixed(1) + '" font-size="13" font-weight="700" fill="' + (r[1] === "Entry" ? "var(--chdt-text)" : r[2]) + '">' + money(r[0]) + "</text>";
+    });
+    var ticks = [0, n - 1], gap = 78;
+    [720, 780, 840, 900].forEach(function (m) {
+      var i = (m - start) / 5;
+      if (i <= 0 || i >= n - 1) return;
+      var ok = ticks.every(function (t) { return Math.abs(X(t) - X(i)) >= gap; });
+      if (ok) ticks.push(i);
+    });
+    ticks.forEach(function (i, j) {
+      g += '<text x="' + X(i).toFixed(1) + '" y="' + (H - 6) + '" font-size="12" fill="var(--chdt-muted)" text-anchor="' + (j === 0 ? "start" : j === 1 ? "end" : "middle") + '">' + t12(start + 5 * i) + "</text>";
+    });
+    g += '<line class="chdt-x" x1="0" x2="0" y1="' + padT + '" y2="' + (H - padB) + '" stroke="var(--chdt-text)" stroke-width="1" opacity="0"/>' +
+      '<rect x="' + padL + '" y="' + padT + '" width="' + iw + '" height="' + ih + '" fill="transparent" style="cursor:crosshair"/>';
+    var last = B[n - 1];
+    box.innerHTML = svgEl(W, H, g, num(tm.replays, 0) + " replays of " + s.symbol + " from " + p.entry_time + " to 4:00 PM. At the close the middle replay is at " +
+      money(last[2]) + "; 90% end between " + money(last[0]) + " and " + money(last[4]) + ".");
+    var svg = box.querySelector("svg"), cross = svg.querySelector(".chdt-x");
+    function move(ev) {
+      var r = svg.getBoundingClientRect(), mx = (ev.clientX - r.left) * W / r.width;
+      var i = Math.max(0, Math.min(n - 1, Math.round((mx - padL) / iw * (n - 1))));
+      var b = B[i];
+      cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("opacity", ".35");
+      showTip(box, X(i) * r.width / W, Y(b[4]) * r.height / H, "<b>" + t12(start + 5 * i) + "</b><br>Middle replay " + money(b[2]) +
+        "<br>Middle half " + money(b[1]) + " to " + money(b[3]) + "<br>90% between " + money(b[0]) + " and " + money(b[4]));
+    }
+    svg.addEventListener("mousemove", move);
+    svg.addEventListener("mouseleave", function () { cross.setAttribute("opacity", "0"); hideTip(); });
+  }
+
+  function drawBars(box, rows) {
+    if (!rows || !rows.length) { box.innerHTML = ""; return; }
+    var W = Math.max(260, Math.round(box.clientWidth)), H = 150, padL = 34, padR = 6, padT = 8, padB = 8;
+    var Rs = rows.map(function (x) { return x.s.R; });
+    var hi = Math.max(1, Math.max.apply(null, Rs)), lo = Math.min(-1, Math.min.apply(null, Rs));
+    var iw = W - padL - padR, ih = H - padT - padB, n = rows.length, slot = iw / n, bw = Math.max(4, Math.min(22, slot * 0.62));
+    function Y(v) { return padT + ih * (hi - v) / (hi - lo); }
+    var g = "";
+    [hi, 0, lo].forEach(function (v) {
+      var y = Y(v).toFixed(1);
+      g += '<line x1="' + padL + '" x2="' + (W - padR) + '" y1="' + y + '" y2="' + y + '" stroke="var(--chdt-line)" stroke-width="' + (v === 0 ? 1.5 : 1) + '"/>' +
+        '<text x="' + (padL - 6) + '" y="' + (+y + 4) + '" font-size="11.5" text-anchor="end" fill="var(--chdt-muted)">' + signed(v, v % 1 ? 1 : 0, "R") + "</text>";
+    });
+    var y0 = Y(0);
+    rows.forEach(function (x, i) {
+      var v = x.s.R, cx = padL + slot * (i + 0.5), x0 = cx - bw / 2, y1 = Y(v), r = Math.min(4, bw / 2, Math.abs(y1 - y0));
+      var up = v >= 0, top = Math.min(y0, y1), bot = Math.max(y0, y1), d;
+      if (Math.abs(y1 - y0) < 1) d = "M" + x0 + "," + (y0 - 1) + "h" + bw + "v2h-" + bw + "Z";
+      else if (up) d = "M" + x0 + "," + bot + "V" + (top + r) + "Q" + x0 + "," + top + " " + (x0 + r) + "," + top + "H" + (x0 + bw - r) + "Q" + (x0 + bw) + "," + top + " " + (x0 + bw) + "," + (top + r) + "V" + bot + "Z";
+      else d = "M" + x0 + "," + top + "V" + (bot - r) + "Q" + x0 + "," + bot + " " + (x0 + r) + "," + bot + "H" + (x0 + bw - r) + "Q" + (x0 + bw) + "," + bot + " " + (x0 + bw) + "," + (bot - r) + "V" + top + "Z";
+      g += '<path d="' + d + '" fill="' + (v > 0 ? "var(--chdt-up)" : v < 0 ? "var(--chdt-down)" : "var(--chdt-flat)") + '"/>' +
+        '<rect data-i="' + i + '" x="' + (cx - slot / 2) + '" y="' + padT + '" width="' + slot + '" height="' + ih + '" fill="transparent"/>';
+    });
+    box.innerHTML = svgEl(W, H, g, "Result of each of the last " + n + " signals in R");
+    var svg = box.querySelector("svg");
+    svg.addEventListener("mousemove", function (ev) {
+      var t = ev.target.getAttribute && ev.target.getAttribute("data-i");
+      if (t == null) { hideTip(); return; }
+      var x = rows[+t], r = svg.getBoundingClientRect(), cx = padL + slot * (+t + 0.5);
+      var o = OUT[x.s.outcome] || [x.s.outcome];
+      showTip(box, cx * r.width / W, Math.min(Y(x.s.R), y0) * r.height / H, "<b>" + esc(x.s.symbol) + "</b> " + esc(shortDay(x.date)) + "<br>" +
+        esc(x.s.outcome === "close" ? "Closed between" : o[0]) + ", " + signed(x.s.R, 2, "R"));
+    });
+    svg.addEventListener("mouseleave", hideTip);
+  }
+
+  function drawCharts() {
+    var items = (data.signals && data.signals.items || []).filter(function (s) { return s.status === "triggered" && s.plan; });
+    root.querySelectorAll(".chdt-fan").forEach(function (box) {
+      var s = items[+box.getAttribute("data-sig")];
+      if (s && s.tm) drawFan(box, s);
+    });
+    var rb = root.querySelector(".chdt-rbars");
+    if (rb) drawBars(rb, secResults.chart);
+  }
+
+  /* ---------- TradingView (loads only when asked) ---------- */
+  function loadTV(sym) {
+    var box = root.querySelector('[data-tv-box="' + sym + '"]');
+    if (!box || box.firstChild) return;
+    if (root.getAttribute("data-preview")) { box.innerHTML = '<p class="chdt-tv-note">On charthabit.com the live TradingView chart for ' + esc(sym) + " opens here.</p>"; return; }
+    var theme = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+    var wrap = document.createElement("div"), inner = document.createElement("div"), sc = document.createElement("script");
+    wrap.className = "tradingview-widget-container";
+    inner.className = "tradingview-widget-container__widget";
+    sc.src = "https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js";
+    sc.async = true;
+    sc.text = JSON.stringify({ symbol: sym, width: "100%", height: 220, locale: "en", dateRange: "1D", colorTheme: theme,
+      isTransparent: true, autosize: true, largeChartUrl: "" });
+    wrap.appendChild(inner); wrap.appendChild(sc); box.appendChild(wrap);
+  }
+
+  /* ---------- render, events, refresh ---------- */
+  function stickyOffset() {
+    var h = document.querySelector(".site-header") || document.querySelector("body > header");
+    if (!h) return;
+    var p = getComputedStyle(h).position;
+    if (p === "fixed" || p === "sticky") root.style.setProperty("--chdt-sticky", Math.round(h.getBoundingClientRect().height) + "px");
+  }
+  function render() {
+    var d = data;
+    if (!d || !d.generated_at) return;
+    shownAt = d.generated_at;
+    root.innerHTML = top(d) + nav(d) + secSignals(d) + secBreakouts(d) + secSetups(d) + secResults(d) + secNews(d) + secEarnings(d) +
+      secCongress(d) + secTools(d) + foot(d);
+    tip = null;
+    stickyOffset();
+    drawCharts();
+    Object.keys(openTV).forEach(function (sym) {
+      loadTV(sym);
+      var b = root.querySelector('[data-tv="' + sym + '"]');
+      if (b) { b.textContent = "Hide live chart"; b.setAttribute("aria-expanded", "true"); }
+    });
+  }
+  root.addEventListener("click", function (ev) {
+    var b = ev.target.closest && ev.target.closest("button");
+    if (!b || !root.contains(b)) return;
+    var sym = b.getAttribute("data-tv"), key = b.getAttribute("data-more");
+    if (sym) {
+      var box = root.querySelector('[data-tv-box="' + sym + '"]');
+      if (openTV[sym]) { delete openTV[sym]; if (box) box.innerHTML = ""; b.textContent = "Show live chart"; b.setAttribute("aria-expanded", "false"); }
+      else { openTV[sym] = 1; loadTV(sym); b.textContent = "Hide live chart"; b.setAttribute("aria-expanded", "true"); }
+    } else if (key) {
+      openMore[key] = !openMore[key];
+      var total = root.querySelectorAll('[data-more-row="' + key + '"]').length;
+      root.querySelectorAll('[data-more-row="' + key + '"]').forEach(function (r, i) {
+        if (i >= (key === "news" ? 12 : key === "orb" ? 12 : 8)) { if (openMore[key]) r.removeAttribute("data-hidden"); else r.setAttribute("data-hidden", "1"); }
+      });
+      b.textContent = openMore[key] ? "Show fewer" : "Show all " + total;
+      b.setAttribute("aria-expanded", openMore[key] ? "true" : "false");
+    }
+  });
+  function load(first) {
+    lastLoad = Date.now();
+    if (window.CHDT_DATA) { data = window.CHDT_DATA; render(); return; }
+    if (!SRC) return;
+    var u = SRC + (SRC.indexOf("?") < 0 ? "?" : "&") + "v=" + Math.floor(Date.now() / 120000);
+    fetch(u, { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).then(function (d) {
+      if (!data || d.generated_at !== shownAt) { data = d; render(); }
+      else { var el = root.querySelector(".chdt-upd"); if (el) el.innerHTML = el.innerHTML.replace(/, [^,]*?\. This page/, ", " + esc(ago(d.generated_at)) + ". This page"); }
+    }).catch(function () {
+      if (first || !data) root.innerHTML = '<p class="chdt-error"><b>The dashboard data did not load.</b> Check your connection and reload the page. If it keeps happening, the data server may be busy for a few minutes.</p>';
+    });
+  }
+  var rt = null;
+  window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(function () { if (data) drawCharts(); }, 200); });
+  document.addEventListener("visibilitychange", function () { if (!document.hidden && Date.now() - lastLoad > REFRESH) load(false); });
+  setInterval(function () { if (!document.hidden) load(false); }, REFRESH);
+  load(true);
+})();
+</script>
