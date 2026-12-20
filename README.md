@@ -35,8 +35,9 @@ them for download instead.
    with a name and email, like `Your Name you@example.com`. SEC EDGAR requires it;
    without it the earnings and 8-K parts are skipped.
 2. Paste `wordpress/charthabit-dashboard.html` into one Custom HTML block on a
-   WordPress page. To ship a new design later, push a new tag (v1.0.1, ...) and
-   change the tag in that block.
+   WordPress page. The block loads the page from a fixed commit, so a later push never
+   changes the live page by surprise. To ship a new design, put the new
+   commit hash (or a tag) after the @ in both lines of that block.
 
 ## Notes
 
