@@ -553,6 +553,21 @@
     var ph = (d.market || {}).phase;
     return triggered(d).length || ph === "open" || ph === "opening_range" ? "signals" : (d.scan && d.scan.daily ? "setups" : "signals");
   }
+  /* On a narrow box, hide a middle time under the session bar when it would touch the next one. */
+  function fitTicks() {
+    var box = root.querySelector(".chdt-sess-ticks"), prev = null;
+    if (!box) return;
+    var spans = [].slice.call(box.children);
+    spans.forEach(function (sp) { sp.style.display = ""; });
+    spans.forEach(function (sp) {
+      if (getComputedStyle(sp).display === "none") return;
+      if (prev && prev.getBoundingClientRect().right + 8 > sp.getBoundingClientRect().left) {
+        if (sp.classList.contains("mid")) { sp.style.display = "none"; return; }
+        if (prev.classList.contains("mid")) prev.style.display = "none";
+      }
+      prev = sp;
+    });
+  }
   function render() {
     var d = data;
     if (!d || !d.generated_at) return;
@@ -563,6 +578,7 @@
     }).join("") + foot(d);
     tip = null;
     stickyOffset();
+    fitTicks();
     drawCharts();
     Object.keys(openTV).forEach(function (sym) {
       loadTV(sym);
@@ -634,7 +650,7 @@
     });
   }
   var rt = null;
-  window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(drawCharts, 200); });
+  window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(function () { fitTicks(); drawCharts(); }, 200); });
   document.addEventListener("visibilitychange", function () { if (!document.hidden && Date.now() - lastLoad > REFRESH) load(false); });
   setInterval(function () { if (!document.hidden) load(false); }, REFRESH);
   setInterval(function () { if (!document.hidden) tickClock(); }, 20000);
