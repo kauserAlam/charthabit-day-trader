@@ -18,6 +18,12 @@
   var REPO = (root.getAttribute("data-repo") || "https://github.com/kauserAlam/charthabit-day-trader").replace(/\/$/, "");
   var PREVIEW = !!root.getAttribute("data-preview");
   var REFRESH = 5 * 60 * 1000;
+  /* Intros written in the WordPress page (<section data-intro="signals">...): crawlable text that each tab shows at its top. */
+  var INTRO = {}, INTRO_ORDER = [], curTab = null;
+  [].forEach.call(root.querySelectorAll("[data-intro]"), function (el) {
+    var k = el.getAttribute("data-intro");
+    if (k && !INTRO[k]) { INTRO[k] = el.innerHTML; INTRO_ORDER.push(k); }
+  });
   var TABS = [["signals", "Signals"], ["breakouts", "Breakouts"], ["setups", "Pre-market"], ["results", "Results"],
     ["news", "News"], ["earnings", "Earnings"], ["congress", "Congress"], ["tools", "Free tools"]];
   var data = null, shownAt = null, lastLoad = 0, tab = null, openTV = {}, openMore = {}, tip = null, curvePts = [];
@@ -201,7 +207,8 @@
   }
 
   function head(title, text, asof) {
-    return '<div class="chdt-ph"><div><h3>' + title + "</h3>" + (text ? "<p>" + text + "</p>" : "") + "</div>" +
+    var own = curTab && INTRO[curTab];
+    return '<div class="chdt-ph' + (own ? " chdt-ph--intro" : "") + '"><div>' + (own ? own : "<h3>" + title + "</h3>" + (text ? "<p>" + text + "</p>" : "")) + "</div>" +
       (asof ? '<span class="chdt-asof">' + icon("clock") + esc(asof) + "</span>" : "") + "</div>";
   }
   function empty(text) { return '<p class="chdt-empty">' + icon("info") + "<span>" + text + "</span></p>"; }
@@ -578,7 +585,10 @@
     shownAt = d.generated_at;
     if (!tab) tab = initialTab(d);
     root.innerHTML = demoNote(d) + desk(d) + tabsBar(d) + TABS.map(function (t) {
-      return '<section class="chdt-panel" role="tabpanel" id="chdt-p-' + t[0] + '" aria-labelledby="chdt-t-' + t[0] + '"' + (t[0] === tab ? "" : " hidden") + ">" + PANELS[t[0]](d) + "</section>";
+      curTab = t[0];
+      var html = '<section class="chdt-panel" role="tabpanel" id="chdt-p-' + t[0] + '" aria-labelledby="chdt-t-' + t[0] + '"' + (t[0] === tab ? "" : " hidden") + ">" + PANELS[t[0]](d) + "</section>";
+      curTab = null;
+      return html;
     }).join("") + foot(d);
     tip = null;
     stickyOffset();
@@ -650,7 +660,8 @@
     }).then(function (d) {
       if (!data || d.generated_at !== shownAt) { data = d; render(); } else tickClock();
     }).catch(function () {
-      if (first || !data) root.innerHTML = '<p class="chdt-error"><b>The dashboard data did not load.</b> Check your connection and reload the page. If it keeps happening, the data server may be busy for a few minutes.</p>';
+      if (first || !data) root.innerHTML = '<p class="chdt-error"><b>The dashboard data did not load.</b> Check your connection and reload the page. If it keeps happening, the data server may be busy for a few minutes.</p>' +
+        INTRO_ORDER.map(function (k) { return '<section class="chdt-intro-sec">' + INTRO[k] + '</section>'; }).join("");
     });
   }
   var rt = null;

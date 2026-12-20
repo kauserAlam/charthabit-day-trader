@@ -80,6 +80,16 @@ html[data-theme="dark"] #chdt-app.chdt{--chdt-up:#45C46B;--chdt-up-bg:rgba(69,19
 #chdt-app .chdt-ph{display:flex;justify-content:space-between;align-items:flex-end;gap:8px 16px;flex-wrap:wrap;margin-bottom:16px}
 #chdt-app .chdt-ph h3{font-size:20px;line-height:1.25;font-weight:800;letter-spacing:-.01em}
 #chdt-app .chdt-ph p{color:var(--chdt-text2);font-size:14px;max-width:70ch;margin-top:4px}
+/* Tab intros written in the WordPress page: hidden until the script puts each one at the top of its tab. */
+#chdt-app .chdt-intros{display:none}
+#chdt-app .chdt-ph h2{font-size:20px;line-height:1.25;font-weight:800;letter-spacing:-.01em}
+#chdt-app .chdt-ph p+p{margin-top:8px}
+#chdt-app .chdt-ph--intro>div:first-child{max-width:78ch}
+#chdt-app .chdt-ph--intro p{max-width:none}
+#chdt-app .chdt-intro-sec{margin-top:22px}
+#chdt-app .chdt-intro-sec h2{font-size:18px;line-height:1.3;font-weight:800;margin-bottom:4px}
+#chdt-app .chdt-intro-sec p{color:var(--chdt-text2);font-size:14px;max-width:78ch}
+#chdt-app .chdt-intro-sec p+p{margin-top:8px}
 #chdt-app .chdt-asof{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--chdt-muted);background:var(--chdt-tint);border:1px solid var(--chdt-line);border-radius:999px;padding:3px 10px;white-space:nowrap}
 #chdt-app .chdt-empty{display:flex;gap:10px;align-items:flex-start;padding:16px;background:var(--chdt-tint);border:1px dashed var(--chdt-line);border-radius:var(--chdt-r2);color:var(--chdt-text2)}
 #chdt-app .chdt-empty .chdt-i{color:var(--chdt-muted);margin-top:3px}
