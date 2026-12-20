@@ -20,7 +20,9 @@ scoring and the WordPress page are this repo's additions.
 | `.github/workflows/dashboard.yml` | Runs on a schedule (every 15 minutes on US trading days, every 4 hours on weekends). |
 | `pipeline/run.py` | Decides what to run at that New York time, runs the tools, scores the signals after the close, writes `public/latest.json` to the `data` branch. |
 | `pipeline/settings.json`, `pipeline/focus.txt` | How many signals a day, how often to scan, which stocks are featured first. |
-| `wordpress/charthabit-dashboard.html` | One WordPress "Custom HTML" block. It reads the JSON and draws the page in the site's own fonts, colors and light or dark mode. |
+| `wordpress/charthabit-dashboard.html` | The WordPress "Custom HTML" block: a few lines that load `desk.js` and `desk.css` from this repo through jsDelivr. |
+| `wordpress/desk.js`, `wordpress/desk.css` | The page itself. It reads the JSON and draws it in the site's own fonts, colors and light or dark mode. |
+| `wordpress/charthabit-dashboard-full.html` | The same page in one self-contained block, for sites that should not load anything from a CDN. |
 
 The page uses 7 of the 11 tools: scanner, news, entry timer, exit planner, Time
 Machine, earnings analyst and the Congress (Pelosi) tracker. Budget, risk, broker
@@ -33,7 +35,8 @@ them for download instead.
    with a name and email, like `Your Name you@example.com`. SEC EDGAR requires it;
    without it the earnings and 8-K parts are skipped.
 2. Paste `wordpress/charthabit-dashboard.html` into one Custom HTML block on a
-   WordPress page.
+   WordPress page. To ship a new design later, push a new tag (v1.0.1, ...) and
+   change the tag in that block.
 
 ## Notes
 
