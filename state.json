@@ -1,89 +1,9 @@
 {
  "universe_at": "2026-12-20T10:50:23Z",
- "daily_for": "2026-12-20",
- "daily_at": "2026-12-20T10:50:23Z",
- "news_at": "2026-12-20T23:42:34Z",
+ "daily_for": "2026-12-21",
+ "daily_at": "2026-12-21T20:37:45Z",
+ "news_at": "2026-12-21T20:37:45Z",
  "congress_queue": [
-  {
-   "doc_id": "20037952",
-   "name": "Hon. Harriet Hageman",
-   "district": "WY00",
-   "filed": "2026-12-03",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
-  },
-  {
-   "doc_id": "20036879",
-   "name": "Hon. Sheri Biggs",
-   "district": "SC03",
-   "filed": "2026-12-03",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf"
-  },
-  {
-   "doc_id": "20035601",
-   "name": "Hon. Debbie Dingell",
-   "district": "MI06",
-   "filed": "2026-12-02",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf"
-  },
-  {
-   "doc_id": "20035340",
-   "name": "Hon. William R. Keating",
-   "district": "MA09",
-   "filed": "2026-12-01",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-  },
-  {
-   "doc_id": "9116426",
-   "name": "Hon. Sam T. Liccardo",
-   "district": "CA16",
-   "filed": "2026-11-30",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116426.pdf"
-  },
-  {
-   "doc_id": "20037919",
-   "name": "Hon. David J. Taylor",
-   "district": "OH02",
-   "filed": "2026-11-29",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf"
-  },
-  {
-   "doc_id": "20036857",
-   "name": "Hon. Suzan K. DelBene",
-   "district": "WA01",
-   "filed": "2026-11-27",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036857.pdf"
-  },
-  {
-   "doc_id": "20036908",
-   "name": "Hon. Robert For Onder",
-   "district": "MO03",
-   "filed": "2026-11-24",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf"
-  },
-  {
-   "doc_id": "20036875",
-   "name": "Hon. Kevin Hern",
-   "district": "OK01",
-   "filed": "2026-11-24",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf"
-  },
-  {
-   "doc_id": "20036848",
-   "name": "Hon. Daniel Meuser",
-   "district": "PA09",
-   "filed": "2026-11-24",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036848.pdf"
-  },
   {
    "doc_id": "9116430",
    "name": "Hon. Diana Harshbarger",
@@ -325,6 +245,6 @@
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035662.pdf"
   }
  ],
- "congress_at": "2026-12-20T23:42:34Z",
- "last_run": "2026-12-20T23:42:34Z"
+ "congress_at": "2026-12-21T20:37:45Z",
+ "last_run": "2026-12-21T20:37:45Z"
 }
