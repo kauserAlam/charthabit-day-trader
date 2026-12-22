@@ -1,7 +1,117 @@
 {
- "checked": "2026-12-22T02:24:31.377772+00:00",
+ "checked": "2026-12-22T03:30:36.851824+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:1e595211-bccb-3ef8-9853-e02fa322c415",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "ASTS Stock Faces Worst Year Ever Despite A Big Three Telecom Win — Analyst Sees Shot At Wooing Elon Musk’s Starlink Partner",
+   "summary": "JV chief Paul Roth said the alliance remains open to SpaceX and Amazon, with AST’s Alaska coverage gap highlighting the need for additional partners.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/asts-stock-worst-year-ever-big-three-telecom-win-analyst-wooing-elon-musk-starlink-partner/cNdW6HiRaEA?.tsrc=rss",
+   "time": "2026-12-22T02:54:15+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5ed16dff-0d70-349d-aaaa-f9f960bc2f71",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Will Netflix Bounce Back in 2027? Hollywood Execs Think It's a Buy.",
+   "summary": "Netflix looks primed for a recovery in 2027. Will it come through for investors?",
+   "link": "https://www.fool.com/investing/2026/12/21/will-netflix-bounce-back-in-2027-hollywood-execs-think-it-s-a-buy/?.tsrc=rss",
+   "time": "2026-12-22T02:50:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:00af4bd9-4fae-32b3-acc9-2d15fce94010",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability",
+   "summary": "China’s Moonshot AI unveiled a new flash artificial intelligence model, the company’s first release following US moves to further limit China’s AI development by restricting the country’s remote access to Nvidia Corp. chips.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/moonshot-unveils-ai-model-focus-022130728.html?.tsrc=rss",
+   "time": "2026-12-22T02:21:30+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f5c23c6b-6ba3-36c9-8893-255b79e9d774",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
+   "summary": "Morningstar’s chief U.S. market strategist Dave Sekera said the market is likely underestimating growth in Broadcom’s semiconductors.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo?.tsrc=rss",
+   "time": "2026-12-22T02:15:43+00:00",
+   "touches": [
+    "AVGO",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:1374ffb3-3993-30ae-8cc3-3ba599b143e6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Trump Says Even His ‘Worst Enemies’ Like Trump Accounts as Elon Musk, SpaceX Deliver $20 Billion Stock Gift",
+   "summary": "President Donald Trump hailed the arrival of two Space Exploration Technologies Corp. (NASDAQ:SPCX) shares in the Trump Accounts, claiming even his harshest critics like the program because it gives America’s children a major head start. Newsom and Schiff Praise Trump announced at Mar-a-Lago on Monday that SpaceX and CEO Elon Musk each donated one share to every active account, for two shares per account. The stock traded at about $152 a share Monday, which leaves each child with roughly $300 in",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/trump-says-even-worst-enemies-021155846.html?.tsrc=rss",
+   "time": "2026-12-22T02:11:55+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:2cf6ec1e-a30f-3f22-9c16-9772cc72f91d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning",
+   "summary": "In recent days, Microsoft CEO Satya Nadella has warned that AI driven cyberattacks are raising security costs, calling this a potential permanent tax on businesses and urging tighter controls on powerful models alongside earlier access for defenders. These comments spotlight Microsoft’s effort to fuse its AI investments with its security portfolio, positioning the company as both a provider of cyber defense tools and a central voice in emerging AI safety rules. We will look at how...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-microsoft-msft-ai-020910685.html?.tsrc=rss",
+   "time": "2026-12-22T02:09:10+00:00",
+   "touches": [
+    "MSFT"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:1eeda7f2-1f22-3124-bced-df25013e963d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’",
+   "summary": "On Monday, lawmakers approved sweeping legislation to tighten controls on advanced semiconductor exports to China, drawing support from Sen. Tom Cotton (R-Ark.) while triggering some objections. US Congress Passes Sweeping Chip Export Control Bill The U.S. House of Representatives voted 331-0 to pass the legislation after the Senate unanimously approved it earlier, sending the bill to President Donald Trump for consideration, Reuters reported. The measure combines provisions from the AI Overwatc",
+   "link": "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html?.tsrc=rss",
+   "time": "2026-12-22T02:07:42+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:939a27f5-d515-32a0-909f-b906be28bb0b",
    "source": "Yahoo Finance",
@@ -351,21 +461,6 @@
    "new": true
   },
   {
-   "id": "rss:78f542a3-8e58-3804-ae6b-df1a1c433a65",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Congress Passes Bills to Curb China's Access to AI Chips",
-   "summary": "Congress passed legislation to restrict China's access to artificial intelligence chips and advanced chipmaking equipment, which will be sent to President Donald Trump to be signed into law.  The measure is made up of three bills. Bloomberg's Mike Shepard reports.",
-   "link": "https://finance.yahoo.com/video/congress-passes-bills-curb-chinas-222108053.html?.tsrc=rss",
-   "time": "2026-12-21T22:21:08+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:7247f536-b131-3b81-bfee-5eb1840f976e",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -382,21 +477,6 @@
    "new": true
   },
   {
-   "id": "rss:fcf33784-a45b-3a5f-a9d0-4dfbebb0646d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make",
-   "summary": "Buffett's timeless advice is more relevant than ever right now.",
-   "link": "https://www.fool.com/investing/2026/12/21/if-a-stock-market-crash-is-coming-warren-buffett-said-this-is-the-no-1-move-investors-should-make/?.tsrc=rss",
-   "time": "2026-12-21T22:20:01+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:665f706f-b374-3510-9153-93440fbc589b",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -407,21 +487,6 @@
    "time": "2026-12-21T22:17:20+00:00",
    "touches": [
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:8d90f000-8bea-3571-991b-7f8c8540b807",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Micron Is Moving Beyond Memory Chips Into Custom HBM. Here's Why It Matters.",
-   "summary": "Micron is moving beyond selling memory chips and developing customized HBM solutions with major AI customers. Could this make its products harder to replace and transform its long-term business economics?",
-   "link": "https://www.fool.com/investing/2026/12/21/micron-moving-beyond-memory-chips-custom-hbm-why-matters/?.tsrc=rss",
-   "time": "2026-12-21T22:09:02+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -764,6 +829,21 @@
    "new": true
   },
   {
+   "id": "rss:e3ddb5ea-63ac-3472-ba6b-37136d61bd9d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "TSLA",
+   "title": "A $40 Million Reason to Buy Tesla Stock Today",
+   "summary": "Tesla stock in focus as Texas announced a $40 million grant for the company to support its plans to expand chip development capabilities. Deutsche Bank issued a bullish note on TSLA shares.",
+   "link": "https://www.barchart.com/story/news/9385144/a-40-million-reason-to-buy-tesla-stock-today?.tsrc=rss",
+   "time": "2026-12-21T21:07:19+00:00",
+   "touches": [
+    "TSLA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:de0f1938-074d-30ee-a8fd-cba1c19d7583",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1057,38 +1137,6 @@
    "new": true
   },
   {
-   "id": "rss:51c8cc74-bf1e-4821-8f87-a26b95e56134",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Trump thanks Musk, Dells, Anthropic co-founder for Account contributions",
-   "summary": "President Trump touted Trump Accounts for children and thanked donors, including Dell (DELL) founder Michael Dell, SpaceX (SPCX) CEO Elon Musk, and Anthropic (ANT) co-founder Tom Brown.",
-   "link": "https://finance.yahoo.com/video/trump-thanks-musk-dells-anthropic-co-founder-for-account-contributions-202149116.html?.tsrc=rss",
-   "time": "2026-12-21T20:21:49+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:c1033b6b-443c-4cf7-bb45-10573ca51a99",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Uber will match government's $1,000 Trump Account contributions for drivers' children",
-   "summary": "Uber's announcement comes as Fannie Mae and Freddie Mac also said they will match employee contributions to Trump Accounts.",
-   "link": "https://finance.yahoo.com/economy/policy/article/uber-will-match-governments-1000-trump-account-contributions-for-drivers-children-202026441.html?.tsrc=rss",
-   "time": "2026-12-21T20:20:26+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:bce00462-c5c1-3f2c-b579-312832198b80",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1290,13 +1338,12 @@
    "id": "rss:bb2c2534-87cc-3268-8d39-6a532d5891bd",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "MSFT",
+   "ticker": "TSLA",
    "title": "Why Is SpaceX Worth 34 Times Paccar?",
    "summary": "At Friday’s close SpaceX (SPCX) was worth $1.84 trillion on $32 billion of sales over the last 12 months, about 57 times sales and 34 times the value of truck maker Paccar, which sells about as much. Of four giants worth $500 billion or more that traded above 25 times sales, Cisco, Microsoft and Tesla fell 65% to 89%, while Nvidia grew into its price as its sales rose 14-fold. Analysts expect SpaceX’s sales to reach $165 billion in 2027 and $341 billion in 2028.",
    "link": "https://www.trefis.com/stock/spcx/articles/636975/why-is-spacex-worth-34-times-paccar/2026-12-21?.tsrc=rss",
    "time": "2026-12-21T19:50:06+00:00",
    "touches": [
-    "MSFT",
     "SPCX",
     "TSLA"
    ],
@@ -2140,8 +2187,7 @@
    "link": "https://finance.yahoo.com/markets/options/articles/ninjatrader-plans-more-single-stock-161001065.html?.tsrc=rss",
    "time": "2026-12-21T16:10:01+00:00",
    "touches": [
-    "AAPL",
-    "TSLA"
+    "AAPL"
    ],
    "tags": [
     "macro"
@@ -2360,21 +2406,6 @@
    "time": "2026-12-21T14:22:32+00:00",
    "touches": [
     "AMD",
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:b80719b9-1c31-3179-9cbe-1febac5d7b0f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Broadcom Is Reportedly Co-Signing OpenAI’s Chip Bill",
-   "summary": "OpenAI's custom chip needs tens of billions in financing, and lenders want a sturdier name on the paperwork. Broadcom may be stepping in, and its own filings hint at how large that promise could grow.",
-   "link": "https://247wallst.com/investing/2026/12/21/broadcom-is-reportedly-co-signing-openais-chip-bill/?.tsrc=rss",
-   "time": "2026-12-21T14:22:04+00:00",
-   "touches": [
     "AVGO"
    ],
    "tags": [],
