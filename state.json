@@ -2,88 +2,8 @@
  "universe_at": "2026-12-20T10:50:23Z",
  "daily_for": "2026-12-22",
  "daily_at": "2026-12-22T18:34:04Z",
- "news_at": "2026-12-22T18:34:04Z",
+ "news_at": "2026-12-22T23:33:12Z",
  "congress_queue": [
-  {
-   "doc_id": "20035807",
-   "name": "Hon. James French Hill",
-   "district": "AR02",
-   "filed": "2026-11-13",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035807.pdf"
-  },
-  {
-   "doc_id": "20035786",
-   "name": "Hon. Scott H. Peters",
-   "district": "CA50",
-   "filed": "2026-11-13",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035786.pdf"
-  },
-  {
-   "doc_id": "20035779",
-   "name": "Hon. Suzan K. DelBene",
-   "district": "WA01",
-   "filed": "2026-11-13",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035779.pdf"
-  },
-  {
-   "doc_id": "20035757",
-   "name": "Hon. Jonathan Jackson",
-   "district": "IL01",
-   "filed": "2026-11-13",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035757.pdf"
-  },
-  {
-   "doc_id": "20035831",
-   "name": "Hon. David J. Taylor",
-   "district": "OH02",
-   "filed": "2026-11-12",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf"
-  },
-  {
-   "doc_id": "20035826",
-   "name": "Hon. Lloyd Doggett",
-   "district": "TX37",
-   "filed": "2026-11-11",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035826.pdf"
-  },
-  {
-   "doc_id": "20035821",
-   "name": "Hon. Richard W. Allen",
-   "district": "GA12",
-   "filed": "2026-11-11",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035821.pdf"
-  },
-  {
-   "doc_id": "9116403",
-   "name": "Hon. Charles J. \"Chuck\" Fleischmann",
-   "district": "TN03",
-   "filed": "2026-11-10",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116403.pdf"
-  },
-  {
-   "doc_id": "20035806",
-   "name": "Hon. Julie Johnson",
-   "district": "TX32",
-   "filed": "2026-11-10",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035806.pdf"
-  },
-  {
-   "doc_id": "20035788",
-   "name": "Hon. Gilbert Cisneros",
-   "district": "CA31",
-   "filed": "2026-11-10",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
-  },
   {
    "doc_id": "20035014",
    "name": "Hon. Thomas Suozzi",
@@ -149,9 +69,9 @@
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035662.pdf"
   }
  ],
- "congress_at": "2026-12-22T18:34:04Z",
- "last_run": "2026-12-22T18:34:04Z",
- "results_for": "2026-12-21",
+ "congress_at": "2026-12-22T23:33:12Z",
+ "last_run": "2026-12-22T23:33:12Z",
+ "results_for": "2026-12-22",
  "orb_for": "2026-12-22",
  "orb_at": "2026-12-22T18:34:04Z"
 }
