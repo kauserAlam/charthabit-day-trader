@@ -1,81 +1,9 @@
 {
  "universe_at": "2026-12-20T10:50:23Z",
- "daily_for": "2026-12-21",
- "daily_at": "2026-12-21T20:37:45Z",
- "news_at": "2026-12-22T03:30:36Z",
+ "daily_for": "2026-12-22",
+ "daily_at": "2026-12-22T18:34:04Z",
+ "news_at": "2026-12-22T18:34:04Z",
  "congress_queue": [
-  {
-   "doc_id": "9116427",
-   "name": "Hon. Diana Harshbarger",
-   "district": "TN01",
-   "filed": "2026-11-23",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf"
-  },
-  {
-   "doc_id": "20035776",
-   "name": "Hon. Harriet Hageman",
-   "district": "WY00",
-   "filed": "2026-11-23",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
-  },
-  {
-   "doc_id": "20036891",
-   "name": "Hon. Ed Case",
-   "district": "HI01",
-   "filed": "2026-11-21",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf"
-  },
-  {
-   "doc_id": "20036883",
-   "name": "Hon. Jennifer McClellan",
-   "district": "VA04",
-   "filed": "2026-11-20",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036883.pdf"
-  },
-  {
-   "doc_id": "20036844",
-   "name": "Hon. Thomas H. Kean Jr",
-   "district": "NJ07",
-   "filed": "2026-11-19",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf"
-  },
-  {
-   "doc_id": "20036864",
-   "name": "Hon. Terri A. Sewell",
-   "district": "AL07",
-   "filed": "2026-11-18",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036864.pdf"
-  },
-  {
-   "doc_id": "20036855",
-   "name": "Hon. Michael Rulli",
-   "district": "OH06",
-   "filed": "2026-11-18",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf"
-  },
-  {
-   "doc_id": "20036849",
-   "name": "Hon. Steve Cohen",
-   "district": "TN09",
-   "filed": "2026-11-18",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036849.pdf"
-  },
-  {
-   "doc_id": "20035811",
-   "name": "Hon. Byron Donalds",
-   "district": "FL19",
-   "filed": "2026-11-16",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf"
-  },
   {
    "doc_id": "20035807",
    "name": "Hon. James French Hill",
@@ -221,7 +149,9 @@
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035662.pdf"
   }
  ],
- "congress_at": "2026-12-22T02:24:31Z",
- "last_run": "2026-12-22T03:30:36Z",
- "results_for": "2026-12-21"
+ "congress_at": "2026-12-22T18:34:04Z",
+ "last_run": "2026-12-22T18:34:04Z",
+ "results_for": "2026-12-21",
+ "orb_for": "2026-12-22",
+ "orb_at": "2026-12-22T18:34:04Z"
 }
