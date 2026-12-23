@@ -2,75 +2,10 @@
  "universe_at": "2026-12-20T10:50:23Z",
  "daily_for": "2026-12-22",
  "daily_at": "2026-12-22T18:34:04Z",
- "news_at": "2026-12-22T23:33:12Z",
- "congress_queue": [
-  {
-   "doc_id": "20035014",
-   "name": "Hon. Thomas Suozzi",
-   "district": "NY03",
-   "filed": "2026-11-09",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035014.pdf"
-  },
-  {
-   "doc_id": "20024921",
-   "name": "Hon. David Kustoff",
-   "district": "TN08",
-   "filed": "2026-11-09",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20024921.pdf"
-  },
-  {
-   "doc_id": "20035780",
-   "name": "Hon. Nancy Pelosi",
-   "district": "CA11",
-   "filed": "2026-11-06",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035780.pdf"
-  },
-  {
-   "doc_id": "20035775",
-   "name": "Hon. John J Mr McGuire III",
-   "district": "VA05",
-   "filed": "2026-11-06",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035775.pdf"
-  },
-  {
-   "doc_id": "9116399",
-   "name": "Hon. Rohit Khanna",
-   "district": "CA17",
-   "filed": "2026-11-05",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf"
-  },
-  {
-   "doc_id": "20035778",
-   "name": "Hon. Maria Elvira Salazar",
-   "district": "FL27",
-   "filed": "2026-11-05",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf"
-  },
-  {
-   "doc_id": "20035770",
-   "name": "Hon. Josh Gottheimer",
-   "district": "NJ05",
-   "filed": "2026-11-05",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035770.pdf"
-  },
-  {
-   "doc_id": "20035662",
-   "name": "Hon. Daniel Meuser",
-   "district": "PA09",
-   "filed": "2026-11-05",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035662.pdf"
-  }
- ],
- "congress_at": "2026-12-22T23:33:12Z",
- "last_run": "2026-12-22T23:33:12Z",
+ "news_at": "2026-12-23T02:56:02Z",
+ "congress_queue": [],
+ "congress_at": "2026-12-23T02:56:02Z",
+ "last_run": "2026-12-23T02:56:02Z",
  "results_for": "2026-12-22",
  "orb_for": "2026-12-22",
  "orb_at": "2026-12-22T18:34:04Z"

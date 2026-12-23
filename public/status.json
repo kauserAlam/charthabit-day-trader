@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:33:12Z",
+ "generated_at": "2026-12-23T02:56:02Z",
  "phase": "after_close",
  "ran": [
   {
@@ -8,30 +8,14 @@
   },
   {
    "job": "news",
-   "seconds": 2.2
-  },
-  {
-   "job": "results",
-   "seconds": 2.1
+   "seconds": 2.7
   },
   {
    "job": "congress",
-   "seconds": 7.3
+   "seconds": 5.9
   }
  ],
  "errors": [
-  {
-   "job": "results",
-   "message": "BABA: can't compare offset-naive and offset-aware datetimes"
-  },
-  {
-   "job": "results",
-   "message": "COP: can't compare offset-naive and offset-aware datetimes"
-  },
-  {
-   "job": "results",
-   "message": "PDD: can't compare offset-naive and offset-aware datetimes"
-  },
   {
    "job": "earnings",
    "message": "SEC_USER_AGENT is not set (a GitHub Actions secret): earnings skipped"

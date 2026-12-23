@@ -1,7 +1,506 @@
 {
- "checked": "2026-12-22T23:33:12.834047+00:00",
+ "checked": "2026-12-23T02:56:02.979483+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:8572c31b-acc4-3cc1-8ac9-4baa5c32a8c7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "5 Stocks I'm Most Excited to Own in 2027",
+   "summary": "Amazon, Royal Caribbean, Ulta Beauty, Starbucks, and Home Depot each have a clear reason to earn a spot in a portfolio built for 2027.",
+   "link": "https://www.fool.com/investing/2026/12/22/5-stocks-im-most-excited-to-own-in-2027/?.tsrc=rss",
+   "time": "2026-12-23T02:50:02+00:00",
+   "touches": [
+    "AMZN",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:726b05e1-6093-3171-a80d-eee59df55d44",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong].",
+   "summary": "Forcing a post-quantum overhaul on Bitcoin right now would spike fees and strain the network. Smarter wallet defenses are already available, cutting risk with fewer downsides.",
+   "link": "https://www.fool.com/investing/2026/12/22/strategy-s-michael-saylor-opposes-a-mandatory-post-quantum-upgrade-for-bitcoin-here-s-why-he-s-right-wrong/?.tsrc=rss",
+   "time": "2026-12-23T02:50:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "analyst"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:a78bdb76-9bd3-3d59-b161-ee3d0f5d521d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Cathie Wood’s ARK Invest Buys This Fintech Stock, Adds ACHR For Third Straight Day — Here Are The Two Stocks It Sold Near Their Highs",
+   "summary": "Through ARK Blockchain & Fintech Innovation ETF, ARK Investment purchased 107,240 shares in Klarna KLAR worth $1.6 million.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-buys-achr-klarna-sells-palantir-shopify-stock/cNdK4P0RaIj?.tsrc=rss",
+   "time": "2026-12-23T02:20:04+00:00",
+   "touches": [
+    "PLTR"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:0ac0ab5a-15ac-3514-8193-cf420ecb9f1f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "3 Chip Stocks With Lower China Revenue Exposure After New US Export Rules",
+   "summary": "Washington just fired a warning shot at Nvidia and its peers, and the Export Controls Modernization Act is already reshaping how investors think about semiconductor manufacturers and equipment suppliers with China exposure. Sudden rule changes can create forced sellers and mispriced assets, which is where opportunity or risk often hides in plain sight. This article walks through 3 stocks exposed to the same headlines but in potentially different ways for your portfolio. The three stocks...",
+   "link": "https://finance.yahoo.com/technology/articles/3-chip-stocks-lower-china-020927735.html?.tsrc=rss",
+   "time": "2026-12-23T02:09:27+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:94fc1340-b196-301c-9367-25830c1f3535",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Should You Buy Astera Labs Stock Now Or Wait?",
+   "summary": "If you have wanted to own Astera Labs, the stock now costs far less than it did in the summer. It closed on Monday, December 21, more than half below its June 30 high, though it is still up about 37% over the past year. So has the price come down enough for what the business has to deliver next, or would buying now be early.",
+   "link": "https://www.trefis.com/stock/alab/articles/637567/should-you-buy-astera-labs-stock-now-or-wait/2026-12-22?.tsrc=rss",
+   "time": "2026-12-23T01:43:09+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:55c0c6ae-5bc2-3132-b27d-388b8a2e4a3d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "What Have Okta Shareholders Had To Sit Through?",
+   "summary": "Okta, Inc. stock is still below the high it set in February 2021. Even so, $10,000 put into Okta at its first close in April 2017 was worth about $95,000 at Monday's close, before dividends. The same money in the S&P 500, also before dividends, grew to about $31,000. That looks easy in hindsight, but holding on was not. How many times do you think the stock fell 20% or more along the way.",
+   "link": "https://www.trefis.com/stock/okta/articles/637592/what-have-okta-shareholders-had-to-sit-through/2026-12-22?.tsrc=rss",
+   "time": "2026-12-23T01:38:23+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:06de5cff-b908-3397-a20f-06f90d264610",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
+   "summary": "CNBC’s Jim Cramer recommended investing in SpaceX, Anthropic, Eli Lilly, Amazon and Apple alongside S&P 500 index funds as gifts for your kids this Christmas.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-5-stocks-to-gift-kids-spacex-ant-aapl-lly-amzn/cNdKdoARaIK?.tsrc=rss",
+   "time": "2026-12-23T01:27:22+00:00",
+   "touches": [
+    "AAPL",
+    "AMZN"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:cf0644c2-5180-38c2-ade5-d30f514bb109",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Strategist picks Chevron & Pfizer for dividends as S&P risks rise",
+   "summary": "Miller Tabak chief market strategist Matt Maley sees room for a deeper market pullback, even as he identifies stocks he would buy.",
+   "link": "https://www.thestreet.com/investing/chevron-pfizer-could-offer-income-security-as-sp-500-risks-rise?.tsrc=rss",
+   "time": "2026-12-23T01:21:27+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:1dd0584b-2276-30f5-99bb-8fc465f4ade9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Prediction: Sandisk Stock Will Skyrocket in 2027 After This Incredible News From Micron Technology",
+   "summary": "Micron says that the NAND flash market will remain undersupplied over the next couple of years.",
+   "link": "https://www.fool.com/investing/2026/12/22/prediction-sandisk-stock-will-skyrocket-in-2027-after-this-incredible-news-from-micron-technology/?.tsrc=rss",
+   "time": "2026-12-23T01:20:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6d0bb6a1-759e-3f32-955a-bd46d90d84a6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Lululemon vs. Nike: Which Beaten-Down Stock Is the Better Buy for 2027?",
+   "summary": "Lululemon and Nike both got crushed in 2026, but one stock stands out as the better buy for 2027.",
+   "link": "https://www.fool.com/investing/2026/12/22/lululemon-vs-nike-which-beaten-down-stock-is-the-better-buy-for-2027/?.tsrc=rss",
+   "time": "2026-12-23T01:05:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d3c4ad27-1789-3a21-824f-d2fa9d4dfb1c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Why FMC Stock Flopped Today",
+   "summary": "The company has put its dividend payments on pause.",
+   "link": "https://www.fool.com/investing/2026/12/22/why-fmc-stock-flopped-today/?.tsrc=rss",
+   "time": "2026-12-23T01:03:21+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:4c0ce5f3-b56a-3912-b995-e3d88c6ee767",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "U.S. stock futures steady after Wall St declines on AI chip export curbs",
+   "summary": "Investing.com-- U.S. stock futures were little changed Tuesday evening, after Wall Street ended lower on tighter U.S. restrictions on advanced artificial intelligence chip exports, while attention turned to key inflation data due later this week.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html?.tsrc=rss",
+   "time": "2026-12-23T00:58:01+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "macro"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:ce04b569-5873-3a91-b36f-aadbca36569a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "ORCL",
+   "title": "Wall Street Expects 15% From the S&P 500 in 2027. Analysts See Double That in These 5 Stocks",
+   "summary": "Wall Street is heading into 2027 with its optimism dented but intact. Every major strategist expects the benchmark index to finish next year higher, and in early December the big banks’ year-end targets averaged 8,638, a gain in the mid-teens from where the index traded at the time. Some of that confidence has already cracked. […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-15-p-004724922.html?.tsrc=rss",
+   "time": "2026-12-23T00:47:24+00:00",
+   "touches": [
+    "ORCL"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:498980cf-13d5-3527-a834-c70adc172c77",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Marvell (MRVL) Could Soar in 2027 as AI Giants Ramp Up Spending on Custom Chips",
+   "summary": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and Marvell Technology, Inc. (NASDAQ:MRVL) ranked 6th on this list. Investors’ views on AI expenditure are changing. And one of the key bears has also changed his position. After sounding warnings for some […]",
+   "link": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-could-soar-2027-004449239.html?.tsrc=rss",
+   "time": "2026-12-23T00:44:49+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:3cd7f7bc-2b75-38dc-afd5-bcafe86639a9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Synopsys (SNPS) Could Be a Big AI Winner in 2027 as Michael Burry Bets on Nvidia’s Rebound",
+   "summary": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and Synopsys, Inc. (NASDAQ:SNPS) ranked 8th on this list. Investors’ views on AI expenditure are changing. And one of the key bears has also changed his position. After sounding warnings for some […]",
+   "link": "https://finance.yahoo.com/technology/ai/articles/synopsys-snps-could-big-ai-004338577.html?.tsrc=rss",
+   "time": "2026-12-23T00:43:38+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:1bcc837d-2600-3ef8-a698-d8f94a8fdc5d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "KLA Corp. (KLAC): Why This AI Chip Winner Could Keep Soaring in 2027 as Michael Burry Bets on Nvidia",
+   "summary": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and KLA Corporation (NASDAQ:KLAC) ranked 9th on this list. Investors’ views on AI expenditure are changing. And one of the key bears has also changed his position. After sounding warnings for some time […]",
+   "link": "https://finance.yahoo.com/technology/ai/articles/kla-corp-klac-why-ai-004129733.html?.tsrc=rss",
+   "time": "2026-12-23T00:41:29+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9df705e3-3034-3c41-b91b-60f62fc01217",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Michael Burry Is Betting on Nvidia’s Rebound. Is Astera Labs (ALAB) the Next AI Stock to Watch?",
+   "summary": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and Astera Labs, Inc. (NASDAQ:ALAB) ranked 10th on this list. Investors’ views on AI expenditure are changing. And one of the key bears has also changed his position. After sounding warnings for some […]",
+   "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-betting-nvidia-rebound-004009015.html?.tsrc=rss",
+   "time": "2026-12-23T00:40:09+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:245a823b-4efd-3af8-a2ae-3557f0b67af9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound",
+   "summary": "Investors’ views on AI expenditure are changing. And one of the key bears has also changed his position. After sounding warnings for some time about an ‘accounting time-bomb’ relating to AI hardware, ‘The Big Short’ investor Michael Burry has now bought long-dated call options and sold his remaining put options on Jensen Huang’s chipmaker, taking […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-ai-stocks-buy-003937841.html?.tsrc=rss",
+   "time": "2026-12-23T00:39:37+00:00",
+   "touches": [
+    "AVGO",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:c5325a8e-a80d-38b5-8432-b4ae1155429d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next.",
+   "summary": "The last time the iPhone maker finished first, it dropped to last the next year -- and its stock still soared.",
+   "link": "https://www.fool.com/investing/2026/12/22/apple-is-on-track-to-be-the-best-magnificent-seven-stock-of-2026-history-says-what-the-year-s-leader-usually-does-next/?.tsrc=rss",
+   "time": "2026-12-23T00:36:01+00:00",
+   "touches": [
+    "AAPL",
+    "AMZN",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:db8a53bf-a8a1-3dfb-bc18-e4ed22adf3f4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Apple vs. Broadcom: Which Stock Is a Better Buy for 2027?",
+   "summary": "Apple generated about $136.1 billion in free cash flow in its latest fiscal year, while Broadcom's revenue grew roughly 66.7%.",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/22/apple-vs-broadcom-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "time": "2026-12-23T00:36:01+00:00",
+   "touches": [
+    "AAPL",
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:15554164-c1d6-36ba-8335-dbe595d4f592",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "AOR ETF: Smaller Falls, but What Did It Cost?",
+   "summary": "The iShares Core 60/40 Balanced Allocation ETF (AOR) rose about 2% over the past week. An S&P 500 fund, which holds about 500 of the largest US companies, rose about 5%. This fund is built to move less than the market both ways, and it lost less each time the market fell hard since it began in late 2008. The price was far slower growth, and your share in it decides how much of each you get.",
+   "link": "https://www.trefis.com/stock/aor/articles/637657/ishares-aor-etf-smaller-falls-but-what-did-it-cost/2026-12-22?.tsrc=rss",
+   "time": "2026-12-23T00:33:45+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:c59dd5a8-430d-3319-b168-da0c5a049397",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
+   "summary": "S&P downgraded Nvidia’s credit rating to AA-, and cautioned that additional rating cuts may follow over the next two years.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi?.tsrc=rss",
+   "time": "2026-12-23T00:30:20+00:00",
+   "touches": [
+    "NVDA",
+    "QQQ",
+    "SPY"
+   ],
+   "tags": [
+    "analyst",
+    "macro"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:c0f59c11-93b5-34d8-bcb7-68d02b90ff1d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Why Flowers Foods Stock Trounced the Market on Tuesday",
+   "summary": "An activist investor says the stock can rise dramatically if management is willing to work with its team.",
+   "link": "https://www.fool.com/investing/2026/12/22/why-flowers-foods-stock-trounced-the-market-on-tuesday/?.tsrc=rss",
+   "time": "2026-12-23T00:29:36+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2a536eff-708c-3342-8bb1-2d9931417eee",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "5 Stocks That Now Pay Over $1,000 a Year in Dividends on $10,000 Invested a Decade Ago",
+   "summary": "A $10,000 investment in any of these five stocks a decade ago now pays over $1,000 a year in dividends. Yet two of them, including the biggest payer, yielded less than 1% on December 15. Take the stock at No. 1. At that day’s closing price, $10,000 would buy about $84 a year in dividends. […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-now-pay-over-002629006.html?.tsrc=rss",
+   "time": "2026-12-23T00:26:29+00:00",
+   "touches": [
+    "AVGO",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2b3e8149-4db1-3372-9412-a494ece85451",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "5 Stocks That Turned $100 a Month Into Over $30,000 in 5 Years",
+   "summary": "Of the five stocks that turned $100 a month into more than $30,000 in five years, the winner may have been the hardest to keep buying. A year into the plan, the first $1,200 you’d invested was worth just $188. Would you have put in the next $100? After 12 monthly purchases, you owned about […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-turned-100-month-001933817.html?.tsrc=rss",
+   "time": "2026-12-23T00:19:33+00:00",
+   "touches": [
+    "PLTR"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6514fb41-0ef1-35ad-9029-1d24995e1f70",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "5 Non-Tech Stocks That Beat Nvidia Over the Last 5 Years",
+   "summary": "A $10,000 investment in the AI chipmaker grew to $46,891 over the five years ended November 30, 2026, with dividends reinvested. A maker of jet engine parts turned the same $10,000 into $79,814 and still finished second. Did November’s selloff make the difference? The chipmaker lost a quarter of its value that month despite a […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-non-tech-stocks-beat-001718928.html?.tsrc=rss",
+   "time": "2026-12-23T00:17:18+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:31205f23-1cb2-3a62-9df2-8baeb7d0a7a1",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Coherent Stock Is Down 12.6% Has The Bull Case Changed?",
+   "summary": "Coherent reported first quarter fiscal 2027 revenue of US$2,370.3m, with Datacenter & Communications contributing 82% of sales and strong demand from AI infrastructure customers supporting the optical networking business. Despite sector pressure from new U.S. chip export curbs to China, Coherent’s lasers and transceivers are not directly covered, while long-term PhotonLink and Nvidia supply commitments underline how tightly its outlook is tied to AI datacenter buildouts. We will look at how...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/coherent-stock-down-12-6-001337209.html?.tsrc=rss",
+   "time": "2026-12-23T00:13:37+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:31e10e06-c409-3944-be0d-fbe527ceab2f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Cardinal Health (CAH) Overtook Nvidia in November. What Changed?",
+   "summary": "Cardinal Health, Inc. (NYSE:CAH) holds seventh place on our list of 10 non-tech stocks that beat the leading AI chipmaker over five years. An investor who put $10,000 into the AI chipmaker at the end of November 2021 had $62,903 by the close of October 2026. A month later, that investment was worth $46,891. Even […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cardinal-health-cah-overtook-nvidia-001328775.html?.tsrc=rss",
+   "time": "2026-12-23T00:13:28+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2e0ce3a9-3227-3f9e-8ca9-5d9b0fdd9cd0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Is Apple (AAPL) Fully Valued As AI Devices And Services Lift Sentiment?",
+   "summary": "Apple (AAPL) is back in the spotlight after a strong 2026, with investors zeroing in on how its AI infused hardware launches, services push and disciplined spending tie into today’s premium share price. Recent headlines around the foldable iPhone Duo launch, new Siri AI limits tied to iCloud+ and long term chip supply deals have kept Apple in focus as the share price reached $341.54, with a 7 day share price return of 4.23% and a year to date share price gain of 26.02% pointing to building...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-fully-valued-ai-001312696.html?.tsrc=rss",
+   "time": "2026-12-23T00:13:12+00:00",
+   "touches": [
+    "AAPL"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:20ae2dc6-bde4-370e-bb3a-ea13f1c3d032",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "What Makes Meta Platforms (META) One of the World’s 10 Most Valuable Companies?",
+   "summary": "We just published a list of the 10 Most Valuable Companies in the World Right Now, and Meta Platforms, Inc. (NASDAQ:META) ranked 8th on this list. Technology’s rise, fueled by artificial intelligence, digital services and demand for more computing power, has dominated stock market performance over the past decade, leading to a reshuffling among the […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/makes-meta-platforms-meta-one-234503162.html?.tsrc=rss",
+   "time": "2026-12-22T23:45:03+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5737bda0-ce7a-30b3-943f-5a7fbeac19e5",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Why does Broadcom (AVGO) Rank Among the Top 10 Most Valuable Companies in the World?",
+   "summary": "We just published a list of the 10 Most Valuable Companies in the World Right Now, and Broadcom Inc. (NASDAQ:AVGO) ranked 7th on this list. Technology’s rise, fueled by artificial intelligence, digital services and demand for more computing power, has dominated stock market performance over the past decade, leading to a reshuffling among the world’s […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-does-broadcom-avgo-rank-233329005.html?.tsrc=rss",
+   "time": "2026-12-22T23:33:29+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:1f01ac8e-df0a-3f12-bc66-d6b99d3355e5",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "'Immediately Contact': Trump Pitches 3 States as Data Center Hubs, Says They Have 'Everything Going'and Want Business",
+   "summary": "Quick Read President Donald Trump is urging data center developers to pursue projects in Alabama, Louisiana and West Virginia, saying the states are ready to support new investment. Major tech companies are already expanding in the region. Google has announced...",
+   "link": "https://finance.yahoo.com/technology/articles/immediately-contact-trump-pitches-3-233007541.html?.tsrc=rss",
+   "time": "2026-12-22T23:30:07+00:00",
+   "touches": [
+    "AMZN",
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:f31d748e-83d3-322b-b3ea-9dad1b945e06",
    "source": "Yahoo Finance",
@@ -14,10 +513,41 @@
    "touches": [
     "AAPL",
     "AMZN",
-    "MSFT",
-    "NVDA"
+    "MSFT"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5a8d137c-59e5-3319-a7a7-29522e6fadbb",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "X Energy (XE) Plans 960 MW Small Modular Reactor Project At Beaver Valley",
+   "summary": "X-Energy (NasdaqGS:XE), Amazon and Vistra plan a 960 MW small modular reactor project at Beaver Valley using up to 12 Xe-100 units. The planned facility is intended to use existing Beaver Valley nuclear infrastructure and support Amazon through a long-term power arrangement. The three parties frame the Beaver Valley SMR project as a major step toward commercial deployment of advanced nuclear technology. There is more to X-Energy than the planned 960 MW Beaver Valley SMR project with Amazon...",
+   "link": "https://finance.yahoo.com/energy/articles/x-energy-xe-plans-960-231453387.html?.tsrc=rss",
+   "time": "2026-12-22T23:14:53+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:588bad90-4db3-3b06-9802-614a7a427b30",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "ORCL",
+   "title": "Oracle Co-CEO Says 500 People Could Run Its Cloud Business, 93% Fewer Than Oracle Listed in One Unit: Report",
+   "summary": "Quick Read Oracle is reportedly considering a major reduction in its cloud workforce as it shifts resources toward AI infrastructure and data-center expansion. The potential cuts highlight how quickly AI investment is reshaping corporate staffing, raising questions about job security...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/oracle-co-ceo-says-500-230004784.html?.tsrc=rss",
+   "time": "2026-12-22T23:00:04+00:00",
+   "touches": [
+    "ORCL"
+   ],
+   "tags": [
+    "people"
+   ],
    "new": true
   },
   {
@@ -38,6 +568,21 @@
    "new": true
   },
   {
+   "id": "rss:392713ba-1c62-327d-a91c-36138ab0bb0d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "How AI supercharged Cyber Monday",
+   "summary": "CNN Senior Business Reporter David Goldman and CNN Business Reporter Rachel Siegel explain how chatbots built into shopping apps helped drive record-level spending during peak hours on Cyber Monday. Go to cnn.com/BreaksItDown to watch.",
+   "link": "https://www.cnn.com/2026/12/22/business/video/cyber-monday-deals-bid-vod-hrzn?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
+   "time": "2026-12-22T22:51:15+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:4b95faee-019b-30ff-a640-e83e5f9309eb",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -47,23 +592,7 @@
    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/?.tsrc=rss",
    "time": "2026-12-22T22:40:02+00:00",
    "touches": [
-    "AVGO",
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:6a362fce-fc27-385f-8a95-4f4907233be8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Update: US Equity Indexes Fall as Semiconductor Manufacturers Slide After House Passes Chips Export Control Legislation",
-   "summary": "(Updates with index/price moves, macroeconomic data, and company/geopolitical news from the first pa",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-semiconductor-223624112.html?.tsrc=rss",
-   "time": "2026-12-22T22:36:24+00:00",
-   "touches": [
-    "NVDA"
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -174,55 +703,6 @@
    "new": true
   },
   {
-   "id": "rss:71d3617f-31a7-33c6-9e36-c7169a64b0c1",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Prediction: Here's the Corning Stock Price I Expect When 2027 Ends",
-   "summary": "Another year of impressive earnings growth may still leave investors with a loss.",
-   "link": "https://www.fool.com/investing/2026/12/22/prediction-here-s-the-corning-stock-price-i-expect-when-2027-ends/?.tsrc=rss",
-   "time": "2026-12-22T21:37:02+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:9cb86508-d979-3895-9e2e-68f43da99950",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "3 Reasons Netflix Could Bounce Back in 2027",
-   "summary": "Netflix has stumbled, but advertising, live events, and global content could help set up a better 2027 ahead of its Jan. 21 earnings report.",
-   "link": "https://www.fool.com/investing/2026/12/22/3-reasons-netflix-could-bounce-back-in-2027/?.tsrc=rss",
-   "time": "2026-12-22T21:37:02+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:963042dc-68e3-30cf-9505-44d7020627b1",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Update: Wall Street Snaps 4-Day Rally Amid Looming Chip Export Curbs",
-   "summary": "(Updates with market moves at the end of the day, and other changes, if any.) The Nasdaq Composit",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-snaps-4-day-213658641.html?.tsrc=rss",
-   "time": "2026-12-22T21:36:58+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:842bdbaa-5783-3c0b-b71d-9837a933750c",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -242,70 +722,6 @@
    "new": true
   },
   {
-   "id": "rss:58176187-20c0-37ec-a218-698706b4e5f4",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
-   "summary": "Tech stocks were hit hard Tuesday as Wall Street investors reacted to AI computer chips restrictions passed by Congress that sparked new tensions with China and a surprise credit downgrade for Nvidia.",
-   "link": "https://nypost.com/2026/12/22/business/nasdaq-tanks-nvidia-slides-as-new-china-chip-export-rules-spook-investors/?.tsrc=rss",
-   "time": "2026-12-22T21:32:04+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "analyst"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:57ba0467-6fe3-31ea-aa9b-0ad38e88e11a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "How major US stock indexes fared Tuesday 12/22/2026",
-   "summary": "Drops for Nvidia and other big stocks of chip companies dragged the U. market lower Tuesday, breaking Wall Street’s longest winning streak since October.",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html?.tsrc=rss",
-   "time": "2026-12-22T21:24:27+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:b0a507f2-065b-3955-888b-f00e8a70b527",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Chipmakers Were Hit By Congress' AI Export Control Bills. Stocks Ended a Four-Day Rally and Fell.",
-   "summary": "U.S. stocks declined Tuesday as investors sold chip shares after Congress approved AI export-control legislation and S&P Global downgraded Nvidia's credit rating amid regulatory scrutiny.",
-   "link": "https://www.ibtimes.com/stocks-fall-ai-export-controls-nvidia-credit-downgrade-3811224?.tsrc=rss",
-   "time": "2026-12-22T21:24:07+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "analyst"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:53fb2486-e2b9-3f7d-838e-b9e9668025f6",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "US Equity Markets End Lower Amid Chipmaker Sell-Off After Export-Control Bill, Nvidia Rating Cut",
-   "summary": "US equity indexes ended lower Tuesday amid a sell-off in chipmakers after Congress sent export-contr",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-212405222.html?.tsrc=rss",
-   "time": "2026-12-22T21:24:05+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:ff8e56b4-c013-36e7-bc4f-286a59c673d1",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -316,23 +732,7 @@
    "time": "2026-12-22T21:20:02+00:00",
    "touches": [
     "AMZN",
-    "META",
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:15d8f29c-23e5-4b61-a6fc-5e8c67156721",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Wall Street weighs the fallout from new AI chip restrictions",
-   "summary": "Yahoo Finance's Julie Hyman and Brooke DiPalma take investors through the closing bell, breaking down the market fallout from the House's passage of the Export Controls Modernization Act and what tighter restrictions on US technology exports to China could mean for the tech sector.",
-   "link": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html?.tsrc=rss",
-   "time": "2026-12-22T21:19:34+00:00",
-   "touches": [
-    "NVDA"
+    "META"
    ],
    "tags": [],
    "new": true
@@ -348,43 +748,12 @@
    "time": "2026-12-22T21:18:00+00:00",
    "touches": [
     "AVGO",
-    "NVDA",
     "ORCL"
    ],
    "tags": [
     "earnings",
     "deal"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:8801bb3c-bdad-38a1-bf4f-7da23f6ad2a6",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Threat of renewed US-China chip war hits stocks",
-   "summary": "Tech stocks took a beating on Tuesday after American lawmakers approved tighter restrictions on chip exports and China vowed retaliatory measures.The controversy has intensified scrutiny of how advanced Nvidia chips reached China despite existing export restrictions.",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-pause-global-rebound-072122670.html?.tsrc=rss",
-   "time": "2026-12-22T21:13:14+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e25d648d-56d6-3398-8ab1-c9913f2a2b9e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Nvidia Export Rules Put These US AI Infrastructure Stocks On Watch",
-   "summary": "Geopolitics just crashed into the AI chip story, and Nvidia suddenly shares top billing with Congress, export rules and rare earths policy. That mix of scandal headlines and new controls on China can reshape how investors think about risk in AI hardware, cloud infrastructure and the broader semiconductor supply chain. This piece introduces three stocks exposed to those crosswinds and why their AI infrastructure roles might matter for your watchlist right now. The stocks in this article are...",
-   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-put-us-211240150.html?.tsrc=rss",
-   "time": "2026-12-22T21:12:40+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -429,8 +798,7 @@
    "link": "https://www.kiplinger.com/investing/stocks/nasdaq-dragged-by-new-us-curbs-on-ai-chips-stock-market-today?.tsrc=rss",
    "time": "2026-12-22T21:10:59+00:00",
    "touches": [
-    "AVGO",
-    "NVDA"
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -713,13 +1081,12 @@
    "id": "rss:dcd7b02b-e242-3e10-a9f3-5018d787459a",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "MSFT",
    "title": "Citi Reveals What Could Drive AI Stocks Higher in 2027",
    "summary": "The next wave of AI winners could look different.",
    "link": "https://finance.yahoo.com/technology/ai/articles/citi-reveals-could-drive-ai-201909298.html?.tsrc=rss",
    "time": "2026-12-22T20:19:09+00:00",
    "touches": [
-    "AMZN",
     "MSFT"
    ],
    "tags": [],
@@ -849,13 +1216,12 @@
    "id": "rss:e3e3fe0c-aab5-3983-b741-3c59eb383607",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "META",
    "title": "What Will Decide Vistra Stock Over The Next Six Months?",
    "summary": "Vistra stock closed at about $149 on Monday, about 20% higher than a month earlier but still about 10% lower than a year ago, counting dividends. The power producer has already put a range on what it expects to earn in 2027, and on Monday it announced a long-term deal with Amazon for one of its nuclear plants. Below are the events most likely to move Vistra stock over the next six months, and when you will know how each turns out.",
    "link": "https://www.trefis.com/stock/vst/articles/637589/what-will-decide-vistra-stock-over-the-next-six-months/2026-12-22?.tsrc=rss",
    "time": "2026-12-22T20:00:04+00:00",
    "touches": [
-    "AMZN",
     "META"
    ],
    "tags": [
@@ -957,38 +1323,6 @@
    "new": true
   },
   {
-   "id": "rss:36023b6d-f1bd-3587-a6f2-1b9f5a5f9d2b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Amazon Is 1 of the Best Large-Cap Growth Stocks to Buy in December and Hold for 20 Years",
-   "summary": "The tech giant's cloud business has a long runway.",
-   "link": "https://www.fool.com/investing/2026/12/22/amazon-is-1-of-the-best-large-cap-growth-stocks-to-buy-in-december-and-hold-for-20-years/?.tsrc=rss",
-   "time": "2026-12-22T19:32:01+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:0d0b28e8-1dbc-3f68-9d0b-71d09ad93c68",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Own Vistra For Income? Its Amazon Deal Won't Help",
-   "summary": "If you own Vistra as a bet on AI's appetite for power, or you're thinking of buying it, Monday's jump deserves a closer look. The stock rose about 6.5% after the company signed a 20-year deal to supply Amazon with power from its Beaver Valley nuclear plant. A long contract with a giant buyer sounds steadying, but it doesn't turn Vistra into a utility. The deal is small next to the whole company, and the shares still swing like a power producer's, so whether Vistra is worth buying comes down to w",
-   "link": "https://www.trefis.com/stock/vst/articles/637576/own-vistra-for-income-its-amazon-deal-won-t-help/2026-12-22?.tsrc=rss",
-   "time": "2026-12-22T19:30:06+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [
-    "deal"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:97ee9d68-b1dd-3fe9-a00e-5f6b93896b82",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -999,21 +1333,6 @@
    "time": "2026-12-22T19:24:18+00:00",
    "touches": [
     "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:8457b31a-a75c-3d63-bd01-08a8b988263e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "The One Number X-Energy Stock Investors Should Watch",
-   "summary": "X-Energy's first reactor project, for Dow, now has its construction permit, and X-Energy has named partners such as Amazon for more. Yet its stock has lost about half its value over the past six months. You may still think of it as a company that burns cash with nothing built. For the stock, the number that matters most is how many of its planned reactors a customer actually agrees to pay to build. So far that number is zero, though partners are lined up for up to 40.",
-   "link": "https://www.trefis.com/stock/xe/articles/637553/the-one-number-x-energy-stock-investors-should-watch/2026-12-22?.tsrc=rss",
-   "time": "2026-12-22T19:20:07+00:00",
-   "touches": [
-    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -1068,6 +1387,21 @@
    "new": true
   },
   {
+   "id": "rss:06c65166-3d8a-3f44-9fa0-e5d3eb945501",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BABA",
+   "title": "A $22 Billion Reason to Buy Intel Stock Today",
+   "summary": "Intel has reportedly secured purchase commitments worth up to $22 billion for its upcoming AI accelerators in China. Find out more!",
+   "link": "https://www.barchart.com/story/news/9400015/a-22-billion-reason-to-buy-intel-stock-today?.tsrc=rss",
+   "time": "2026-12-22T19:02:09+00:00",
+   "touches": [
+    "BABA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:c2b17fbe-b5dc-34b0-b4c1-63fa2a25668b",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1110,7 +1444,6 @@
    "time": "2026-12-22T19:00:00+00:00",
    "touches": [
     "AAPL",
-    "AMZN",
     "META",
     "MSFT"
    ],
@@ -1352,13 +1685,12 @@
    "id": "rss:e1f2d7b0-92e5-3d9d-84fc-a4028adc1318",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "META",
+   "ticker": "PLTR",
    "title": "4 Megacaps Cathie Wood Just Sold, and Why She Might Be Wrong",
    "summary": "Ark Invest trimmed four of the biggest names in tech on the same day, yet its funds still own all four. Here is how to read the trims.",
    "link": "https://www.fool.com/investing/2026/12/22/4-megacaps-cathie-wood-just-sold-and-why-she-might-be-wrong/?.tsrc=rss",
    "time": "2026-12-22T17:38:02+00:00",
    "touches": [
-    "META",
     "PLTR"
    ],
    "tags": [],
@@ -1423,8 +1755,7 @@
    "link": "https://www.fool.com/investing/2026/12/22/jpmorgan-just-revealed-its-top-stock-picks-for-2027-here-are-my-3-favorites/?.tsrc=rss",
    "time": "2026-12-22T17:20:02+00:00",
    "touches": [
-    "AVGO",
-    "META"
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -1558,33 +1889,15 @@
    "new": true
   },
   {
-   "id": "rss:28ef2058-5ecc-3750-a358-175384a4e2ce",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is Dropping 7% Even as Mizuho Raises Its Price Target",
-   "summary": "While Cathie Wood quietly stacks AMD and sheds NVIDIA, a 331-0 House vote just handed chipmakers a China problem. Can a bullish Wall Street target and booming data center sales hold up against Washington and Beijing?",
-   "link": "https://247wallst.com/investing/2026/12/22/cathie-woods-ark-has-been-adding-amd-while-cutting-nvidia-today-amd-is-dropping-7-even-as-mizuho-raises-its-price-target/?.tsrc=rss",
-   "time": "2026-12-22T16:56:52+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "analyst"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:87cc3c1e-6515-33f4-97d3-f68d92330a6d",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AVGO",
+   "ticker": "PLTR",
    "title": "Michael Burry Ditched His NVIDIA Calls in Less Than a Week. Today It’s Sliding 4% as Congress Sends China Chip Curbs to Trump",
    "summary": "The investor who bet against housing just exited a hedge he barely had time to unpack, and Washington's new chip law is rattling the whole AI sector. Why Burry walked away matters more than the quick round trip suggests.",
    "link": "https://247wallst.com/investing/2026/12/22/michael-burry-ditched-his-nvidia-calls-in-less-than-a-week-today-its-sliding-4-as-congress-sends-china-chip-curbs-to-trump/?.tsrc=rss",
    "time": "2026-12-22T16:54:45+00:00",
    "touches": [
-    "AVGO",
     "PLTR"
    ],
    "tags": [],
@@ -1606,102 +1919,6 @@
    "new": true
   },
   {
-   "id": "rss:7df12489-47da-3993-8ea1-f944263e4ca0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Tech Earnings Are “Projected to Be Up About 58%,” Versus 34% for the S&P 500. Nvidia Has to Carry It",
-   "summary": "Key TakeawaysTech earnings are projected to grow about 58% in 2026, Apollon Wealth Management’s Eric Sterner said, against FactSet’s 34. 4% estimate for the S&P 500.",
-   "link": "https://www.tikr.com/blog/tech-earnings-are-projected-to-be-up-about-58-versus-34-for-the-sp-500-nvidia-has-to-carry-it?ref=yahoofinance&tlnk=yf-261222-8996wh45&.tsrc=rss",
-   "time": "2026-12-22T16:37:32+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:752fd63e-ecdd-3ed7-9a7d-748fa4b190f5",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Qualcomm’s Next Growth Story Could Have Very Little to Do With Smartphones",
-   "summary": "Handsets are shrinking while cars and AI chips surge, yet Qualcomm's stock still trails its highs. A 36% jump in 2027 would require several things to go right, and the path runs through some surprising places.",
-   "link": "https://247wallst.com/investing/2026/12/22/qualcomms-next-growth-story-could-have-very-little-to-do-with-smartphones/?.tsrc=rss",
-   "time": "2026-12-22T16:33:52+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:0e398bb0-f1f5-31fc-b9f5-97ea6e037782",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom)",
-   "summary": "Micron's latest results destroyed the bear thesis.",
-   "link": "https://www.fool.com/investing/2026/12/22/this-ai-stock-will-beat-nvidia-in-2027-hint-it-s-not-alphabet-or-broadcom/?.tsrc=rss",
-   "time": "2026-12-22T16:32:01+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:d62b43b9-2dc9-3d32-b580-7772ef307562",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Nvidia Through VOO: About $108,000 Per $2 Million",
-   "summary": "A $2 million stake in VOO already holds about $108,000 of Nvidia, its second-largest holding after Apple, so a retired couple with $300,000 of Nvidia shares on top owns about $408,000 of one company. This autumn Nvidia fell 50.1%, and its slice made about a third of VOO's 11.6% drop. Nvidia's worst fall was 89.7%, so counting the fund's Nvidia first shows how little room is left for the shares.",
-   "link": "https://www.trefis.com/stock/voo/articles/637348/2-million-in-voo-holds-116-000-of-nvidia-keep-your-own-shares/2026-12-22?.tsrc=rss",
-   "time": "2026-12-22T16:30:25+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:71509724-e2e0-3db4-bb35-342a42d336c4",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Anthropic Sinks 7% as Chip Export Curbs Hit AI Stocks: Burry Says “The AI Bubble Has Popped”",
-   "summary": "Key TakeawaysAnthropic shares fell 7% today, after a 4% drop on Monday, its first day in the Nasdaq 100, as chip stocks sold off on new limits on AI chip exports to China. The bill doesn’t touch what Anthropic sells, so the drop looks like the end of the index-fund buying plus a broader slide in AI stocks.",
-   "link": "https://www.tikr.com/blog/anthropic-sinks-7-as-chip-export-curbs-hit-ai-stocks-burry-says-the-ai-bubble-has-popped?ref=yahoofinance&tlnk=yf-261222-qj7998mv&.tsrc=rss",
-   "time": "2026-12-22T16:23:34+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:09464203-ec80-355b-95fd-251417d13d0c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Berkshire Hathaway Stock Leads Large Caps With Strong Interest Coverage",
-   "summary": "High interest rates and sticky inflation are quietly sorting sturdier balance sheets from fragile ones, and the gap matters more as a huge wall of risky debt comes due over the next few years. That stress can create forced sellers, distressed deals, and chances for patient investors who focus on stronger interest coverage. This article unpacks the story and profile of 3 stocks exposed to these refinancing pressures. The three stocks covered next are just a first pass, and the full screen...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-stock-leads-large-161101340.html?.tsrc=rss",
-   "time": "2026-12-22T16:11:01+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [
-    "macro"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:43dcf20c-423c-3e91-8589-3f01922bd1be",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1719,21 +1936,6 @@
    "new": true
   },
   {
-   "id": "rss:d55982a2-a47b-39c1-9c03-e31778904432",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Apple’s Next Big Move Could Catch Wall Street Off Guard",
-   "summary": "Analysts see barely any upside for Apple, yet the company keeps beating their forecasts while a supply-starved foldable and a monetizable Siri loom. What would it take for the stock to leave the Street's expectations far behind in 2027?",
-   "link": "https://247wallst.com/investing/2026/12/22/apples-next-big-move-could-catch-wall-street-off-guard/?.tsrc=rss",
-   "time": "2026-12-22T16:03:37+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:bcb641e1-34d4-3100-8b1d-9b9839011c61",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1748,21 +1950,6 @@
    "tags": [
     "deal"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:e08f2cfa-4ec7-3013-a7b7-8bc210c33d72",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Why You Should Think About Qualcomm Stock Differently Now?",
-   "summary": "Qualcomm stock closed on Monday, December 21, about a third below its best close of the past year. Even so, you pay about four times the company's sales over the past year, against roughly three times for the S&P 500. For that price you own a company whose largest business is still chips for phones, and the growth figure management highlights is not the one it highlighted a year ago. So which figure did it stop highlighting, and what did it tell you.",
-   "link": "https://www.trefis.com/stock/qcom/articles/637554/why-you-should-think-about-qualcomm-stock-differently-now/2026-12-22?.tsrc=rss",
-   "time": "2026-12-22T15:57:37+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2054,6 +2241,23 @@
    "new": true
   },
   {
+   "id": "rss:cb448ba4-1aea-3cbf-b312-ffe963798a52",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Integrated Quantum Technologies Inc. (CSE:VEIL) Engages Wellington Dupont to Advance Government and National Security Opportunities",
+   "summary": "WASHINGTON, D.C., Dec. 22, 2026 — Leads & Copy — U.S. government purchasing regulations are evolving to address the security challenges posed by quantum computing. A Federal Acquisition Regulation (FAR) case, updated on December 18, outlines a new assignment for a team tasked with drafting a...",
+   "link": "https://canadianmarkets.news/integrated-quantum-technologies-inc-cseveil-engages-wellington-dupont-to-advance-government-and-national-security-opportunities/?.tsrc=rss",
+   "time": "2026-12-22T14:15:06+00:00",
+   "touches": [
+    "PLTR"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:223d304d-8b28-3d8d-800e-e81b7a3acbf7",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2171,21 +2375,6 @@
    "new": true
   },
   {
-   "id": "rss:a65332f5-e18c-35bf-8788-af7776ce96e0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "ORCL",
-   "title": "Oracle’s AI Business Is Booming. But Is It Creating Shareholder Value?",
-   "summary": "It depends on whether Oracle delivers on these things.",
-   "link": "https://www.fool.com/investing/2026/12/22/oracle-s-ai-business-is-booming-but-is-it-creating-shareholder-value/?.tsrc=rss",
-   "time": "2026-12-22T13:29:01+00:00",
-   "touches": [
-    "ORCL"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:409b51f5-c3a1-3031-8dd9-1a3e276cf12a",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2260,21 +2449,6 @@
    "time": "2026-12-22T13:04:18+00:00",
    "touches": [
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:cef294bb-fc0a-37c2-bc56-9a82bc1a718b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "ORCL",
-   "title": "A New Manufacturing Customer Could Change the Way Investors Look at Intel",
-   "summary": "Intel has already rebounded this year, yet the stock still sits far below its peak. One announcement from its foundry could reignite the rally, but Wall Street is quietly cutting forecasts. What would it take to double down on this comeback?",
-   "link": "https://247wallst.com/investing/2026/12/22/a-new-manufacturing-customer-could-change-the-way-investors-look-at-intel/?.tsrc=rss",
-   "time": "2026-12-22T13:03:30+00:00",
-   "touches": [
-    "ORCL"
    ],
    "tags": [],
    "new": true
@@ -2599,21 +2773,6 @@
    "new": true
   },
   {
-   "id": "rss:db227381-2734-3d59-bf74-21b9202c27b7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "Nvidia And Palantir Face Selling From ARK – But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock",
-   "summary": "Through its ARK Innovation ETF, Cathie Wood’s asset management firm purchased 570,260 shares in Archer Aviation worth $1.7 million on Monday.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-buys-achr-stock-sells-nvda-meta-pltr-amzn/cNdhTuaRaEw?.tsrc=rss",
-   "time": "2026-12-22T04:07:20+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:49cad36f-1c1b-3e40-9091-79eb13f23e21",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2653,8 +2812,7 @@
    "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-exits-nvidia-completely-in-less-than-a-week-re-shorts-palantir-over-laughable-valuation/cNdQ8NDRaEl?.tsrc=rss",
    "time": "2026-12-21T23:26:49+00:00",
    "touches": [
-    "PANW",
-    "PLTR"
+    "PANW"
    ],
    "tags": [],
    "new": true
@@ -2690,23 +2848,6 @@
    "new": true
   },
   {
-   "id": "rss:56a4eb30-2e1c-32a3-a421-783e6bcefc7a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "Cathie Wood Is Selling Palantir. Is the AI Stock Still a Buy for 2027?",
-   "summary": "Palantir has been posting stellar sales and earnings growth, but Cathie Wood's Ark Invest has been selling the stock recently.",
-   "link": "https://www.fool.com/investing/2026/12/21/cathie-wood-selling-palantir-is-ai-stock-still-buy-2027/?.tsrc=rss",
-   "time": "2026-12-21T21:50:01+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:df695399-d77e-33d0-b562-b9d07155d7d1",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2715,21 +2856,6 @@
    "summary": "The S&P 500 rose more than 1% three days in a row to the December 18 close, a run it had put together 39 times before since 1950, and this one came after a fall rather than as a Santa rally. Most of those runs, 35 of 39, also began 5% or more below the 52-week high; this one began 11.8% below. A year after the 39 earlier runs, the index was higher 33 times, or 85%, with a median gain of 17.9%, against 75% and 10.6% across all days.",
    "link": "https://www.trefis.com/stock/spy/articles/636963/the-s-p-500-rose-1-three-days-straight-after-39-such-runs-since-1950-it-was-up-a-year-late/2026-12-21?.tsrc=rss",
    "time": "2026-12-21T20:50:04+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:a5f168c6-54b5-3344-9f76-454cd5ec6ff1",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Santa Skipped The S&P 500 Three Years Running",
-   "summary": "The S&P 500 fell in the year-end Santa window in 2023, 2024 and 2025, the first three misses in a row since 1950. A miss barely moved the odds: after 17 misses with a full next year, stocks rose in 12, or 71%, against 42 of 57 years, or 74%, after a rally. The window moves a $1 million stock portfolio about $16,750 in a typical year, while the year after moves it about $143,100.",
-   "link": "https://www.trefis.com/stock/spy/articles/636957/santa-skipped-the-s-p-500-3-years-running-stocks-rose-the-next-year-after-12-of-17-misses/2026-12-21?.tsrc=rss",
-   "time": "2026-12-21T20:40:16+00:00",
    "touches": [
     "SPY"
    ],
@@ -2785,21 +2911,6 @@
    "tags": [
     "analyst"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:6cb88cc4-f565-4854-9ffc-e0b965cb2e07",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "As AI creates a cybersecurity nightmare for companies, these stocks could make a fortune: BofA",
-   "summary": "The cybersecurity industry's growth rate looks to seriously accelerate.",
-   "link": "https://finance.yahoo.com/markets/stocks/article/as-ai-creates-a-cybersecurity-nightmare-for-companies-these-stocks-could-make-a-fortune-bofa-192003447.html?.tsrc=rss",
-   "time": "2026-12-21T19:20:03+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2895,21 +3006,6 @@
    "new": true
   },
   {
-   "id": "rss:9ad8e9f3-e8c2-3bb1-b5ac-bc414229a9e2",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "BABA",
-   "title": "China Will Be “Completely Semiconductor Independent by 2030,” per David Sacks. Nvidia’s China Upside Has an Expiry Date",
-   "summary": "Key TakeawaysTreasury Secretary Scott Bessent said H200s and older Nvidia chips will be sold to China, after Jensen Huang texted the Commerce Secretary that license terms had cost Nvidia (NVDA:NASDAQ) $40 billion of sales. David Sacks says China will be “completely semiconductor independent by 2030,” which limits how long Nvidia can count on any China market that reopens.",
-   "link": "https://www.tikr.com/blog/nvidia-china-semiconductor-independent-2030-david-sacks?ref=yahoofinance&tlnk=yf-261221-3539qf8h&.tsrc=rss",
-   "time": "2026-12-21T14:37:48+00:00",
-   "touches": [
-    "BABA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:a4eea8d5-a1c6-349c-9377-b30eeb0a944a",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2950,24 +3046,6 @@
    "time": "2026-12-21T14:15:28+00:00",
    "touches": [
     "QQQ"
-   ],
-   "tags": [
-    "macro"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:e884888d-84bb-35a6-a18b-3d381f7153bd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Investors Await Key Inflation Data",
-   "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.5%, and the actively tra",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140638797.html?.tsrc=rss",
-   "time": "2026-12-21T14:06:38+00:00",
-   "touches": [
-    "QQQ",
-    "SPY"
    ],
    "tags": [
     "macro"
