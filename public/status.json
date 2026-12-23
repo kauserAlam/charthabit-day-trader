@@ -1,29 +1,37 @@
 {
- "generated_at": "2026-12-23T18:27:40Z",
- "phase": "open",
+ "generated_at": "2026-12-23T23:23:32Z",
+ "phase": "after_close",
  "ran": [
   {
    "job": "clock",
    "seconds": 0.1
   },
   {
-   "job": "orb",
-   "seconds": 195.4
-  },
-  {
    "job": "news",
-   "seconds": 2.3
+   "seconds": 2.2
   },
   {
-   "job": "daily",
-   "seconds": 122.2
+   "job": "results",
+   "seconds": 2.0
   },
   {
    "job": "congress",
-   "seconds": 0.2
+   "seconds": 5.3
   }
  ],
  "errors": [
+  {
+   "job": "results",
+   "message": "ARM: can't compare offset-naive and offset-aware datetimes"
+  },
+  {
+   "job": "results",
+   "message": "CAT: can't compare offset-naive and offset-aware datetimes"
+  },
+  {
+   "job": "results",
+   "message": "DE: can't compare offset-naive and offset-aware datetimes"
+  },
   {
    "job": "earnings",
    "message": "SEC_USER_AGENT is not set (a GitHub Actions secret): earnings skipped"
