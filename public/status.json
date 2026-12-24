@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:23:32Z",
+ "generated_at": "2026-12-24T02:56:00Z",
  "phase": "after_close",
  "ran": [
   {
@@ -11,27 +11,11 @@
    "seconds": 2.2
   },
   {
-   "job": "results",
-   "seconds": 2.0
-  },
-  {
    "job": "congress",
-   "seconds": 5.3
+   "seconds": 0.3
   }
  ],
  "errors": [
-  {
-   "job": "results",
-   "message": "ARM: can't compare offset-naive and offset-aware datetimes"
-  },
-  {
-   "job": "results",
-   "message": "CAT: can't compare offset-naive and offset-aware datetimes"
-  },
-  {
-   "job": "results",
-   "message": "DE: can't compare offset-naive and offset-aware datetimes"
-  },
   {
    "job": "earnings",
    "message": "SEC_USER_AGENT is not set (a GitHub Actions secret): earnings skipped"

@@ -1,7 +1,270 @@
 {
- "checked": "2026-12-23T23:23:32.638026+00:00",
+ "checked": "2026-12-24T02:56:00.283411+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:ecb500f6-5e91-32dd-a474-e975e50d8f0f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Nvidia stumbled in China; now Intel wants its spot",
+   "summary": "Intel already has big buyers interested. One production figure shows how hard the job could be to fill.",
+   "link": "https://www.thestreet.com/technology/intel-wants-nvidia-china-spot?.tsrc=rss",
+   "time": "2026-12-24T02:37:00+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:08359d63-0109-3fce-8a00-98ee2aed2c17",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
+   "summary": "At 4:05 PM on Nov. 18, Palo Alto Networks reported earnings. Within ten minutes six other stocks were rising, and three of its largest competitors were not. A list in its annual report separates them, and an investor who had read it could have made money by morning.",
+   "link": "https://247wallst.com/investing/2026/12/23/any-investor-could-have-made-money-on-palo-altos-earnings-if-they-looked/?.tsrc=rss",
+   "time": "2026-12-24T02:36:51+00:00",
+   "touches": [
+    "MSFT"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:364f4d16-0b52-3215-bc13-91427897ec19",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Here's Where Nvidia Will Be by 2030",
+   "summary": "Nvidia's business could triple to quadruple if its projection is right.",
+   "link": "https://www.fool.com/investing/2026/12/23/heres-where-nvidia-will-be-by-2030/?.tsrc=rss",
+   "time": "2026-12-24T02:35:01+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d5689a76-d625-377b-98aa-9b6015cd4107",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Why United States Antimony Stock Wilted on Wedensday",
+   "summary": "The stock moved along with developments in the latest U.S. and China trade discussions.",
+   "link": "https://www.fool.com/investing/2026/12/23/why-united-states-antimony-stock-wilted-on-wedensday/?.tsrc=rss",
+   "time": "2026-12-24T02:25:58+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:c30e0374-4737-3857-b459-10d43e6af022",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock.",
+   "summary": "The biggest payoff from reusing Starship may ultimately come from how often SpaceX can fly it.",
+   "link": "https://www.fool.com/investing/2026/12/23/spacex-just-recovered-an-entire-starship-for-the-first-time-here-s-what-i-think-it-s-worth-to-the-stock/?.tsrc=rss",
+   "time": "2026-12-24T02:13:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:a28a56f8-e168-30de-bd6e-9549479b075d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next Market Rotation",
+   "summary": "Piper Sandler’s Chief Market Technician Craig Johnson cited a heavy concentration in technology, the recent rout in the semiconductor sector, slower earnings growth, and further rate hikes from the Federal Reserve as reasons for his bearish stance.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/2027-market-call-sp500-6800-piper-sandler-craig-johnson-nvda-csco/cNdkgb2Ra7I?.tsrc=rss",
+   "time": "2026-12-24T02:11:11+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:9875bc1e-c248-39e1-8dd6-ab15472e62e0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
+   "summary": "Investing.com-- U.S. equity futures were little changed on Wednesday evening after Wall Street ended higher, with chipmakers leading gains and investors welcoming an extension of the U.S.-China trade truce.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014356256.html?.tsrc=rss",
+   "time": "2026-12-24T01:43:56+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "macro"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:17e284ad-72d8-35b4-8699-1badbc5acddb",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+   "summary": "Amazon and Alphabet both benefit from AI demand, but their cloud growth and valuations suggest one stock has more room to run over the next year.",
+   "link": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/?.tsrc=rss",
+   "time": "2026-12-24T01:20:02+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:3a8d2920-e6b5-3711-8808-3ac61fa2c253",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Why Seabridge Gold Was a Golden Stock on Wednesday",
+   "summary": "The company reported notable progress on the regulatory front for a major play in British Columbia.",
+   "link": "https://www.fool.com/investing/2026/12/23/why-seabridge-gold-was-a-golden-stock-on-wednesday/?.tsrc=rss",
+   "time": "2026-12-24T01:05:57+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9acea722-81ce-334e-a6e0-e85b55908cf4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
+   "summary": "Taiwan faces its worst December in 26 years as US chip restrictions threaten Nvidia. Is another sell-off coming, or is this a buying opportunity?",
+   "link": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "time": "2026-12-24T00:31:33+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2d0fbc51-6365-3539-80aa-d48d657375e7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Why Hub Group Stock Dived by Almost 12% Today",
+   "summary": "Its accounting firm is stepping down, citing concerns over the company's conduct.",
+   "link": "https://www.fool.com/investing/2026/12/23/why-hub-group-stock-dived-by-almost-12-today/?.tsrc=rss",
+   "time": "2026-12-24T00:31:31+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5e977133-edcc-3ab0-88fd-56495d6c55bf",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’",
+   "summary": "Altimeter Capital has jumped back into Nvidia and CoreWeave, arguing that recent market turmoil has pushed their valuations into bargain territory, founder Brad Gerstner told CNBC in an interview.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/altimeter-s-brad-gerstner-scoops-up-nvidia-and-core-weave-after-steep-selloff-says-too-cheap-to-ignore/cNdk9NqRa73?.tsrc=rss",
+   "time": "2026-12-24T00:03:19+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e81578eb-aab8-3ee7-8007-6e1b5afca9a0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
+   "summary": "SPCX shares closed up 3% after rising as much as 6% intraday on Wednesday, driven by multiple catalysts.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/space-x-shorts-lose-700-m-after-dual-starship-catch-and-report-of-250-b-nvidia-chip-buy-says-s3-partners-longs-gain-1-9-b/cNd1cFlRa75?.tsrc=rss",
+   "time": "2026-12-23T23:55:38+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:ed0a37b2-b988-36e4-98ec-72b8bc9da492",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "5 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment",
+   "summary": "Over a decade, reinvesting dividends added more than $15,000 to each of these five $10,000 investments. The winner paid 63 cents a share for 12 straight quarters. How did your dividend income rise 11 times in a row? On December 16, 2016, $10,000 bought just under 256 shares of a hard drive maker. Your first […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-where-reinvesting-dividends-233527394.html?.tsrc=rss",
+   "time": "2026-12-23T23:35:27+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:bb858a30-3b80-3656-aa28-bf2fcb12f2d9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
+   "summary": "The chipmaker's investments have helped sustain demand for its own hardware, but growing concerns over AI financing could force it to become more selective in 2027.",
+   "link": "https://www.ibtimes.com/nvidia-ai-investments-chip-demand-2027-3811256?.tsrc=rss",
+   "time": "2026-12-23T23:35:01+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:23f426f9-08cf-3fea-8393-661c79c059ce",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Is First AI Cloud Launch Altering The Investment Case For IREN (IREN)?",
+   "summary": "IREN has brought its first managed AI Cloud services online at the Mackenzie campus, handing a Kubernetes-based NVIDIA B300 deployment to a customer and using its k0rdent AI control plane to run the managed environment. The same software stack is intended to be reused across sites, including four Texas data center projects with 3.2 GW of approved Base Load power, which could shape how IREN turns its large AI backlog into operating capacity. We will now look at how IREN's first managed AI...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/first-ai-cloud-launch-altering-231536254.html?.tsrc=rss",
+   "time": "2026-12-23T23:15:36+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:ae721c0a-3f16-3fc2-9940-d288bbbb9911",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
+   "summary": "Key TakeawaysThe Dow Jones Industrial Average rose 0. 65% to 50,106.",
+   "link": "https://investorshub.advfn.com/market-news/article/42315/dow-closes-above-50000-nvidia-rebound-us-china-truce?.tsrc=rss",
+   "time": "2026-12-23T23:10:32+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:7ad59a95-cc7f-35d7-96eb-57665315681c",
    "source": "Yahoo Finance",
@@ -98,21 +361,6 @@
    "new": true
   },
   {
-   "id": "rss:cb23a542-a671-3ff7-a280-b3e51dda9f6c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "The 3 Best Comeback Stocks to Buy for 2027",
-   "summary": "My favorite of these three beaten-down stocks is the one whose business is doing just fine.",
-   "link": "https://www.fool.com/investing/2026/12/23/the-3-best-comeback-stocks-to-buy-for-2027/?.tsrc=rss",
-   "time": "2026-12-23T22:32:01+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:fc9a3b73-600b-3bdd-a92b-0530d5500658",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -128,21 +376,18 @@
    "new": true
   },
   {
-   "id": "rss:a3fffc71-75dd-36cd-826d-215410039f92",
+   "id": "rss:cb23a542-a671-3ff7-a280-b3e51dda9f6c",
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "NVDA",
-   "title": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
-   "summary": "Shares climbed as the Starship full recovery and a fresh analyst upgrade kept the spotlight on reusability, today, Dec. 23, 2026.",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-space-exploration-technologies-rises-on-reported-nvidia-chip-deal-talks/?.tsrc=rss",
-   "time": "2026-12-23T22:29:00+00:00",
+   "title": "The 3 Best Comeback Stocks to Buy for 2027",
+   "summary": "My favorite of these three beaten-down stocks is the one whose business is doing just fine.",
+   "link": "https://www.fool.com/investing/2026/12/23/the-3-best-comeback-stocks-to-buy-for-2027/?.tsrc=rss",
+   "time": "2026-12-23T22:32:01+00:00",
    "touches": [
     "NVDA"
    ],
-   "tags": [
-    "analyst",
-    "deal"
-   ],
+   "tags": [],
    "new": true
   },
   {
@@ -170,8 +415,7 @@
    "link": "https://www.fool.com/investing/2026/12/23/meta-stock-what-the-eu-s-tiktok-addictive-design-fine-means-for-meta-platforms/?.tsrc=rss",
    "time": "2026-12-23T22:20:03+00:00",
    "touches": [
-    "META",
-    "NVDA"
+    "META"
    ],
    "tags": [],
    "new": true
@@ -194,77 +438,16 @@
    "new": true
   },
   {
-   "id": "rss:705b0f36-5124-3388-bec0-c9c511634821",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: “Too Cheap to Ignore”",
-   "summary": "Key TakeawaysApplied Digital shares jumped 8% today after Altimeter Capital’s Brad Gerstner said he’s buying Nvidia again, along with the AI cloud that rents Applied Digital’s Polaris Forge 1 campus. That tenant carries a heavy interest bill, so a big investor backing it helps Applied Digital too.",
-   "link": "https://www.tikr.com/blog/applied-digital-soars-8-as-gerstner-buys-back-into-coreweave-too-cheap-to-ignore?ref=yahoofinance&tlnk=yf-261223-39vjp9rw&.tsrc=rss",
-   "time": "2026-12-23T22:14:19+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:74e9d0d1-c1d8-3efe-a9b3-c63ab1c3b930",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer",
-   "summary": "Nvidia (NasdaqGS:NVDA) is reported to have received a planned US$250b chip order from SpaceX for 2027. The proposed purchase could make SpaceX Nvidia's largest single customer, with the order linked to Nvidia's projected 2027 revenue base. The scale of the SpaceX commitment arrives as Nvidia faces tighter US controls on advanced chip exports to China and related deployment oversight. The reported US$250b SpaceX chip order, and the customer concentration it creates, needs weighing against the...",
-   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-reported-250-billion-220946760.html?.tsrc=rss",
-   "time": "2026-12-23T22:09:46+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:8f5932ed-3937-3079-b3a5-5b9696ce7a5a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "IREN (IREN) Dropped, What Is Behind Its Latest Update?",
-   "summary": "IREN (NasdaqGS:IREN) just brought its first managed services capacity online at the Mackenzie data center in British Columbia, handing a live AI Cloud environment to a customer using NVIDIA B300 GPUs. IREN’s first managed services handover lands at a tricky moment for the stock, with the share price down 71.1% year to date and the 1 year total shareholder return declining 70.7%, even though the 3 year total shareholder return is positive at 40.4%, so recent AI headlines and regulatory...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/iren-iren-dropped-behind-latest-220938098.html?.tsrc=rss",
-   "time": "2026-12-23T22:09:38+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:966ba67b-f6cd-39d4-bc05-1523495b681b",
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "AVGO",
-   "title": "‘Big Short’ Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades",
+   "title": "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades",
    "summary": "The investor noted that Broadcom “is entering a revenue hypergrowth phase” and that he owns both common stock and long-term equity anticipation securities (LEAP) “in decent size, not yet a full position.”",
    "link": "https://stocktwits.com/news-articles/markets/equity/big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/cNdK6QjRa7c?.tsrc=rss",
    "time": "2026-12-23T21:51:38+00:00",
    "touches": [
-    "AVGO",
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:eb2b74ef-3b5f-400c-bd36-5d8f2bc265c1",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "US, China agree to extend trade truce for another 6 months, Trump says",
-   "summary": "The US and China have agreed to extend their current trade truce for another six months, Treasury Secretary Scott Bessent said Wednesday.",
-   "link": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html?.tsrc=rss",
-   "time": "2026-12-23T21:50:39+00:00",
-   "touches": [
-    "NVDA"
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -285,51 +468,6 @@
    "new": true
   },
   {
-   "id": "rss:de5bf5af-3b48-3f9d-918c-e55478a34698",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Anthropic or Nvidia: Which AI Stock Wins in 2027?",
-   "summary": "Anthropic's Claude is driving rapid growth, while Nvidia supplies the compute behind AI. Here's how the two compare for investors in the year ahead.",
-   "link": "https://www.fool.com/investing/2026/12/23/anthropic-or-nvidia-which-ai-stock-wins-in-2027/?.tsrc=rss",
-   "time": "2026-12-23T21:50:02+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:4f429140-6e90-333c-a7b4-1ac360497850",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "How Solid Is First Solar's 58% Margin?",
-   "summary": "First Solar is selling a higher share of panels made in its U.S. factories, and that has lifted its gross margin, the share of sales left after production costs, to about 58% in the three months to September. Yet the stock has lost about 46% over the past year, and sales fell 23% in that quarter. So how solid is that margin gain.",
-   "link": "https://www.trefis.com/stock/fslr/articles/637961/one-number-that-makes-fslr-a-buy/2026-12-23?.tsrc=rss",
-   "time": "2026-12-23T21:43:56+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:bf49202a-31c0-35a3-9416-823d4cc76710",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Wall Street veteran issues warning on buying the AI stock dip",
-   "summary": "A chief investment officer remains bullish on artificial intelligence but is taking a more cautious approach to buying tech stocks.",
-   "link": "https://www.thestreet.com/investing/wall-street-veteran-issues-warning-on-buying-the-ai-stock-dip?.tsrc=rss",
-   "time": "2026-12-23T21:34:04+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:cac0986c-4f5d-372f-948a-f40d3a2c15f8",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -341,36 +479,6 @@
    "touches": [
     "AAPL",
     "AMZN"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e899c416-37ad-3689-bc27-800a982696f4",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "How major US stock indexes fared Wednesday 12/23/2026",
-   "summary": "stocks rose in the last full day of trading for their holiday-shortened week. The Dow Jones Industrial Average added 0.",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html?.tsrc=rss",
-   "time": "2026-12-23T21:31:31+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:252ce85e-c50b-323c-8baf-0bef6644d2c3",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Dell Technologies (DELL) is Crushing Wall Street With a 186% YTD Rally",
-   "summary": "Dell Technologies Inc. (NYSE:DELL) is one of the 10 Stocks With Jaw-Dropping 100-700% Gains This Year. Shares of Dell Technologies have surged by 186 percent year-to-date—albeit just a fraction of its highest climb of 373 percent this year—thanks to its increasingly important role in the artificial intelligence boom. Dell Technologies Inc. (NYSE:DELL) supplies servers and […]",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-crushing-wall-212736179.html?.tsrc=rss",
-   "time": "2026-12-23T21:27:36+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -652,13 +760,13 @@
    "new": true
   },
   {
-   "id": "rss:501a6335-0668-351d-80dc-8a4fbe966134",
+   "id": "rss:ee79092f-a0a2-350a-b41b-9aac1c537595",
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "AMZN",
-   "title": "Is A 60/40 Portfolio Still Right For Retirees?",
-   "summary": "If you are close to retiring or already retired, with a few million dollars saved, you have likely heard the old rule for splitting it. It says to keep about 60% in stocks to grow and 40% in bonds to hold steady. In 2022 bonds fell along with stocks, and many retirees began to doubt the rule. The choice in front of you is whether that split fits your needs, or whether you want more in stocks or less.",
-   "link": "https://www.trefis.com/stock/aor/articles/638137/is-a-60-40-portfolio-still-right-for-retirees/2026-12-23?.tsrc=rss",
+   "title": "Does iShares AOA Really Make Your Money Safer?",
+   "summary": "Over the past week an S&P 500 fund, which holds the 500 largest US companies, gained about 6% while the iShares Core 80/20 Aggressive Allocation ETF (AOA) rose less than 4%. Whether you hold AOA as one part of your money beside an S&P 500 fund or as most of it, the fair question is whether it really makes your money safer. Its record says yes, but only a little when held as a tenth of your money. Owned on its own, it still lost more than a quarter of its value in 2020.",
+   "link": "https://www.trefis.com/stock/aoa/articles/638122/ishares-80-20-aoa-or-s-p-500-fund-which-is-safer/2026-12-23?.tsrc=rss",
    "time": "2026-12-23T19:50:07+00:00",
    "touches": [
     "AMZN"
@@ -667,13 +775,13 @@
    "new": true
   },
   {
-   "id": "rss:ee79092f-a0a2-350a-b41b-9aac1c537595",
+   "id": "rss:501a6335-0668-351d-80dc-8a4fbe966134",
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "AMZN",
-   "title": "Does iShares AOA Really Make Your Money Safer?",
-   "summary": "Over the past week an S&P 500 fund, which holds the 500 largest US companies, gained about 6% while the iShares Core 80/20 Aggressive Allocation ETF (AOA) rose less than 4%. Whether you hold AOA as one part of your money beside an S&P 500 fund or as most of it, the fair question is whether it really makes your money safer. Its record says yes, but only a little when held as a tenth of your money. Owned on its own, it still lost more than a quarter of its value in 2020.",
-   "link": "https://www.trefis.com/stock/aoa/articles/638122/ishares-80-20-aoa-or-s-p-500-fund-which-is-safer/2026-12-23?.tsrc=rss",
+   "title": "Is A 60/40 Portfolio Still Right For Retirees?",
+   "summary": "If you are close to retiring or already retired, with a few million dollars saved, you have likely heard the old rule for splitting it. It says to keep about 60% in stocks to grow and 40% in bonds to hold steady. In 2022 bonds fell along with stocks, and many retirees began to doubt the rule. The choice in front of you is whether that split fits your needs, or whether you want more in stocks or less.",
+   "link": "https://www.trefis.com/stock/aor/articles/638137/is-a-60-40-portfolio-still-right-for-retirees/2026-12-23?.tsrc=rss",
    "time": "2026-12-23T19:50:07+00:00",
    "touches": [
     "AMZN"
@@ -754,6 +862,23 @@
     "META"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:957d539d-9d79-3a63-8b7f-dd967a42d505",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Amazon Just Signed a 20-Year Nuclear Power Deal. Its Bet on 12 Mini Reactors Is Even More Interesting.",
+   "summary": "Amazon's 20-year nuclear power deal addresses near-term electricity needs, but its investment in 12 small modular reactors could unlock long-term AWS growth and provide a second source of returns.",
+   "link": "https://www.barchart.com/story/news/9417417/amazon-just-signed-a-20-year-nuclear-power-deal-its-bet-on-12-mini-reactors-is-even-more-interesting?.tsrc=rss",
+   "time": "2026-12-23T19:19:28+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [
+    "deal"
+   ],
    "new": true
   },
   {
@@ -981,6 +1106,23 @@
     "AAPL"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:65bfe47f-7647-3b4a-9230-4cc648169777",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "Unusual Put Option Activity in Microsoft Ahead of Earnings Next Month - Is MSFT Too Cheap Here?",
+   "summary": "Microsoft is showing unusually heavy put option volume at a deep out-of-the-money (OTM) strike price expiring in just over one month. Are investors bullish on MSFT ahead of earnings?",
+   "link": "https://www.barchart.com/story/news/9417003/unusual-put-option-activity-in-microsoft-ahead-of-earnings-next-month-is-msft-too-cheap-here?.tsrc=rss",
+   "time": "2026-12-23T18:30:03+00:00",
+   "touches": [
+    "MSFT"
+   ],
+   "tags": [
+    "earnings"
+   ],
    "new": true
   },
   {
@@ -1260,21 +1402,6 @@
    "new": true
   },
   {
-   "id": "rss:20fb32ba-66b3-352a-a5ae-eee7c7ee2ac0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "3 Stocks Where Analyst Targets Point to More Gains Ahead",
-   "summary": "Wall Street sees Micron, Broadcom, and Oracle running far higher, yet one analyst's model refuses to match the crowd's enthusiasm. Which of these AI infrastructure giants still earns a buy, and why does the most bullish consensus not tell the full story?",
-   "link": "https://247wallst.com/investing/2026/12/23/3-stocks-where-analyst-targets-point-to-more-gains-ahead/?.tsrc=rss",
-   "time": "2026-12-23T17:33:46+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:216d6278-809e-4cce-9718-3324f9276146",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1418,13 +1545,12 @@
    "id": "rss:31031706-9b02-313a-9e61-8ecc183496ce",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "NFLX",
    "title": "The Next Big Stock Market Winner May Not Be Who You Think",
    "summary": "Revenue is surging past 40% a year, yet the stock has shed a quarter of its value and Wall Street keeps trimming earnings estimates. One Latin American giant is spending its margins to build something big, and the payoff has a deadline.",
    "link": "https://247wallst.com/investing/2026/12/23/the-next-big-stock-market-winner-may-not-be-who-you-think/?.tsrc=rss",
    "time": "2026-12-23T17:04:10+00:00",
    "touches": [
-    "AMZN",
     "NFLX"
    ],
    "tags": [
@@ -1443,7 +1569,6 @@
    "time": "2026-12-23T17:02:43+00:00",
    "touches": [
     "AAPL",
-    "AMZN",
     "MSFT"
    ],
    "tags": [
@@ -1509,28 +1634,9 @@
    "link": "https://www.trefis.com/stock/msft/articles/637962/is-ai-a-bubble-ask-microsoft-alphabet-meta-amazon/2026-12-23?.tsrc=rss",
    "time": "2026-12-23T16:50:08+00:00",
    "touches": [
-    "META",
-    "MSFT"
+    "META"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:67161dfd-87ee-327f-b601-a07d495ac85b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "CMA’s Microsoft Business Software Ecosystem Strategic Market Status Decision: Cloud Licensing Requires Separate Consultation | 2027 AI, Security, and Enterprise Software Outlook",
-   "summary": "Dublin, Dec. 23, 2026 (GLOBE NEWSWIRE) -- \"The CMA's Designation of Microsoft's Business Software Ecosystem: Cloud Licensing Rules Would Need a Separate Consultation\" has been added to ResearchAndMarkets.com's offering. Microsoft Strategic Market Status Decision Could Reshape the UK Business Software Ecosystem A new report examines the Competition and Markets Authority (CMA) investigation into whether Microsoft should be designated as having strategic market status (SMS) in relation to its Busin",
-   "link": "https://finance.yahoo.com/technology/articles/cma-microsoft-business-software-ecosystem-164800859.html?.tsrc=rss",
-   "time": "2026-12-23T16:48:00+00:00",
-   "touches": [
-    "MSFT"
-   ],
-   "tags": [
-    "legal",
-    "capital"
-   ],
    "new": true
   },
   {
@@ -3598,23 +3704,6 @@
    ],
    "tags": [
     "capital"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:a8c37bb2-add5-35f5-8828-17c30b5e36dc",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "DE",
-   "title": "Caterpillar Is Down 9% in 2026 While Deere Gained 29.4%. Now Barclays Has Upgraded It",
-   "summary": "Key TakeawaysCaterpillar is down 9% in 2026 and about 49% below its 52-week high, while Deere has gained 29. 4% this year.",
-   "link": "https://www.tikr.com/blog/caterpillar-is-down-9-in-2026-while-deere-gained-29-4-now-barclays-has-upgraded-it?ref=yahoofinance&tlnk=yf-261217-6vqggfgq&.tsrc=rss",
-   "time": "2026-12-17T00:29:20+00:00",
-   "touches": [
-    "DE"
-   ],
-   "tags": [
-    "analyst"
    ],
    "new": true
   }
