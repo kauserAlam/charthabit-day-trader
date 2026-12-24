@@ -54,6 +54,8 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # a run that waited for hours still uses the newest code
 
       - name: Get the data branch
         run: |
