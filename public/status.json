@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T14:17:11Z",
- "phase": "premarket",
+ "generated_at": "2026-12-24T14:32:31Z",
+ "phase": "opening_range",
  "ran": [
   {
    "job": "clock",
@@ -8,7 +8,7 @@
   },
   {
    "job": "news",
-   "seconds": 20.9
+   "seconds": 15.3
   }
  ],
  "errors": []

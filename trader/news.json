@@ -1,7 +1,40 @@
 {
- "checked": "2026-12-24T14:17:11.240054+00:00",
+ "checked": "2026-12-24T14:32:31.263230+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:87bc04a9-e25b-4c3a-ad32-af7487427972",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Why Amazon ultimately had to drop 'Artificial,' the Sam Altman biopic",
+   "summary": "From director Luca Guadagnino, \"Artificial\" is a biopic about OpenAI (OPAI.PVT) CEO Sam Altman's 2023 boardroom struggle. Barron's associate editor Al Root joins The 8:30 team to discuss Wall Street Journal reporting on why Amazon (AMZN) ultimately had to drop the film as its distributor.",
+   "link": "https://finance.yahoo.com/video/why-amazon-ultimately-had-to-drop-artificial-the-sam-altman-biopic-142756442.html?.tsrc=rss",
+   "time": "2026-12-24T14:27:56+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:302384e8-37a8-35fd-b6ea-f2a68fdede6f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Billionaire Bill Ackman Has $4.2 Billion Invested in These 2 No-Brainer Artificial Intelligence (AI) Stocks",
+   "summary": "Bill Ackman has $4.2 billion invested across Amazon and Microsoft.",
+   "link": "https://www.fool.com/investing/2026/12/24/billionaire-bill-ackman-has-usd4-2-billion-invested-in-these-2-dirt-cheap-artificial-intelligence-ai-stocks/?.tsrc=rss",
+   "time": "2026-12-24T14:20:02+00:00",
+   "touches": [
+    "AMZN",
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:fd54e08d-1ae7-4c65-8c2d-a932b012356c",
    "source": "Yahoo Finance",
@@ -18,6 +51,25 @@
    "new": true
   },
   {
+   "id": "rss:efb1f121-0712-3754-b4f3-797abceb9af1",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "QQQ",
+   "title": "Stock Market Today: A Holiday-Shortened Day Starts the ‘Santa Claus Rally’ Period",
+   "summary": "A last-minute trade deal has futures climbing before a short Christmas Eve session, yet the so-called Santa rally has fizzled three years running. What is lurking in the bond market that could spoil the party for tech?",
+   "link": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/?.tsrc=rss",
+   "time": "2026-12-24T14:15:11+00:00",
+   "touches": [
+    "QQQ",
+    "SPY"
+   ],
+   "tags": [
+    "deal",
+    "macro"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:d3ff16b9-227f-4d09-9c81-88d6ac147a7d",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -30,6 +82,38 @@
     "NVDA",
     "SPCX",
     "TSLA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5ddc0b47-e628-3643-a6bf-f04495548821",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "Microsoft Stock Leads This AI Trade as Foreign Money Returns to US Tech",
+   "summary": "Global money is quietly on the move again as Chinese investors rotate out of U.S. Treasuries and back into large-cap technology and AI leaders, putting fresh attention on a handful of stocks tied to this AI and cloud story. Capital is chasing perceived winners while also raising the bar on what future earnings need to justify current prices. This article unpacks that tension and spotlights three U.S. tech and AI related stocks from the screener that look especially exposed to this latest wave...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-leads-ai-trade-140853593.html?.tsrc=rss",
+   "time": "2026-12-24T14:08:53+00:00",
+   "touches": [
+    "MSFT"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:b3dd424f-5bac-3f38-b99d-9690cb2f77a0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "‘Broadcom Is a Natural Winner as NVIDIA’s Reign Fades,’ Says Michael Burry. The Stock Is Up 28% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in AVGO",
+   "summary": "Michael Burry flipped from NVIDIA calls to a Broadcom bet in a single week, and the stock has surged since. Before a retiree copies the Big Short investor, one detail about how he holds his position changes the math.",
+   "link": "https://247wallst.com/investing/2026/12/24/broadcom-is-a-natural-winner-as-nvidias-reign-fades-says-michael-burry-the-stock-is-up-28-in-a-month-heres-what-it-means-for-a-65-year-old-with-150000-in-avgo/?.tsrc=rss",
+   "time": "2026-12-24T14:08:05+00:00",
+   "touches": [
+    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -158,6 +242,21 @@
    "time": "2026-12-24T13:51:55+00:00",
    "touches": [
     "TSLA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:c01627df-c306-30ef-8c05-175e8b539f83",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Jim Cramer: Lower DRAM Prices “Would Really Help” Apple. Micron Owners Are Rooting for the Opposite",
+   "summary": "Key TakeawaysJim Cramer said on Dec. 22 that lower memory chip prices would help Apple, and admitted he doesn’t want that for his Micron position.",
+   "link": "https://www.tikr.com/blog/jim-cramer-lower-dram-prices-would-really-help-apple-micron-owners-are-rooting-for-the-opposite?ref=yahoofinance&tlnk=yf-261224-gc65ppcg&.tsrc=rss",
+   "time": "2026-12-24T13:50:51+00:00",
+   "touches": [
+    "AAPL"
    ],
    "tags": [],
    "new": true
@@ -662,23 +761,6 @@
    "new": true
   },
   {
-   "id": "rss:659fa8dd-d536-3840-8e35-736791514941",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Jim Cramer vs. Wall Street: 5 Stocks They Disagree On",
-   "summary": "The recent sell-off in the US stock market has exposed differences in how investors view corporate earnings, artificial intelligence spending, and stock valuations heading into 2027. While some see the decline as an opportunity to invest in companies at more attractive prices, others believe that earnings expectations have yet to fully reflect the challenges facing […]",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-vs-wall-street-125410113.html?.tsrc=rss",
-   "time": "2026-12-24T12:54:10+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:08301da5-be1f-309e-9722-2375510c49b2",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1165,38 +1247,6 @@
    "new": true
   },
   {
-   "id": "rss:2666c9ac-73d7-3ea3-a479-d4b5f7a61d0c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Is Whole Foods open on Christmas 2026?",
-   "summary": "The Amazon-owned supermarket chain has adjusted its holiday hours, with important deadlines approaching for customers ordering Christmas meals.",
-   "link": "https://www.thestreet.com/retail/is-whole-foods-open-on-christmas-2026?.tsrc=rss",
-   "time": "2026-12-24T10:00:00+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:4456789b-51df-3ff4-866d-ef1c0441bb30",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Target Stock Is Up 64% This Year — Store Makeover Pays Off, But $1.3B Tariff Windfall Clouds 2027",
-   "summary": "Target’s sales rebound, but tariff refunds and rising costs loom.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/target-stock-is-up-64-percent-this-year-store-makeover-tariff-windfall-clouds-2027/cNdk8x2RaJT?.tsrc=rss",
-   "time": "2026-12-24T09:37:13+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [
-    "macro"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:d8fbdbbe-2e40-3259-85b3-e7e9c1daa13a",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1661,21 +1711,6 @@
    "new": true
   },
   {
-   "id": "rss:eca5ac8f-3a34-318e-b5f4-7c19d156c7fd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "Leaving Nvidia? What To Decide About Your Company Stock",
-   "summary": "If you are leaving Nvidia after many years, your paycheck stops on your last day, but your shares stay. From then on, the stock is money you live on. That brings three decisions, in order: the shares you own, the awards you don't own yet, and the Nvidia shares in your 401(k.",
-   "link": "https://www.trefis.com/stock/nvda/articles/638157/leaving-nvidia-what-to-decide-about-your-company-stock/2026-12-23?.tsrc=rss",
-   "time": "2026-12-23T20:30:03+00:00",
-   "touches": [
-    "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:83cfc089-3efb-3d5a-91db-55fdbd40a5c6",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1690,21 +1725,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:1be3a6c2-923f-36b8-8ba9-9351d54fa652",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "Google Tackles a Hidden Threat to Its AI Ambitions",
-   "summary": "An overlooked obstacle is shaping the next AI race.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/google-tackles-hidden-threat-ai-191104322.html?.tsrc=rss",
-   "time": "2026-12-23T19:11:04+00:00",
-   "touches": [
-    "MSFT"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1739,21 +1759,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:f5b46df1-7fcd-3f5b-b900-b5d92a351d15",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Here’s What Fueled Apple’s (AAPL) Outperformance in Q3",
-   "summary": "Brown Brothers Harriman, an investment management firm, released its Q3 2026 institutional quarterly strategy update for the BBH U.S. Large Cap Equity – Core Select Institutional Strategy. The letter can be downloaded here. During the quarter, the Strategy generated a gross total return of 0.19%, compared to the S&P 500 Index’s 2.3% return. Year-to-date, the […]",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/fueled-apple-aapl-outperformance-q3-183100989.html?.tsrc=rss",
-   "time": "2026-12-23T18:31:00+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2425,21 +2430,6 @@
    "new": true
   },
   {
-   "id": "rss:e98d1c79-f92d-36d2-aace-de9e202fa557",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Is $2 Million Enough To Retire At 65?",
-   "summary": "You have worked and saved for decades, and the day you stop is now in sight. Your savings come to about $2 million, and you would like to stop at 65. The decision in front of you is whether that money can pay for the life you want for as long as you live. It depends mostly on how much you take out each year and on how the market does in your first years.",
-   "link": "https://www.trefis.com/stock/spy/articles/637751/is-2-million-enough-to-retire-at-65/2026-12-22?.tsrc=rss",
-   "time": "2026-12-22T20:50:04+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:9e9400c8-a65e-3c69-a729-09970c7d5dd0",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2563,23 +2553,6 @@
    ],
    "tags": [
     "macro"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:2bfe5e7a-971c-3ed6-a635-75b4a9684257",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "5 Dividend ETFs That Beat the S&P 500 in 2026",
-   "summary": "Market volatility has boosted the appeal of dividend ETFs. Check out five high-yield dividend funds that have outperformed the S&P 500 in 2026.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/5-dividend-etfs-beat-p-120000455.html?.tsrc=rss",
-   "time": "2026-12-22T12:00:00+00:00",
-   "touches": [
-    "QQQ"
-   ],
-   "tags": [
-    "capital"
    ],
    "new": true
   },
