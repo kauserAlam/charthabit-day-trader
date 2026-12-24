@@ -1,7 +1,52 @@
 {
- "checked": "2026-12-24T17:26:22.558109+00:00",
+ "checked": "2026-12-24T17:38:59.894383+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:fd4956f7-3b32-3397-8edb-eec72631514a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "C",
+   "title": "Apollo in talks to sell $300m in football transfer debt to Pimco, FT reports",
+   "summary": "Investing.com -- Bond giant Pimco is among the potential buyers for about $300 million of soccer transfer debt held by Apollo Global Management (NYSE: APO), the Financial Times reported on Thursday, citing people with direct knowledge of the matter.",
+   "link": "https://finance.yahoo.com/media-advertising/articles/apollo-talks-sell-300m-football-173021170.html?.tsrc=rss",
+   "time": "2026-12-24T17:30:21+00:00",
+   "touches": [
+    "C"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:72fe2b84-bd48-35e6-b1c6-7f6fd07c4ffe",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Michael Burry Shorts Palantir Stock Again, Calls Its $500 Billion Value 'Laughable'",
+   "summary": "Palantir edged 0.08% higher Thursday, trading almost exactly where Burry reopened his bet.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorts-palantir-stock-172824750.html?.tsrc=rss",
+   "time": "2026-12-24T17:28:24+00:00",
+   "touches": [
+    "PLTR"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:20382f6b-5a51-3edc-983f-3073896db735",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "How to claim SpaceX shares in your Trump Account and who gets them",
+   "summary": "Trump Accounts are tax-advantaged savings accounts for kids",
+   "link": "https://www.usatoday.com/story/news/politics/2026/12/24/trump-accounts-eligibilty-spacex-how-to/93370756007/?.tsrc=rss",
+   "time": "2026-12-24T17:18:51+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:0fdd2472-160c-3d5c-bff5-02a52b61cbd5",
    "source": "Yahoo Finance",
@@ -30,6 +75,21 @@
    "time": "2026-12-24T17:12:08+00:00",
    "touches": [
     "QQQ"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d61e642a-fff3-3849-95d2-08a584ad0768",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Two Stocks Make Nasdaq's 142% Rally Look Small",
+   "summary": "The biggest winners emerged from an overlooked AI opportunity.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/two-stocks-nasdaqs-142-rally-171125256.html?.tsrc=rss",
+   "time": "2026-12-24T17:11:25+00:00",
+   "touches": [
+    "PLTR"
    ],
    "tags": [],
    "new": true
@@ -1314,21 +1374,6 @@
    "touches": [
     "AMD",
     "AMZN"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:1a124525-ef84-41dd-99d5-6a569b6aaa65",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "How Starship is rapidly becoming SpaceX's 'secret weapon'",
-   "summary": "Barron's associate editor Al Root joins The 8:30 team to assess SpaceX's (SPCX) strategy and future centered around its Starship rockets.",
-   "link": "https://finance.yahoo.com/video/how-starship-is-rapidly-becoming-spacexs-secret-weapon-140141797.html?.tsrc=rss",
-   "time": "2026-12-24T14:01:41+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -2922,13 +2967,12 @@
    "id": "rss:8c249613-a649-3086-938b-f352110d2246",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "C",
+   "ticker": "JPM",
    "title": "JPMorgan Expands Kinexys in Japan: Will Payment Revenues Rise?",
    "summary": "JPM plans to bring its Kinexys Blockchain Deposit Account network to banks in Japan as one lender agrees to join. JPM Coin may follow.",
    "link": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-expands-kinexys-japan-payment-145500006.html?.tsrc=rss",
    "time": "2026-12-23T14:55:00+00:00",
    "touches": [
-    "C",
     "JPM"
    ],
    "tags": [],
@@ -3146,21 +3190,6 @@
    "new": true
   },
   {
-   "id": "rss:02daee4d-121c-343b-8d9c-900f967ccac0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "Cathie Wood Dumps Nearly 8,000 More Palantir Shares",
-   "summary": "Cathie Wood Extends Palantir Selling Streak as ARK Makes Fresh Portfolio Moves",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-nearly-8-134107496.html?.tsrc=rss",
-   "time": "2026-12-23T13:41:07+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:d700f27a-b6f4-36ad-b24b-ce8432153414",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3200,8 +3229,7 @@
    "link": "https://www.tikr.com/blog/palantir-soars-16-in-a-week-as-jpmorgan-picks-it-for-2027-michael-burry-calls-its-valuation-laughable-whos-right?ref=yahoofinance&tlnk=yf-261223-gxw986mp&.tsrc=rss",
    "time": "2026-12-23T13:20:37+00:00",
    "touches": [
-    "JPM",
-    "PLTR"
+    "JPM"
    ],
    "tags": [],
    "new": true

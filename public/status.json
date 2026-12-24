@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:23:14Z",
+ "generated_at": "2026-12-24T17:38:59Z",
  "phase": "open",
  "ran": [
   {
@@ -7,12 +7,8 @@
    "seconds": 0.1
   },
   {
-   "job": "orb",
-   "seconds": 187.5
-  },
-  {
    "job": "news",
-   "seconds": 20.3
+   "seconds": 26.9
   }
  ],
  "errors": []
