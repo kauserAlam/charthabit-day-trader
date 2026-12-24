@@ -1,7 +1,120 @@
 {
- "checked": "2026-12-24T15:35:29.323272+00:00",
+ "checked": "2026-12-24T15:54:10.052905+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:2431c07d-842d-3f25-99c8-c8e67fd1736c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "Down in 2026, This Dividend King Has the Setup to Beat the Market in 2027",
+   "summary": "Hormel just extended a 61-year dividend streak while its stock sank and the S&P 500 pulled ahead. A weak guidance reset, a $1.1 billion chicken bet, and one upcoming earnings report may decide whether income investors get rewarded for waiting.",
+   "link": "https://247wallst.com/investing/2026/12/24/down-in-2026-this-dividend-king-has-the-setup-to-beat-the-market-in-2027/?.tsrc=rss",
+   "time": "2026-12-24T15:44:33+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [
+    "earnings",
+    "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:66fc0d7f-7bd1-37a5-8f19-9d42158913ba",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Nvidia Made $94 Billion More Than Apple and Is Worth $1.6 Trillion Less",
+   "summary": "Wall Street hands one of these two giants a far richer price tag for earning far less. Three worries explain why investors keep paying up for the slower grower, and one of them may not hold up much longer.",
+   "link": "https://247wallst.com/investing/2026/12/24/nvidia-made-94-billion-more-than-apple-and-is-worth-1-6-trillion-less/?.tsrc=rss",
+   "time": "2026-12-24T15:37:29+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:cd270afd-6bda-3e44-8491-06f4aa0f9128",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "I’m 71 And I’m Buying A Lot Of Nvidia",
+   "summary": "S&P cut its credit rating, a filing came in late, and China chip probes keep piling up. One septuagenarian investor looks at the same mess and sees a reason to load up, against every rule of retirement investing.",
+   "link": "https://247wallst.com/investing/2026/12/24/im-71-and-im-buying-a-lot-of-nvidia/?.tsrc=rss",
+   "time": "2026-12-24T15:37:14+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:57b2eaf1-4b2a-3982-ab99-08f8f2ff518d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "$10,000 in Amazon Stock vs. $10,000 in MELI: Which Could Be Worth More by 2030?",
+   "summary": "One stock is a cloud-and-AI behemoth burning cash on data centers. The other is a Latin American fintech trading far below where it started the year. A forecast model sees only one of them winning every scenario through the end of the decade.",
+   "link": "https://247wallst.com/investing/2026/12/24/10000-in-amazon-stock-vs-10000-in-meli-which-could-be-worth-more-by-2030/?.tsrc=rss",
+   "time": "2026-12-24T15:33:37+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:17cdb76e-ab38-3aed-95a0-818201207dc9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Billionaire Philippe Laffont Opened a $1.15 Billion Position in This E-Commerce Stock Ahead of the Holiday Shopping Season",
+   "summary": "Coatue just built a stake in Shopify worth more than a billion dollars, and the business keeps delivering. So why might retirement investors hesitate before following the fund into the trade?",
+   "link": "https://247wallst.com/investing/2026/12/24/billionaire-philippe-laffont-opened-a-1-15-billion-position-in-this-e-commerce-stock-ahead-of-the-holiday-shopping-season/?.tsrc=rss",
+   "time": "2026-12-24T15:33:11+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:19473963-839a-3eb0-b93d-6b98715083f1",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "BC-Most Active Stocks",
+   "summary": "NEW YORK (AP) — prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  Fibrobiologics Inc.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018665.html?.tsrc=rss",
+   "time": "2026-12-24T15:30:18+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d3660535-c089-3d1e-833f-bf6143aa6c85",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Insider Selling on Palantir Spooks the Crowd; It Hasn’t Slowed My Buying",
+   "summary": "Palantir's CEO, CTO, and CFO keep selling shares while one director keeps unloading every month. So why does this investor keep buying, and what did he see in the filings that the panicked crowd missed?",
+   "link": "https://247wallst.com/investing/2026/12/24/insider-selling-on-palantir-spooks-the-crowd-it-hasnt-slowed-my-buying/?.tsrc=rss",
+   "time": "2026-12-24T15:27:37+00:00",
+   "touches": [
+    "NVDA",
+    "PLTR"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
   {
    "id": "rss:171a08ab-0084-3017-b3d4-1ec8d44da3bd",
    "source": "Yahoo Finance",
@@ -101,12 +214,14 @@
    "id": "rss:bad0a6c6-c12c-4211-bedc-07570c19d02d",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
+   "ticker": "AMZN",
    "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
    "summary": "Yahoo Finance Executive Editor Brian Sozzi breaks down what the market may be trying to tell investors as indexes continue to defy the odds. Plus, Nvidia (NVDA) CEO Jensen Huang returns to the public eye after taking interviews and appearing on podcasts;  Sozzi weighs in on what the embattled AI leader should be doing as he works to regain public trust. Sozzi sits down with Beacon Holdings CEO Nilam Ganenthiran about how his company helps smaller businesses adopt and integrate AI platforms into their workflows.",
    "link": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html?.tsrc=rss",
    "time": "2026-12-24T15:07:21+00:00",
    "touches": [
+    "AMZN",
+    "CSCO",
     "NVDA"
    ],
    "tags": [
@@ -346,12 +461,13 @@
    "id": "rss:7a165c0d-93b6-46e9-9596-657d0542c222",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "SPCX",
+   "ticker": "NVDA",
    "title": "US-China extend trade truce, SK Hynix commits $10B to AI, SpaceX admits slowing Ukraine Starlink",
    "summary": "The 8:30 hosts Jake Conley and Pras Subramanian discuss the US and China agreeing to extend their trade truce by six months ahead of President Trump's meeting with Xi Jinping next week. Barron's associate editor Al Root joins The 8:30 team to discuss what this could mean for Congress' latest AI chip export-controls bill and the rare-earth minerals trade.",
    "link": "https://finance.yahoo.com/video/us-china-extend-trade-truce-sk-hynix-commits-10b-to-ai-spacex-admits-slowing-ukraine-starlink-144212130.html?.tsrc=rss",
    "time": "2026-12-24T14:42:12+00:00",
    "touches": [
+    "NVDA",
     "SPCX"
    ],
    "tags": [],
@@ -376,21 +492,6 @@
    "new": true
   },
   {
-   "id": "rss:bf4833c1-eaa4-3d39-a5fc-7b1e38640f01",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Trump Secures 6-Month China Trade Truce. Congress May Have Already Ruined It",
-   "summary": "Washington and Beijing just bought themselves six months of calm, but a unanimous vote on Capitol Hill is already testing it. Beijing holds a card that could hit far more than chipmakers, and investors may be underestimating it.",
-   "link": "https://247wallst.com/investing/2026/12/24/trump-secures-6-month-china-trade-truce-congress-may-have-already-ruined-it/?.tsrc=rss",
-   "time": "2026-12-24T14:40:00+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:b4137648-4a8e-4d78-9848-1e9c5b8d164f",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -400,8 +501,7 @@
    "link": "https://finance.yahoo.com/video/wow-its-the-dow-back-above-50k--what-investors-should-glean-from-this-rally-143953135.html?.tsrc=rss",
    "time": "2026-12-24T14:39:53+00:00",
    "touches": [
-    "CSCO",
-    "NVDA"
+    "CSCO"
    ],
    "tags": [],
    "new": true
@@ -441,21 +541,6 @@
    "new": true
   },
   {
-   "id": "rss:134aac9a-d8c8-3550-bf71-4001c4c02dd8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Here's My View on NuScale Power Stock Going Into the New Year",
-   "summary": "The nuclear reactor company's stock trades at a steep discount to its cash and investments, but there's a good reason for investors to be cautious.",
-   "link": "https://www.fool.com/investing/2026/12/24/here-s-my-view-on-nuscale-power-stock-going-into-the-new-year/?.tsrc=rss",
-   "time": "2026-12-24T14:32:02+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:e9caecdf-e0c5-3f73-ae54-19bd3a8994ff",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -466,6 +551,21 @@
    "time": "2026-12-24T14:30:30+00:00",
    "touches": [
     "AMD"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:024707d2-aeae-398c-99e0-a55257cb166c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "JPM",
+   "title": "Goldman Leads 2026 M&A Boom: Will Advisory Fees Grow in 2027?",
+   "summary": "GS' $1.9T in advised M&A deals so far in 2026 and rising advisory fees set up the question of whether momentum can continue in 2027.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-leads-2026-m-boom-142900724.html?.tsrc=rss",
+   "time": "2026-12-24T14:29:00+00:00",
+   "touches": [
+    "JPM"
    ],
    "tags": [],
    "new": true
@@ -528,8 +628,7 @@
    "link": "https://www.trefis.com/stock/crwv/articles/638285/coreweave-s-846-million-interest-bill-decides-its-recovery/2026-12-24?.tsrc=rss",
    "time": "2026-12-24T14:20:04+00:00",
    "touches": [
-    "AMZN",
-    "NVDA"
+    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -546,21 +645,6 @@
    "touches": [
     "AMZN",
     "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:2cc3d0e6-ffc4-3826-8544-19d7c4655fff",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Will Santa Claus Bring Markets Double-Digit Gains for 2026?",
-   "summary": "Should the \"Santa Claus Rally\" do its thing, we may see the fourth-straight year of double-digit gains.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-bring-markets-double-141900015.html?.tsrc=rss",
-   "time": "2026-12-24T14:19:00+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -1346,23 +1430,6 @@
    "new": true
   },
   {
-   "id": "rss:4f532a24-e1ed-3fdd-af24-57588561deef",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Vistra Just Gained 14% in a Week on Amazon’s Nuclear Deal. Take Profits, or Buy More?",
-   "summary": "Key TakeawaysVistra stock is up 14% in the past week, and about half of it came on Dec. 21, when Amazon signed a 20-year contract for its Beaver Valley nuclear plant’s power.",
-   "link": "https://www.tikr.com/blog/vistra-just-gained-14-in-a-week-on-amazons-nuclear-deal-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261224-7268c45c&.tsrc=rss",
-   "time": "2026-12-24T12:17:27+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [
-    "deal"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:9e0e0019-c4d8-3bf3-9613-259aae0e2b5d",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1405,21 +1472,6 @@
    "time": "2026-12-24T12:03:00+00:00",
    "touches": [
     "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5d706706-fb50-3704-8482-922fabf205e8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "‘I bought a £1,000 MacBook from Amazon but all I got was an A4 notepad’",
-   "summary": "Luke Brookes > Has a company treated you unfairly. Contact our Consumer Champion here.",
-   "link": "https://uk.finance.yahoo.com/news/bought-1-000-macbook-amazon-120000064.html?.tsrc=rss",
-   "time": "2026-12-24T12:00:00+00:00",
-   "touches": [
-    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -1501,21 +1553,6 @@
    "tags": [
     "risk"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:5cd3e9bd-1a08-309e-a785-ff32455575bf",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Amazon vs. Walmart: The Holiday Shopping Boom Is Heating Up. Which Stock Wins in 2027?",
-   "summary": "As holiday shopping accelerates, Amazon and Walmart are competing for consumer spending, but their contrasting growth strategies and valuations present investors with an intriguing choice for 2027.",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/24/amazon-vs-walmart-the-holiday-shopping-boom-is-heating-up-which-stock-wins-in-2027/?.tsrc=rss",
-   "time": "2026-12-24T10:50:02+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2976,21 +3013,6 @@
    "new": true
   },
   {
-   "id": "rss:dd9f8b97-10c6-3d73-b9b7-3f08d4657406",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "JPM",
-   "title": "JPMorgan Chase & Co. (JPM) is Attracting Investor Attention: Here is What You Should Know",
-   "summary": "Zacks.com users have recently been watching JPMorgan Chase & Co. (JPM) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-attracting-130004654.html?.tsrc=rss",
-   "time": "2026-12-23T13:00:04+00:00",
-   "touches": [
-    "JPM"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:0b4f1ceb-388d-362a-90ff-04ef34696adb",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3105,42 +3127,9 @@
    "link": "https://finance.yahoo.com/markets/options/articles/5-artificial-intelligence-etfs-surpassed-120000685.html?.tsrc=rss",
    "time": "2026-12-23T12:00:00+00:00",
    "touches": [
-    "QQQ",
-    "SPY"
+    "QQQ"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:d90c1302-0923-3835-b1dd-d53c94a35a0e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "Cathie Wood Dumps Nearly $49 Million in Nvidia Stock",
-   "summary": "ARK Invest continues trimming its Nvidia holdings while increasing exposure to other technology and biotechnology companies.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-nearly-49-112009494.html?.tsrc=rss",
-   "time": "2026-12-23T11:20:09+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:3ab0df68-cbc0-3e95-bed9-2bff098d8f62",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CSCO",
-   "title": "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus",
-   "summary": "Brent crude and WTI futures dropped more than 3% after President Donald Trump ruled out plans to attack Iran, easing immediate concerns over Middle East supply disruptions.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-ahead-of-key-inflation-data-nvda-pltr-ant-csco-in-focus/cNdKle0Raef?.tsrc=rss",
-   "time": "2026-12-23T11:08:50+00:00",
-   "touches": [
-    "CSCO"
-   ],
-   "tags": [
-    "macro"
-   ],
    "new": true
   },
   {
