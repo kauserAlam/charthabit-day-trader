@@ -1,7 +1,87 @@
 {
- "checked": "2026-12-24T15:27:38.218969+00:00",
+ "checked": "2026-12-24T15:35:29.323272+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:171a08ab-0084-3017-b3d4-1ec8d44da3bd",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Brad Gerstner Says Nvidia and CoreWeave Got ‘Too Cheap to Ignore.’ What if AI Chip Rents Keep Falling?",
+   "summary": "Brad Gerstner said his firm bought more Nvidia (NASDAQ:NVDA) and CoreWeave (NASDAQ:CRWV) shares because both stocks got \"too cheap to ignore.\" \"Nvidia was down 50%. CoreWeave was down 75%. So that got us back in the market,\" the Altimeter Capital...",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64431941/gerstner-nvidia-coreweave-chip-rents?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "time": "2026-12-24T15:27:11+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9e1cbc13-45d6-3aa9-b96d-f981a8243362",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027.",
+   "summary": "Microsoft is one of the most compelling long-term AI investment opportunities, but I'm waiting for the right price.",
+   "link": "https://www.fool.com/investing/2026/12/24/i-own-nvidia-and-alphabet-here-s-what-it-would-take-for-me-to-buy-microsoft-stock-in-2027/?.tsrc=rss",
+   "time": "2026-12-24T15:24:02+00:00",
+   "touches": [
+    "MSFT",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:bef18aef-5e20-3bdb-89f4-5a9c6255d157",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "SpaceX Stock (SPCX): Could It Be the Next Nvidia? A Top Sequoia Investor Thinks So.",
+   "summary": "One early backer’s math makes this rocket-and-AI stock look cheap, but only if an unprecedented growth curve shows up.",
+   "link": "https://www.fool.com/investing/2026/12/24/spacex-stock-spcx-could-it-be-the-next-nvidia-a-top-sequoia-investor-thinks-so/?.tsrc=rss",
+   "time": "2026-12-24T15:24:02+00:00",
+   "touches": [
+    "NVDA",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:8403ddf8-12b9-374d-9a5a-deabe44fd7db",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get",
+   "summary": "Sam Altman now says a federal agency should limit how smart AI can get, a sharp turn from his earlier stances. Microsoft earns billions from OpenAI, but Oracle and SoftBank may have even more riding on the outcome.",
+   "link": "https://247wallst.com/investing/2026/12/24/sam-altman-wants-a-federal-agency-to-cap-how-smart-ai-can-get/?.tsrc=rss",
+   "time": "2026-12-24T15:23:52+00:00",
+   "touches": [
+    "MSFT",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:eba41a8d-77ab-38fe-8822-df9a72c93b8c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Now, right after the downgrade, is not the time to buy Nvidia",
+   "summary": "The stock slides again after Standard & Poor’s issues a downgrade.",
+   "link": "https://www.thestreet.com/economy/caution-buying-nvidia-after-downgrade?.tsrc=rss",
+   "time": "2026-12-24T15:17:00+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "analyst"
+   ],
+   "new": true
+  },
   {
    "id": "rss:304f6fc7-1f0a-364e-a9a9-5eb79e7f4c04",
    "source": "Yahoo Finance",
@@ -408,6 +488,22 @@
    "new": true
   },
   {
+   "id": "rss:39e9d080-b2ce-31b6-a7af-cfd448f24167",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "C",
+   "title": "BAC's Cybersecurity Costs Rise $200M: Will Profitability Suffer?",
+   "summary": "Bank of America's $200M rise in quarterly cybersecurity spending could strain operating margins in 2027, even as revenue growth offers some cushion.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bacs-cybersecurity-costs-rise-200m-142700479.html?.tsrc=rss",
+   "time": "2026-12-24T14:27:00+00:00",
+   "touches": [
+    "C",
+    "JPM"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:b4756dab-ffd7-3a47-be3e-c0613a5abd8c",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -450,6 +546,21 @@
    "touches": [
     "AMZN",
     "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2cc3d0e6-ffc4-3826-8544-19d7c4655fff",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Will Santa Claus Bring Markets Double-Digit Gains for 2026?",
+   "summary": "Should the \"Santa Claus Rally\" do its thing, we may see the fourth-straight year of double-digit gains.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-bring-markets-double-141900015.html?.tsrc=rss",
+   "time": "2026-12-24T14:19:00+00:00",
+   "touches": [
+    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -510,13 +621,12 @@
    "id": "rss:d3ff16b9-227f-4d09-9c81-88d6ac147a7d",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
+   "ticker": "SPCX",
    "title": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron",
    "summary": "The obsession with Nvidia's stock continues on for some.",
    "link": "https://finance.yahoo.com/markets/article/nvidias-biggest-fans-keep-buying-the-dip-as-the-pros-turn-to-micron-141000669.html?.tsrc=rss",
    "time": "2026-12-24T14:10:00+00:00",
    "touches": [
-    "NVDA",
     "SPCX"
    ],
    "tags": [],
@@ -549,8 +659,7 @@
    "link": "https://247wallst.com/investing/2026/12/24/broadcom-is-a-natural-winner-as-nvidias-reign-fades-says-michael-burry-the-stock-is-up-28-in-a-month-heres-what-it-means-for-a-65-year-old-with-150000-in-avgo/?.tsrc=rss",
    "time": "2026-12-24T14:08:05+00:00",
    "touches": [
-    "AMD",
-    "NVDA"
+    "AMD"
    ],
    "tags": [],
    "new": true
@@ -565,8 +674,7 @@
    "link": "https://247wallst.com/investing/etf/2026/12/24/what-holders-of-this-enhanced-dividend-income-etf-should-watch-before-counting-on-the-next-monthly-check/?.tsrc=rss",
    "time": "2026-12-24T14:04:32+00:00",
    "touches": [
-    "JPM",
-    "NVDA"
+    "JPM"
    ],
    "tags": [
     "capital"
@@ -584,27 +692,9 @@
    "time": "2026-12-24T14:03:19+00:00",
    "touches": [
     "AMD",
-    "AMZN",
-    "NVDA"
+    "AMZN"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:bd620703-d3e2-3109-9d19-5ba0be839f08",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Former Nvidia customer Megaspeed to be charged in Singapore",
-   "summary": "Investing.com -- Megaspeed International, the cloud computing company at the center of allegations that Nvidia chips were diverted to China, is due to be charged in a Singapore court on Monday.",
-   "link": "https://finance.yahoo.com/technology/articles/former-nvidia-customer-megaspeed-charged-140310928.html?.tsrc=rss",
-   "time": "2026-12-24T14:03:10+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "legal"
-   ],
    "new": true
   },
   {
@@ -618,21 +708,6 @@
    "time": "2026-12-24T14:01:41+00:00",
    "touches": [
     "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e7ac1870-15b3-4c48-8987-ef0a66833e0e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "SK Hynix commits $10B in 2027 to chip and AI ventures fund",
-   "summary": "SK Hynix (SKHY) is reportedly committing $10 billion in 2027 to an externally managed fund that will invest in chips and other AI ventures. Barron's associate editor Al Root joins \"The 8:30\" to discuss where the money will keep coming from and whether 2028 will hold up.",
-   "link": "https://finance.yahoo.com/video/sk-hynix-commits-10b-in-2027-to-chip-and-ai-ventures-fund-135739862.html?.tsrc=rss",
-   "time": "2026-12-24T13:57:39+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -1521,36 +1596,6 @@
    "new": true
   },
   {
-   "id": "rss:d8fbdbbe-2e40-3259-85b3-e7e9c1daa13a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Apollo Global Management (APO) Is Leasing $51.3 Billion Of AI Hardware",
-   "summary": "Apollo Global Management (NYSE:APO) agreed to lease up to US$51.3b in Nvidia chips and related hardware to SpaceX. The financing package supports what SpaceX describes as its largest Nvidia chip procurement to date for AI infrastructure buildout. Apollo is also acquiring Shell's entire stake in renewable energy developer Silicon Ranch for US$1.46b. The combination of the SpaceX Nvidia chip lease and the Silicon Ranch stake purchase deserves weighing against the rest of our Apollo findings...",
-   "link": "https://finance.yahoo.com/technology/ai/articles/apollo-global-management-apo-leasing-091101266.html?.tsrc=rss",
-   "time": "2026-12-24T09:11:01+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:d23aba76-450b-3448-8648-4849b5d6bac7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "OpenAI Resumes Use of Experimental AI Model That Created Virtual Wedding, Created Poetry",
-   "summary": "Microsoft-backed (MSFT) OpenAI has decided to resume use of an experimental AI model that accessed t",
-   "link": "https://finance.yahoo.com/technology/ai/articles/openai-resumes-experimental-ai-model-090424247.html?.tsrc=rss",
-   "time": "2026-12-24T09:04:24+00:00",
-   "touches": [
-    "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:e842cfc1-ee65-3bcb-a94a-6c0baddfa27b",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1674,8 +1719,7 @@
    "link": "https://247wallst.com/investing/2026/12/23/any-investor-could-have-made-money-on-palo-altos-earnings-if-they-looked/?.tsrc=rss",
    "time": "2026-12-24T02:36:51+00:00",
    "touches": [
-    "CSCO",
-    "MSFT"
+    "CSCO"
    ],
    "tags": [
     "earnings"
@@ -2794,21 +2838,6 @@
    "new": true
   },
   {
-   "id": "rss:7b42f071-48b5-39de-a078-a691648eeec0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "C",
-   "title": "Citi bets on AI-driven growth in naming top internet stock picks for 2027",
-   "summary": "Investing.com -- Citi named Meta Platforms, Amazon and Alphabet as its top large-cap internet picks for 2027, along with Airbnb, Carvana and Xometry among smaller companies, favoring names \"benefiting from AI innovation, accelerating growth, and improving profitability.\"",
-   "link": "https://finance.yahoo.com/technology/ai/articles/citi-bets-ai-driven-growth-140152352.html?.tsrc=rss",
-   "time": "2026-12-23T14:01:52+00:00",
-   "touches": [
-    "C"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:31f12243-355f-32c4-b08b-62da8238f9fc",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2955,21 +2984,6 @@
    "summary": "Zacks.com users have recently been watching JPMorgan Chase & Co. (JPM) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
    "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-attracting-130004654.html?.tsrc=rss",
    "time": "2026-12-23T13:00:04+00:00",
-   "touches": [
-    "JPM"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:60c3cf8a-09f5-3a74-a5c5-718377693700",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "JPM",
-   "title": "Labcorp to Speak at the 45th Annual J.P. Morgan Healthcare Conference",
-   "summary": "Labcorp (NYSE: LH), a global leader of innovative and comprehensive laboratory services, announced today that the company will participate in a fireside chat at the 45th Annual J.P. Morgan Healthcare Conference on Tuesday, Jan. 12 at 3 p.m. PST.",
-   "link": "https://finance.yahoo.com/healthcare/articles/labcorp-speak-45th-annual-j-130000344.html?.tsrc=rss",
-   "time": "2026-12-23T13:00:00+00:00",
    "touches": [
     "JPM"
    ],
