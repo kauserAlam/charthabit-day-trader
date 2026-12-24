@@ -1,7 +1,121 @@
 {
- "checked": "2026-12-24T14:01:51.360646+00:00",
+ "checked": "2026-12-24T14:17:11.240054+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:fd54e08d-1ae7-4c65-8c2d-a932b012356c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "TSLA",
+   "title": "Who is responsible when a car with no steering wheel crashes?",
+   "summary": "Barron's associate editor Al Root joins “The 8:30\" hosts Jake Conley and Pras Subramanian to discuss Tesla (TSLA) delivering the first Cybertruck to a private individual and who is liable and who insures the vehicle if it crashes.",
+   "link": "https://finance.yahoo.com/video/who-is-responsible-when-a-car-with-no-steering-wheel-crashes-141547820.html?.tsrc=rss",
+   "time": "2026-12-24T14:15:47+00:00",
+   "touches": [
+    "TSLA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d3ff16b9-227f-4d09-9c81-88d6ac147a7d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron",
+   "summary": "The obsession with Nvidia's stock continues on for some.",
+   "link": "https://finance.yahoo.com/markets/article/nvidias-biggest-fans-keep-buying-the-dip-as-the-pros-turn-to-micron-141000669.html?.tsrc=rss",
+   "time": "2026-12-24T14:10:00+00:00",
+   "touches": [
+    "NVDA",
+    "SPCX",
+    "TSLA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6970cc76-34df-3bcb-ba0c-0cfa8a9a6a7e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "What Holders of This Enhanced Dividend Income ETF Should Watch Before Counting on the Next Monthly Check",
+   "summary": "DIVO's headline yield looks generous, but a one-time payout is flattering the number while safe Treasuries close in. Two signals, one in rates and one in the fund's option book, will reveal how secure your monthly check really is.",
+   "link": "https://247wallst.com/investing/etf/2026/12/24/what-holders-of-this-enhanced-dividend-income-etf-should-watch-before-counting-on-the-next-monthly-check/?.tsrc=rss",
+   "time": "2026-12-24T14:04:32+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:efe95df9-7144-3937-8973-73348987bdb7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "This Chip Stock Could Benefit as AI Moves Beyond the Data Center",
+   "summary": "Qualcomm's handset business is shrinking, its shares sit far below their high, and yet management is chasing a $40 billion bet outside smartphones. Can a stock priced like a fading phone maker become an AI winner?",
+   "link": "https://247wallst.com/investing/2026/12/24/this-chip-stock-could-benefit-as-ai-moves-beyond-the-data-center/?.tsrc=rss",
+   "time": "2026-12-24T14:03:19+00:00",
+   "touches": [
+    "AMZN",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:bd620703-d3e2-3109-9d19-5ba0be839f08",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Former Nvidia customer Megaspeed to be charged in Singapore",
+   "summary": "Investing.com -- Megaspeed International, the cloud computing company at the center of allegations that Nvidia chips were diverted to China, is due to be charged in a Singapore court on Monday.",
+   "link": "https://finance.yahoo.com/technology/articles/former-nvidia-customer-megaspeed-charged-140310928.html?.tsrc=rss",
+   "time": "2026-12-24T14:03:10+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "legal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:1a124525-ef84-41dd-99d5-6a569b6aaa65",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "How Starship is rapidly becoming SpaceX's 'secret weapon'",
+   "summary": "Barron's associate editor Al Root joins The 8:30 team to assess SpaceX's (SPCX) strategy and future centered around its Starship rockets.",
+   "link": "https://finance.yahoo.com/video/how-starship-is-rapidly-becoming-spacexs-secret-weapon-140141797.html?.tsrc=rss",
+   "time": "2026-12-24T14:01:41+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:587fa813-6e23-3f48-9344-9424ec2f2ccf",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "TSLA",
+   "title": "Chipmaker NXP landed Austin’s biggest office lease of 2026",
+   "summary": "(Illustrations by The Real Deal)Austin’s 10 biggest office leases of the year represent some of the region’s biggest economic drivers: chipmakers and Elon Musk’s companies. At the top of the list was NXP Semiconductors, followed by Texas-based law firm Jackson Walker, Elon Musk’s SpaceX Super Intelligence (formerly xAI) and video game developer Electronic Arts. Musk’s Tesla also made the top 10. When combined, his companies’ footprint ranks second after NXP with a total of 195,000 square feet of",
+   "link": "https://finance.yahoo.com/real-estate/articles/chipmaker-nxp-landed-austin-biggest-140000815.html?.tsrc=rss",
+   "time": "2026-12-24T14:00:00+00:00",
+   "touches": [
+    "TSLA"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
   {
    "id": "rss:e7ac1870-15b3-4c48-8987-ef0a66833e0e",
    "source": "Yahoo Finance",
@@ -13,6 +127,37 @@
    "time": "2026-12-24T13:57:39+00:00",
    "touches": [
     "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9823a882-9b59-32ff-a93b-439663746edf",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "SpaceX’s Moat Is “100x the Nvidia Moat,” per Sequoia’s Shaun Maguire. Yet SpaceX Reportedly Is Nvidia’s Biggest Buyer",
+   "summary": "Key TakeawaysSpaceX (SPCX) is reportedly on track to purchase approximately $250 billion of Nvidia (NVDA) chips in 2027. Nvidia’s gross margin has remained above 70% for three consecutive fiscal years, compared with SpaceX’s trailing 12-month gross margin of 56.",
+   "link": "https://www.tikr.com/blog/spacexs-moat-is-100x-the-nvidia-moat-per-sequoias-shaun-maguire-yet-spacex-reportedly-is-nvidias-biggest-buyer?ref=yahoofinance&tlnk=yf-261224-6j5r659c&.tsrc=rss",
+   "time": "2026-12-24T13:57:01+00:00",
+   "touches": [
+    "NVDA",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:848c8868-e0f3-30a0-9c83-6bfb3f69e536",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "TSLA",
+   "title": "Is General Motors Stock Paying You Enough For The Swings?",
+   "summary": "If you own General Motors stock, or are weighing it after a rise of nearly 10% from December 16 to December 23, the rest of your money probably already moves with the market. GM either adds to those swings or softens them. So what does it do to your overall risk, and does it pay you for carrying it.",
+   "link": "https://www.trefis.com/stock/gm/articles/638262/is-general-motors-stock-paying-you-enough-for-the-swings/2026-12-24?.tsrc=rss",
+   "time": "2026-12-24T13:51:55+00:00",
+   "touches": [
+    "TSLA"
    ],
    "tags": [],
    "new": true
@@ -500,6 +645,23 @@
    "new": true
   },
   {
+   "id": "rss:c808707b-84b5-3bf3-b280-991a6eac3c61",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Will Uber's Partnership With India's Zoomcar Be a Growth Catalyst?",
+   "summary": "Uber's nationwide Zoomcar expansion lifts Intercity searches nearly fourfold, pointing to potential gains in customer acquisition and ride demand.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ubers-partnership-indias-zoomcar-growth-125800497.html?.tsrc=rss",
+   "time": "2026-12-24T12:58:00+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:659fa8dd-d536-3840-8e35-736791514941",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -514,36 +676,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:36493cbe-394e-3daf-a329-08bcbd54be88",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Brad Gerstner Is Buying Nvidia and CoreWeave: “Too Cheap to Ignore”",
-   "summary": "After months on the sidelines, a famed tech investor is wading back into two AI darlings that look like twins on the surface. Their balance sheets tell a very different story, and one of them could leave shareholders exposed.",
-   "link": "https://247wallst.com/investing/2026/12/24/brad-gerstner-is-buying-nvidia-and-coreweave-too-cheap-to-ignore/?.tsrc=rss",
-   "time": "2026-12-24T12:52:23+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:7542a267-a184-36d4-8ae1-87425265b220",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Micron, Sandisk, or SK Hynix? Here's the 1 Memory Stock I'd Buy for 2027.",
-   "summary": "Memory chip stocks could be dominant in 2027.",
-   "link": "https://www.fool.com/investing/2026/12/24/micron-sandisk-sk-hynix-memory-chip-stock-buy-2027/?.tsrc=rss",
-   "time": "2026-12-24T12:51:02+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -591,53 +723,6 @@
    "tags": [
     "legal"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:20162f46-3b77-347f-8ea5-a155541bf64b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Campbell's Just Reaffirmed Its Outlook. Is Its Reset Dividend Safe?",
-   "summary": "Campbell’s is a recent dividend offender, but that’s not a full guarantee against future cuts.",
-   "link": "https://www.fool.com/investing/2026/12/24/campbells-just-reaffirmed-its-outlook-is-its-reset-dividend-safe/?.tsrc=rss",
-   "time": "2026-12-24T12:35:02+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "capital"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:aec97d4c-c13f-3c21-b14a-2e0e37d590d1",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Should You Buy Ether (Ethereum) While It's Down 70%? The Answer Might Surprise You.",
-   "summary": "Ethereum is evolving, but there is no guarantee it will lead to significant upside.",
-   "link": "https://www.fool.com/investing/2026/12/24/should-you-buy-ether-ethereum-down-70-answer-surprise-you/?.tsrc=rss",
-   "time": "2026-12-24T12:35:02+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:0d00cf92-6156-3292-9861-bf8cda428a98",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Anthropic Adds Trump’s “Super Intelligence” to Its IPO Filing After an SEC Letter",
-   "summary": "Anthropic swapped a single phrase in its prospectus without a fight, but SEC staff asked for something far more consequential in the same letter. Shareholders may care more about that second request than the buzzword.",
-   "link": "https://247wallst.com/investing/2026/12/24/anthropic-adds-trumps-super-intelligence-to-its-ipo-filing-after-an-sec-letter/?.tsrc=rss",
-   "time": "2026-12-24T12:32:42+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1112,21 +1197,6 @@
    "new": true
   },
   {
-   "id": "rss:a3ce8170-4260-3e5c-8c8d-2212c72c4359",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "S&P 500 At 8,000 In Early 2027? Fund Manager Names NVDA, AVGO, AMZN Among Top Picks",
-   "summary": "Pence Capital Chief Investment Officer Dryden Pence expects the benchmark index to reach the milestone in early 2027, citing continued AI investment, chip demand, and cybersecurity spending as growth drivers.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/sp500-8000-2027-outlook-dryden-pence-ai-stock-picks-nvda-avgo-amzn/cNdk8WLRa7x?.tsrc=rss",
-   "time": "2026-12-24T09:17:50+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:d8fbdbbe-2e40-3259-85b3-e7e9c1daa13a",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1171,21 +1241,6 @@
    "tags": [
     "analyst"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:a9e7f214-4300-312e-8fbf-edb83bd7cf95",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "ANT Stock Rally Adds $3.64B In A Day To Daniela Amodei’s Wealth — Here’s How She Stacks Up Against America’s Wealthiest Women",
-   "summary": "Anthropic co-founder Daniela Amodei’s net worth stands at $37.2 billion as of early Thursday, making her the 56th richest person in the world, according to the Bloomberg Billionaires Index.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/anthropic-daniela-amodei-net-worth-richest-women-mackenzie-scott/cNdkVn5Ra7M?.tsrc=rss",
-   "time": "2026-12-24T08:11:29+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1343,21 +1398,6 @@
    "new": true
   },
   {
-   "id": "rss:c34c6704-3b03-38e1-9a23-6d00c61b7eca",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX’s Starship Double Catch Wins Retail Bulls, But ASTS Leads Weekly Gains – SPCX Edges Past VOYG As RKLB, RDW And LUNR Slide",
-   "summary": "SPCX was the only stock among the six with ‘extremely bullish’ retail sentiment, while VOYG recorded ‘extremely high’ message volume and LUNR remained the sole ‘bearish’ stock.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/spacex-starship-double-catch-retail-bulls-asts-leads-weekly-gains-spcx-edges-past-voyg-rklb-rdw-lunr-slide/cNdkWIcRa7J?.tsrc=rss",
-   "time": "2026-12-24T02:56:36+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:08359d63-0109-3fce-8a00-98ee2aed2c17",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1372,38 +1412,6 @@
    ],
    "tags": [
     "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:c560ed37-b123-33c3-9ba2-fdf26e094f9b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX Reportedly Plans to Buy $250 Billion of Nvidia Chips Next Year. So What’s the Catch for Nvidia?",
-   "summary": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027. That’s about 34% of the $726 billion in revenue analysts expect from Nvidia in the year ending January 2028.",
-   "link": "https://www.tikr.com/blog/spacex-reportedly-plans-to-buy-250-billion-of-nvidia-chips-next-year-so-whats-the-catch-for-nvidia?ref=yahoofinance&tlnk=yf-261224-w623p7wr&.tsrc=rss",
-   "time": "2026-12-24T02:29:11+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e5c89a8d-d84c-35b3-929b-8eb1ae097bff",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX Admits Restricting Starlink In Ukraine Over Unauthorized Drone Use, Drawing Congressional Backlash: ‘Made the Case for That Legislation’",
-   "summary": "On Wednesday, Space Exploration Technologies Corp. (NASDAQ:SPCX) said it deliberately slowed Starlink connections in Ukraine over suspected unauthorized drone use. SpaceX Admits Restricting Starlink Speeds in Ukraine In a blog post, SpaceX said it restricted Starlink speeds in Ukraine in October after discovering that connections provided under a U.S. Air Force contract were being used to operate drones, which the agreement did not permit. The company said it set the default speed limit for Star",
-   "link": "https://finance.yahoo.com/technology/articles/spacex-admits-restricting-starlink-ukraine-021354639.html?.tsrc=rss",
-   "time": "2026-12-24T02:13:54+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "risk"
    ],
    "new": true
   },
@@ -1485,40 +1493,6 @@
    "new": true
   },
   {
-   "id": "rss:ed36067d-03ae-3ec9-915b-ae2bd0213077",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Did Tesla Really Sell 75% of Its Bitcoin?",
-   "summary": "Tesla's Bitcoin dump made headlines years ago, yet the story keeps resurfacing every earnings season. Filings reveal what the company still holds today, and whether those leftover coins carry any real weight for the crypto market.",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/did-tesla-really-sell-75-of-its-bitcoin/?.tsrc=rss",
-   "time": "2026-12-23T22:39:03+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:2231bc32-bb76-4631-bb99-a38c82d998e8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Robinhood just handed CEO Vlad Tenev an improbable Elon Musk-style pay package",
-   "summary": "Robinhood Markets just disclosed that it's giving CEO Vlad Tenev an Elon Musk-style pay package that could be worth more than $17 billion if the investing platform hits a series of ambitious milestones, including a more-than-tenfold increase in its stock price.",
-   "link": "https://finance.yahoo.com/markets/article/robinhood-just-handed-ceo-vlad-tenev-an-improbable-elon-musk-style-pay-package-223533104.html?.tsrc=rss",
-   "time": "2026-12-23T22:35:33+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:b4da59db-6df3-393c-b55c-1b2dce3f9d07",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1548,36 +1522,6 @@
    "tags": [
     "people"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:306f1063-86c3-3ecc-9ede-32b80f16832f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "He Trusts His EV’s Self-Driving at 66, and After the Fatal Accident a Jury Adds $8 Million to Punish the Carmaker. That Money Goes to His Estate, and the IRS Treats It as Income at the Top Tax Rate",
-   "summary": "A jury punishes an automaker with $8 million, and the dead driver's family expects a windfall. Then the IRS and Medicare each claim a cut, and one executor decision determines how much of it survives.",
-   "link": "https://247wallst.com/personal-finance/2026/12/23/he-trusts-his-evs-self-driving-at-66-and-after-the-fatal-accident-a-jury-adds-8-million-to-punish-the-carmaker-that-money-goes-to-his-estate-and-the-irs-treats-it-as-income-at-the-top-tax-rate/?.tsrc=rss",
-   "time": "2026-12-23T22:03:04+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:d99d0c43-ba29-4fb8-a1ec-847ba421798c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Tesla delivers its first Cybercab to a private owner",
-   "summary": "Tesla (TSLA) delivered its first Cybercab to a customer in Austin, Texas. Yahoo Finance Senior Autos Reporter and Senior Business Reporter Brooke DiPalma break down the story.",
-   "link": "https://finance.yahoo.com/video/tesla-delivers-its-first-cybercab-to-a-private-owner-214717308.html?.tsrc=rss",
-   "time": "2026-12-23T21:47:17+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [],
    "new": true
   },
   {
