@@ -163,6 +163,12 @@
     var open = hm(m.opens || "09:30") || 570, close = hm(m.closes || "16:00") || 960;
     return { open: open, close: close, orEnd: open + 15, lastEntry: Math.min(hm("15:30"), close - 30), outBy: Math.min(hm("15:55"), close - 5) };
   }
+  /* The scan of the whole market: every 15 minutes in the morning, once an hour later, none after the last entry. */
+  function scanLine(m, min) {
+    var last = sessionMarks(m).lastEntry;
+    return min <= 690 ? "The scan runs every 15 minutes." : min <= last ? "The scan now runs once an hour, until " + t12(last) + "."
+      : "No new signals after " + t12(last) + ". The results come after the close.";
+  }
   function desk(d) {
     var m = d.market || {}, ph = m.phase, sig = triggered(d), orb = d.scan && d.scan.orb, orbToday = orb && orb.today;
     var daily = d.scan && d.scan.daily, res = d.results || {}, t = res.totals || {}, last = (res.recent || [])[0];
@@ -177,7 +183,7 @@
       "Today's " + plural(last.summary.signals, "signal") + " scored: " + signed(last.summary.sum_R, 2, "R") + " in total" : "Market closed for today";
     else title = daily ? plural(daily.hits_total, "setup") + " ready for " + (m.next_open ? dayLabel(m.next_open, { weekday: "long", month: undefined, day: undefined }) : "the next session") : "Market closed";
     function at(wall) { var x = nyToDate(d, wall); return x ? " (" + esc(localClock(x)) + " your time)" : ""; }
-    var sub = ph === "open" ? "US stocks trade until " + t12(hm(m.closes || "16:00")) + " New York" + at(m.date + " " + (m.closes || "16:00")) + ". The scan runs every 15 minutes."
+    var sub = ph === "open" ? "US stocks trade until " + t12(hm(m.closes || "16:00")) + " New York" + at(m.date + " " + (m.closes || "16:00")) + ". " + scanLine(m, nyMinutes(nowFor(d)))
       : ph === "opening_range" ? "Breakouts count from 9:45 AM New York" + at(m.date + " 09:45") + "."
       : ph === "premarket" ? "The US market opens at 9:30 AM New York" + at(m.date + " 09:30") + ". Breakouts start after 9:45 AM."
       : "Next session: " + (m.next_open ? dayLabel(m.next_open) + " at 9:30 AM New York" + at(m.next_open) : "the next trading day") + ".";
