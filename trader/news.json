@@ -1,7 +1,57 @@
 {
- "checked": "2026-12-24T17:54:06.303487+00:00",
+ "checked": "2026-12-24T18:09:27.482306+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:8bb95f58-de28-385b-9a3e-2049fb763160",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap)",
+   "summary": "Investors need to consider how Anthropic and SpaceX stocks are performing when looking at Alphabet stock.",
+   "link": "https://www.fool.com/investing/2026/12/24/how-much-alphabet-stake-spacex-anthropic-worth-now-significant-part-of-market-cap/?.tsrc=rss",
+   "time": "2026-12-24T17:56:02+00:00",
+   "touches": [
+    "NVDA",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:de69d906-cef9-3eb5-9ec3-1b67d7736e3c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "‘We Could See Deal Talks Resume After the New Year,’ Says The Future Fund’s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
+   "summary": "Speculation that Tesla (NASDAQ:TSLA) could restart merger talks with its sister rocket company is lifting the stock into the holiday. Tesla stock is up 9% over the past week to $394.87. The shares are up 0.2% in afternoon trading, a small move that leaves the weekly gain intact. The latest push came from a well-known […]",
+   "link": "https://247wallst.com/investing/2026/12/24/we-could-see-deal-talks-resume-after-the-new-year-says-the-future-funds-gary-black-of-a-spacex-merger-tesla-is-up-9-in-a-week/?.tsrc=rss",
+   "time": "2026-12-24T17:55:46+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:e37c3fb1-43c4-35d8-8d97-19149b87aa43",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CSCO",
+   "title": "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
+   "summary": "Cisco's share price has soared while its payout crawls forward, leaving income investors with a puzzle. Can a Dow networking giant with a sliver of yield still earn a place in a retirement portfolio, and what are the risks hiding behind the AI boom?",
+   "link": "https://247wallst.com/investing/2026/12/24/cisco-stock-has-surged-73-in-2026-but-its-dividend-grew-just-2-4/?.tsrc=rss",
+   "time": "2026-12-24T17:47:39+00:00",
+   "touches": [
+    "CSCO"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
   {
    "id": "rss:a5ed42dd-661b-3ed7-bfe9-132c97f589d9",
    "source": "Yahoo Finance",
@@ -28,6 +78,21 @@
    "time": "2026-12-24T17:45:02+00:00",
    "touches": [
     "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:63498ea4-b088-3a33-965d-a40aea53f2de",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Record IPO Year: Anthropic and SpaceX Are Winning, Cerebras and SK Hynix Are Losing",
+   "summary": "Three mega-deals produced nearly four-fifths of a record $230 billion IPO year, yet half of the biggest names now trade below their offer prices. Which listings rewarded early believers, and which left them nursing losses?",
+   "link": "https://247wallst.com/investing/2026/12/24/record-ipo-year-anthropic-and-spacex-are-winning-cerebras-and-sk-hynix-are-losing/?.tsrc=rss",
+   "time": "2026-12-24T17:43:39+00:00",
+   "touches": [
+    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -1118,23 +1183,6 @@
    "new": true
   },
   {
-   "id": "rss:0355696c-2a08-3afc-8ad1-7fe1ce93a46e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Space Exploration Technologies Corp. (SPCX) Detracted in Q3 Despite Strong Late Quarter Execution",
-   "summary": "Fidelity Investments, an investment management company, recently released its third-quarter 2026 investor letter for the “Fidelity Contra Fund”. The letter can be downloaded here. The Fund employs a diversified equity strategy focused on large-cap growth, based on the belief that stock prices track companies’ earnings. For the quarter, the fund’s Retail Class shares increased by […]",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-corp-spcx-144859022.html?.tsrc=rss",
-   "time": "2026-12-24T14:48:59+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:982fa9c8-f544-3263-879b-efc0ee4dd50d",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1161,21 +1209,6 @@
    "touches": [
     "AMZN",
     "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:7a165c0d-93b6-46e9-9596-657d0542c222",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "US-China extend trade truce, SK Hynix commits $10B to AI, SpaceX admits slowing Ukraine Starlink",
-   "summary": "The 8:30 hosts Jake Conley and Pras Subramanian discuss the US and China agreeing to extend their trade truce by six months ahead of President Trump's meeting with Xi Jinping next week. Barron's associate editor Al Root joins The 8:30 team to discuss what this could mean for Congress' latest AI chip export-controls bill and the rare-earth minerals trade.",
-   "link": "https://finance.yahoo.com/video/us-china-extend-trade-truce-sk-hynix-commits-10b-to-ai-spacex-admits-slowing-ukraine-starlink-144212130.html?.tsrc=rss",
-   "time": "2026-12-24T14:42:12+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -1391,21 +1424,6 @@
     "deal",
     "macro"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:06d7c372-16a6-3996-8b64-2060b04ca66c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Momentus Stock Down Nearly 76% in a Year: Should You Buy the Dip?",
-   "summary": "MNTS faces widening operating losses, shareholder dilution and booking uncertainties, but upcoming missions and technological advances offer some support.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/momentus-stock-down-nearly-76-141300348.html?.tsrc=rss",
-   "time": "2026-12-24T14:13:00+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -3093,21 +3111,6 @@
     "earnings",
     "capital"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:0ae68932-07e8-39e0-9223-d42810d747c7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CSCO",
-   "title": "Can Nokia's Latest Networking Innovations Boost Its Competitive Edge?",
-   "summary": "NOK advances its RAN business with a world-first dual-band FDD Massive MIMO deployment and AI-driven networking initiatives to support long-term growth.",
-   "link": "https://finance.yahoo.com/technology/articles/nokias-latest-networking-innovations-boost-143200751.html?.tsrc=rss",
-   "time": "2026-12-23T14:32:00+00:00",
-   "touches": [
-    "CSCO"
-   ],
-   "tags": [],
    "new": true
   },
   {

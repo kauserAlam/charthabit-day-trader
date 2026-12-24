@@ -445,6 +445,13 @@
       "R": -1.0
      }
     ]
+   },
+   "late": false,
+   "result": {
+    "outcome": "stop",
+    "exit_price": 485.38,
+    "exit_time": "12:35 PM",
+    "R": -1.0
    }
   },
   {
@@ -891,6 +898,13 @@
       "R": -0.16
      }
     ]
+   },
+   "late": false,
+   "result": {
+    "outcome": "stop",
+    "exit_price": 112.01,
+    "exit_time": "10:00 AM",
+    "R": -1.0
    }
   },
   {
@@ -1337,6 +1351,13 @@
       "R": 0.54
      }
     ]
+   },
+   "late": false,
+   "result": {
+    "outcome": "target",
+    "exit_price": 136.56,
+    "exit_time": "10:45 AM",
+    "R": 2.0
    }
   },
   {
@@ -1783,6 +1804,13 @@
       "R": -1.0
      }
     ]
+   },
+   "late": false,
+   "result": {
+    "outcome": "target",
+    "exit_price": 17.69,
+    "exit_time": "12:40 PM",
+    "R": 2.0
    }
   },
   {
@@ -2229,6 +2257,13 @@
       "R": -0.56
      }
     ]
+   },
+   "late": false,
+   "result": {
+    "outcome": "target",
+    "exit_price": 12.68,
+    "exit_time": "10:05 AM",
+    "R": 2.0
    }
   },
   {
@@ -2675,7 +2710,16 @@
       "R": -0.09
      }
     ]
+   },
+   "late": false,
+   "result": {
+    "outcome": "close",
+    "exit_price": 311.51,
+    "exit_time": "12:55 PM",
+    "R": 0.43,
+    "complete": true
    }
   }
- ]
+ ],
+ "score_tries": 1
 }
