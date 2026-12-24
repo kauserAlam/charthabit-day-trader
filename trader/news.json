@@ -1,7 +1,179 @@
 {
- "checked": "2026-12-24T17:38:59.894383+00:00",
+ "checked": "2026-12-24T17:54:06.303487+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:a5ed42dd-661b-3ed7-bfe9-132c97f589d9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Is Now the Time to Buy MercadoLibre Stock?",
+   "summary": "The Latin American e-commerce and fintech giant is down 36% from its peak.",
+   "link": "https://www.fool.com/investing/2026/12/24/is-now-the-time-to-buy-mercadolibre-stock/?.tsrc=rss",
+   "time": "2026-12-24T17:46:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:45a66226-b7aa-3c9e-8e37-d0c6031e57a8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year?",
+   "summary": "Strong January stock performances by the chipmaker have preceded massive full-year price climbs in the past.",
+   "link": "https://www.fool.com/investing/2026/12/24/nvidia-stock-soared-33-in-january-2023-did-the-rally-last-all-year/?.tsrc=rss",
+   "time": "2026-12-24T17:45:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:8e63ccd8-0196-32ab-9883-9f51e2f263f5",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
+   "summary": "On Dec. 24, 2026, stocks extend gains as the broader market pushes higher before the holiday break.",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/?.tsrc=rss",
+   "time": "2026-12-24T17:40:05+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:847acdc1-7147-39e4-a834-3ec1341f7928",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Michael Burry Bets Big on Broadcom Stock After Rival Exit",
+   "summary": "Burry's latest investment exposes a surprising contradiction in AI.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-big-broadcom-173847280.html?.tsrc=rss",
+   "time": "2026-12-24T17:38:47+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:91b024b6-9386-3c0b-9885-df5620955e5e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Amazon and Uber Get Legal Relief Over NYC Delivery Rules",
+   "summary": "A federal judge has temporarily blocked new protections for delivery workers.",
+   "link": "https://finance.yahoo.com/economy/policy/articles/amazon-uber-legal-relief-over-173841454.html?.tsrc=rss",
+   "time": "2026-12-24T17:38:41+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [
+    "legal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:67251a6d-eef0-3e83-b787-a0bb55c48e00",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX Stock Rises. William Blair Sees 72% Upside After First-Ever Double Rocket Recovery",
+   "summary": "William Blair Backs SpaceX Stock After Breakthrough Starship Test and 24 Satellite Launch",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-stock-rises-william-blair-173825464.html?.tsrc=rss",
+   "time": "2026-12-24T17:38:25+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:ce9988f2-a03d-39fc-b972-650ece9e1ea7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Nvidia Stock Climbs as Chipmaker Scores Crucial Court Victory",
+   "summary": "Delaware Ruling Gives Nvidia Powerful Edge Against Investor",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-climbs-chipmaker-scores-173751927.html?.tsrc=rss",
+   "time": "2026-12-24T17:37:51+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "legal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:9dc71098-22cd-3d98-8483-fd8cd00fb8b8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Marvell's $6.1 Billion Data Center Business Fuels AI Growth",
+   "summary": "The chipmaker is becoming increasingly reliant on AI infrastructure demand.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/marvells-6-1-billion-data-173727448.html?.tsrc=rss",
+   "time": "2026-12-24T17:37:27+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:da3b669f-1fce-33f8-a3ab-d6bd3945e1c2",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Own Amazon For Anthropic? Its Stock Has Paid Little",
+   "summary": "If you own Amazon.com and wonder whether its stock will go up with Anthropic, the five weeks since Anthropic listed say it mostly hasn't. Anthropic's stock is up about 57% since its first close on Nov 19, while Amazon is up about 6%, barely ahead of the market. Amazon owns a big slice of Anthropic, yet its share price has handed you very little of that rise, and there are solid reasons the market is holding back.",
+   "link": "https://www.trefis.com/stock/amzn/articles/638282/own-amazon-for-anthropic-its-stock-has-paid-little/2026-12-24?.tsrc=rss",
+   "time": "2026-12-24T17:35:04+00:00",
+   "touches": [
+    "AMZN",
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:c9eae8e7-05f7-35c5-aa4d-6cebf77d7fcc",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CSCO",
+   "title": "CIBR, HACK, BUG Hit Record Highs As Cybersecurity Rally Gains Steam — FTNT, PANW Scale New Peaks",
+   "summary": "Cybersecurity is emerging as a top investment theme heading into 2027 as investors bet AI-powered attacks will push businesses to spend more on defense.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/cibr-hack-bug-hit-record-highs-as-cybersecurity-rally-gains-steam-ftnt-panw-scale-new-peaks/cNdlGNvRaJN?.tsrc=rss",
+   "time": "2026-12-24T17:33:07+00:00",
+   "touches": [
+    "CSCO"
+   ],
+   "tags": [
+    "risk"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:8b358c3b-f145-3562-b20f-b54781bd4058",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Hold IonQ at $31: Niccolo de Masi’s $2B Raise Sets the Bar — Wait for $28, Stop Under $24",
+   "summary": "IonQ trades far below the price a sophisticated investor paid in its $2 billion raise, and revenue is booming while losses deepen. Two price levels will decide whether the rally holds or the integration story cracks.",
+   "link": "https://247wallst.com/investing/2026/12/24/hold-ionq-at-31-niccolo-de-masis-2b-raise-sets-the-bar-wait-for-28-stop-under-24/?.tsrc=rss",
+   "time": "2026-12-24T17:31:04+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:fd4956f7-3b32-3397-8edb-eec72631514a",
    "source": "Yahoo Finance",
@@ -28,6 +200,21 @@
    "time": "2026-12-24T17:28:24+00:00",
    "touches": [
     "PLTR"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:af4158ea-4de5-38fe-b132-b2347cb83399",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DIS",
+   "title": "Disney Stock Hits Its Highest Since 2022 as 3 Firms Raise Their Targets",
+   "summary": "Three Buy-rated analysts just hiked their Disney targets, yet the Street average barely budges from the current price. Behind the rally sits a quarter padded by an extra week and a valuation reset that may decide what comes next.",
+   "link": "https://247wallst.com/investing/2026/12/24/disney-stock-hits-its-highest-since-2022-as-3-firms-raise-their-targets/?.tsrc=rss",
+   "time": "2026-12-24T17:28:17+00:00",
+   "touches": [
+    "DIS"
    ],
    "tags": [],
    "new": true
@@ -470,49 +657,20 @@
    "new": true
   },
   {
-   "id": "rss:65e9fcfb-e932-3c35-aaa8-49bafb2bba08",
+   "id": "rss:b0e66a1c-c9fe-3af3-9e48-f5080eb15f40",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Toyota and Nissan Are Blurring Japan’s Auto Battle Lines",
-   "summary": "Toyota and Nissan are reportedly discussing a tie-up that could include hybrid technology sharing and even Toyota taking an equity stake in its struggling rival",
-   "link": "https://app.moby.co/home/news/news-toyota-and-nissan-are-blurring-japans-auto-battle-lines?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-   "time": "2026-12-24T16:20:24+00:00",
+   "ticker": "AMZN",
+   "title": "Perplexity Seeks Appeal In Battle With Amazon",
+   "summary": "Perplexity has asked a federal judge to authorize an appeal of her decision allowing Amazon to proceed with claims that Perplexity violated federal and California anti-hacking laws by shopping for users.",
+   "link": "https://www.mediapost.com/publications/article/420324/perplexity-seeks-appeal-in-battle-with-amazon.html?.tsrc=rss",
+   "time": "2026-12-24T16:19:59+00:00",
    "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:722d8981-823d-3079-89c2-d054b1709eca",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027",
-   "summary": "Micron’s valuation makes the stock look like a steal right now.",
-   "link": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-here-s-my-top-ai-chip-stock-to-buy-ahead-of-2027/?.tsrc=rss",
-   "time": "2026-12-24T16:20:02+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:431864ec-05e5-3649-8d18-871f6b9e2e97",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Why XPLR Infrastructure Stock Nearly Doubled Today",
-   "summary": "An Ares Management fund is taking the clean energy partnership private in an all-cash buyout at roughly double Wednesday's closing price.",
-   "link": "https://www.fool.com/investing/2026/12/24/why-xplr-infrastructure-stock-nearly-doubled-today/?.tsrc=rss",
-   "time": "2026-12-24T16:19:12+00:00",
-   "touches": [
-    "NVDA"
+    "AMZN"
    ],
    "tags": [
-    "deal"
+    "legal",
+    "risk"
    ],
    "new": true
   },
@@ -527,38 +685,6 @@
    "time": "2026-12-24T16:12:46+00:00",
    "touches": [
     "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:1485845b-39ff-33d5-947a-ca2be4b11d43",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "NVIDIA Corporation (NVDA): Underweight Position Weighed on Relative Returns",
-   "summary": "John Hancock Investment Management’s Q3 2026 investor letter for the “John Hancock Fundamental Large Cap Core Fund” highlights a 2.30% gain in the S&P 500 Index, driven by strong corporate earnings and enthusiasm for AI. The letter can be downloaded here. The fund outperformed this benchmark, benefiting from effective security selection in the communication services […]",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-corporation-nvda-underweight-position-161048403.html?.tsrc=rss",
-   "time": "2026-12-24T16:10:48+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:68c42834-adf2-393a-9cca-191547276c7b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Will Stocks Start 2027 Strong? Here's What 25 Years of S&P 500 History Suggests",
-   "summary": "The S&P 500 tends to perform better in some months than others, but its long-term performance tells a more important story.",
-   "link": "https://www.fool.com/investing/2026/12/24/will-stocks-start-2027-strong-what-25-years-sp-500-history-suggests/?.tsrc=rss",
-   "time": "2026-12-24T16:09:02+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -584,13 +710,12 @@
    "id": "rss:efb413b2-c6c4-354e-9669-d6798de0f09a",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
+   "ticker": "SPCX",
    "title": "SpaceX (SPCX) Plans $250 Billion 2027 Chip Order As Its Biggest AI Bet Yet",
    "summary": "Space Exploration Technologies (NasdaqGS:SPCX) has agreed to purchase US$250b of Nvidia chips for delivery in 2027. The planned order size would make SpaceX Nvidia's largest single customer based on the projected 2027 allocation. Roughly one third of Nvidia's anticipated 2027 sales have been earmarked for SpaceX under this chip supply plan. SpaceX is also working with Broadcom on a custom AI processor that could reduce its long term reliance on Nvidia hardware. This US$250b Nvidia chip order...",
    "link": "https://finance.yahoo.com/technology/ai/articles/spacex-spcx-plans-250-billion-160756850.html?.tsrc=rss",
    "time": "2026-12-24T16:07:56+00:00",
    "touches": [
-    "NVDA",
     "SPCX"
    ],
    "tags": [],
@@ -624,21 +749,6 @@
    "time": "2026-12-24T16:04:49+00:00",
    "touches": [
     "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:a121d8ba-d137-33d8-b647-0b676caab4fd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Broadcom's AI Growth Accelerates: Can NVDA and MRVL Slow it?",
-   "summary": "AVGO's accelerating AI semiconductor demand, expanding custom XPU portfolio and networking innovations strengthen its growth prospects.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/broadcoms-ai-growth-accelerates-nvda-160200525.html?.tsrc=rss",
-   "time": "2026-12-24T16:02:00+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -1299,21 +1409,6 @@
    "new": true
   },
   {
-   "id": "rss:d3ff16b9-227f-4d09-9c81-88d6ac147a7d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron",
-   "summary": "The obsession with Nvidia's stock continues on for some.",
-   "link": "https://finance.yahoo.com/markets/article/nvidias-biggest-fans-keep-buying-the-dip-as-the-pros-turn-to-micron-141000669.html?.tsrc=rss",
-   "time": "2026-12-24T14:10:00+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:5ddc0b47-e628-3643-a6bf-f04495548821",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1474,21 +1569,6 @@
    "new": true
   },
   {
-   "id": "rss:530f6a25-30c4-3594-aa42-327b7c341551",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "Why Should D-Wave Stock Holders Watch One Number Closely?",
-   "summary": "D-Wave Quantum ran up an operating loss of about $196 million over the twelve months to September, on sales of only about $13 million. That loss is the number a holder should worry about, because it more than doubled from the twelve months before while sales shrank. What is unsettled is how much of it is spending ahead of new machines, and how fast signed orders can close the gap.",
-   "link": "https://www.trefis.com/stock/qbts/articles/638278/why-should-d-wave-stock-holders-watch-one-number-closely/2026-12-24?.tsrc=rss",
-   "time": "2026-12-24T13:30:19+00:00",
-   "touches": [
-    "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:d41ab3cc-8b35-319b-b3a9-aa6de1dd680d",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1633,21 +1713,6 @@
    "new": true
   },
   {
-   "id": "rss:609e8ebe-58b5-3ae1-854e-fce7f96c262f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Amazon.com (AMZN) Shares Rose Even As Profit Fell",
-   "summary": "If you only glanced at the headlines this year, Amazon.com’s story looked messy. Net income slipped even as revenue moved higher and the market fretted about heavy AI and satellite spending. Investors who held Amazon.com from the start of the year are up 20.6%, including dividends. If you were weighing Amazon on 1 January, with bulls calling it the future of retail and bears stressing capital intensity, what did you really need to focus on? Amazon.com is not the only name tied to this theme...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-shares-rose-130816359.html?.tsrc=rss",
-   "time": "2026-12-24T13:08:16+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:98b0d226-c669-32ba-a125-7c6648c71ac6",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1660,23 +1725,6 @@
     "F"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:82c1f873-b68a-3a6a-98e5-e1fa96083f61",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Meta Stock Is Having Its Best December Since 2013",
-   "summary": "While most of the Magnificent Seven sank this month, Meta staged a rally powered by a new AI agent. A swelling cost forecast could still undo it before the year ends, and the final week will decide which story wins.",
-   "link": "https://247wallst.com/investing/2026/12/24/meta-stock-is-having-its-best-december-since-2013/?.tsrc=rss",
-   "time": "2026-12-24T13:03:20+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [
-    "earnings"
-   ],
    "new": true
   },
   {
@@ -1723,23 +1771,6 @@
     "AMD"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:c808707b-84b5-3bf3-b280-991a6eac3c61",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Will Uber's Partnership With India's Zoomcar Be a Growth Catalyst?",
-   "summary": "Uber's nationwide Zoomcar expansion lifts Intercity searches nearly fourfold, pointing to potential gains in customer acquisition and ride demand.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ubers-partnership-indias-zoomcar-growth-125800497.html?.tsrc=rss",
-   "time": "2026-12-24T12:58:00+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [
-    "deal"
-   ],
    "new": true
   },
   {
@@ -2739,21 +2770,6 @@
    "new": true
   },
   {
-   "id": "rss:6f664553-713c-3983-a4c9-dbbdc6fd3350",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "DIS",
-   "title": "Morgan Stanley Calls Disney Stock “AI-Safe” as Avengers: Doomsday Makes $1 Billion in 6 Days",
-   "summary": "Morgan Stanley just stamped Disney with a label few stocks earn, and a billion-dollar Marvel opening landed the same day. Behind the celebration sit weak reviews, a shrinking film slate, and a valuation that already moved.",
-   "link": "https://247wallst.com/investing/2026/12/23/morgan-stanley-calls-disney-stock-ai-safe-as-avengers-doomsday-makes-1-billion-in-6-days/?.tsrc=rss",
-   "time": "2026-12-23T16:12:12+00:00",
-   "touches": [
-    "DIS"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:582b74f5-3b4b-3a6e-95b0-003af07eeba5",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3155,21 +3171,6 @@
    "tags": [
     "macro"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:31f12243-355f-32c4-b08b-62da8238f9fc",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CSCO",
-   "title": "Is Cisco Stock Riskier Than Its Run Suggests?",
-   "summary": "Cisco Systems stock has returned about 70% over the past year, dividends included, against about 8% for the S&P 500, and on Tuesday it closed just below its highest close of that year. Cisco's fastest-growing product line sells to a few very large buyers, and the company itself has said they won't order at a steady pace. So who are they, and what did Cisco warn about.",
-   "link": "https://www.trefis.com/stock/csco/articles/637924/is-cisco-stock-riskier-than-its-run-suggests/2026-12-23?.tsrc=rss",
-   "time": "2026-12-23T14:00:06+00:00",
-   "touches": [
-    "CSCO"
-   ],
-   "tags": [],
    "new": true
   },
   {
