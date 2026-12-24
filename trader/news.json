@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T13:48:18.916791+00:00",
+ "checked": "2026-12-24T13:51:50.316105+00:00",
  "moves": [],
  "items": [
   {
@@ -240,6 +240,23 @@
     "AMZN"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:be668ac7-9ce8-303c-963f-320059d2b864",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "“Just Two Stocks,” Micron and Nvidia, Drive About Half of Expected S&P Earnings Growth, Sonders Says. Index Funds Ride Them",
+   "summary": "Key TakeawaysLiz Ann Sonders said 80% of the S&P 500’s expected 16% earnings growth in 2027 comes from tech, and 60% of that from Micron and Nvidia alone. That’s about half of the index’s growth.",
+   "link": "https://www.tikr.com/blog/just-two-stocks-micron-and-nvidia-drive-about-half-of-expected-sp-earnings-growth-sonders-says-index-funds-ride-them?ref=yahoofinance&tlnk=yf-261224-79vmrg7c&.tsrc=rss",
+   "time": "2026-12-24T13:06:33+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "earnings"
+   ],
    "new": true
   },
   {
@@ -555,21 +572,6 @@
    "summary": "Key TakeawaysCoreWeave rose 18% from Dec. 16 to Dec.",
    "link": "https://www.tikr.com/blog/too-cheap-to-ignore-coreweave-soars-18-in-a-week-as-altimeters-brad-gerstner-buys-back-in-time-to-buy?ref=yahoofinance&tlnk=yf-261224-2h8jp82x&.tsrc=rss",
    "time": "2026-12-24T12:20:18+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:f939f5de-0fbd-3a58-839d-3d3c2c663d19",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
-   "summary": "The scandal is loud, but the business keeps humming.",
-   "link": "https://www.fool.com/investing/2026/12/24/heres-the-price-at-which-nvidia-stock-becomes-a-screaming-buy-for-2027/?.tsrc=rss",
-   "time": "2026-12-24T12:20:02+00:00",
    "touches": [
     "NVDA"
    ],
