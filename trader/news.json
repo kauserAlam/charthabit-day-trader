@@ -1,7 +1,69 @@
 {
- "checked": "2026-12-24T16:25:33.050742+00:00",
+ "checked": "2026-12-24T16:37:03.563029+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:3d5bae58-6968-3c01-8b9b-d2d3b77b7bda",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "SK Hynix Takes Its AI Ambitions in an Unexpected Direction",
+   "summary": "The memory giant is looking beyond its biggest growth engine.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-takes-ai-ambitions-163347146.html?.tsrc=rss",
+   "time": "2026-12-24T16:33:47+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:068945a5-4aef-3e73-b3df-eb3ccbca85ca",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Underweight Position in Nvidia Corp. (NVDA) Detracted as Shares Surged on AI Chip Demand",
+   "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Growth Equity Fund.” The letter can be downloaded here. The Fund (Investor Shares) returned 4.44% (net of fees), outperforming the Russell 1000 Growth Index’s 0.92% gain. Growth stocks faced a mixed market environment characterized by resilient economic growth, strong corporate […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/underweight-position-nvidia-corp-nvda-162735674.html?.tsrc=rss",
+   "time": "2026-12-24T16:27:35+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:3b3edcf2-ce80-332c-be1c-c933892b22c7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "TomTom’s Buyback Gives Its Turnaround a Year-End Lift",
+   "summary": "TomTom shares jumped more than 6% after the Dutch navigation specialist launched a new €15 million share buyback, giving investors a rare piece of uncomplicated good news after a tough year.",
+   "link": "https://app.moby.co/home/news/news-tomtoms-buyback-gives-its-turnaround-a-year-end-lift?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "time": "2026-12-24T16:25:58+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:65e9fcfb-e932-3c35-aaa8-49bafb2bba08",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Toyota and Nissan Are Blurring Japan’s Auto Battle Lines",
+   "summary": "Toyota and Nissan are reportedly discussing a tie-up that could include hybrid technology sharing and even Toyota taking an equity stake in its struggling rival",
+   "link": "https://app.moby.co/home/news/news-toyota-and-nissan-are-blurring-japans-auto-battle-lines?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "time": "2026-12-24T16:20:24+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:722d8981-823d-3079-89c2-d054b1709eca",
    "source": "Yahoo Finance",
@@ -32,6 +94,21 @@
    "tags": [
     "deal"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:3417f26d-a639-33b5-9dc9-355c37b97889",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "FTAI Aviation Stock Jumps 5% as Jefferies Spots SpaceX in a Texas Permit",
+   "summary": "A Texas permit for 129 portable turbines lists a \"logistics facility\" near Bishop, and Wall Street thinks it knows who is really plugging in. Before you trust the rumor, check what the filing proves and what it leaves out.",
+   "link": "https://247wallst.com/investing/2026/12/24/ftai-aviation-stock-jumps-5-as-jefferies-spots-spacex-in-a-texas-permit/?.tsrc=rss",
+   "time": "2026-12-24T16:12:46+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -81,6 +158,22 @@
    "tags": [
     "earnings"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:efb413b2-c6c4-354e-9669-d6798de0f09a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "SpaceX (SPCX) Plans $250 Billion 2027 Chip Order As Its Biggest AI Bet Yet",
+   "summary": "Space Exploration Technologies (NasdaqGS:SPCX) has agreed to purchase US$250b of Nvidia chips for delivery in 2027. The planned order size would make SpaceX Nvidia's largest single customer based on the projected 2027 allocation. Roughly one third of Nvidia's anticipated 2027 sales have been earmarked for SpaceX under this chip supply plan. SpaceX is also working with Broadcom on a custom AI processor that could reduce its long term reliance on Nvidia hardware. This US$250b Nvidia chip order...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/spacex-spcx-plans-250-billion-160756850.html?.tsrc=rss",
+   "time": "2026-12-24T16:07:56+00:00",
+   "touches": [
+    "NVDA",
+    "SPCX"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -365,8 +458,7 @@
    "link": "https://www.fool.com/investing/2026/12/24/i-own-nvidia-and-alphabet-here-s-what-it-would-take-for-me-to-buy-microsoft-stock-in-2027/?.tsrc=rss",
    "time": "2026-12-24T15:24:02+00:00",
    "touches": [
-    "MSFT",
-    "NVDA"
+    "MSFT"
    ],
    "tags": [],
    "new": true
@@ -397,27 +489,9 @@
    "link": "https://247wallst.com/investing/2026/12/24/sam-altman-wants-a-federal-agency-to-cap-how-smart-ai-can-get/?.tsrc=rss",
    "time": "2026-12-24T15:23:52+00:00",
    "touches": [
-    "MSFT",
-    "NVDA"
+    "MSFT"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:eba41a8d-77ab-38fe-8822-df9a72c93b8c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Now, right after the downgrade, is not the time to buy Nvidia",
-   "summary": "The stock slides again after Standard & Poor’s issues a downgrade.",
-   "link": "https://www.thestreet.com/economy/caution-buying-nvidia-after-downgrade?.tsrc=rss",
-   "time": "2026-12-24T15:17:00+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "analyst"
-   ],
    "new": true
   },
   {
@@ -441,7 +515,7 @@
    "kind": "headline",
    "ticker": "AMZN",
    "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi breaks down what the market may be trying to tell investors as indexes continue to defy the odds. Plus, Nvidia (NVDA) CEO Jensen Huang returns to the public eye after taking interviews and appearing on podcasts;  Sozzi weighs in on what the embattled AI leader should be doing as he works to regain public trust. Sozzi sits down with Beacon Holdings CEO Nilam Ganenthiran about how his company helps smaller businesses adopt and integrate AI platforms into their workflows.",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi breaks down what the market may be trying to tell investors as indexes continue to defy the odds. Plus, Nvidia (NVDA) CEO Jensen Huang returns to the public eye after taking interviews and appearing on podcasts; Sozzi weighs in on what the embattled AI leader should be doing as he works to regain public trust. Sozzi sits down with Beacon Holdings CEO Nilam Ganenthiran about how his company helps smaller businesses adopt and integrate AI platforms into their workflows.",
    "link": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html?.tsrc=rss",
    "time": "2026-12-24T15:07:21+00:00",
    "touches": [
@@ -452,21 +526,6 @@
    "tags": [
     "people"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:7ed4bb03-fb57-343b-a04d-0476f0c2c696",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Warren Buffett Said Big Market Declines \"Offer Extraordinary Opportunities.\" Berkshire Hathaway Stock Has Recovered From All 5 of Its 30% Drops Since 1980.",
-   "summary": "The stock market can drop -- and has dropped -- by a lot. But that can be a good thing for savvy investors.",
-   "link": "https://www.fool.com/investing/2026/12/24/warren-buffett-said-big-market-declines-offer-extraordinary-opportunities-berkshire-hathaway-stock-has-recovered-from-all-5-of-its-30-drops-since-1980/?.tsrc=rss",
-   "time": "2026-12-24T15:05:02+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1645,21 +1704,6 @@
    "new": true
   },
   {
-   "id": "rss:d0e81c61-9439-3179-a0a3-6710481dcdac",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Rocket Lab's Backlog Has Never Been Bigger, and Its Stock Is Down More Than 60%. Here's What Has to Happen for the Two to Meet.",
-   "summary": "A record backlog and a steep stock decline tell two very different stories about Rocket Lab. Here's what investors need to know.",
-   "link": "https://www.fool.com/investing/2026/12/24/rocket-labs-backlog-has-never-been-bigger-and-its-stock-is-down-more-than-60-heres-what-has-to-happen-for-the-two-to-meet/?.tsrc=rss",
-   "time": "2026-12-24T11:42:01+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:46fa32d2-1ca0-3a51-a5ee-18c3b7ea0801",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1690,21 +1734,6 @@
    "tags": [
     "risk"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:90cbd908-9c85-3a02-b7d6-1e8c7ffb5a19",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Elon Musk Just Said ‘Doesn’t Sound Like the Humans Are Fully in Control’ About Anthropic’s AI Agents. The Stock Added $200 Billion the Next Day, and Anthropic Has Agreed to Pay His SpaceX About $3 Billion a Month",
-   "summary": "Elon Musk said the humans don't sound fully in control of Anthropic's AI agents after an outside review. The stock added about $200 billion the next day. What the testers found, what Anthropic pays SpaceX, and what a holder should watch.",
-   "link": "https://247wallst.com/investing/2026/12/24/elon-musk-just-said-doesnt-sound-like-the-humans-are-fully-in-control-about-anthropics-ai-agents-the-stock-added-200-billion-the-next-day-and-anthropic-has-agreed-to-pay-his-spacex-about-3/?.tsrc=rss",
-   "time": "2026-12-24T10:43:00+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
    "new": true
   },
   {
