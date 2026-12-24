@@ -1,7 +1,98 @@
 {
- "checked": "2026-12-24T13:51:50.316105+00:00",
+ "checked": "2026-12-24T14:01:51.360646+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:e7ac1870-15b3-4c48-8987-ef0a66833e0e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "SK Hynix commits $10B in 2027 to chip and AI ventures fund",
+   "summary": "SK Hynix (SKHY) is reportedly committing $10 billion in 2027 to an externally managed fund that will invest in chips and other AI ventures. Barron's associate editor Al Root joins \"The 8:30\" to discuss where the money will keep coming from and whether 2028 will hold up.",
+   "link": "https://finance.yahoo.com/video/sk-hynix-commits-10b-in-2027-to-chip-and-ai-ventures-fund-135739862.html?.tsrc=rss",
+   "time": "2026-12-24T13:57:39+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:df55a351-70a5-3209-937f-477ae5ad7a6d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "AI Infrastructure Sell-Off: The 3 Best Chip Stocks to Buy With $15,000 for 2027",
+   "summary": "It's not too late.",
+   "link": "https://www.fool.com/investing/2026/12/24/ai-infrastructure-sell-off-the-3-best-chip-stocks-to-buy-with-usd15-000-for-2027/?.tsrc=rss",
+   "time": "2026-12-24T13:49:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:86ee9bfd-5a80-3c62-acd2-4467cd228e88",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "TSLA",
+   "title": "SoFi vs. Lemonade: AI Claims Bots vs. 56% Lending Contribution Margins—Pick Your Chaos",
+   "summary": "One fintech already banks a profit while the other bets its 2027 breakeven on an AI claims bot named Jim. Both promise software will replace branches and agents, but only one has to survive rate hikes and vet bills first.",
+   "link": "https://247wallst.com/investing/2026/12/24/sofi-vs-lemonade-ai-claims-bots-vs-56-lending-contribution-margins-pick-your-chaos/?.tsrc=rss",
+   "time": "2026-12-24T13:49:02+00:00",
+   "touches": [
+    "TSLA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:c9a94d34-1927-3ea7-b780-db80edb4ece7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "What Could Amazon’s AWS Business Be Worth by 2027?",
+   "summary": "AWS just posted its strongest quarter in nearly five years, and Andy Jassy is promising even faster growth ahead. A simple back-of-the-napkin valuation shows how much weight the cloud unit carries, and what could still derail the bull case.",
+   "link": "https://247wallst.com/investing/2026/12/24/what-could-amazons-aws-business-be-worth-by-2027/?.tsrc=rss",
+   "time": "2026-12-24T13:47:49+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e905e8dd-5f28-39ba-8c90-f2a50bd87985",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Nvidia Has a Stronger Profit Shield Against a Brutal Slump",
+   "summary": "Nvidia Stock Crash Fears Collide With Powerful Profit Strength",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stronger-profit-shield-against-134143661.html?.tsrc=rss",
+   "time": "2026-12-24T13:41:43+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9e9d3b98-76c6-38c1-8f23-f3252101b742",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "What Is Options Market Telling Us About Meta Stock?",
+   "summary": "Meta Platforms expects to spend $135 billion to $145 billion on data centers, servers and other equipment in 2026, and it has said it plans to keep investing aggressively beyond 2026. Meta also said its new AI businesses can start adding revenue in 2027, so shareholders are paying for the buildout before those businesses bring in money of their own. How far could the stock move on you over the next year.",
+   "link": "https://www.trefis.com/stock/meta/articles/638270/what-is-options-market-telling-us-about-meta-stock/2026-12-24?.tsrc=rss",
+   "time": "2026-12-24T13:40:05+00:00",
+   "touches": [
+    "AAPL",
+    "AMZN"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:5c15a18f-f8bb-3935-b8ee-6d550d804671",
    "source": "Yahoo Finance",
@@ -17,6 +108,40 @@
     "NVDA"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:b6bc00a1-e4bf-35bd-ae50-f07e10cc72a2",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "TSLA",
+   "title": "Wall Street Is Split Down the Middle on Whether Tesla Breaks Its 2023 Record",
+   "summary": "Six forecasts for Tesla's fourth quarter land within a few thousand cars of a record that has stood since 2023. Europe is surging, China is sliding, and the stock has stopped caring about deliveries. Which side of the line wins?",
+   "link": "https://247wallst.com/investing/2026/12/24/wall-street-is-split-down-the-middle-on-whether-tesla-breaks-its-2023-record/?.tsrc=rss",
+   "time": "2026-12-24T13:37:15+00:00",
+   "touches": [
+    "TSLA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:7ff69057-7d40-3d49-84a1-a0cf7431f04d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "Will The Santa Claus Rally Save 2027?",
+   "summary": "The S&P 500 enters the holiday window after a rough stretch. It closed December 23 at 7,378, up 0.5% for the month and 5.6% below its October 6 record. With the Federal Reserve still raising rates and inflation running above target, investors are looking for any signal on where 2027 is headed. Seasonal patterns like the Santa Claus rally and the January Barometer offer historical context, but they are weak predictors on their own.",
+   "link": "https://www.trefis.com/stock/spy/articles/638239/will-the-santa-claus-rally-save-2027/2026-12-24?.tsrc=rss",
+   "time": "2026-12-24T13:36:04+00:00",
+   "touches": [
+    "MSFT",
+    "SPCX",
+    "SPY"
+   ],
+   "tags": [
+    "macro"
+   ],
    "new": true
   },
   {
@@ -533,47 +658,16 @@
    "new": true
   },
   {
-   "id": "rss:92aef790-9ed6-382f-9826-45e85eff86fd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "The S&P 500’s Best Stock Rarely Repeats. Here’s What History Says About Moderna in 2027.",
-   "summary": "Moderna just posted the best run in the S&P 500, powered by a cancer vaccine that finally delivered. But the last time this stock soared, the boom unraveled fast, and one former champion still sits far below its peak.",
-   "link": "https://247wallst.com/investing/2026/12/24/the-sp-500s-best-stock-rarely-repeats-heres-what-history-says-about-moderna-in-2027/?.tsrc=rss",
-   "time": "2026-12-24T12:22:50+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:d69df424-83c8-39d9-b779-1d39435bf650",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
+   "ticker": "SPCX",
    "title": "Stifel Raises SpaceX Stock Target to $225 After Starship Success",
    "summary": "A major rocket recovery milestone strengthens the company's growth outlook.",
    "link": "https://finance.yahoo.com/markets/stocks/articles/stifel-raises-spacex-stock-target-122057560.html?.tsrc=rss",
    "time": "2026-12-24T12:20:57+00:00",
    "touches": [
-    "NVDA",
     "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:9faa1aa6-9969-30b4-b640-ee4b1f9900e8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "“Too Cheap to Ignore”: CoreWeave Soars 18% in a Week as Altimeter’s Brad Gerstner Buys Back In. Time to Buy?",
-   "summary": "Key TakeawaysCoreWeave rose 18% from Dec. 16 to Dec.",
-   "link": "https://www.tikr.com/blog/too-cheap-to-ignore-coreweave-soars-18-in-a-week-as-altimeters-brad-gerstner-buys-back-in-time-to-buy?ref=yahoofinance&tlnk=yf-261224-2h8jp82x&.tsrc=rss",
-   "time": "2026-12-24T12:20:18+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -1095,21 +1189,6 @@
    "new": true
   },
   {
-   "id": "rss:78f960f7-19a4-32ac-99a1-7916fa6188fe",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Cathie Wood Just Sold $10 Million of Shopify Across 2 ARK Funds",
-   "summary": "Key TakeawaysCathie Wood’s ARK Invest sold 57,255 Shopify shares from two of its ETFs on Dec. 23, worth about $10 million at that day’s close.",
-   "link": "https://www.tikr.com/blog/cathie-wood-just-sold-10-million-of-shopify-across-2-ark-funds?ref=yahoofinance&tlnk=yf-261224-mq6v4xx7&.tsrc=rss",
-   "time": "2026-12-24T07:26:43+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:71caa1b3-33fd-36ce-af6a-6b1e2d1e0218",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1128,13 +1207,12 @@
    "id": "rss:65dc6def-1035-3970-8b3f-6ebd84a9c8d7",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "SPCX",
    "title": "AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune",
    "summary": "The trio’s net worth increased about 50% each in 2026, according to Bloomberg.",
    "link": "https://stocktwits.com/news-articles/markets/equity/musk-bezos-dell-ellison-ai-billionaire-winner-loser-2026-net-worth/cNdkknZRa7Z?.tsrc=rss",
    "time": "2026-12-24T06:19:38+00:00",
    "touches": [
-    "AMZN",
     "SPCX",
     "TSLA"
    ],
@@ -1330,21 +1408,6 @@
    "new": true
   },
   {
-   "id": "rss:c30e0374-4737-3857-b459-10d43e6af022",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock.",
-   "summary": "The biggest payoff from reusing Starship may ultimately come from how often SpaceX can fly it.",
-   "link": "https://www.fool.com/investing/2026/12/23/spacex-just-recovered-an-entire-starship-for-the-first-time-here-s-what-i-think-it-s-worth-to-the-stock/?.tsrc=rss",
-   "time": "2026-12-24T02:13:02+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:a28a56f8-e168-30de-bd6e-9549479b075d",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1533,21 +1596,6 @@
    "new": true
   },
   {
-   "id": "rss:047a1235-5682-3429-a6da-2289fa756a9f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Tom Lee Calls Tesla a ‘Granny Shot’ After Elon Musk Predicts Used Model S, X Could Outprice New Ones",
-   "summary": "Quick Read Fundstrat co-founder Tom Lee called Tesla a \"granny shot\" after Elon Musk suggested that discontinued Model S and Model X vehicles equipped with AI4 technology could eventually sell for more than their original prices. Tesla is shifting its...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-calls-tesla-granny-213004583.html?.tsrc=rss",
-   "time": "2026-12-23T21:30:04+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:ac49122d-e046-340a-ba4d-9d5edbc10e03",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1560,23 +1608,6 @@
     "MSFT"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:27dabead-ae49-319b-b7a0-b29fb3fc31e0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Tesla (TSLA), Why Is It Back In The Spotlight?",
-   "summary": "Tesla (TSLA) has just closed a long running intellectual property dispute with Matthews International over dry battery electrode technology, signing a settlement and licensing deal that fully resolves the litigation. Tesla’s share price has started to regain some momentum, with a 7-day share price return of 7.09% and a 30-day move of 13.40%, even though the year-to-date share price return is still down 10.48%. Scan how other EV and AI heavyweights are reacting to similar legal and technology...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-why-back-spotlight-211318680.html?.tsrc=rss",
-   "time": "2026-12-23T21:13:18+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [
-    "deal"
-   ],
    "new": true
   },
   {
@@ -1730,23 +1761,6 @@
     "MSFT"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:853cca68-8067-3a4a-b009-0e2796ace74e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is ‘Hamstringing’ Itself on AI Data Centers in Race With China",
-   "summary": "The U.S. is “hamstringing” itself in the AI race with China by worrying about chip sales to Beijing while resisting the data centers it needs, Neurophos CEO Patrick Bowen told Benzinga on Monday. “Everyone’s extremely alarmed about selling chips to...",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64416466/us-china-ai-data-centers?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-   "time": "2026-12-23T19:00:11+00:00",
-   "touches": [
-    "MSFT"
-   ],
-   "tags": [
-    "people"
-   ],
    "new": true
   },
   {
@@ -2492,21 +2506,6 @@
    "time": "2026-12-22T20:40:04+00:00",
    "touches": [
     "QQQ"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:6576a1d4-c5ce-31bf-b1bf-7241776503b7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Is 65 Too Late For A Roth Conversion?",
-   "summary": "You've stopped working, or will soon, and most of your savings sit in a traditional IRA or workplace plan that has never been taxed. All of it will be taxed when it comes out, by you or by your children. Moving some into a Roth lets you pay part of that tax on your own terms, and whether that still pays at 65 depends on your income in the years ahead.",
-   "link": "https://www.trefis.com/stock/spy/articles/637732/is-65-too-late-for-a-roth-conversion/2026-12-22?.tsrc=rss",
-   "time": "2026-12-22T20:40:04+00:00",
-   "touches": [
-    "SPY"
    ],
    "tags": [],
    "new": true

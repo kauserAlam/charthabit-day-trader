@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:51:50Z",
+ "generated_at": "2026-12-24T14:01:51Z",
  "phase": "premarket",
  "ran": [
   {
@@ -8,11 +8,7 @@
   },
   {
    "job": "news",
-   "seconds": 33.6
-  },
-  {
-   "job": "results",
-   "seconds": 0.2
+   "seconds": 30.6
   }
  ],
  "errors": []
