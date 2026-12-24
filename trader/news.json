@@ -1,7 +1,22 @@
 {
- "checked": "2026-12-24T15:12:26.646529+00:00",
+ "checked": "2026-12-24T15:27:38.218969+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:304f6fc7-1f0a-364e-a9a9-5eb79e7f4c04",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "Microsoft (MSFT) Rents US Data Center AI Capacity To Chinese Firms",
+   "summary": "Microsoft (NasdaqGS:MSFT) is renting large-scale AI computing from U.S. data centers to Chinese firms despite ongoing export controls. The company has been asked to join a new U.S. backed consortium focused on countering Chinese AI infrastructure investments in other countries. A Microsoft backed AI chip startup has warned that current U.S. policy and domestic data center limits may weaken U.S. AI advantages. These moves around cross border AI access and the proposed consortium only capture...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-rents-us-data-151019820.html?.tsrc=rss",
+   "time": "2026-12-24T15:10:19+00:00",
+   "touches": [
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:bad0a6c6-c12c-4211-bedc-07570c19d02d",
    "source": "Yahoo Finance",
@@ -16,6 +31,38 @@
    ],
    "tags": [
     "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:7ed4bb03-fb57-343b-a04d-0476f0c2c696",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Warren Buffett Said Big Market Declines \"Offer Extraordinary Opportunities.\" Berkshire Hathaway Stock Has Recovered From All 5 of Its 30% Drops Since 1980.",
+   "summary": "The stock market can drop -- and has dropped -- by a lot. But that can be a good thing for savvy investors.",
+   "link": "https://www.fool.com/investing/2026/12/24/warren-buffett-said-big-market-declines-offer-extraordinary-opportunities-berkshire-hathaway-stock-has-recovered-from-all-5-of-its-30-drops-since-1980/?.tsrc=rss",
+   "time": "2026-12-24T15:05:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5d759abe-d74f-3719-a0b8-6722a602d8cd",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "F",
+   "title": "A Major Breakthrough Could Change the Future of Tesla Stock",
+   "summary": "A driverless Cybercab, a collapsed SpaceX deal, and a $100 billion chip bet are pulling Tesla in opposite directions. Our model weighs the autonomy payoff against the spending, and the verdict may surprise bulls and bears alike.",
+   "link": "https://247wallst.com/investing/2026/12/24/a-major-breakthrough-could-change-the-future-of-tesla-stock/?.tsrc=rss",
+   "time": "2026-12-24T15:04:05+00:00",
+   "touches": [
+    "F"
+   ],
+   "tags": [
+    "deal"
    ],
    "new": true
   },
@@ -445,6 +492,21 @@
    "new": true
   },
   {
+   "id": "rss:06d7c372-16a6-3996-8b64-2060b04ca66c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Momentus Stock Down Nearly 76% in a Year: Should You Buy the Dip?",
+   "summary": "MNTS faces widening operating losses, shareholder dilution and booking uncertainties, but upcoming missions and technological advances offer some support.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/momentus-stock-down-nearly-76-141300348.html?.tsrc=rss",
+   "time": "2026-12-24T14:13:00+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:d3ff16b9-227f-4d09-9c81-88d6ac147a7d",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -579,7 +641,7 @@
    "id": "rss:9823a882-9b59-32ff-a93b-439663746edf",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
+   "ticker": "SPCX",
    "title": "SpaceX’s Moat Is “100x the Nvidia Moat,” per Sequoia’s Shaun Maguire. Yet SpaceX Reportedly Is Nvidia’s Biggest Buyer",
    "summary": "Key TakeawaysSpaceX (SPCX) is reportedly on track to purchase approximately $250 billion of Nvidia (NVDA) chips in 2027. Nvidia’s gross margin has remained above 70% for three consecutive fiscal years, compared with SpaceX’s trailing 12-month gross margin of 56.",
    "link": "https://www.tikr.com/blog/spacexs-moat-is-100x-the-nvidia-moat-per-sequoias-shaun-maguire-yet-spacex-reportedly-is-nvidias-biggest-buyer?ref=yahoofinance&tlnk=yf-261224-6j5r659c&.tsrc=rss",
@@ -1489,23 +1551,6 @@
    "new": true
   },
   {
-   "id": "rss:e1d26ace-567a-3446-9242-9aac4fa7b2bf",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "’Seemingly impossible’: William Blair bullish on SpaceX after Starship milestone",
-   "summary": "Investing.com -- William Blair reiterated its Outperform rating on SpaceX after the company completed what analysts called its \"holy grail\" Flight 16 Starship mission, catching both its Super Heavy booster and the Starship spacecraft.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/seemingly-impossible-william-blair-bullish-082818975.html?.tsrc=rss",
-   "time": "2026-12-24T08:28:18+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "analyst"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:e842cfc1-ee65-3bcb-a94a-6c0baddfa27b",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1714,21 +1759,6 @@
    "time": "2026-12-23T23:10:10+00:00",
    "touches": [
     "AMD"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:94bf6c6b-b24a-32ce-95d3-cb9b7ff13bca",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "ChatGPT faces backlash over a change to its $20 subscription",
-   "summary": "Frustrated subscribers are questioning what they’re paying for.",
-   "link": "https://www.thestreet.com/investing/chatgpt-faces-backlash-over-a-change-to-its-20-subscription?.tsrc=rss",
-   "time": "2026-12-23T22:47:00+00:00",
-   "touches": [
-    "MSFT"
    ],
    "tags": [],
    "new": true
@@ -3368,21 +3398,6 @@
    "time": "2026-12-22T15:20:02+00:00",
    "touches": [
     "QQQ"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:268d5386-d5e9-32ab-bd1d-5247886f6645",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "F",
-   "title": "How Investors May Respond To Ford Stock As Congress Bans Chinese Vehicles Until 2042",
-   "summary": "Congress has passed a US law that blocks Chinese vehicles and automakers with significant Chinese ownership from the US market until at least 2042, closing the joint venture route and removing a pool of low cost competitors for Ford Motor in its home arena. This long dated trade barrier gives Ford Motor more room to focus on execution in trucks, software, and energy storage without direct pricing pressure from Chinese entrants in the US, shifting competitive risk toward execution, product...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-ford-stock-150925477.html?.tsrc=rss",
-   "time": "2026-12-22T15:09:25+00:00",
-   "touches": [
-    "F"
    ],
    "tags": [],
    "new": true
