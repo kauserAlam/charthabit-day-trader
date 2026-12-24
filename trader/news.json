@@ -1,7 +1,120 @@
 {
- "checked": "2026-12-24T16:09:36.433142+00:00",
+ "checked": "2026-12-24T16:25:33.050742+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:722d8981-823d-3079-89c2-d054b1709eca",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027",
+   "summary": "Micron’s valuation makes the stock look like a steal right now.",
+   "link": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-here-s-my-top-ai-chip-stock-to-buy-ahead-of-2027/?.tsrc=rss",
+   "time": "2026-12-24T16:20:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:431864ec-05e5-3649-8d18-871f6b9e2e97",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Why XPLR Infrastructure Stock Nearly Doubled Today",
+   "summary": "An Ares Management fund is taking the clean energy partnership private in an all-cash buyout at roughly double Wednesday's closing price.",
+   "link": "https://www.fool.com/investing/2026/12/24/why-xplr-infrastructure-stock-nearly-doubled-today/?.tsrc=rss",
+   "time": "2026-12-24T16:19:12+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:1485845b-39ff-33d5-947a-ca2be4b11d43",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "NVIDIA Corporation (NVDA): Underweight Position Weighed on Relative Returns",
+   "summary": "John Hancock Investment Management’s Q3 2026 investor letter for the “John Hancock Fundamental Large Cap Core Fund” highlights a 2.30% gain in the S&P 500 Index, driven by strong corporate earnings and enthusiasm for AI. The letter can be downloaded here. The fund outperformed this benchmark, benefiting from effective security selection in the communication services […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-corporation-nvda-underweight-position-161048403.html?.tsrc=rss",
+   "time": "2026-12-24T16:10:48+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:68c42834-adf2-393a-9cca-191547276c7b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Will Stocks Start 2027 Strong? Here's What 25 Years of S&P 500 History Suggests",
+   "summary": "The S&P 500 tends to perform better in some months than others, but its long-term performance tells a more important story.",
+   "link": "https://www.fool.com/investing/2026/12/24/will-stocks-start-2027-strong-what-25-years-sp-500-history-suggests/?.tsrc=rss",
+   "time": "2026-12-24T16:09:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5ce11980-054e-3cae-a173-02713b6ab2a9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth",
+   "summary": "John Hancock Investment Management’s Q3 2026 investor letter for the “John Hancock Fundamental Large Cap Core Fund” highlights a 2.30% gain in the S&P 500 Index, driven by strong corporate earnings and enthusiasm for AI. The letter can be downloaded here. The fund outperformed this benchmark, benefiting from effective security selection in the communication services […]",
+   "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-outperforms-ai-160810385.html?.tsrc=rss",
+   "time": "2026-12-24T16:08:10+00:00",
+   "touches": [
+    "MSFT"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:440b9f67-4538-311c-a5a6-1932fd6d2aaf",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "How Much Further Could HubSpot Stock Fall?",
+   "summary": "HubSpot stock has lost about 61% over the past year while the S&P 500 returned about 8.5%, and on Wednesday, December 23, it closed at its lowest level of that year. The drop of about 21% over the past month came with no new company results and while the market rose, so a market-wide sell-off would come on top of it. If the market turns, how much further could the shares fall.",
+   "link": "https://www.trefis.com/stock/hubs/articles/638398/how-much-further-could-hubspot-stock-fall/2026-12-24?.tsrc=rss",
+   "time": "2026-12-24T16:05:05+00:00",
+   "touches": [
+    "MSFT"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:9b225e06-e002-39c9-8459-49ee780458e3",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "This Magnificent Seven Stock Could Surprise Wall Street in 2027",
+   "summary": "Microsoft can't build AI capacity fast enough to meet demand, yet its stock is sliding as investors fixate on a $170 billion spending bill. What would it take for the shares to rebound in 2027, and has the company pulled off a rally this big before?",
+   "link": "https://247wallst.com/investing/2026/12/24/this-magnificent-seven-stock-could-surprise-wall-street-in-2027/?.tsrc=rss",
+   "time": "2026-12-24T16:04:49+00:00",
+   "touches": [
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:810e56a6-b29b-4bdd-b8e2-1477a1c3d9b6",
    "source": "Yahoo Finance",
@@ -13,6 +126,21 @@
    "time": "2026-12-24T16:01:48+00:00",
    "touches": [
     "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:106b8935-8796-33a3-ab63-ace0d393ff77",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Should I Buy Constellation Energy Stock After Its Fall?",
+   "summary": "If you're weighing Constellation Energy, the power producer that signed long-term deals in 2026 to supply Google and Amazon, the puzzle is that the business and the stock went opposite ways. Sales rose nearly 40% over the past year, yet the stock lost about a fifth of its value. So how much of that growth is locked in.",
+   "link": "https://www.trefis.com/stock/ceg/articles/638399/should-i-buy-constellation-energy-stock-after-its-fall/2026-12-24?.tsrc=rss",
+   "time": "2026-12-24T16:00:38+00:00",
+   "touches": [
+    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -31,6 +159,40 @@
     "NVDA"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:42b290c5-9933-3fb1-bc8d-b2c5b8455969",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Michael Burry Ditched His Nvidia Calls and Bought Broadcom",
+   "summary": "Michael Burry says the AI bubble has already popped, yet he just put real money behind one chip giant. His own warning about the company, and one risky customer, could decide whether the bet works.",
+   "link": "https://247wallst.com/investing/2026/12/24/michael-burry-ditched-his-nvidia-calls-and-bought-broadcom/?.tsrc=rss",
+   "time": "2026-12-24T15:53:41+00:00",
+   "touches": [
+    "NVDA",
+    "PLTR"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:493ffa16-0ced-3286-a17f-5b344ff41369",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year",
+   "summary": "AMD's CEO cashed out part of her stake just before the shares kept climbing, and the chipmaker says demand outruns supply. Does the insider sale signal caution, or does the real risk lurk elsewhere in the AI trade?",
+   "link": "https://247wallst.com/investing/2026/12/24/amd-ceo-lisa-su-sold-40000-shares-at-about-411-this-month-now-the-stock-trades-near-490-and-is-up-129-this-year/?.tsrc=rss",
+   "time": "2026-12-24T15:51:04+00:00",
+   "touches": [
+    "AMD",
+    "NVDA"
+   ],
+   "tags": [
+    "people"
+   ],
    "new": true
   },
   {
@@ -325,23 +487,6 @@
    "new": true
   },
   {
-   "id": "rss:112397a1-d56c-475c-a66c-7b6368c2acea",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Is Nvidia's Jensen Huang camera-ready after his controversial return?",
-   "summary": "As Nvidia (NVDA) CEO Jensen Huang returns to the public eye and has already begun taking interviews and going on podcasts, Yahoo Finance Executive Editor Brian Sozzi weighs in on what the embattled AI leader should be doing as he works to regain public trust.",
-   "link": "https://finance.yahoo.com/video/nvidias-jensen-huang-camera-ready-150000378.html?.tsrc=rss",
-   "time": "2026-12-24T15:00:00+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:9a7b7082-d0f7-4965-ae73-bd568186d814",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -352,7 +497,6 @@
    "time": "2026-12-24T14:57:02+00:00",
    "touches": [
     "MSFT",
-    "NVDA",
     "SPCX"
    ],
    "tags": [],
@@ -386,7 +530,6 @@
    "time": "2026-12-24T14:53:52+00:00",
    "touches": [
     "AMD",
-    "NVDA",
     "SPCX"
    ],
    "tags": [],
@@ -396,13 +539,12 @@
    "id": "rss:a23f2a95-e83a-3cda-8220-7d0724769307",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
+   "ticker": "SPCX",
    "title": "Jim Cramer Called Anthropic ‘One of the Top Stocks You Consider for Your Kids.’ Today It’s Climbing 3% and Is Up 80% in a Month",
    "summary": "Cramer says Anthropic could end up a monopoly or a duopoly, and buyers have noticed. But a January lockup expiration and ongoing losses loom over the run, and one prominent AI fund has already trimmed its stake.",
    "link": "https://247wallst.com/investing/2026/12/24/jim-cramer-called-anthropic-one-of-the-top-stocks-you-consider-for-your-kids-today-its-climbing-3-and-is-up-80-in-a-month/?.tsrc=rss",
    "time": "2026-12-24T14:52:56+00:00",
    "touches": [
-    "NVDA",
     "SPCX"
    ],
    "tags": [],
@@ -433,8 +575,7 @@
    "link": "https://www.fool.com/investing/2026/12/24/wall-street-expects-amd-stock-to-jump-33-by-the-end-of-2027-can-it-deliver/?.tsrc=rss",
    "time": "2026-12-24T14:50:02+00:00",
    "touches": [
-    "AMD",
-    "NVDA"
+    "AMD"
    ],
    "tags": [],
    "new": true
@@ -454,21 +595,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:de7b75ff-af39-3edd-b796-1f820783b77a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "3 Stocks Down 49% or More in 2026 That I’m Buying for 2027",
-   "summary": "I’m buying three of the year’s biggest losers instead of selling them.",
-   "link": "https://www.fool.com/investing/2026/12/24/3-stocks-down-49-or-more-in-2026-that-i-m-buying-for-2027/?.tsrc=rss",
-   "time": "2026-12-24T14:48:02+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1367,23 +1493,6 @@
    "new": true
   },
   {
-   "id": "rss:1c5b2569-140e-39a4-a1fc-d988e9fc1a79",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "These Companies Cut Thousands Of Jobs In 2026. What Happened To Their Share Prices?",
-   "summary": "U.S. employers announced 692,510 cuts through November, with technology layoffs and AI-related reductions rising despite strong results at several companies.",
-   "link": "https://www.ibtimes.com/major-companies-job-cuts-ai-investment-2026-3811254?.tsrc=rss",
-   "time": "2026-12-24T12:23:37+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:92aef790-9ed6-382f-9826-45e85eff86fd",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1524,13 +1633,12 @@
    "id": "rss:3df4a095-626c-4920-be10-0cca7dbae254",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "MSFT",
+   "ticker": "SPCX",
    "title": "The 10 biggest AI moments of 2026, ranked",
    "summary": "In 2026, AI did things that looked impossible a year ago. Host Ejaaz Ahamadeen counts down the year's top 10 moments, from personal AI agents and record-breaking robots to blockbuster IPOs, Jensen Huang's 11 days away from Nvidia, the worst 48 hours in internet history, Google's comeback and a machine-verified math breakthrough, and what it all means for 2027.",
    "link": "https://finance.yahoo.com/video/10-biggest-ai-moments-2026-120000276.html?.tsrc=rss",
    "time": "2026-12-24T12:00:00+00:00",
    "touches": [
-    "MSFT",
     "SPCX"
    ],
    "tags": [],
@@ -1562,21 +1670,6 @@
    "time": "2026-12-24T11:30:13+00:00",
    "touches": [
     "DKNG"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:7bfc478e-035f-3246-8f4b-a3a7a886e112",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "Nearly 45% of the Vanguard Information Technology ETF Sits in Just 3 Stocks. Here's What That Means for Investors.",
-   "summary": "Apple, Nvidia, and Microsoft make up nearly half of this popular tech ETF. Here’s how that has shaped its returns -- and its risks.",
-   "link": "https://www.fool.com/investing/2026/12/24/nearly-45-of-the-vanguard-information-technology-etf-sits-in-just-3-stocks-here-s-what-that-means-for-investors/?.tsrc=rss",
-   "time": "2026-12-24T11:12:02+00:00",
-   "touches": [
-    "MSFT"
    ],
    "tags": [],
    "new": true
@@ -1633,13 +1726,12 @@
    "id": "rss:c2cedcb4-1906-31f2-bad3-3f7f71a1a72a",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "MSFT",
+   "ticker": "QQQ",
    "title": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
    "summary": "Tech ETFs are off their highs and underperforming the market right now.",
    "link": "https://www.fool.com/investing/2026/12/24/ai-selloff-shockwaves-tech-etf-history-investors-do-this-1-thing-come-out-ahead/?.tsrc=rss",
    "time": "2026-12-24T10:05:01+00:00",
    "touches": [
-    "MSFT",
     "QQQ"
    ],
    "tags": [],
@@ -1914,21 +2006,6 @@
    "summary": "Elon Musk's company deepens its reliance on Nvidia.",
    "link": "https://finance.yahoo.com/technology/ai/articles/spacex-eyes-250-billion-nvidia-211814304.html?.tsrc=rss",
    "time": "2026-12-23T21:18:14+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5546b850-144c-3e90-bb1c-ce310ef99441",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Trump Warns Chip Export Bill Could Trigger Major Trade War",
-   "summary": "AMD and other chipmakers face fresh uncertainty over China.",
-   "link": "https://finance.yahoo.com/economy/policy/articles/trump-warns-chip-export-bill-211559057.html?.tsrc=rss",
-   "time": "2026-12-23T21:15:59+00:00",
    "touches": [
     "AMD"
    ],
@@ -3064,21 +3141,6 @@
    "summary": "Palantir has outperformed year to date but lagged the broader technology sector over the past year, while analysts remain strongly bullish.",
    "link": "https://www.barchart.com/story/news/9410031/palantir-technologies-stock-is-pltr-underperforming-the-technology-sector?.tsrc=rss",
    "time": "2026-12-23T12:17:54+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:eb146cdd-78f5-35a0-a7d1-ca9def9181fb",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "Josh Brown Just Bought Palantir Stock and Sees a “Fresh High” Within Days",
-   "summary": "Palantir sits just shy of a record while a prominent bull predicts a breakout by Christmas Eve and a famous short seller calls the price laughable. One overlooked number in the latest report may decide who is right.",
-   "link": "https://247wallst.com/investing/2026/12/23/josh-brown-just-bought-palantir-stock-and-sees-a-fresh-high-within-days/?.tsrc=rss",
-   "time": "2026-12-23T12:13:18+00:00",
    "touches": [
     "PLTR"
    ],
