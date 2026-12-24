@@ -1,6 +1,36 @@
 {
  "filings": [
   {
+   "doc_id": "20038106",
+   "name": "Hon. Dwight Evans",
+   "district": "PA03",
+   "filed": "2026-12-23",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
+   "status": "Member",
+   "rows": [
+    {
+     "owner": "",
+     "owner_name": "self",
+     "type": "S",
+     "type_name": "sale",
+     "date": "2026-12-11",
+     "notified": "2026-12-14",
+     "amount": "$1,001 - $15,000",
+     "status": "New",
+     "account": "CETERA",
+     "ticker": "NVDA",
+     "asset_type": "ST",
+     "asset": "NVIDIA Corporation - Common Stock",
+     "amount_low": 1001,
+     "amount_high": 15000,
+     "description": null,
+     "days_to_disclose": 12,
+     "late": false
+    }
+   ]
+  },
+  {
    "doc_id": "20038076",
    "name": "Hon. Kevin Hern",
    "district": "OK01",
@@ -62944,36 +62974,6 @@
      "amount_low": 15001,
      "amount_high": 50000,
      "days_to_disclose": 3,
-     "late": false
-    }
-   ]
-  },
-  {
-   "doc_id": "20037956",
-   "name": "Hon. Thomas Suozzi",
-   "district": "NY03",
-   "filed": "2026-12-03",
-   "year": 2026,
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037956.pdf",
-   "status": "Member",
-   "rows": [
-    {
-     "owner": "",
-     "owner_name": "self",
-     "type": "P",
-     "type_name": "purchase",
-     "date": "2026-11-19",
-     "notified": "2026-12-03",
-     "amount": "$15,001 - $50,000",
-     "status": "New",
-     "account": "National Securities- Advisor Discretion Account",
-     "ticker": null,
-     "asset_type": "GS",
-     "asset": "US Treasury Bill",
-     "amount_low": 15001,
-     "amount_high": 50000,
-     "description": null,
-     "days_to_disclose": 14,
      "late": false
     }
    ]
