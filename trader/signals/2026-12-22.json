@@ -701,7 +701,8 @@
     "exit_price": 84.6,
     "exit_time": "3:20 PM",
     "R": 2.0
-   }
+   },
+   "late": true
   },
   {
    "symbol": "COP",
@@ -1404,7 +1405,8 @@
     "exit_time": "3:55 PM",
     "R": -0.29,
     "complete": true
-   }
+   },
+   "late": true
   },
   {
    "symbol": "PDD",
@@ -2109,7 +2111,8 @@
     "exit_time": "3:55 PM",
     "R": 0.78,
     "complete": true
-   }
+   },
+   "late": true
   }
  ],
  "score_tries": 1

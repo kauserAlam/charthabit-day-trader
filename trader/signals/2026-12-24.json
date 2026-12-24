@@ -1805,7 +1805,7 @@
      }
     ]
    },
-   "late": false,
+   "late": true,
    "result": {
     "outcome": "target",
     "exit_price": 17.69,
@@ -2258,7 +2258,7 @@
      }
     ]
    },
-   "late": false,
+   "late": true,
    "result": {
     "outcome": "target",
     "exit_price": 12.68,
@@ -2711,7 +2711,7 @@
      }
     ]
    },
-   "late": false,
+   "late": true,
    "result": {
     "outcome": "close",
     "exit_price": 311.51,

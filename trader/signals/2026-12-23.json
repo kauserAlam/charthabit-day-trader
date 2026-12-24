@@ -701,7 +701,8 @@
     "exit_price": 185.7,
     "exit_time": "10:00 AM",
     "R": -1.0
-   }
+   },
+   "late": true
   },
   {
    "symbol": "CAT",
@@ -1403,7 +1404,8 @@
     "exit_price": 583.38,
     "exit_time": "1:55 PM",
     "R": 2.0
-   }
+   },
+   "late": true
   },
   {
    "symbol": "DE",
@@ -2105,7 +2107,8 @@
     "exit_price": 629.84,
     "exit_time": "10:25 AM",
     "R": -1.0
-   }
+   },
+   "late": true
   }
  ],
  "score_tries": 1

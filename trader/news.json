@@ -1,7 +1,162 @@
 {
- "checked": "2026-12-24T18:09:27.482306+00:00",
+ "checked": "2026-12-24T18:32:12.038896+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:ba325221-3ef6-42e8-a9ce-faafbbfb1dea",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
+   "summary": "President Trump told NBC News that he plans to sign a bill tightening export controls on advanced AI chips. George Seay, Annandale Capital founder and chairman, joins Yahoo Finance Executive Editor Brian Sozzi to discuss how limits on chip shipments to China are bullish for the market and for tech stocks, even if they hurt near-term revenue and profits and could expose more Nvidia-style problems (NVDA).",
+   "link": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html?.tsrc=rss",
+   "time": "2026-12-24T18:29:18+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:0ef28540-9360-4616-943a-e80d811f41ea",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+   "summary": "Apple (AAPL) is back at the top as the most valuable company in the world, as its market cap nears $5 trillion. Yahoo Finance Executive Editor Brian Sozzi assesses the tech giant's latest stock moves and performance.",
+   "link": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html?.tsrc=rss",
+   "time": "2026-12-24T18:24:43+00:00",
+   "touches": [
+    "AMZN",
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:318f3de6-d5b5-351a-bf65-d2d79e80d08d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls)",
+   "summary": "Most of the news surrounding Nvidia in recent months has been headline-driven and focused on the scandal the company has been embroiled in.",
+   "link": "https://www.fool.com/investing/2026/12/24/nvidia-may-have-a-big-problem-and-no-it-has-nothing-to-do-with-the-jensen-huang-scandal-or-violating-export-controls/?.tsrc=rss",
+   "time": "2026-12-24T18:20:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:a2165a77-2d11-392e-9e06-f7c7360d80c7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back.",
+   "summary": "Stanley Druckenmiller is buying Palantir stock again, and a closer look at the company's accelerating growth and valuation trajectory offers some clues as to why.",
+   "link": "https://www.fool.com/investing/2026/12/24/stanley-druckenmiller-dumped-palantir-stock-earlier-in-the-artificial-intelligence-ai-revolution-here-s-why-he-just-bought-it-back/?.tsrc=rss",
+   "time": "2026-12-24T18:20:02+00:00",
+   "touches": [
+    "PLTR"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:39574447-278d-31da-89e3-fdd5e00adfff",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Santa Claus Is Finally Giving Wall Street Something to Cheer About",
+   "summary": "Santa’s seasonal stock-market rally is finally off to a good start, but high rates and AI jitters are still hanging over Wall Street.",
+   "link": "https://app.moby.co/home/news/news-santa-claus-is-finally-giving-wall-street-something-to-cheer-about?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "time": "2026-12-24T18:11:50+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:26ee82e8-a22d-3892-853e-e38258de0923",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "F",
+   "title": "Ford Motor (F) Gets Congressional Cover, Is The Valuation Case Strong Enough?",
+   "summary": "Ford Motor (F) just received a rare kind of help from Washington, as Congress passed a law blocking Chinese automakers from the US market until at least 2042, reshaping competitive expectations around the stock. Ford Motor’s recent move higher, including a 7 day share price return of 10.15% and a 30 day share price return of 8.07%, suggests fresh momentum after a year to date share price return of 5.62% decline and a 1 year total shareholder return of 1.32% decline. Recent headlines around...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ford-motor-f-gets-congressional-181031803.html?.tsrc=rss",
+   "time": "2026-12-24T18:10:31+00:00",
+   "touches": [
+    "F"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:ea41a5ab-9d00-3f67-bac2-efba87c6a9fe",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Better Neocloud Stock for 2027: Nebius vs. CoreWeave",
+   "summary": "Neoclouds are growing quickly, but there are questions if they're viable businesses.",
+   "link": "https://www.fool.com/investing/2026/12/24/better-neocloud-stock-for-2027-nebius-vs-coreweave/?.tsrc=rss",
+   "time": "2026-12-24T18:10:01+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f26b63f8-4585-35dd-a907-17f77c0b5a53",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "C",
+   "title": "Citi resets S&P 500 price target ahead of 2027",
+   "summary": "The bank’s latest call has S&P 500 investors asking what it sees coming next.",
+   "link": "https://www.thestreet.com/investing/citi-resets-sp-500-price-target-ahead-of-2027?.tsrc=rss",
+   "time": "2026-12-24T18:07:00+00:00",
+   "touches": [
+    "C"
+   ],
+   "tags": [
+    "analyst"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:cad40da2-b986-3931-871b-beb124e5c3e1",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Organigram Gets the Green Light to Buy Aurora Cannabis",
+   "summary": "Organigram secured overwhelming shareholder support for its Aurora takeover, but Curaleaf’s hostile bid remains on the table.",
+   "link": "https://app.moby.co/home/news/news-organigram-gets-the-green-light-to-buy-aurora-cannabis?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "time": "2026-12-24T18:02:15+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:1f6f6260-e4ea-33f3-90a2-5f40aec4e490",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX Could Become A Key Power-Sector Catalyst In 2027, Says Analyst",
+   "summary": "Jefferies believes SpaceX's progress toward adding 10 GW of computing capacity in 2027 could help re-rate power stocks and revive enthusiasm for the AI trade, according to The Fly.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/space-x-could-become-a-key-power-sector-catalyst-in-2027-says-analyst/cNdlb7xRaJn?.tsrc=rss",
+   "time": "2026-12-24T17:57:28+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:8bb95f58-de28-385b-9a3e-2049fb763160",
    "source": "Yahoo Finance",
@@ -24,7 +179,7 @@
    "kind": "headline",
    "ticker": "SPCX",
    "title": "‘We Could See Deal Talks Resume After the New Year,’ Says The Future Fund’s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
-   "summary": "Speculation that Tesla (NASDAQ:TSLA) could restart merger talks with its sister rocket company is lifting the stock into the holiday. Tesla stock is up 9% over the past week to $394.87. The shares are up 0.2% in afternoon trading, a small move that leaves the weekly gain intact. The latest push came from a well-known […]",
+   "summary": "Tesla and SpaceX walked away from the table once over valuation, yet one prominent bull now says a richer premium could pull them back. Why are traders betting on a second round, and what could go wrong for shareholders?",
    "link": "https://247wallst.com/investing/2026/12/24/we-could-see-deal-talks-resume-after-the-new-year-says-the-future-funds-gary-black-of-a-spacex-merger-tesla-is-up-9-in-a-week/?.tsrc=rss",
    "time": "2026-12-24T17:55:46+00:00",
    "touches": [
@@ -300,6 +455,25 @@
    "new": true
   },
   {
+   "id": "rss:2046ae88-1419-3835-a6ce-228eabd8d4f9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "Nvidia Can “Do 20 Bucks a Share in Earnings in 2028” Without China, per Brad Gerstner. Time to Buy?",
+   "summary": "Key TakeawaysAltimeter Capital CEO Brad Gerstner says Nvidia can earn $20 a share in 2028 with every China chip sale taken out of the numbers. Nvidia already guides without China data center chip sales, so any that return look like upside for the stock.",
+   "link": "https://www.tikr.com/blog/nvidia-can-do-20-bucks-a-share-in-earnings-in-2028-without-china-per-brad-gerstner-time-to-buy?ref=yahoofinance&tlnk=yf-261224-jr5rp5gh&.tsrc=rss",
+   "time": "2026-12-24T17:16:30+00:00",
+   "touches": [
+    "MSFT",
+    "NVDA"
+   ],
+   "tags": [
+    "earnings",
+    "people"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:0fdd2472-160c-3d5c-bff5-02a52b61cbd5",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -534,21 +708,6 @@
    "new": true
   },
   {
-   "id": "rss:52760682-275f-3790-a33d-377f52bd3fca",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "A Bitcoin Pioneer Just Made a 5-Word Prediction About Satoshi Nakamoto's Estimated $50 Billion Fortune. Should Investors Worry?",
-   "summary": "If the coins that Satoshi is rumored to own are moved soon, it might make Bitcoin's recent volatility look serene in comparison.",
-   "link": "https://www.fool.com/investing/2026/12/24/a-bitcoin-pioneer-just-made-a-5-word-prediction-about-satoshi-nakamoto-s-estimated-usd50-billion-fortune-should-investors-worry/?.tsrc=rss",
-   "time": "2026-12-24T16:42:02+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:47b94e01-5a8e-340c-9f7f-30ac517a5d63",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -559,51 +718,6 @@
    "time": "2026-12-24T16:41:49+00:00",
    "touches": [
     "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:17f00453-1b22-3bfe-bb32-27e3a7e41362",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "$100,000 In ILCG Became $461,000. Could You Hold?",
-   "summary": "ILCG is an iShares fund that trades like a single share. It holds US companies expected to grow faster than most, which usually cost more for what they earn. Since its record in early October it has fallen as much as a fifth, yet over ten years $100,000 in it grew to about $461,000 with dividends reinvested. If much of your savings is in it, the question is whether you could sit through its 2022 fall again.",
-   "link": "https://www.trefis.com/stock/ilcg/articles/638351/100-000-in-ilcg-growth-etf-became-461-000-could-you-hold/2026-12-24?.tsrc=rss",
-   "time": "2026-12-24T16:40:05+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:6375a64d-0266-35e7-adfb-8b8de9d34713",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Don't Buy IonQ Stock Just Because It Looks Cheap",
-   "summary": "If you have been waiting for a better price on IonQ, it looks like you got one. The stock closed on Wednesday more than half below its late-May high, even after rising about a third over the past month. Against its sales, it now costs less than at any quarter end since 2021. But its business still loses far more than it sells, so we think a low price alone does not make now the moment.",
-   "link": "https://www.trefis.com/stock/ionq/articles/638444/don-t-buy-ionq-stock-just-because-it-looks-cheap/2026-12-24?.tsrc=rss",
-   "time": "2026-12-24T16:40:05+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:9abd7385-8583-3fc0-ae78-7e07128099b0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Should You Pay $400 for a Share of Tesla Before 2027?",
-   "summary": "This electric vehicle maker’s valuation depends more on products in their infancy than on its uneven core business.",
-   "link": "https://www.fool.com/investing/2026/12/24/should-you-pay-usd400-for-a-share-of-tesla-before-2027/?.tsrc=rss",
-   "time": "2026-12-24T16:40:02+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -641,21 +755,6 @@
    "new": true
   },
   {
-   "id": "rss:3d5bae58-6968-3c01-8b9b-d2d3b77b7bda",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "SK Hynix Takes Its AI Ambitions in an Unexpected Direction",
-   "summary": "The memory giant is looking beyond its biggest growth engine.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-takes-ai-ambitions-163347146.html?.tsrc=rss",
-   "time": "2026-12-24T16:33:47+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:03316865-f59d-3e97-bdfe-3550f434d520",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -687,38 +786,6 @@
     "DIS"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:068945a5-4aef-3e73-b3df-eb3ccbca85ca",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Underweight Position in Nvidia Corp. (NVDA) Detracted as Shares Surged on AI Chip Demand",
-   "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Growth Equity Fund.” The letter can be downloaded here. The Fund (Investor Shares) returned 4.44% (net of fees), outperforming the Russell 1000 Growth Index’s 0.92% gain. Growth stocks faced a mixed market environment characterized by resilient economic growth, strong corporate […]",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/underweight-position-nvidia-corp-nvda-162735674.html?.tsrc=rss",
-   "time": "2026-12-24T16:27:35+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:3b3edcf2-ce80-332c-be1c-c933892b22c7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "TomTom’s Buyback Gives Its Turnaround a Year-End Lift",
-   "summary": "TomTom shares jumped more than 6% after the Dutch navigation specialist launched a new €15 million share buyback, giving investors a rare piece of uncomplicated good news after a tough year.",
-   "link": "https://app.moby.co/home/news/news-tomtoms-buyback-gives-its-turnaround-a-year-end-lift?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-   "time": "2026-12-24T16:25:58+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "capital"
-   ],
    "new": true
   },
   {
@@ -1138,21 +1205,6 @@
    "new": true
   },
   {
-   "id": "rss:a23f2a95-e83a-3cda-8220-7d0724769307",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Jim Cramer Called Anthropic ‘One of the Top Stocks You Consider for Your Kids.’ Today It’s Climbing 3% and Is Up 80% in a Month",
-   "summary": "Cramer says Anthropic could end up a monopoly or a duopoly, and buyers have noticed. But a January lockup expiration and ongoing losses loom over the run, and one prominent AI fund has already trimmed its stake.",
-   "link": "https://247wallst.com/investing/2026/12/24/jim-cramer-called-anthropic-one-of-the-top-stocks-you-consider-for-your-kids-today-its-climbing-3-and-is-up-80-in-a-month/?.tsrc=rss",
-   "time": "2026-12-24T14:52:56+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:8beb5ad8-3899-3bbd-8af7-cfe0490b8801",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1547,8 +1599,7 @@
    "time": "2026-12-24T13:38:01+00:00",
    "touches": [
     "AMD",
-    "AMZN",
-    "MSFT"
+    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -1557,13 +1608,12 @@
    "id": "rss:7ff69057-7d40-3d49-84a1-a0cf7431f04d",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "MSFT",
+   "ticker": "SPY",
    "title": "Will The Santa Claus Rally Save 2027?",
    "summary": "The S&P 500 enters the holiday window after a rough stretch. It closed December 23 at 7,378, up 0.5% for the month and 5.6% below its October 6 record. With the Federal Reserve still raising rates and inflation running above target, investors are looking for any signal on where 2027 is headed. Seasonal patterns like the Santa Claus rally and the January Barometer offer historical context, but they are weak predictors on their own.",
    "link": "https://www.trefis.com/stock/spy/articles/638239/will-the-santa-claus-rally-save-2027/2026-12-24?.tsrc=rss",
    "time": "2026-12-24T13:36:04+00:00",
    "touches": [
-    "MSFT",
     "SPY"
    ],
    "tags": [
@@ -1694,21 +1744,6 @@
    "time": "2026-12-24T13:14:00+00:00",
    "touches": [
     "AMD"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:6027361c-7736-3a63-81c4-82ded0620558",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "A $90 Billion Computing Bill Could Push OpenAI Into Its IPO",
-   "summary": "OpenAI holds a mountain of cash, yet its biggest supplier is watching a stalled revenue line and a looming deadline. Oracle shareholders may soon learn whether the debt-fueled bet pays off, and which rival looks safer.",
-   "link": "https://247wallst.com/investing/2026/12/24/a-90-billion-computing-bill-could-push-openai-into-its-ipo/?.tsrc=rss",
-   "time": "2026-12-24T13:13:18+00:00",
-   "touches": [
-    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -2851,21 +2886,6 @@
    "new": true
   },
   {
-   "id": "rss:60e5f15b-9172-489f-ba67-1b04739ac723",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "C",
-   "title": "The S&P 500 could hit 8,300 in 2027 — and your portfolio could still get 'smoked'",
-   "summary": "With analysts targeting 8,300 for the S&P 500 (^GSPC) in 2027, Yahoo Finance Executive Editor Brian Sozzi explains why the benchmark index could reach that level and investors could still see their portfolios get \"smoked.\"",
-   "link": "https://finance.yahoo.com/video/the-sp-500-could-hit-8300-in-2027--and-your-portfolio-could-still-get-smoked-152745115.html?.tsrc=rss",
-   "time": "2026-12-23T15:27:45+00:00",
-   "touches": [
-    "C"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:74fc59b2-fddd-346a-b71b-90633225f4cb",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3173,23 +3193,6 @@
    ],
    "tags": [
     "macro"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:544ee0e8-4c78-3ffb-b5b5-c4002cfc482e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "Rackspace’s $440 Million AI Bet Could Be Its Ticket to a Comeback",
-   "summary": "Rackspace Technology stock surged 35% amid an enterprise AI pivot, but balance sheet risks, tight liquidity, and legacy cloud declines leave its recovery uncertain ahead of Q4 earnings.",
-   "link": "https://www.marketbeat.com/articles/rackspaces-440-million-ai-bet-could-be-its-ticket-to-a-comeback/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-   "time": "2026-12-23T13:45:00+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [
-    "earnings"
    ],
    "new": true
   },
@@ -3504,23 +3507,6 @@
    ],
    "tags": [
     "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:ca4e1d90-e179-35e3-9be3-1c387a558fc6",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "F",
-   "title": "A 118-Year-Old Carmaker Beat the Hottest AI IPO on Their First Day in the Nasdaq-100",
-   "summary": "Two newcomers joined the Nasdaq-100 on the same morning, and only one of them pleased the crowd. The winner has a fraction of its rival's valuation, five times the sales, and a tariff deadline that could still undo the rally.",
-   "link": "https://247wallst.com/investing/2026/12/22/a-118-year-old-carmaker-beat-the-hottest-ai-ipo-on-their-first-day-in-the-nasdaq-100/?.tsrc=rss",
-   "time": "2026-12-22T15:57:53+00:00",
-   "touches": [
-    "F"
-   ],
-   "tags": [
-    "macro"
    ],
    "new": true
   },
