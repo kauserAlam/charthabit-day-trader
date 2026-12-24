@@ -9,9 +9,10 @@ What runs when (New York time, decided again on every run):
   every run            market clock; news headlines and SEC 8-Ks
   once a day           symbol universe (weekly), pre-market daily scan, earnings
   9:45 AM to 3:30 PM   opening-range breakout scan (every 15 min to 11:30, then
-                       hourly). Up to 6 featured breakouts a day get the Entry
-                       Timer, the Exit Planner and the Time Machine.
-  after the close      each featured signal is scored on the day's real bars
+                       hourly). Up to 6 featured breakouts a day, the newest first,
+                       get the Entry Timer, the Exit Planner and the Time Machine.
+  after the close      each featured signal is scored on the day's real bars. One
+                       that came onto the page too late to trade is not counted
   every 3 hours        Congress trade filings (House Clerk PTRs)
 
 Standard library only (Python 3.9+).
@@ -38,7 +39,7 @@ HERE = Path(__file__).resolve().parent
 NY = ZoneInfo("America/New_York")
 UTC = dt.timezone.utc
 SCHEMA = 1
-HISTORY_V = 2
+HISTORY_V = 3
 OPEN_MIN = 9 * 60 + 30
 
 TOOL = {
@@ -63,8 +64,8 @@ TOOL_CONFIG = {
 }
 
 DEFAULTS = {
-    "featured_per_day": 6, "featured_per_run": 3, "featured_min_price": 20, "featured_max_age_min": 30,
-    "late_after_min": 45,
+    "featured_per_day": 6, "featured_per_run": 3, "featured_min_price": 20, "featured_max_age_min": 15,
+    "late_after_min": 20,
     "orb_every_min_early": 15, "orb_early_until": "11:30", "orb_every_min_late": 60,
     "universe_max_age_days": 7,
     "news_hours": 36, "news_filing_hours": 168, "news_max_items": 30, "news_max_filings": 6, "news_max_tickers": 14,
@@ -388,7 +389,8 @@ class Run:
         return self.trader / "signals" / ("%s.json" % (day or self.today))
 
     def feature(self, orb):
-        """Entry Timer -> Exit Planner -> Time Machine for new breakouts, most-followed names first."""
+        """Entry Timer -> Exit Planner -> Time Machine for new breakouts: the newest first, widely followed names
+        before the rest."""
         path = self.signals_path()
         doc = read_json(path, {"date": self.today, "signals": []})
         have = {s["symbol"] for s in doc["signals"]}
@@ -401,6 +403,7 @@ class Run:
             # day still lists the morning's breakouts, but never presents them as new signals.
             minute = self.ny.hour * 60 + self.ny.minute
             hits = [h for h in hits if h.get("at") and minute - hm(h["at"]) <= self.settings["featured_max_age_min"]]
+            hits.sort(key=lambda h: -hm(h["at"]))
         focus = set()
         try:
             with open(HERE / "focus.txt", encoding="utf-8") as fh:
@@ -413,15 +416,38 @@ class Run:
             first = [h for h in hits if h["symbol"] in focus]
             rest = [h for h in hits if h["symbol"] not in focus
                     and (h.get("price") or 0) >= self.settings["featured_min_price"]]
-            picks = (first + rest)[:min(room, self.settings["featured_per_run"])]
-        for h in picks:
+            picks = first + rest
+        want, added = min(room, self.settings["featured_per_run"]), 0
+        for h in picks[:want * 3]:
+            if added >= want:
+                break
             if self.left() < 120:
                 self.err("featured", "out of time before %s" % h["symbol"])
                 break
-            doc["signals"].append(self.one_signal(h))
+            rec = self.one_signal(h)
+            if rec is None:
+                continue
+            doc["signals"].append(rec)
             write_json(path, doc)
+            added += 1
+
+    def trade_over(self, sym, plan):
+        """True when today's bars have already reached the stop or the target. A finished trade is not a signal."""
+        if self.demo:
+            return False
+        now = self.now if self.pinned else dt.datetime.now(UTC)  # the scan took a few minutes
+        try:
+            tm = load_module("timemachine", TOOL["tm"])
+            _, bars, _ = tm.parse_bars(tm.chart_result(tm.fetch_chart(sym), sym), now.replace(tzinfo=None))
+            res = score(plan, tm.split_sessions(bars).get(self.today, {}),
+                        flat_slot(plan.get("flat_by") or TOOL_CONFIG["flat_by"]))
+        except Exception as e:
+            self.err("featured", "%s: %s" % (sym, e))
+            return False
+        return bool(res) and res["outcome"] in ("stop", "target")
 
     def one_signal(self, hit):
+        """The record of one featured breakout, or None when the trade is already over."""
         sym = hit["symbol"]
         rec = {"symbol": sym, "added_at": iso(self.now),
                "scan": {k: hit.get(k) for k in ("at", "pct_over", "or_high", "or_low")}}
@@ -450,6 +476,8 @@ class Run:
         rec["plan"] = {k: plan.get(k) for k in ("date", "entry", "entry_time", "entry_bar", "stop", "stop_label",
                                                  "target", "target_r", "target_label", "risk_per_share",
                                                  "reward_risk", "flat_by", "warnings")}
+        if self.trade_over(sym, rec["plan"]):
+            return None
         rec["status"] = "triggered"
         args = ["run", "--plan", p_path, "--json", "--write", t_path]
         if self.demo:
@@ -501,11 +529,13 @@ class Run:
             todo = [s for s in fired if not (s.get("result") or {}).get("outcome")]
             if date in known and current and (not todo or doc.get("score_tries", 0) >= 8):
                 continue
-            for s in fired:
-                s["late"] = self.posted_late(s, date)
             if todo:
                 self.score_day(date, todo, closes)
                 doc["score_tries"] = doc.get("score_tries", 0) + 1
+            before = [s.get("late") for s in fired]
+            for s in fired:
+                s["late"] = self.posted_late(s, date)
+            if todo or before != [s["late"] for s in fired]:
                 write_json(self.signals_path(date), doc)
             self.publish_day(date, doc, known)
             did = True
@@ -518,12 +548,35 @@ class Run:
         return did
 
     def posted_late(self, s, date):
-        """True when a signal reached the page long after its entry. It is listed, but not counted."""
-        added, entry = parse_iso(s.get("added_at")), (s.get("plan") or {}).get("entry_time")
-        if not added or not entry:
+        """True when nobody could have taken the signal from the page: it came there more than late_after_min
+        after the entry, or the trade was over by then. It is listed, but not counted. Bars are 5 minutes long,
+        so when it is not clear which came first, a loss is counted and a win is not."""
+        posted, entry = parse_iso(s.get("posted_at")), (s.get("plan") or {}).get("entry_time")
+        if not posted and parse_iso(s.get("added_at")):
+            # Signals up to Dec 24 2026 only have the start of their run; the scan took about 4 minutes.
+            posted = parse_iso(s["added_at"]) + dt.timedelta(minutes=4)
+        if not posted or not entry:
             return False
-        ny = added.astimezone(NY)
-        return ny.date().isoformat() != date or ny.hour * 60 + ny.minute - hm(entry) > self.settings["late_after_min"]
+        ny = posted.astimezone(NY)
+        minute = ny.hour * 60 + ny.minute
+        if ny.date().isoformat() != date or minute - hm(entry) > self.settings["late_after_min"]:
+            return True
+        res = s.get("result") or {}
+        if res.get("outcome") == "target":
+            return hm(res["exit_time"]) - 5 <= minute
+        if res.get("outcome") == "stop":
+            return hm(res["exit_time"]) <= minute
+        return False
+
+    def stamp_posted(self):
+        """Remember when the signals of this run went into the public file: that is when a reader can see them."""
+        path = self.signals_path()
+        doc = read_json(path)
+        new = [s for s in (doc or {}).get("signals", []) if s.get("added_at") == iso(self.now) and not s.get("posted_at")]
+        for s in new:
+            s["posted_at"] = iso(self.now if self.pinned else dt.datetime.now(UTC))
+        if new:
+            write_json(path, doc)
 
     def score_day(self, date, signals, closes):
         tm = load_module("timemachine", TOOL["tm"])
@@ -822,6 +875,7 @@ class Run:
         self.job("results", self.do_results)
         self.job("earnings", self.do_earnings)
         self.job("congress", self.do_congress)
+        self.stamp_posted()
         pub = self.build_public()
         write_json(self.public / "latest.json", pub, compact=True)
         write_json(self.public / "status.json", {"generated_at": pub["generated_at"], "phase": self.phase,

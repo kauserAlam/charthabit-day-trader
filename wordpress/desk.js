@@ -180,7 +180,8 @@
     else if (ph === "opening_range") title = "The opening range is forming";
     else if (ph === "premarket") title = daily ? plural(daily.hits_total, "pre-market setup") + " ready for today" : "Getting ready for the open";
     else if (ph === "after_close") title = last && last.date === m.date && last.summary && last.summary.signals ?
-      "Today's " + plural(last.summary.signals, "signal") + " scored: " + signed(last.summary.sum_R, 2, "R") + " in total" : "Market closed for today";
+      (sig.length > last.summary.signals ? last.summary.signals + " of today's " + plural(sig.length, "signal") : "Today's " + plural(last.summary.signals, "signal")) +
+      " scored: " + signed(last.summary.sum_R, 2, "R") + " in total" : "Market closed for today";
     else title = daily ? plural(daily.hits_total, "setup") + " ready for " + (m.next_open ? dayLabel(m.next_open, { weekday: "long", month: undefined, day: undefined }) : "the next session") : "Market closed";
     function at(wall) { var x = nyToDate(d, wall); return x ? " (" + esc(localClock(x)) + " your time)" : ""; }
     var sub = ph === "open" ? "US stocks trade until " + t12(hm(m.closes || "16:00")) + " New York" + at(m.date + " " + (m.closes || "16:00")) + ". " + scanLine(m, nyMinutes(nowFor(d)))
@@ -288,7 +289,8 @@
       }
     }
     if (r && r.outcome) h += '<p class="chdt-others"><b>Result:</b> ' + (r.outcome === "close" ? "still open at " + esc(r.exit_time) + ", out at " + money(r.exit_price) :
-      (r.outcome === "target" ? "reached the target at " : "hit the stop at ") + esc(r.exit_time)) + " (" + signed(r.R, 2, "R") + ").</p>";
+      (r.outcome === "target" ? "reached the target at " : "hit the stop at ") + esc(r.exit_time)) + " (" + signed(r.R, 2, "R") + ")." +
+      (s.late ? " It came onto this page too late to enter at this price, so it is not counted in the results." : "") + "</p>";
     h += '<div class="chdt-sig-foot"><span class="chdt-quiet">' + (e.volume_x ? "Breakout bar volume " + num(e.volume_x, 1) + "× the opening bars" : "") + "</span>" +
       '<button type="button" class="chdt-btn" data-tv="' + esc(s.symbol) + '" aria-expanded="false">' + icon("chart") + "Show live chart</button></div>" +
       '<div class="chdt-tv" data-tv-box="' + esc(s.symbol) + '"></div></article>';
@@ -355,7 +357,7 @@
         return "<tr" + rowAttr("res", i, shown) + "><td>" + esc(shortDay(x.date)) + "</td><td><b>" + esc(s.symbol) + '</b></td><td class="r">' + money(s.entry) + '</td><td class="r">' + money(s.stop) +
           '</td><td class="r">' + money(s.target) + "</td><td>" + outcomePill(s.outcome, s.R) + (s.late ? ' <span class="chdt-quiet">posted late</span>' : "") + '</td><td class="r ' + (s.R > 0 ? "chdt-pos" : s.R < 0 ? "chdt-neg" : "") + '">' + signed(s.R, 2, "R") + "</td></tr>";
       }).join("") + "</tbody></table></div>" + moreBtn("res", rows.length, shown) +
-      (late ? '<p class="chdt-quiet" style="margin-top:8px">Posted late: the scan ran hours after the breakout that day, so nobody could have entered at that price. Those signals are listed but left out of the totals.</p>' : "");
+      (late ? '<p class="chdt-quiet" style="margin-top:8px">Posted late: the signal came onto this page more than 20 minutes after the breakout, or after the trade was already over, so nobody could have entered at that price. Those signals are listed but left out of the totals.</p>' : "");
   }
 
   function newsTime(iso, d) {

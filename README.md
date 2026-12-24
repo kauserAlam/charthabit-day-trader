@@ -46,9 +46,11 @@ them for download instead.
 
 - Prices come from Yahoo Finance's free, unofficial endpoints. They can lag,
   change or rate-limit, and their terms are written for personal use.
-- Only breakouts from the last 30 minutes become signals, so a late scan never shows a
-  morning breakout as if it were new.
+- Only breakouts from the last 15 minutes become signals, the newest first, and never one
+  whose trade is already over, so a late scan does not show a finished move as if it were new.
+- A signal that still came onto the page more than 20 minutes after its breakout, or after its
+  trade was over, is listed as "posted late" and left out of the totals.
 - Results: from the bar after the entry, the stop is checked before the target in
   every 5-minute bar (a bar that touches both counts as the stop), else the price
-  at 3:55 PM New York. A gap through the stop still counts as -1R.
+  at 3:55 PM New York (12:55 PM on a half day). A gap through the stop still counts as -1R.
 - Not financial advice. Most people who day trade lose money.
