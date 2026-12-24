@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "DKNG",
+  "side": "buy",
+  "date": "2026-12-24",
+  "setup": "orb",
+  "entry": 17.41,
+  "entry_time": "9:50 AM",
+  "entry_bar": 3,
+  "interval": "5m",
+  "opening_range": {
+    "high": 17.39,
+    "low": 17.15,
+    "minutes": 15
+  },
+  "stop": 17.27,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 17.69,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 0.14,
+  "reward_risk": 2.0,
+  "flat_by": "12:55",
+  "stop_detail": "($17.39 + $17.15) / 2 = $17.27",
+  "created_at": "2026-12-24T15:12:25Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}
