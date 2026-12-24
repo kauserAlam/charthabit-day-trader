@@ -1,7 +1,53 @@
 {
- "checked": "2026-12-24T16:37:03.563029+00:00",
+ "checked": "2026-12-24T16:52:31.481473+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:52760682-275f-3790-a33d-377f52bd3fca",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "A Bitcoin Pioneer Just Made a 5-Word Prediction About Satoshi Nakamoto's Estimated $50 Billion Fortune. Should Investors Worry?",
+   "summary": "If the coins that Satoshi is rumored to own are moved soon, it might make Bitcoin's recent volatility look serene in comparison.",
+   "link": "https://www.fool.com/investing/2026/12/24/a-bitcoin-pioneer-just-made-a-5-word-prediction-about-satoshi-nakamoto-s-estimated-usd50-billion-fortune-should-investors-worry/?.tsrc=rss",
+   "time": "2026-12-24T16:42:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9abd7385-8583-3fc0-ae78-7e07128099b0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Should You Pay $400 for a Share of Tesla Before 2027?",
+   "summary": "This electric vehicle maker’s valuation depends more on products in their infancy than on its uneven core business.",
+   "link": "https://www.fool.com/investing/2026/12/24/should-you-pay-usd400-for-a-share-of-tesla-before-2027/?.tsrc=rss",
+   "time": "2026-12-24T16:40:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:a24f2347-3dd6-3513-8f61-e0bb650e513b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "The Grinch's Portfolio: 3 Stocks to Consider Shorting in the New Year",
+   "summary": "Tesla, HP, and Palantir face high valuations, rising costs, or demand pressures heading into 2027, making them potential short-selling candidates despite the added risks of betting against stocks.",
+   "link": "https://www.marketbeat.com/articles/the-grinchs-portfolio-3-stocks-to-consider-shorting-in-the-new-year/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "time": "2026-12-24T16:40:00+00:00",
+   "touches": [
+    "PLTR",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:3d5bae58-6968-3c01-8b9b-d2d3b77b7bda",
    "source": "Yahoo Finance",
@@ -13,6 +59,40 @@
    "time": "2026-12-24T16:33:47+00:00",
    "touches": [
     "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:03316865-f59d-3e97-bdfe-3550f434d520",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Tesla’s First Cybercab Delivery Highlights Lead Over Autonomous Vehicle Rivals, Says Gary Black — Sees SpaceX Merger Talks Resuming After New Year",
+   "summary": "The Future Fund’s managing partner Gary Black said the Cybercab delivery fulfilled CEO Elon Musk’s year-end goal.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/tesla-cybercab-delivery-lead-over-rivals-gary-black-sees-spacex-merger-talks-resuming-after-new-year/cNdkzCGRaJk?.tsrc=rss",
+   "time": "2026-12-24T16:31:48+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "deal",
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:5599ba0d-5a25-3b9a-b046-7b52467b951d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "What Can Make Netflix Stock A Buy?",
+   "summary": "You may still think of Netflix as a subscription business whose fastest growth is behind it. The stock lost about 30% over the past year, while the S&P 500 gained about 9%, both counting dividends. Yet the ads Netflix shows on its ad-supported plan are growing far faster than the rest of the company, and that could matter for the shares if the growth keeps up and starts to show in total sales. So how fast are the ads growing.",
+   "link": "https://www.trefis.com/stock/nflx/articles/638429/what-can-make-netflix-stock-a-buy/2026-12-24?.tsrc=rss",
+   "time": "2026-12-24T16:30:16+00:00",
+   "touches": [
+    "AMZN",
+    "DIS"
    ],
    "tags": [],
    "new": true
@@ -213,8 +293,8 @@
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "SPCX",
-   "title": "Tesla’s first Cybercab private owner takes a ‘thrilling’ inaugural drive",
-   "summary": "Watch a first look inside a Tesla (TSLA) Cybercab as the EV maker's very first private owner watches the steering-wheel-free vehicle drive itself across the street and takes it on a 'thrilling' inaugural spin. From its low-speed manual joystick and self-charging Supercharger trips to testing out SpaceX's (SPCX) onboard Grok AI, the video showcases how the autonomous two-seater operates in the real world.",
+   "title": "Tesla's first Cybercab private owner takes a 'thrilling' inaugural drive",
+   "summary": "Watch a first look inside a Tesla (TSLA) Cybercab as the steering-wheel-free EV drives itself across the street for its very first private delivery. Matt Holmes, founder of the Tesla Owners Club of Austin, Texas, reacts to seeing the vehicle arrive on its own before taking it on a \"thrilling\" inaugural spin. From its low-speed manual joystick and self-charging Supercharger trips to testing out SpaceX's (SPCX) onboard Grok AI, the video showcases how the autonomous two-seater operates in the real world.",
    "link": "https://finance.yahoo.com/video/teslas-first-cybercab-private-owner-takes-a-thrilling-inaugural-drive-160703294.html?.tsrc=rss",
    "time": "2026-12-24T16:01:48+00:00",
    "touches": [
@@ -339,6 +419,21 @@
    "new": true
   },
   {
+   "id": "rss:23534ec3-c99c-30bb-9908-20549ed49f30",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "SSNC vs. MSFT: Which Stock Should Value Investors Buy Now?",
+   "summary": "SSNC vs. MSFT: Which Stock Is the Better Value Option?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ssnc-vs-msft-stock-value-154003872.html?.tsrc=rss",
+   "time": "2026-12-24T15:40:03+00:00",
+   "touches": [
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:66fc0d7f-7bd1-37a5-8f19-9d42158913ba",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -434,21 +529,6 @@
    "new": true
   },
   {
-   "id": "rss:171a08ab-0084-3017-b3d4-1ec8d44da3bd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Brad Gerstner Says Nvidia and CoreWeave Got ‘Too Cheap to Ignore.’ What if AI Chip Rents Keep Falling?",
-   "summary": "Brad Gerstner said his firm bought more Nvidia (NASDAQ:NVDA) and CoreWeave (NASDAQ:CRWV) shares because both stocks got \"too cheap to ignore.\" \"Nvidia was down 50%. CoreWeave was down 75%. So that got us back in the market,\" the Altimeter Capital...",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64431941/gerstner-nvidia-coreweave-chip-rents?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-   "time": "2026-12-24T15:27:11+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:9e1cbc13-45d6-3aa9-b96d-f981a8243362",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -467,13 +547,12 @@
    "id": "rss:bef18aef-5e20-3bdb-89f4-5a9c6255d157",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
+   "ticker": "SPCX",
    "title": "SpaceX Stock (SPCX): Could It Be the Next Nvidia? A Top Sequoia Investor Thinks So.",
    "summary": "One early backer’s math makes this rocket-and-AI stock look cheap, but only if an unprecedented growth curve shows up.",
    "link": "https://www.fool.com/investing/2026/12/24/spacex-stock-spcx-could-it-be-the-next-nvidia-a-top-sequoia-investor-thinks-so/?.tsrc=rss",
    "time": "2026-12-24T15:24:02+00:00",
    "touches": [
-    "NVDA",
     "SPCX"
    ],
    "tags": [],
@@ -1367,8 +1446,7 @@
    "link": "https://247wallst.com/investing/2026/12/24/meta-stock-is-having-its-best-december-since-2013/?.tsrc=rss",
    "time": "2026-12-24T13:03:20+00:00",
    "touches": [
-    "AMZN",
-    "MSFT"
+    "AMZN"
    ],
    "tags": [
     "earnings"
@@ -1518,23 +1596,6 @@
    "new": true
   },
   {
-   "id": "rss:3ec99817-4b6f-3c86-a726-664f4613d0bb",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime “Dark Patterns”",
-   "summary": "An anonymous investor wants Delaware's Court of Chancery to open Amazon's internal files, and the target is Bezos's stock sales. The records demand revisits a $2.5 billion Prime settlement and asks what executives knew while the shares kept selling.",
-   "link": "https://247wallst.com/investing/2026/12/24/shareholder-lawsuit-alleges-jeff-bezos-sold-nearly-37-billion-of-amazon-stock-at-prices-inflated-by-prime-dark-patterns/?.tsrc=rss",
-   "time": "2026-12-24T12:37:08+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [
-    "legal"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:50ebc4da-9c66-3900-87aa-47a1d4324d8b",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1671,36 +1732,6 @@
    "tags": [
     "macro"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:eaacf4fb-b18e-3ee1-a70d-871f1c3203b3",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX finally gives investors what they were waiting for",
-   "summary": "Both halves of Starship made it back to Texas, yet SpaceX stock slipped the same day.",
-   "link": "https://www.thestreet.com/investing/stocks/spacex-finally-gives-investors-what-they-were-waiting-for?.tsrc=rss",
-   "time": "2026-12-24T12:03:00+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:3df4a095-626c-4920-be10-0cca7dbae254",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "The 10 biggest AI moments of 2026, ranked",
-   "summary": "In 2026, AI did things that looked impossible a year ago. Host Ejaaz Ahamadeen counts down the year's top 10 moments, from personal AI agents and record-breaking robots to blockbuster IPOs, Jensen Huang's 11 days away from Nvidia, the worst 48 hours in internet history, Google's comeback and a machine-verified math breakthrough, and what it all means for 2027.",
-   "link": "https://finance.yahoo.com/video/10-biggest-ai-moments-2026-120000276.html?.tsrc=rss",
-   "time": "2026-12-24T12:00:00+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2572,23 +2603,6 @@
    "new": true
   },
   {
-   "id": "rss:4df9154a-45e5-3627-af65-41322ebd74ec",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "DIS",
-   "title": "Needham Names Disney Its Top Media Stock for 2027 -- Raises Price Target to $160",
-   "summary": "Needham Says Disney Has a Powerful Edge in Live Sports and Raises Stock Target by $25",
-   "link": "https://finance.yahoo.com/media-advertising/articles/needham-names-disney-top-media-160812700.html?.tsrc=rss",
-   "time": "2026-12-23T16:08:12+00:00",
-   "touches": [
-    "DIS"
-   ],
-   "tags": [
-    "analyst"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:582b74f5-3b4b-3a6e-95b0-003af07eeba5",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3155,21 +3169,6 @@
    "summary": "Dan Ives sees more upside for Palantir as the company's expanding universe of artificial intelligence (AI) use cases unlocks bigger opportunities.",
    "link": "https://www.fool.com/investing/2026/12/23/1-monster-artificial-intelligence-ai-stock-to-buy-hand-over-fist-before-it-soars-21-according-to-dan-ives/?.tsrc=rss",
    "time": "2026-12-23T12:20:02+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:ab0b75ab-cac0-3f5d-a042-e35064c3a1e5",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "Palantir Technologies Stock: Is PLTR Underperforming the Technology Sector?",
-   "summary": "Palantir has outperformed year to date but lagged the broader technology sector over the past year, while analysts remain strongly bullish.",
-   "link": "https://www.barchart.com/story/news/9410031/palantir-technologies-stock-is-pltr-underperforming-the-technology-sector?.tsrc=rss",
-   "time": "2026-12-23T12:17:54+00:00",
    "touches": [
     "PLTR"
    ],
