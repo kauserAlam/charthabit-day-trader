@@ -695,6 +695,12 @@
       "R": 2.0
      }
     ]
+   },
+   "result": {
+    "outcome": "target",
+    "exit_price": 84.6,
+    "exit_time": "3:20 PM",
+    "R": 2.0
    }
   },
   {
@@ -1391,6 +1397,13 @@
       "R": 0.87
      }
     ]
+   },
+   "result": {
+    "outcome": "close",
+    "exit_price": 135.46,
+    "exit_time": "3:55 PM",
+    "R": -0.29,
+    "complete": true
    }
   },
   {
@@ -2089,7 +2102,15 @@
       "R": 2.0
      }
     ]
+   },
+   "result": {
+    "outcome": "close",
+    "exit_price": 89.15,
+    "exit_time": "3:55 PM",
+    "R": 0.78,
+    "complete": true
    }
   }
- ]
+ ],
+ "score_tries": 1
 }

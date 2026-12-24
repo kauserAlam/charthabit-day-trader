@@ -1,24 +1,31 @@
 {
- "generated_at": "2026-12-24T02:56:00Z",
- "phase": "after_close",
+ "generated_at": "2026-12-24T13:46:20Z",
+ "phase": "premarket",
  "ran": [
   {
    "job": "clock",
    "seconds": 0.1
   },
   {
+   "job": "daily",
+   "seconds": 117.8
+  },
+  {
    "job": "news",
-   "seconds": 2.2
+   "seconds": 33.9
+  },
+  {
+   "job": "results",
+   "seconds": 4.4
+  },
+  {
+   "job": "earnings",
+   "seconds": 6.0
   },
   {
    "job": "congress",
    "seconds": 0.3
   }
  ],
- "errors": [
-  {
-   "job": "earnings",
-   "message": "SEC_USER_AGENT is not set (a GitHub Actions secret): earnings skipped"
-  }
- ]
+ "errors": []
 }
