@@ -137,6 +137,27 @@
   function triggered(d) { return (d.signals && d.signals.items || []).filter(function (s) { return s.status === "triggered" && s.plan; }); }
   function nowFor(d) { return d.demo ? new Date(d.generated_at) : new Date(); }
 
+  /* The file is a few minutes old while the market is open. If an update ever comes late, the page still shows
+     the right part of the trading day, and never shows yesterday's signals as today's. */
+  function phaseAt(min, open, close) {
+    return min < open ? "premarket" : min < open + 15 ? "opening_range" : min < close ? "open" : "after_close";
+  }
+  function freshen(d) {
+    var m = d.market;
+    if (d.demo || !m || !d.generated_at) return d;
+    var now = new Date(), today = nyDay.format(now), min = nyMinutes(now), next = String(m.next_open || "");
+    if (m.date === today && m.opens && m.closes && m.phase !== "closed") {
+      m.phase = phaseAt(min, hm(m.opens), hm(m.closes));
+      if (m.phase !== "premarket" && next.slice(0, 10) === today) m.next_open = "";
+    } else if (m.date !== today && next.slice(0, 10) === today) {
+      m.date = today; m.opens = next.slice(11) || "09:30"; m.closes = "16:00"; m.next_open = "";
+      m.phase = phaseAt(min, hm(m.opens), 960);
+      d.signals = { date: today, items: [] };
+      if (d.scan && d.scan.orb) d.scan.orb.today = false;
+    }
+    return d;
+  }
+
   /* ---------- the desk (top) ---------- */
   function sessionMarks(m) {
     var open = hm(m.opens || "09:30") || 570, close = hm(m.closes || "16:00") || 960;
@@ -224,7 +245,7 @@
     var items = triggered(d), ph = (d.market || {}).phase, body;
     if (items.length) body = '<div class="chdt-cards' + (items.length === 1 ? " chdt-cards--1" : "") + '">' + items.map(sigCard).join("") + "</div>";
     else if (ph === "premarket" || ph === "opening_range") body = empty("No signals yet. The breakout scan starts at 9:45 AM New York and runs every 15 minutes.");
-    else if (ph === "open") body = empty("No breakout from the watched names has triggered yet today. The scan runs every 15 minutes until 11:30 AM, then every hour until 3:30 PM New York.");
+    else if (ph === "open") body = empty("No breakout from the watched names has triggered yet today. The scan runs every 15 minutes until 11:30 AM, then every hour until " + t12(sessionMarks(d.market).lastEntry) + " New York.");
     else body = empty("The market is closed. New signals appear after 9:45 AM New York on the next trading day. Past signals and how they ended are under Results.");
     var unconfirmed = (d.signals && d.signals.items || []).filter(function (s) { return s.status === "waiting" || s.status === "expired"; });
     return head("Today's signals", "Opening-range breakouts in widely traded stocks. Each one gets its stop and target before the entry, then 10,000 replays of how the rest of the day could go. Long trades only.") +
@@ -246,7 +267,7 @@
         " replays of the rest of the day, built from " + esc(s.symbol) + "'s own last " + esc(tm.pool_sessions || "") + " sessions. Dark band: the middle half of replays. Light band: 90%.</figcaption></figure>";
       h += '<div class="chdt-odds"><div class="u"><b>' + share(tm.p_target) + "</b><span>target first</span></div>" +
         '<div class="d"><b>' + share(tm.p_stop) + "</b><span>stop first</span></div>" +
-        '<div><b>' + share(tm.p_neither) + "</b><span>neither by 4:00 PM</span></div></div>" +
+        '<div><b>' + share(tm.p_neither) + "</b><span>neither by " + t12(hm(tm.until || "16:00")) + "</span></div></div>" +
         '<div class="chdt-obar" aria-hidden="true"><span class="chdt-bg-up" style="flex:' + (tm.p_target || 0) + '"></span><span class="chdt-bg-down" style="flex:' + (tm.p_stop || 0) +
         '"></span><span class="chdt-bg-flat" style="flex:' + (tm.p_neither || 0) + '"></span></div>';
       if (tm.verdict) h += '<p class="chdt-verdict">' + icon("info") + "<span>" + esc(tm.verdict) + "</span></p>";
@@ -309,24 +330,26 @@
     var r = d.results || {}, t = r.totals || {};
     var intro = (r.demo ? "Demo: the same opening-range rule on TSLA's past sessions. " : "") +
       "Every featured signal is scored after the close on the day's real 5-minute bars: the target, the stop, or the price at 3:55 PM, whichever comes first. A bar that touches both counts as the stop.";
-    if (!t.signals) return head("Results", intro) + empty("No signal has been scored yet. The first results appear after the close of the first day with a signal.");
     var rows = [];
     (r.recent || []).forEach(function (day) { (day.signals || []).forEach(function (x) { if (isNum(x.R)) rows.push({ date: day.date, s: x }); }); });
+    if (!rows.length) return head("Results", intro) + empty("No signal has been scored yet. The first results appear after the close of the first day with a signal.");
+    var late = rows.some(function (x) { return x.s.late; });
     curvePts = (r.curve || []).filter(function (x) { return isNum(x.R); });
     var tile = function (v, l, c) { return '<div class="chdt-box chdt-tile"><b' + (c ? ' class="' + c + '"' : "") + ">" + v + "</b><span>" + l + "</span></div>"; };
     var shown = 8;
     return head("Results", intro, r.demo ? null : plural(r.days_tracked, "day") + " tracked") +
-      '<div class="chdt-tiles">' + tile(num(t.signals, 0), "signals scored") + tile(share(t.green / t.signals, 0), "ended in profit") +
+      (!t.signals ? "" : '<div class="chdt-tiles">' + tile(num(t.signals, 0), "signals scored") + tile(share(t.green / t.signals, 0), "ended in profit") +
       tile(num(t.target, 0), "reached the target", "chdt-pos") + tile(num(t.stop, 0), "hit the stop", "chdt-neg") +
       tile(signed(t.avg_R, 2, "R"), "average per signal", t.avg_R > 0 ? "chdt-pos" : t.avg_R < 0 ? "chdt-neg" : "") +
-      tile(signed(t.sum_R, 1, "R"), "all signals added up", t.sum_R > 0 ? "chdt-pos" : t.sum_R < 0 ? "chdt-neg" : "") + "</div>" +
+      tile(signed(t.sum_R, 1, "R"), "all signals added up", t.sum_R > 0 ? "chdt-pos" : t.sum_R < 0 ? "chdt-neg" : "") + "</div>") +
       (curvePts.length > 1 ? '<div class="chdt-box chdt-chart"><h4>Running total, in R</h4><div class="chdt-curve" role="img" aria-label="Running total of all scored signals in R"></div><p class="chdt-cap">1R is the risk from entry to stop. A rising line means the signals added up to a gain.</p></div>' : "") +
       '<div class="chdt-tw"><table><thead><tr><th>Day</th><th>Stock</th><th class="r">Entry</th><th class="r">Stop</th><th class="r">Target</th><th>Outcome</th><th class="r">Result</th></tr></thead><tbody>' +
       rows.map(function (x, i) {
         var s = x.s;
         return "<tr" + rowAttr("res", i, shown) + "><td>" + esc(shortDay(x.date)) + "</td><td><b>" + esc(s.symbol) + '</b></td><td class="r">' + money(s.entry) + '</td><td class="r">' + money(s.stop) +
-          '</td><td class="r">' + money(s.target) + "</td><td>" + outcomePill(s.outcome, s.R) + '</td><td class="r ' + (s.R > 0 ? "chdt-pos" : s.R < 0 ? "chdt-neg" : "") + '">' + signed(s.R, 2, "R") + "</td></tr>";
-      }).join("") + "</tbody></table></div>" + moreBtn("res", rows.length, shown);
+          '</td><td class="r">' + money(s.target) + "</td><td>" + outcomePill(s.outcome, s.R) + (s.late ? ' <span class="chdt-quiet">posted late</span>' : "") + '</td><td class="r ' + (s.R > 0 ? "chdt-pos" : s.R < 0 ? "chdt-neg" : "") + '">' + signed(s.R, 2, "R") + "</td></tr>";
+      }).join("") + "</tbody></table></div>" + moreBtn("res", rows.length, shown) +
+      (late ? '<p class="chdt-quiet" style="margin-top:8px">Posted late: the scan ran hours after the breakout that day, so nobody could have entered at that price. Those signals are listed but left out of the totals.</p>' : "");
   }
 
   function newsTime(iso, d) {
@@ -475,7 +498,7 @@
     g += '<line class="chdt-x" x1="0" x2="0" y1="' + padT + '" y2="' + (H - padB) + '" stroke="var(--chdt-text)" stroke-width="1" opacity="0"/>' +
       '<rect x="' + padL + '" y="' + padT + '" width="' + iw + '" height="' + ih + '" fill="transparent" style="cursor:crosshair"/>';
     var last = B[n - 1];
-    box.innerHTML = svgEl(W, H, g, num(tm.replays, 0) + " replays of " + s.symbol + " from " + p.entry_time + " to 4:00 PM. At the close the middle replay is at " + money(last[2]) +
+    box.innerHTML = svgEl(W, H, g, num(tm.replays, 0) + " replays of " + s.symbol + " from " + p.entry_time + " to " + t12(hm(tm.until || "16:00")) + ". At the close the middle replay is at " + money(last[2]) +
       "; 90% end between " + money(last[0]) + " and " + money(last[4]) + ".");
     var svg = box.querySelector("svg"), cross = svg.querySelector(".chdt-x");
     svg.addEventListener("mousemove", function (ev) {
@@ -652,13 +675,13 @@
   }
   function load(first) {
     lastLoad = Date.now();
-    if (window.CHDT_DATA) { data = window.CHDT_DATA; render(); return; }
+    if (window.CHDT_DATA) { data = freshen(window.CHDT_DATA); render(); return; }
     if (!SRC) return;
     fetch(SRC + (SRC.indexOf("?") < 0 ? "?" : "&") + "v=" + Math.floor(Date.now() / 120000), { cache: "no-store" }).then(function (r) {
       if (!r.ok) throw new Error("HTTP " + r.status);
       return r.json();
     }).then(function (d) {
-      if (!data || d.generated_at !== shownAt) { data = d; render(); } else tickClock();
+      if (!data || d.generated_at !== shownAt) { data = freshen(d); render(); } else tickClock();
     }).catch(function () {
       if (first || !data) root.innerHTML = '<p class="chdt-error"><b>The dashboard data did not load.</b> Check your connection and reload the page. If it keeps happening, the data server may be busy for a few minutes.</p>' +
         INTRO_ORDER.map(function (k) { return '<section class="chdt-intro-sec">' + INTRO[k] + '</section>'; }).join("");

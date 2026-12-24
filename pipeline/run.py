@@ -38,6 +38,7 @@ HERE = Path(__file__).resolve().parent
 NY = ZoneInfo("America/New_York")
 UTC = dt.timezone.utc
 SCHEMA = 1
+HISTORY_V = 2
 OPEN_MIN = 9 * 60 + 30
 
 TOOL = {
@@ -63,9 +64,10 @@ TOOL_CONFIG = {
 
 DEFAULTS = {
     "featured_per_day": 6, "featured_per_run": 3, "featured_min_price": 20, "featured_max_age_min": 30,
+    "late_after_min": 45,
     "orb_every_min_early": 15, "orb_early_until": "11:30", "orb_every_min_late": 60,
     "universe_max_age_days": 7,
-    "news_hours": 36, "news_filing_hours": 168, "news_max_items": 30, "news_max_tickers": 14,
+    "news_hours": 36, "news_filing_hours": 168, "news_max_items": 30, "news_max_filings": 6, "news_max_tickers": 14,
     "news_core": ["SPY", "QQQ", "AAPL", "MSFT", "NVDA", "AMZN", "TSLA"],
     "earnings_tickers": ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA"], "earnings_max": 10,
     "congress_every_hours": 3, "congress_fetch_per_run": 10, "congress_keep": 40,
@@ -206,7 +208,7 @@ def score(plan, day, last_slot):
 
 
 def totals(signals):
-    done = [s for s in signals if s.get("result") and s["result"].get("R") is not None]
+    done = [s for s in signals if s.get("result") and s["result"].get("R") is not None and not s.get("late")]
     n = len(done)
     if not n:
         return {"signals": 0}
@@ -481,6 +483,7 @@ class Run:
             return self.demo_results()
         hist = read_json(self.public / "history.json", {"days": []}) or {"days": []}
         known = {d["date"]: d for d in hist["days"]}
+        current = hist.get("v") == HISTORY_V  # else write the public rows of every day again
         files = sorted((self.trader / "signals").glob("*.json"))[-self.settings["results_days_back"]:]
         dates = [f.stem for f in files]
         if self.phase == "after_close" and self.today not in dates:
@@ -496,8 +499,10 @@ class Run:
             doc = read_json(self.signals_path(date), {"date": date, "signals": []}) or {"date": date, "signals": []}
             fired = [s for s in doc["signals"] if s.get("status") == "triggered" and s.get("plan")]
             todo = [s for s in fired if not (s.get("result") or {}).get("outcome")]
-            if date in known and (not todo or doc.get("score_tries", 0) >= 8):
+            if date in known and current and (not todo or doc.get("score_tries", 0) >= 8):
                 continue
+            for s in fired:
+                s["late"] = self.posted_late(s, date)
             if todo:
                 self.score_day(date, todo, closes)
                 doc["score_tries"] = doc.get("score_tries", 0) + 1
@@ -505,11 +510,20 @@ class Run:
             self.publish_day(date, doc, known)
             did = True
         if did:
+            hist["v"] = HISTORY_V
             hist["days"] = sorted(known.values(), key=lambda d: d["date"])[-self.settings["results_keep_days"]:]
             write_json(self.public / "history.json", hist, compact=True)
         if self.today in known and self.phase == "after_close":
             self.state["results_for"] = self.today
         return did
+
+    def posted_late(self, s, date):
+        """True when a signal reached the page long after its entry. It is listed, but not counted."""
+        added, entry = parse_iso(s.get("added_at")), (s.get("plan") or {}).get("entry_time")
+        if not added or not entry:
+            return False
+        ny = added.astimezone(NY)
+        return ny.date().isoformat() != date or ny.hour * 60 + ny.minute - hm(entry) > self.settings["late_after_min"]
 
     def score_day(self, date, signals, closes):
         tm = load_module("timemachine", TOOL["tm"])
@@ -545,7 +559,7 @@ class Run:
                 p, r = s.get("plan") or {}, s.get("result") or {}
                 rows.append({"symbol": s["symbol"], "entry": p.get("entry"), "stop": p.get("stop"),
                              "target": p.get("target"), "entry_time": p.get("entry_time"),
-                             "outcome": r.get("outcome"), "R": r.get("R")})
+                             "outcome": r.get("outcome"), "R": r.get("R"), "late": bool(s.get("late"))})
         known[date] = {"date": date, "summary": day["summary"], "orb_hits": hits, "signals": rows}
 
     def demo_results(self):
@@ -694,7 +708,7 @@ class Run:
     def public_signal(self, s):
         out = {"symbol": s["symbol"], "name": self.names.get(s["symbol"]), "status": s.get("status"),
                "scan": s.get("scan")}
-        for k in ("reason", "entry", "plan", "tm", "result"):
+        for k in ("reason", "entry", "plan", "tm", "result", "late"):
             if s.get(k) is not None:
                 out[k] = s[k]
         return out
@@ -731,10 +745,10 @@ class Run:
         signals = {"date": self.today, "items": [self.public_signal(s) for s in sig["signals"]]}
         hist = read_json(self.public / "history.json", {"days": []}) or {"days": []}
         days = hist.get("days") or []
-        all_sig = [{"result": {"outcome": x["outcome"], "R": x["R"]}} for d in days for x in d["signals"]
-                   if x.get("R") is not None]
+        all_sig = [{"result": {"outcome": x["outcome"], "R": x["R"]}, "late": x.get("late")}
+                   for d in days for x in d["signals"] if x.get("R") is not None]
         curve = [{"date": d["date"], "symbol": x["symbol"], "R": x["R"], "outcome": x.get("outcome")}
-                 for d in days for x in d["signals"] if x.get("R") is not None]
+                 for d in days for x in d["signals"] if x.get("R") is not None and not x.get("late")]
         results = {"demo": bool(hist.get("demo")), "totals": totals(all_sig), "days_tracked": len(days),
                    "recent": list(reversed(days[-st["public_results_days"]:])), "curve": curve[-500:]}
         news = read_json(self.trader / "news.json", {}) or {}
@@ -748,7 +762,11 @@ class Run:
                           "link": it.get("link"), "time": it.get("time"), "tags": it.get("tags"),
                           "kind": it.get("kind"), "source": it.get("source"), "form": it.get("form")})
         items.sort(key=lambda x: x.get("time") or "", reverse=True)
-        news_out = {"checked": news.get("checked"), "items": items[:st["news_max_items"]]} if news else None
+        # headlines come by the hour and filings by the week: keep room for the newest filings
+        filings = [x for x in items if x.get("kind") == "filing"][:st["news_max_filings"]]
+        heads = [x for x in items if x.get("kind") != "filing"][:st["news_max_items"] - len(filings)]
+        items = sorted(heads + filings, key=lambda x: x.get("time") or "", reverse=True)
+        news_out = {"checked": news.get("checked"), "items": items} if news else None
         earn = read_json(self.trader / "earnings.json", {}) or {}
         earnings = []
         for co in earn.get("companies") or []:

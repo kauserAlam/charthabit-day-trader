@@ -3,6 +3,7 @@
   "featured_per_run": 3,
   "featured_min_price": 20,
   "featured_max_age_min": 30,
+  "late_after_min": 45,
   "orb_every_min_early": 15,
   "orb_early_until": "11:30",
   "orb_every_min_late": 60,
@@ -10,6 +11,7 @@
   "news_hours": 36,
   "news_filing_hours": 168,
   "news_max_items": 30,
+  "news_max_filings": 6,
   "news_max_tickers": 14,
   "news_core": [
     "SPY",
