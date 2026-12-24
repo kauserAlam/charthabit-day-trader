@@ -1,34 +1,61 @@
 name: Dashboard data
 
 # Runs the tools and publishes public/latest.json on the "data" branch,
-# which the charthabit.com page reads. Times here are UTC.
+# which the charthabit.com page reads.
+#
+# How it keeps time: each run queues the next one (step "Queue the next run"),
+# and an environment with a wait timer holds it until its turn. No machine is
+# running while it waits. pipeline/next_run.py decides the times: every 15 minutes
+# while the NYSE is open, after the close, and every few hours at weekends.
+# The schedule below only restarts that chain if it ever stops, because GitHub
+# delays or drops most scheduled runs of a small repository.
+#
+# Needs four environments (Settings, Environments), each with only a wait timer:
+#   wait-5m = 5, wait-15m = 15, wait-1h = 60, wait-4h = 240 minutes
 on:
   schedule:
-    - cron: "*/15 12-21 * * 1-5"   # every 15 min, Mon-Fri, covers 7-8 AM to 4:45-5:45 PM New York
-    - cron: "40 22 * * 1-5"        # one more run after the close
-    - cron: "20 */4 * * 0,6"       # weekends: news and Congress filings every 4 hours
-  workflow_dispatch: {}
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+    inputs:
+      wait:
+        description: "Environment that holds this run (leave empty to run now)"
+        default: ""
+      queued_at:
+        description: "Set by the chain"
+        default: ""
   push:
     branches: [main]
-    paths: ["pipeline/**", ".github/workflows/dashboard.yml"]
+    paths: ["pipeline/**", "trader-*/*.py", ".github/workflows/dashboard.yml"]
 
 permissions:
   contents: write
-
-concurrency:
-  group: dashboard-data
-  cancel-in-progress: false
+  actions: write
 
 jobs:
+  wait:
+    name: Wait for the next slot
+    if: ${{ inputs.wait != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+    environment: ${{ inputs.wait }}
+    steps:
+      - run: echo "The wait is over"
+
   update:
+    needs: wait
+    if: ${{ !cancelled() && needs.wait.result != 'failure' }}
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    concurrency:
+      group: dashboard-data
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
 
       - name: Get the data branch
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           url="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           if git ls-remote --exit-code --heads "$url" data >/dev/null 2>&1; then
@@ -37,19 +64,51 @@ jobs:
             mkdir data && git -C data init --quiet -b data && git -C data remote add origin "$url"
           fi
 
+      - name: Is there work now, and when is the next slot
+        id: plan
+        env:
+          WAITED: ${{ inputs.wait }}
+          QUEUED_AT: ${{ inputs.queued_at }}
+          FORCE: ${{ (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.wait == '')) && '--force' || '' }}
+        run: python3 pipeline/next_run.py --home data --waited "$WAITED" --queued-at "$QUEUED_AT" $FORCE | tee -a "$GITHUB_OUTPUT"
+
+      - name: Queue the next run
+        if: ${{ steps.plan.outputs.next != '' }}
+        env:
+          NEXT: ${{ steps.plan.outputs.next }}
+        run: |
+          waiting=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow dashboard.yml --limit 20 --json databaseId,status \
+            --jq "[.[] | select(.databaseId != $GITHUB_RUN_ID and (.status == \"waiting\" or .status == \"queued\" or .status == \"pending\"))] | length")
+          if [ "${waiting:-0}" -gt 0 ]; then
+            echo "A run is already waiting for its turn"
+          else
+            gh workflow run dashboard.yml --repo "$GITHUB_REPOSITORY" --ref main -f wait="$NEXT" -f queued_at="$(date +%s)"
+          fi
+
       - name: Install pdftotext (reads the Congress reports)
+        if: ${{ steps.plan.outputs.due == 'true' }}
         run: command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils >/dev/null)
 
       - name: Run the tools
+        if: ${{ steps.plan.outputs.due == 'true' }}
         env:
-          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          # SEC EDGAR asks every program for a name and a contact address. The site's public address
+          # is enough; the secret can replace it.
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || 'ChartHabit hi@charthabit.com' }}
         run: python3 pipeline/run.py --home data
 
       - name: Publish the data
+        if: ${{ steps.plan.outputs.due == 'true' }}
         run: |
           cd data
+          git config user.name "charthabit-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
-          git -c user.name="charthabit-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit --quiet -m "data $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push --quiet origin data
+          git commit --quiet -m "data $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push --quiet origin data || {
+            git fetch --quiet --depth 1 origin data
+            git reset --soft FETCH_HEAD
+            git commit --quiet -m "data $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push --quiet origin data
+          }

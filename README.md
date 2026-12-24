@@ -17,7 +17,8 @@ scoring and the WordPress page are this repo's additions.
 
 | Part | What it does |
 | --- | --- |
-| `.github/workflows/dashboard.yml` | Runs on a schedule (every 15 minutes on US trading days, every 4 hours on weekends). |
+| `.github/workflows/dashboard.yml` | Runs every 15 minutes while the NYSE is open, before the open, after the close and every 4 hours at weekends. Each run queues the next one, and an environment with a wait timer holds it, because GitHub drops most cron runs. |
+| `pipeline/next_run.py` | The timetable in New York time, with holidays and early closes. |
 | `pipeline/run.py` | Decides what to run at that New York time, runs the tools, scores the signals after the close, writes `public/latest.json` to the `data` branch. |
 | `pipeline/settings.json`, `pipeline/focus.txt` | How many signals a day, how often to scan, which stocks are featured first. |
 | `wordpress/charthabit-dashboard.html` | The WordPress "Custom HTML" block: a few lines that load `desk.js` and `desk.css` from this repo through jsDelivr. |
@@ -31,10 +32,12 @@ them for download instead.
 
 ## Setup
 
-1. Repo Settings, Secrets and variables, Actions: add the secret `SEC_USER_AGENT`
-   with a name and email, like `Your Name you@example.com`. SEC EDGAR requires it;
-   without it the earnings and 8-K parts are skipped.
-2. Paste `wordpress/charthabit-dashboard.html` into one Custom HTML block on a
+1. SEC EDGAR asks every program for a name and a contact address. The workflow sends
+   the site's public address; the repository secret `SEC_USER_AGENT` (`Your Name you@example.com`)
+   replaces it.
+2. Repo Settings, Environments: four environments, each with only a wait timer: `wait-5m` (5 minutes),
+   `wait-15m` (15), `wait-1h` (60) and `wait-4h` (240). Then run the workflow once by hand; it keeps itself going.
+3. Paste `wordpress/charthabit-dashboard.html` into one Custom HTML block on a
    WordPress page. The block loads the page from a fixed commit, so a later push never
    changes the live page by surprise. To ship a new design, put the new
    commit hash (or a tag) after the @ in both lines of that block.
@@ -43,6 +46,8 @@ them for download instead.
 
 - Prices come from Yahoo Finance's free, unofficial endpoints. They can lag,
   change or rate-limit, and their terms are written for personal use.
+- Only breakouts from the last 30 minutes become signals, so a late scan never shows a
+  morning breakout as if it were new.
 - Results: from the bar after the entry, the stop is checked before the target in
   every 5-minute bar (a bar that touches both counts as the stop), else the price
   at 3:55 PM New York. A gap through the stop still counts as -1R.

@@ -62,7 +62,7 @@ TOOL_CONFIG = {
 }
 
 DEFAULTS = {
-    "featured_per_day": 6, "featured_per_run": 3, "featured_min_price": 20,
+    "featured_per_day": 6, "featured_per_run": 3, "featured_min_price": 20, "featured_max_age_min": 30,
     "orb_every_min_early": 15, "orb_early_until": "11:30", "orb_every_min_late": 60,
     "universe_max_age_days": 7,
     "news_hours": 36, "news_filing_hours": 168, "news_max_items": 30, "news_max_tickers": 14,
@@ -70,7 +70,7 @@ DEFAULTS = {
     "earnings_tickers": ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA"], "earnings_max": 10,
     "congress_every_hours": 3, "congress_fetch_per_run": 10, "congress_keep": 40,
     "public_scan_hits": 40, "public_results_days": 20, "results_keep_days": 250,
-    "max_run_seconds": 1080,
+    "results_days_back": 12, "max_run_seconds": 780,
 }
 
 # The October 19 2026 example of day-trader-skill, offline, for --demo.
@@ -394,6 +394,11 @@ class Run:
         if room <= 0:
             return
         hits = [h for h in orb.get("hits", []) if h.get("symbol") and h["symbol"] not in have]
+        if not self.demo:
+            # A signal has to reach the page while it is still fresh. A scan that comes late in the
+            # day still lists the morning's breakouts, but never presents them as new signals.
+            minute = self.ny.hour * 60 + self.ny.minute
+            hits = [h for h in hits if h.get("at") and minute - hm(h["at"]) <= self.settings["featured_max_age_min"]]
         focus = set()
         try:
             with open(HERE / "focus.txt", encoding="utf-8") as fh:
@@ -464,45 +469,84 @@ class Run:
             }
         return rec
 
+    def closes_on(self, date):
+        """Minutes after midnight (New York) of the close on that date: 16:00, or 13:00 on an early close."""
+        c = self.tool("clock", ["clock", "--json", "--now", date + " 12:00"]) or {}
+        return hm(c.get("closes") or "16:00")
+
     def do_results(self):
+        """Score every featured signal on the day's real bars, today's after the close and any
+        earlier day that still has a signal without a result."""
         if self.demo:
             return self.demo_results()
-        if self.phase != "after_close" or self.state.get("results_for") == self.today:
-            return False
-        closes = hm(self.clock.get("closes") or "16:00")
-        if self.ny.hour * 60 + self.ny.minute < closes + 5:
-            return False
-        doc = read_json(self.signals_path(), {"date": self.today, "signals": []})
-        tm = load_module("timemachine", TOOL["tm"])
-        last = min(flat_slot(TOOL_CONFIG["flat_by"]), (closes - OPEN_MIN) // 5 - 1)
-        for s in doc["signals"]:
-            if s.get("status") != "triggered" or not s.get("plan"):
+        hist = read_json(self.public / "history.json", {"days": []}) or {"days": []}
+        known = {d["date"]: d for d in hist["days"]}
+        files = sorted((self.trader / "signals").glob("*.json"))[-self.settings["results_days_back"]:]
+        dates = [f.stem for f in files]
+        if self.phase == "after_close" and self.today not in dates:
+            dates.append(self.today)  # a day without a signal is part of the record too
+        did = False
+        for date in dates:
+            if date > self.today:
                 continue
+            closes = self.closes_on(date)
+            if date == self.today and not (self.phase == "after_close"
+                                           and self.ny.hour * 60 + self.ny.minute >= closes + 5):
+                continue
+            doc = read_json(self.signals_path(date), {"date": date, "signals": []}) or {"date": date, "signals": []}
+            fired = [s for s in doc["signals"] if s.get("status") == "triggered" and s.get("plan")]
+            todo = [s for s in fired if not (s.get("result") or {}).get("outcome")]
+            if date in known and (not todo or doc.get("score_tries", 0) >= 8):
+                continue
+            if todo:
+                self.score_day(date, todo, closes)
+                doc["score_tries"] = doc.get("score_tries", 0) + 1
+                write_json(self.signals_path(date), doc)
+            self.publish_day(date, doc, known)
+            did = True
+        if did:
+            hist["days"] = sorted(known.values(), key=lambda d: d["date"])[-self.settings["results_keep_days"]:]
+            write_json(self.public / "history.json", hist, compact=True)
+        if self.today in known and self.phase == "after_close":
+            self.state["results_for"] = self.today
+        return did
+
+    def score_day(self, date, signals, closes):
+        tm = load_module("timemachine", TOOL["tm"])
+        utc_now = self.now.replace(tzinfo=None)  # the Time Machine works with plain UTC times
+        last = min(flat_slot(TOOL_CONFIG["flat_by"]), (closes - OPEN_MIN) // 5 - 1)
+        for s in signals:
             try:
                 text = tm.fetch_chart(s["symbol"])
-                _, bars, _ = tm.parse_bars(tm.chart_result(text, s["symbol"]), self.now)
-                day = tm.split_sessions(bars).get(self.today, {})
-                lp = min(last, flat_slot(s["plan"].get("flat_by") or TOOL_CONFIG["flat_by"]))
-                s["result"] = score(s["plan"], day, lp)
+                _, bars, _ = tm.parse_bars(tm.chart_result(text, s["symbol"]), utc_now)
+                day = tm.split_sessions(bars).get(date, {})
+                res = score(s["plan"], day, min(last, flat_slot(s["plan"].get("flat_by") or TOOL_CONFIG["flat_by"])))
+                if res is None:
+                    self.err("results", "%s %s: no bars after the entry yet" % (date, s["symbol"]))
+                elif res["outcome"] == "close" and not res.get("complete"):
+                    self.err("results", "%s %s: the last bar of the day is not in yet" % (date, s["symbol"]))
+                else:
+                    s["result"] = res
             except Exception as e:
-                self.err("results", "%s: %s" % (s["symbol"], e))
+                self.err("results", "%s %s: %s" % (date, s["symbol"], e))
             time.sleep(0.5)
-        write_json(self.signals_path(), doc)
+
+    def publish_day(self, date, doc, known):
         orb = read_json(self.trader / "orb.json", {}) or {}
-        day = {"date": self.today, "signals": [self.public_signal(s) for s in doc["signals"]],
-               "orb_hits": len(orb.get("hits") or []) if self.state.get("orb_for") == self.today else None}
-        day["summary"] = totals(doc["signals"])
-        write_json(self.public / "results" / ("%s.json" % self.today), day, compact=True)
-        hist = read_json(self.public / "history.json", {"days": []}) or {"days": []}
-        hist["days"] = [d for d in hist["days"] if d["date"] != self.today]
-        hist["days"].append({"date": self.today, "summary": day["summary"], "orb_hits": day["orb_hits"],
-                             "signals": [{"symbol": s["symbol"], "outcome": (s.get("result") or {}).get("outcome"),
-                                          "R": (s.get("result") or {}).get("R")} for s in doc["signals"]
-                                         if s.get("status") == "triggered"]})
-        hist["days"] = sorted(hist["days"], key=lambda d: d["date"])[-self.settings["results_keep_days"]:]
-        write_json(self.public / "history.json", hist, compact=True)
-        self.state["results_for"] = self.today
-        return True
+        hits = (known.get(date) or {}).get("orb_hits")
+        if (orb.get("as_of") or "")[:10] == date:
+            hits = len(orb.get("hits") or [])
+        day = {"date": date, "signals": [self.public_signal(s) for s in doc["signals"]], "orb_hits": hits,
+               "summary": totals(doc["signals"])}
+        write_json(self.public / "results" / ("%s.json" % date), day, compact=True)
+        rows = []
+        for s in doc["signals"]:
+            if s.get("status") == "triggered":
+                p, r = s.get("plan") or {}, s.get("result") or {}
+                rows.append({"symbol": s["symbol"], "entry": p.get("entry"), "stop": p.get("stop"),
+                             "target": p.get("target"), "entry_time": p.get("entry_time"),
+                             "outcome": r.get("outcome"), "R": r.get("R")})
+        known[date] = {"date": date, "summary": day["summary"], "orb_hits": hits, "signals": rows}
 
     def demo_results(self):
         """Demo only: the TSLA opening-range rule on its past sessions, from the Time Machine's history."""
