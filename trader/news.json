@@ -1,7 +1,87 @@
 {
- "checked": "2026-12-25T05:22:52.136465+00:00",
+ "checked": "2026-12-25T09:21:16.978516+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:db32835c-bcf6-3384-8370-1284335bcaa4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
+   "summary": "Asian markets were mixed Friday as investors weighed an extension of the US-China trade detente against renewed tensions over semiconductor chip exports, with Christmas holidays keeping trade volumes thin.Markets in Hong Kong, Seoul and several other Asian financial hubs were closed for Christmas, leaving investors with few chances to react to the latest developments.",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-mixed-us-china-030233380.html?.tsrc=rss",
+   "time": "2026-12-25T08:58:59+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:21afcccb-18d1-3bd4-8b69-37e9c0535623",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Bitcoin Has Never Done This Before. Could This Be the Biggest \"Buy\" Signal Ever?",
+   "summary": "Could Bitcoin recover in 2027?",
+   "link": "https://www.fool.com/investing/2026/12/25/bitcoin-has-never-done-this-before-could-this-be-the-biggest-buy-signal-ever/?.tsrc=rss",
+   "time": "2026-12-25T08:20:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:dcbb34c8-7630-300e-b446-2bec3d327f8f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Bull of the Day: Marvell Technology (MRVL)",
+   "summary": "With analysts continuing to raise their earnings expectations, Marvell stock deserves a closer look as a potential AI infrastructure rebound candidate.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/bull-day-marvell-technology-mrvl-080000047.html?.tsrc=rss",
+   "time": "2026-12-25T08:00:00+00:00",
+   "touches": [
+    "AMZN",
+    "META",
+    "MSFT"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:019e7d89-8966-313c-9507-9d94fb4ce430",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
+   "summary": "If the investor is right about artificial intelligence, who's going to fuel the chipmaker's growth?",
+   "link": "https://www.fool.com/investing/2026/12/25/michael-burry-just-bought-broadcom-stock-and-got-out-of-nvidia-here-s-what-i-think-about-broadcom/?.tsrc=rss",
+   "time": "2026-12-25T06:31:02+00:00",
+   "touches": [
+    "AVGO",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:76c6af31-f8e8-3813-8520-660319262f56",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Nvidia Stock Down 25% as Revenue Nearly Doubles: Shay Boloor Says Investors Pay '60% Less' Per Revenue Dollar Than at Start of 2026",
+   "summary": "Nvidia Corp. (NASDAQ:NVDA) has bounced from its December low after testing its rising 200-week moving average for the first time since the artificial intelligence bull market began, Futurum Equities’ Shay Boloor noted on Thursday. Revenue Doubles, Valuation Shrinks “You’re essentially paying 60% less for every dollar of Nvidia’s revenue than you were coming into 2026,” the tech analyst said. Nvidia is down about 25% so far this year despite more than doubling its third-quarter revenue to $115.84",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-down-25-revenue-061825046.html?.tsrc=rss",
+   "time": "2026-12-25T06:18:25+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:b551fcc2-4db8-3da8-9c7c-8465aafc6638",
    "source": "Yahoo Finance",
@@ -13,6 +93,21 @@
    "time": "2026-12-25T04:50:01+00:00",
    "touches": [
     "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9706f0af-3b6a-39f8-af86-305114fcab0e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "Trump Moves to Curb White-Collar Job Offshoring, Puts Kroger, Microsoft Under Scrutiny",
+   "summary": "President Donald Trump signed a presidential memorandum on Thursday directing his administration to identify measures that could discourage or prohibit white-collar job offshoring by federal contractors and subcontractors. The directive calls for an assessment of the economic impact of overseas outsourcing, including potential losses in U.S. employment and wages. It also seeks to identify presidential authorities that could be used to restrict the practice. Kroger’s Overseas Expansion Puts Corpo",
+   "link": "https://finance.yahoo.com/economy/policy/articles/trump-moves-curb-white-collar-044240702.html?.tsrc=rss",
+   "time": "2026-12-25T04:42:40+00:00",
+   "touches": [
+    "MSFT"
    ],
    "tags": [],
    "new": true
@@ -77,21 +172,6 @@
    "time": "2026-12-25T03:05:01+00:00",
    "touches": [
     "TSLA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:db32835c-bcf6-3384-8370-1284335bcaa4",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
-   "summary": "Asian markets were mixed Friday as investors weighed an extension of the US-China trade detente against renewed tensions over semiconductor chip exports, with Christmas holidays keeping trade volumes thin.Markets in Hong Kong, Seoul and several other regional financial hubs were closed for Christmas, leaving investors with few chances to react to the latest developments.",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-mixed-us-china-030233380.html?.tsrc=rss",
-   "time": "2026-12-25T03:02:33+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -378,21 +458,6 @@
    "new": true
   },
   {
-   "id": "rss:8e926a52-0ecc-361e-8584-b4142543cb31",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "The 1 Number I'm Watching to See if Enterprise Products Can Keep Raising Its Payout in 2027",
-   "summary": "This midstream company can easily cover its big distributions.",
-   "link": "https://www.fool.com/investing/2026/12/24/the-1-number-im-watching-to-see-if-enterprise-products-can-keep-raising-its-payout-in-2027/?.tsrc=rss",
-   "time": "2026-12-24T22:05:02+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:755d6761-5e84-39f7-88e8-7b5ffa4f2143",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -417,23 +482,7 @@
    "link": "https://www.fool.com/investing/2026/12/24/big-tech-is-dragging-the-market-lower-heres-why-that-matters-for-your-etf-portfolio/?.tsrc=rss",
    "time": "2026-12-24T21:57:02+00:00",
    "touches": [
-    "MSFT",
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:1bab3b55-74fb-39b1-8509-e1ae0fb2f5ff",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Centrus Energy vs. Nano Nuclear: Which Nuclear Stock Has the Clearer Path in 2027?",
-   "summary": "Which of these fallen nuclear stocks has a better shot at a comeback?",
-   "link": "https://www.fool.com/investing/2026/12/24/centrus-energy-vs-nano-nuclear-which-nuclear-stock-has-the-clearer-path-in-2027/?.tsrc=rss",
-   "time": "2026-12-24T21:50:02+00:00",
-   "touches": [
-    "NVDA"
+    "MSFT"
    ],
    "tags": [],
    "new": true
@@ -1668,23 +1717,6 @@
    "new": true
   },
   {
-   "id": "rss:493ffa16-0ced-3286-a17f-5b344ff41369",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year",
-   "summary": "AMD's CEO cashed out part of her stake just before the shares kept climbing, and the chipmaker says demand outruns supply. Does the insider sale signal caution, or does the real risk lurk elsewhere in the AI trade?",
-   "link": "https://247wallst.com/investing/2026/12/24/amd-ceo-lisa-su-sold-40000-shares-at-about-411-this-month-now-the-stock-trades-near-490-and-is-up-129-this-year/?.tsrc=rss",
-   "time": "2026-12-24T15:51:04+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:e25c94bb-6dad-3cbb-b320-17019369b5e3",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1858,21 +1890,6 @@
    "new": true
   },
   {
-   "id": "rss:304f6fc7-1f0a-364e-a9a9-5eb79e7f4c04",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "Microsoft (MSFT) Rents US Data Center AI Capacity To Chinese Firms",
-   "summary": "Microsoft (NasdaqGS:MSFT) is renting large-scale AI computing from U.S. data centers to Chinese firms despite ongoing export controls. The company has been asked to join a new U.S. backed consortium focused on countering Chinese AI infrastructure investments in other countries. A Microsoft backed AI chip startup has warned that current U.S. policy and domestic data center limits may weaken U.S. AI advantages. These moves around cross border AI access and the proposed consortium only capture...",
-   "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-rents-us-data-151019820.html?.tsrc=rss",
-   "time": "2026-12-24T15:10:19+00:00",
-   "touches": [
-    "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:bad0a6c6-c12c-4211-bedc-07570c19d02d",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1950,9 +1967,7 @@
    "link": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html?.tsrc=rss",
    "time": "2026-12-24T14:57:02+00:00",
    "touches": [
-    "AAPL",
-    "META",
-    "MSFT"
+    "AAPL"
    ],
    "tags": [],
    "new": true
@@ -2050,21 +2065,6 @@
    "tags": [
     "people"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:0b6378fb-862e-3a56-8c04-2dba06eab952",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "CoreWeave's $846 Million Interest Bill Decides Its Recovery",
-   "summary": "If you own CoreWeave, Wednesday brought some relief, because the stock rose about 6.6% and closed near $56. But it rose along with other tech stocks, and one good day does nothing to the bill that decides whether this stock recovers. CoreWeave pays a lot of interest on the money it borrowed to build, and right now the profit from running its business covers only a small part of it.",
-   "link": "https://www.trefis.com/stock/crwv/articles/638285/coreweave-s-846-million-interest-bill-decides-its-recovery/2026-12-24?.tsrc=rss",
-   "time": "2026-12-24T14:20:04+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
    "new": true
   },
   {
