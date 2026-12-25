@@ -1,18 +1,26 @@
 {
- "generated_at": "2026-12-24T22:32:59Z",
- "phase": "after_close",
+ "generated_at": "2026-12-25T05:20:53Z",
+ "phase": "closed",
  "ran": [
   {
    "job": "clock",
    "seconds": 0.1
   },
   {
+   "job": "daily",
+   "seconds": 118.9
+  },
+  {
    "job": "news",
-   "seconds": 38.8
+   "seconds": 7.6
+  },
+  {
+   "job": "earnings",
+   "seconds": 6.4
   },
   {
    "job": "congress",
-   "seconds": 1.0
+   "seconds": 0.3
   }
  ],
  "errors": []
