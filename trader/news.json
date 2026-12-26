@@ -1,7 +1,165 @@
 {
- "checked": "2026-12-25T21:22:33.230742+00:00",
+ "checked": "2026-12-26T01:22:57.726034+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:372ba1ab-aa49-31f3-9f30-1e5719128c3f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
+   "summary": "SpaceX is a remarkable business, but a $1.9 trillion starting price makes it a tough engine for a $300-a-month millionaire plan.",
+   "link": "https://www.fool.com/investing/2026/12/25/could-investing-usd300-a-month-in-spacex-help-you-retire-a-millionaire/?.tsrc=rss",
+   "time": "2026-12-26T00:20:02+00:00",
+   "touches": [
+    "NVDA",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6eecb7fb-c8e1-34fd-b284-af4fa7f1e29b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "WMT",
+   "title": "Walmart’s pricing controversy is now under federal scrutiny",
+   "summary": "Two shoppers, same aisle, different totals at checkout.",
+   "link": "https://www.thestreet.com/retail/walmart-ftc-personalized-pricing-inquiry?.tsrc=rss",
+   "time": "2026-12-25T23:17:00+00:00",
+   "touches": [
+    "WMT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:0be8e121-2b55-334c-9ba3-8f5b406c154b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth",
+   "summary": "Broadcom recently reported AI semiconductor sales of $22.3b for its latest quarter, up 245% year over year, and guided that AI chips will contribute $26.0b of the roughly $38.7b expected next quarter. The firm is pairing that AI accelerator surge with deeper software reach, rolling out continuous security features for TrueSource Data Services that tie Broadcom into customers' open source data engines and hybrid cloud estates. We will look at how Broadcom's investment narrative is affected by...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-broadcom-avgo-ai-230904051.html?.tsrc=rss",
+   "time": "2026-12-25T23:09:04+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f32d384f-6ecb-3a19-86e4-cd4cc97a48d7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
+   "summary": "Offering a solid yield and consistent dividend growth, NextEra remains a standout among utility stocks.",
+   "link": "https://www.fool.com/investing/2026/12/25/heres-what-10000-in-nextera-energy-would-pay-you-in-dividends-in-2027/?.tsrc=rss",
+   "time": "2026-12-25T22:50:01+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:a40638d5-e953-3922-b960-d034389ec155",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+   "summary": "At 18.7 times projected earnings, this stock trades at a discount to its five-year average.",
+   "link": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/?.tsrc=rss",
+   "time": "2026-12-25T22:25:01+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:d1ed574c-4403-3f99-9d71-19d618d733b7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+   "summary": "You could see your investment grow to over $450,000.",
+   "link": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
+   "time": "2026-12-25T22:25:01+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:7c7a2354-2ebe-315e-8110-0a61d22283ae",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?",
+   "summary": "Broadcom has rolled out new continuous security features for its TrueSource Data Services portfolio, aiming to harden open source data engines like Postgres, MySQL, Valkey, DocumentDB, and RabbitMQ across hybrid cloud environments using curated distributions, automated CVE scanning, and SLSA Level 3 clean-room builds. The expanded TrueSource platform links database security, encryption, and lifecycle management across Kubernetes and VMware Cloud Foundation, which reinforces Broadcom’s role...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ai-chip-growth-require-action-220749950.html?.tsrc=rss",
+   "time": "2026-12-25T22:07:49+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d8ae1a59-8812-31d8-8107-905cfec437b2",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic",
+   "summary": "Amazon.com (NasdaqGS: AMZN) has cancelled the planned release of Artificial, a US$45 million biopic on OpenAI CEO Sam Altman. The film was in development for Amazon's Prime Video unit and had been expected to anchor a new slate of AI themed originals. The decision comes as OpenAI increases its use of Amazon Web Services for cloud infrastructure under an expanded commercial agreement. The cancellation of Artificial and the deepening OpenAI and AWS relationship sit alongside other shifts our...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-cancels-45-220707874.html?.tsrc=rss",
+   "time": "2026-12-25T22:07:07+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:287dcbd0-5b3d-3804-9429-df2937e686cf",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Billionaire George Soros’ Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+   "summary": "Soros Fund Management quietly rebalanced two giants of the AI trade last quarter, loading up on one and trimming the other. The numbers behind the shift reveal a growth-versus-price bet, and a catch that every follower should weigh.",
+   "link": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/?.tsrc=rss",
+   "time": "2026-12-25T21:48:35+00:00",
+   "touches": [
+    "AAPL",
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2116704b-8101-3b4f-9b99-673fff3a301f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027",
+   "summary": "SpaceX stock could rally 56% in 2027 as Starlink expands globally and Elon Musk’s company accounts for nearly half of all successful orbital launches.",
+   "link": "https://beincrypto.com/wall-street-spacex-stock-prediction-2027-starlink/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "time": "2026-12-25T21:04:37+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:08d7b692-43ba-37d9-bab7-0e97314eba4a",
    "source": "Yahoo Finance",
@@ -304,40 +462,6 @@
    "new": true
   },
   {
-   "id": "rss:c81d54d5-04c9-33b8-a93c-97111f8b311c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
-   "summary": "Nvidia built the chips that launched the AI boom, yet three companies that assemble and connect them left it far behind this year. One of them still looks cheap, and its CFO just warned about a margin squeeze.",
-   "link": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/?.tsrc=rss",
-   "time": "2026-12-25T18:17:22+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:3f51a49c-c8e5-348c-907d-3ac42f5a5472",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Nvidia’s biggest bull resets his stock price target for 2027",
-   "summary": "Here is what could happen to Nvidia shares next.",
-   "link": "https://www.thestreet.com/investing/stocks/nvidias-biggest-bull-resets-his-stock-price-target-for-2027?.tsrc=rss",
-   "time": "2026-12-25T18:17:00+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "analyst"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:b538fd37-5c22-35e0-bee6-24874e563b00",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -348,23 +472,7 @@
    "time": "2026-12-25T18:03:01+00:00",
    "touches": [
     "AAPL",
-    "NVDA",
     "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:de1a9870-9f55-3dc6-ae6e-bc116aada78c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls",
-   "summary": "The prominent start-up and venture investor, who has long been bullish on Bitcoin, has begun to sour on the world's largest cryptocurrency.",
-   "link": "https://www.fool.com/investing/2026/12/25/shark-tank-star-kevin-o-leary-just-issued-a-blunt-warning-to-the-bitcoin-bulls/?.tsrc=rss",
-   "time": "2026-12-25T18:03:01+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -1370,8 +1478,7 @@
    "link": "https://www.tikr.com/blog/warning-for-anthropic-at-2-1-trillion-its-producing-risk-faster-than-we-can-assess-it-per-david-sacks?ref=yahoofinance&tlnk=yf-261225-fhp2hxvj&.tsrc=rss",
    "time": "2026-12-25T09:50:45+00:00",
    "touches": [
-    "AMZN",
-    "SPCX"
+    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -1423,21 +1530,6 @@
    "time": "2026-12-25T09:12:17+00:00",
    "touches": [
     "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:2f12d07b-b832-3803-9447-e711700b373a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "‘Fair and Non-Discriminatory’: India Defends Satellite Rules as Elon Musk’s SpaceX Awaits Starlink Launch Clearance",
-   "summary": "The Indian government defended its satellite communications rules as fair on Thursday, as Starlink, owned by Space Exploration Technologies Corp. (NASDAQ:SPCX), still awaits the spectrum it needs to begin commercial service. The defense followed a question in Parliament’s upper house about whether business interests were obstructing Starlink. The Department of Telecommunications \"has examined the allegations\" and found the framework \"fair and non-discriminatory,\" Minister of State for Communicat",
-   "link": "https://finance.yahoo.com/technology/articles/fair-non-discriminatory-india-defends-083730002.html?.tsrc=rss",
-   "time": "2026-12-25T08:37:30+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -1550,23 +1642,6 @@
     "TSLA"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:f593761f-72f6-3fd0-91fb-48ac16768d1f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "5 Stocks That Will Make You Rich Over the Next 5 Years",
-   "summary": "Wall Street anticipates further gains in US equities in 2027. However, Goldman Sachs Research predicts that earnings will contribute more than rising share prices to drive performance, with earnings growth slowing to a still respectable 11% from over 30% in 2026. Slowing data centre expenditure will also contribute to a slowdown in earnings growth, according […]",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html?.tsrc=rss",
-   "time": "2026-12-25T02:10:21+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [
-    "earnings"
-   ],
    "new": true
   },
   {
@@ -1815,7 +1890,6 @@
    "time": "2026-12-24T18:35:40+00:00",
    "touches": [
     "AAPL",
-    "AVGO",
     "NVDA"
    ],
    "tags": [
@@ -1883,23 +1957,6 @@
    ],
    "tags": [
     "deal"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:fa4b8d40-7873-3d90-9e8d-b400ad96d0e8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "What Next For Coherent Stock After The Jump?",
-   "summary": "Coherent stock rose 5.3% on Wednesday, December 23. The S&P 500 gained 0.8% that day, and other electronic components makers rose much less. The earnings calendar and S&P index announcements showed nothing for the company from December 20 to 23, and it filed nothing with the SEC on December 22 or 23. The bigger test is the company's next report, expected in February 2027, and whether revenue lands inside the range Coherent gave for the three months to December.",
-   "link": "https://www.trefis.com/stock/cohr/articles/638319/what-next-for-coherent-stock-after-the-jump/2026-12-24?.tsrc=rss",
-   "time": "2026-12-24T17:55:03+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "earnings"
    ],
    "new": true
   },
@@ -1988,21 +2045,6 @@
    "new": true
   },
   {
-   "id": "rss:b5929451-ed0e-32f5-aaaf-3888b356bdde",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Yorkville Ives Keeps $400 Apple Stock Target, Sees $75 a Share in AI",
-   "summary": "Apple rose 0.57% Thursday, leaving the target about 16% above the current price.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/yorkville-ives-keeps-400-apple-172807310.html?.tsrc=rss",
-   "time": "2026-12-24T17:28:07+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:153b2d8e-9ca5-3d1d-b46a-afcbc4389547",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2067,21 +2109,6 @@
    "new": true
   },
   {
-   "id": "rss:432f43e3-f138-3bff-a950-20aeb22f4600",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Sector Update: Tech Stocks Mixed Thursday Afternoon",
-   "summary": "Tech stocks were higher Thursday afternoon, with the State Street Technology Select Sector SPDR ETF",
-   "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-mixed-thursday-165842504.html?.tsrc=rss",
-   "time": "2026-12-24T16:58:42+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:5f24bc82-5d63-3a88-9b91-2e72e5d5e952",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2113,20 +2140,18 @@
    "new": true
   },
   {
-   "id": "rss:f6988e38-143d-3fce-b067-f4bdf16aad8e",
+   "id": "rss:5e776aad-1e2f-37f1-92c3-d9bfcebeae6a",
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "TSLA",
-   "title": "Musk: “Many Machines Are Needed to Make the Machines to Make the Machines.” Optimus Means Tesla Buys Machine Tools Too",
-   "summary": "Key TakeawaysGermany’s competition watchdog cleared Tesla to buy parts of EMAG, a German maker of high-precision machine tools. The deal is small for Tesla, but it shows that Optimus has to be a factory-building project before it can bring in revenue.",
-   "link": "https://www.tikr.com/blog/musk-many-machines-are-needed-to-make-the-machines-to-make-the-machines-optimus-means-tesla-buys-machine-tools-too?ref=yahoofinance&tlnk=yf-261225-qw8x5rrr&.tsrc=rss",
-   "time": "2026-12-24T16:49:34+00:00",
+   "title": "Musk Would “Be Disappointed” if Tesla Solar Isn’t in Volume Production Within 12 Months. Its Texas Plant Targets 2029",
+   "summary": "Key TakeawaysElon Musk said he’d be disappointed if Tesla’s solar business didn’t begin volume production within 12 months. That’s about a year ahead of the early-2029 start Tesla gave for its $10.",
+   "link": "https://www.tikr.com/blog/musk-would-be-disappointed-if-tesla-solar-isnt-in-volume-production-within-12-months-its-texas-plant-targets-2029?ref=yahoofinance&tlnk=yf-261225-vgr7jc82&.tsrc=rss",
+   "time": "2026-12-24T16:49:37+00:00",
    "touches": [
     "TSLA"
    ],
-   "tags": [
-    "deal"
-   ],
+   "tags": [],
    "new": true
   },
   {
@@ -2628,21 +2653,6 @@
    "tags": [
     "macro"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:ffbb31f7-eda0-3f86-8be8-5bd6ced2a5d1",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "WMT",
-   "title": "He Moves His $800,000 IRA to a Big-Box Retailer’s New Robo-Advisor at 64 and Saves $150,000 in Fees. The Robot Skips the Tax Plan He Needs Most",
-   "summary": "A retiree swaps his human advisor for a Walmart-backed robo-advisor and pockets a six-figure fee savings. Then he discovers what the algorithm never touches: a tax window that closes at 75 and a Medicare bill that arrives two years after his decisions.",
-   "link": "https://247wallst.com/personal-finance/2026/12/23/he-moves-his-800000-ira-to-a-big-box-retailers-new-robo-advisor-at-64-and-saves-150000-in-fees-the-robot-skips-the-tax-plan-he-needs-most/?.tsrc=rss",
-   "time": "2026-12-23T14:11:05+00:00",
-   "touches": [
-    "WMT"
-   ],
-   "tags": [],
    "new": true
   },
   {
