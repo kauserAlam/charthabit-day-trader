@@ -1,7 +1,157 @@
 {
- "checked": "2026-12-26T01:22:57.726034+00:00",
+ "checked": "2026-12-26T05:25:16.030982+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:b92409d7-a414-36dd-8431-aa3d220f43c4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.",
+   "summary": "Broadcom's growth in 2027 and 2028 will push the stock to new heights.",
+   "link": "https://www.fool.com/investing/2026/12/25/2027-is-about-to-be-a-banner-year-for-broadcom-the-time-to-buy-is-now/?.tsrc=rss",
+   "time": "2026-12-26T04:20:02+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:eebb9f35-35ba-3bc5-abaa-b1eb1e53c491",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Corning Hasn't Raised Its Dividend Since 2023. Here's What I Expect in 2027.",
+   "summary": "The specialty glass maker can easily afford a dividend increase, but management has other plans for the company's growing cash flow.",
+   "link": "https://www.fool.com/investing/2026/12/25/corning-hasn-t-raised-its-dividend-since-2023-here-s-what-i-expect-in-2027/?.tsrc=rss",
+   "time": "2026-12-26T04:12:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:3572f112-cc97-31c3-8a14-64b0486b3445",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "What Does Meta Platforms (META) Dutch Smart Glasses Ban Mean For AI?",
+   "summary": "Meta Platforms (NasdaqGS:META) has been ordered by a Dutch court to halt sales of its Ray-Ban and Oakley smart glasses in the Netherlands. The ruling cites serious privacy concerns and alleged breaches of the EU's GDPR linked to audio and video capture by the devices. The court also directed Meta to stop using recordings of Dutch residents from these glasses to train its AI models. The first Dutch court ban on Meta's smart glasses sales and AI data use is a key development to weigh alongside...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/does-meta-platforms-meta-dutch-040954869.html?.tsrc=rss",
+   "time": "2026-12-26T04:09:54+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [
+    "legal",
+    "halt"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:79c14cd0-02eb-300e-a399-63fcb6c2dd15",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "TSLA",
+   "title": "Tesla (TSLA) Could Top 500,000 Deliveries In Q4 2026",
+   "summary": "Tesla (NasdaqGS:TSLA) is projected to exceed 500,000 vehicle deliveries in Q4 2026 according to multiple industry analysts. Analyst projections suggest Q4 2026 deliveries would set a new quarterly record for the automaker if achieved. Potential record Q4 volumes are also expected to push Tesla to a new annual delivery high for 2026. Analysts see possible record Q4 deliveries as only one part of Tesla's evolving demand, capacity and supply story. Find out what the 3 warning signs mean for...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-could-top-500-030825077.html?.tsrc=rss",
+   "time": "2026-12-26T03:08:25+00:00",
+   "touches": [
+    "TSLA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:29fe53f2-a508-387a-983f-50ef4d383d42",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "TSLA",
+   "title": "Lucid sends Elon Musk a 35,000-car message",
+   "summary": "While Tesla built a new car to run without a driver, Lucid is building Uber’s robotaxis on the same line as its family SUV.",
+   "link": "https://www.thestreet.com/automotive/lucid-scaling-robotaxi-faster-sends-elon-musk-tesla-message?.tsrc=rss",
+   "time": "2026-12-26T03:03:00+00:00",
+   "touches": [
+    "TSLA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:1d3e8b5e-17aa-3209-9951-79b5c5adc7a4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Apple shoppers face a surprising deadline after Christmas",
+   "summary": "Americans who received an iPhone, iPad or AirPods for Christmas could have considerably less time to return their gifts than they realize.",
+   "link": "https://www.thestreet.com/technology/apple-shoppers-face-a-surprising-deadline-after-christmas?.tsrc=rss",
+   "time": "2026-12-26T02:37:00+00:00",
+   "touches": [
+    "AAPL"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e2e7b837-7641-3704-8334-d745ee8833c0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+   "summary": "Quick Read Elon Musk’s net worth is approaching $1 trillion again as investors look past uncertainty surrounding a potential Tesla-SpaceX merger and refocus on the value of his business empire. The rebound highlights how closely Musk’s fortune is tied to...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html?.tsrc=rss",
+   "time": "2026-12-26T02:30:07+00:00",
+   "touches": [
+    "SPCX",
+    "TSLA"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:a58e0495-f087-35d5-9f31-a5d7f3d84a1d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
+   "summary": "I like Vanguard's tech fund a lot more when it's paired with an S&P 500 index fund.",
+   "link": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/?.tsrc=rss",
+   "time": "2026-12-26T01:51:02+00:00",
+   "touches": [
+    "AAPL",
+    "AMZN",
+    "META",
+    "MSFT",
+    "NVDA",
+    "TSLA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:0e7a2b08-00e1-35dd-bc8b-6b3530fd81aa",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+   "summary": "Raymond James’ Simon Leopold has the Street’s highest price target on Nvidia. His record on the stock tells a more complicated story.",
+   "link": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/?.tsrc=rss",
+   "time": "2026-12-26T01:20:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "analyst"
+   ],
+   "new": true
+  },
   {
    "id": "rss:372ba1ab-aa49-31f3-9f30-1e5719128c3f",
    "source": "Yahoo Finance",
@@ -413,31 +563,15 @@
    "new": true
   },
   {
-   "id": "rss:150d4d28-a62f-3f09-8d0d-f991b3b3fcc7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
-   "summary": "One of Berkshire’s core businesses could help it capitalize on the AI boom.",
-   "link": "https://www.fool.com/investing/2026/12/25/forget-alphabet-berkshire-hathaway-s-biggest-ai-opportunity-might-be-hiding-in-plain-sight/?.tsrc=rss",
-   "time": "2026-12-25T18:35:02+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:53974aba-b6ce-367f-bb14-da1f7ecb7be3",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
+   "ticker": "SPY",
    "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
    "summary": "The index just ripped higher in seven sessions, yet one veteran strategist sees a trap forming: rising rates, a stalling economy, and earnings that hinge on two chipmakers. Her case has a surprising twist for 2027.",
    "link": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/?.tsrc=rss",
    "time": "2026-12-25T18:32:33+00:00",
    "touches": [
-    "NVDA",
     "SPY"
    ],
    "tags": [
@@ -449,13 +583,12 @@
    "id": "rss:eff562ac-4e08-306b-ae96-924d247ad26c",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
+   "ticker": "SPCX",
    "title": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order",
    "summary": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027. Dell, which built servers for SpaceX’s Colossus 1 alongside Super Micro, needs a big US buyer more than Nvidia does.",
    "link": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5&.tsrc=rss",
    "time": "2026-12-25T18:20:32+00:00",
    "touches": [
-    "NVDA",
     "SPCX"
    ],
    "tags": [],
@@ -1406,21 +1539,6 @@
    "new": true
   },
   {
-   "id": "rss:4559d6a9-f1fe-3b10-84d6-3925b0ebe8c8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
-   "summary": "Two trillion-dollar IPOs, one choice. Here's which stock looks like the better buy.",
-   "link": "https://www.fool.com/investing/2026/12/25/anthropic-vs-spacex-which-stock-is-the-better-buy/?.tsrc=rss",
-   "time": "2026-12-25T11:03:01+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:f4b51335-0d5e-319b-b594-b59b38acfeb5",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1554,13 +1672,12 @@
    "id": "rss:dcbb34c8-7630-300e-b446-2bec3d327f8f",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "META",
    "title": "Bull of the Day: Marvell Technology (MRVL)",
    "summary": "With analysts continuing to raise their earnings expectations, Marvell stock deserves a closer look as a potential AI infrastructure rebound candidate.",
    "link": "https://finance.yahoo.com/technology/ai/articles/bull-day-marvell-technology-mrvl-080000047.html?.tsrc=rss",
    "time": "2026-12-25T08:00:00+00:00",
    "touches": [
-    "AMZN",
     "META",
     "MSFT"
    ],
@@ -1595,21 +1712,6 @@
    "time": "2026-12-25T06:31:02+00:00",
    "touches": [
     "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:9706f0af-3b6a-39f8-af86-305114fcab0e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "Trump Moves to Curb White-Collar Job Offshoring, Puts Kroger, Microsoft Under Scrutiny",
-   "summary": "President Donald Trump signed a presidential memorandum on Thursday directing his administration to identify measures that could discourage or prohibit white-collar job offshoring by federal contractors and subcontractors. The directive calls for an assessment of the economic impact of overseas outsourcing, including potential losses in U.S. employment and wages. It also seeks to identify presidential authorities that could be used to restrict the practice. Kroger’s Overseas Expansion Puts Corpo",
-   "link": "https://finance.yahoo.com/economy/policy/articles/trump-moves-curb-white-collar-044240702.html?.tsrc=rss",
-   "time": "2026-12-25T04:42:40+00:00",
-   "touches": [
-    "MSFT"
    ],
    "tags": [],
    "new": true
@@ -1806,8 +1908,7 @@
    "link": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/?.tsrc=rss",
    "time": "2026-12-24T21:20:02+00:00",
    "touches": [
-    "AAPL",
-    "AVGO"
+    "AAPL"
    ],
    "tags": [],
    "new": true
@@ -1964,13 +2065,12 @@
    "id": "rss:43fdfbbe-5281-3236-b83a-450d78f16341",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AAPL",
+   "ticker": "META",
    "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
    "summary": "Google's custom chips are becoming a business in their own right.",
    "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html?.tsrc=rss",
    "time": "2026-12-24T17:38:44+00:00",
    "touches": [
-    "AAPL",
     "META"
    ],
    "tags": [],
@@ -2002,57 +2102,6 @@
    "summary": "Tesla's latest breakthrough could reshape its long-term revenue model.",
    "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-delivers-major-tesla-173830009.html?.tsrc=rss",
    "time": "2026-12-24T17:38:30+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:b1a62c74-1452-337d-872e-b52a56b890a2",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
-   "summary": "Google's custom AI chips are becoming a business themselves.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html?.tsrc=rss",
-   "time": "2026-12-24T17:38:28+00:00",
-   "touches": [
-    "AAPL",
-    "META"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:18952db8-66a8-303d-89b6-f5523b1c5161",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Worrying News For Meta Stock Fans",
-   "summary": "A Dutch court has dealt Meta a sharp blow by ordering smart glasses sales halted over covert filming risks",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/worrying-news-meta-stock-fans-173740537.html?.tsrc=rss",
-   "time": "2026-12-24T17:37:40+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "legal",
-    "halt"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:153b2d8e-9ca5-3d1d-b46a-afcbc4389547",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Tesla Sells First Cybercab to a Private Buyer at $29,990 Plus Monthly Fee",
-   "summary": "Tesla rose 0.35% Thursday as a federal safety review of the two-seat vehicle continued.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-sells-first-cybercab-private-172755759.html?.tsrc=rss",
-   "time": "2026-12-24T17:27:55+00:00",
    "touches": [
     "TSLA"
    ],
@@ -2092,23 +2141,6 @@
    "new": true
   },
   {
-   "id": "rss:d4a1be03-e459-3810-aa26-f8789b2d8fa0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Value ETF IUSV Nearly Tripled $100,000 In 10 Years",
-   "summary": "The iShares Core S&P U.S. Value ETF (IUSV) is a value fund, meant to own US companies priced cheaply against their profits and assets. Over the past decade, $100,000 in it became about $284,000 with every dividend reinvested. That beat safe Treasury bills easily, but an S&P 500 fund, which holds the largest US companies, did better, and owners sat through a sharp fall on the way.",
-   "link": "https://www.trefis.com/stock/iusv/articles/638338/ishares-value-etf-iusv-over-10-years-what-100-000-became/2026-12-24?.tsrc=rss",
-   "time": "2026-12-24T17:00:06+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [
-    "capital"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:5f24bc82-5d63-3a88-9b91-2e72e5d5e952",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2133,23 +2165,7 @@
    "link": "https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24?.tsrc=rss",
    "time": "2026-12-24T16:50:12+00:00",
    "touches": [
-    "QQQ",
-    "TSLA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5e776aad-1e2f-37f1-92c3-d9bfcebeae6a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Musk Would “Be Disappointed” if Tesla Solar Isn’t in Volume Production Within 12 Months. Its Texas Plant Targets 2029",
-   "summary": "Key TakeawaysElon Musk said he’d be disappointed if Tesla’s solar business didn’t begin volume production within 12 months. That’s about a year ahead of the early-2029 start Tesla gave for its $10.",
-   "link": "https://www.tikr.com/blog/musk-would-be-disappointed-if-tesla-solar-isnt-in-volume-production-within-12-months-its-texas-plant-targets-2029?ref=yahoofinance&tlnk=yf-261225-vgr7jc82&.tsrc=rss",
-   "time": "2026-12-24T16:49:37+00:00",
-   "touches": [
-    "TSLA"
+    "QQQ"
    ],
    "tags": [],
    "new": true
