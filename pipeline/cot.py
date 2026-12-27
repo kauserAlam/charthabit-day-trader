@@ -26,35 +26,61 @@ API = "https://publicreporting.cftc.gov/resource/%s.csv?%s"
 LEGACY, TFF, DIS = "6dca-aqww", "gpe5-46if", "72hh-3qpy"
 UA = "charthabit-cot/1.0 (+https://charthabit.com/cot-report/)"
 
-# key, CFTC contract code, group, detailed report
+# key, CFTC contract code, group, detailed report, name on the page, size of one contract
 MARKETS = [
-    ("gold", "088691", "metals", "dis"), ("silver", "084691", "metals", "dis"), ("copper", "085692", "metals", "dis"),
-    ("platinum", "076651", "metals", "dis"), ("palladium", "075651", "metals", "dis"),
-    ("us-dollar-index", "098662", "forex", "tff"), ("euro", "099741", "forex", "tff"),
-    ("british-pound", "096742", "forex", "tff"), ("japanese-yen", "097741", "forex", "tff"),
-    ("swiss-franc", "092741", "forex", "tff"), ("canadian-dollar", "090741", "forex", "tff"),
-    ("australian-dollar", "232741", "forex", "tff"), ("new-zealand-dollar", "112741", "forex", "tff"),
-    ("mexican-peso", "095741", "forex", "tff"), ("brazilian-real", "102741", "forex", "tff"),
-    ("south-african-rand", "122741", "forex", "tff"),
-    ("bitcoin", "133741", "crypto", "tff"), ("ether", "146021", "crypto", "tff"),
-    ("solana", "177741", "crypto", "tff"), ("xrp", "176740", "crypto", "tff"),
-    ("sp-500", "13874A", "indices", "tff"), ("nasdaq-100", "209742", "indices", "tff"),
-    ("dow-jones", "124603", "indices", "tff"), ("russell-2000", "239742", "indices", "tff"),
-    ("vix", "1170E1", "indices", "tff"), ("nikkei-225", "240743", "indices", "tff"),
-    ("msci-emerging-markets", "244042", "indices", "tff"),
-    ("crude-oil", "067651", "energy", "dis"), ("brent-oil", "06765T", "energy", "dis"),
-    ("natural-gas", "023651", "energy", "dis"), ("gasoline", "111659", "energy", "dis"),
-    ("heating-oil", "022651", "energy", "dis"),
-    ("us-2-year-note", "042601", "rates", "tff"), ("us-5-year-note", "044601", "rates", "tff"),
-    ("us-10-year-note", "043602", "rates", "tff"), ("us-30-year-bond", "020601", "rates", "tff"),
-    ("us-ultra-bond", "020604", "rates", "tff"), ("sofr-3-month", "134741", "rates", "tff"),
-    ("fed-funds", "045601", "rates", "tff"),
-    ("corn", "002602", "farm", "dis"), ("wheat", "001602", "farm", "dis"), ("kansas-wheat", "001612", "farm", "dis"),
-    ("soybeans", "005602", "farm", "dis"), ("soybean-oil", "007601", "farm", "dis"),
-    ("soybean-meal", "026603", "farm", "dis"), ("sugar", "080732", "farm", "dis"), ("coffee", "083731", "farm", "dis"),
-    ("cocoa", "073732", "farm", "dis"), ("cotton", "033661", "farm", "dis"), ("orange-juice", "040701", "farm", "dis"),
-    ("live-cattle", "057642", "farm", "dis"), ("lean-hogs", "054642", "farm", "dis"),
-    ("feeder-cattle", "061641", "farm", "dis"),
+    ("gold", "088691", "metals", "dis", "Gold", "100 troy ounces"),
+    ("silver", "084691", "metals", "dis", "Silver", "5,000 troy ounces"),
+    ("copper", "085692", "metals", "dis", "Copper", "25,000 pounds"),
+    ("platinum", "076651", "metals", "dis", "Platinum", "50 troy ounces"),
+    ("palladium", "075651", "metals", "dis", "Palladium", "100 troy ounces"),
+    ("us-dollar-index", "098662", "forex", "tff", "US Dollar Index", "$1,000 times the index"),
+    ("euro", "099741", "forex", "tff", "Euro", "125,000 euros"),
+    ("british-pound", "096742", "forex", "tff", "British pound", "62,500 pounds"),
+    ("japanese-yen", "097741", "forex", "tff", "Japanese yen", "12,500,000 yen"),
+    ("swiss-franc", "092741", "forex", "tff", "Swiss franc", "125,000 francs"),
+    ("canadian-dollar", "090741", "forex", "tff", "Canadian dollar", "100,000 Canadian dollars"),
+    ("australian-dollar", "232741", "forex", "tff", "Australian dollar", "100,000 Australian dollars"),
+    ("new-zealand-dollar", "112741", "forex", "tff", "New Zealand dollar", "100,000 New Zealand dollars"),
+    ("mexican-peso", "095741", "forex", "tff", "Mexican peso", "500,000 pesos"),
+    ("brazilian-real", "102741", "forex", "tff", "Brazilian real", "100,000 reais"),
+    ("south-african-rand", "122741", "forex", "tff", "South African rand", "500,000 rand"),
+    ("bitcoin", "133741", "crypto", "tff", "Bitcoin", "5 bitcoin"),
+    ("ether", "146021", "crypto", "tff", "Ether", "50 ether"),
+    ("solana", "177741", "crypto", "tff", "Solana", "500 SOL"),
+    ("xrp", "176740", "crypto", "tff", "XRP", "50,000 XRP"),
+    ("sp-500", "13874A", "indices", "tff", "S&P 500", "$50 times the index"),
+    ("nasdaq-100", "209742", "indices", "tff", "Nasdaq 100", "$20 times the index"),
+    ("dow-jones", "124603", "indices", "tff", "Dow Jones", "$5 times the index"),
+    ("russell-2000", "239742", "indices", "tff", "Russell 2000", "$50 times the index"),
+    ("vix", "1170E1", "indices", "tff", "VIX", "$1,000 times the index"),
+    ("nikkei-225", "240743", "indices", "tff", "Nikkei 225", "500 yen times the index"),
+    ("msci-emerging-markets", "244042", "indices", "tff", "MSCI Emerging Markets", "$50 times the index"),
+    ("crude-oil", "067651", "energy", "dis", "Crude oil (WTI)", "1,000 barrels"),
+    ("brent-oil", "06765T", "energy", "dis", "Brent oil", "1,000 barrels"),
+    ("natural-gas", "023651", "energy", "dis", "Natural gas", "10,000 MMBtu"),
+    ("gasoline", "111659", "energy", "dis", "Gasoline (RBOB)", "42,000 gallons"),
+    ("heating-oil", "022651", "energy", "dis", "Heating oil (ULSD)", "42,000 gallons"),
+    ("us-2-year-note", "042601", "rates", "tff", "US 2-year note", "$200,000 of face value"),
+    ("us-5-year-note", "044601", "rates", "tff", "US 5-year note", "$100,000 of face value"),
+    ("us-10-year-note", "043602", "rates", "tff", "US 10-year note", "$100,000 of face value"),
+    ("us-30-year-bond", "020601", "rates", "tff", "US 30-year bond", "$100,000 of face value"),
+    ("us-ultra-bond", "020604", "rates", "tff", "US ultra bond", "$100,000 of face value"),
+    ("sofr-3-month", "134741", "rates", "tff", "3-month SOFR", "$2,500 times the index"),
+    ("fed-funds", "045601", "rates", "tff", "30-day fed funds", "$5,000,000"),
+    ("corn", "002602", "farm", "dis", "Corn", "5,000 bushels"),
+    ("wheat", "001602", "farm", "dis", "Wheat (Chicago)", "5,000 bushels"),
+    ("kansas-wheat", "001612", "farm", "dis", "Wheat (Kansas)", "5,000 bushels"),
+    ("soybeans", "005602", "farm", "dis", "Soybeans", "5,000 bushels"),
+    ("soybean-oil", "007601", "farm", "dis", "Soybean oil", "60,000 pounds"),
+    ("soybean-meal", "026603", "farm", "dis", "Soybean meal", "100 tons"),
+    ("sugar", "080732", "farm", "dis", "Sugar No. 11", "112,000 pounds"),
+    ("coffee", "083731", "farm", "dis", "Coffee", "37,500 pounds"),
+    ("cocoa", "073732", "farm", "dis", "Cocoa", "10 metric tons"),
+    ("cotton", "033661", "farm", "dis", "Cotton", "50,000 pounds"),
+    ("orange-juice", "040701", "farm", "dis", "Orange juice", "15,000 pounds"),
+    ("live-cattle", "057642", "farm", "dis", "Live cattle", "40,000 pounds"),
+    ("lean-hogs", "054642", "farm", "dis", "Lean hogs", "40,000 pounds"),
+    ("feeder-cattle", "061641", "farm", "dis", "Feeder cattle", "50,000 pounds"),
 ]
 
 # columns of the legacy rows in our files, in this order
@@ -73,7 +99,7 @@ D_GROUPS = {
             ("other", "other_rept_positions_long", "other_rept_positions_short", "other_rept_positions_spread")],
 }
 FEATURED = "gold"  # its last three years go into index.json too, so the page can draw one chart without a second request
-DATE, CODE = "report_date_as_yyyy_mm_dd", "cftc_contract_market_code"
+DATE, CODE, NAME = "report_date_as_yyyy_mm_dd", "cftc_contract_market_code", "market_and_exchange_names"
 
 
 def get(dataset, **q):
@@ -120,7 +146,7 @@ def by_code(rows):
 def build(out):
     codes = "(" + ",".join("'%s'" % m[1] for m in MARKETS) + ")"
     print("legacy ...")
-    legacy = by_code(get(LEGACY, select=",".join([DATE, CODE] + [c for _, c in L_COLS]),
+    legacy = by_code(get(LEGACY, select=",".join([DATE, CODE, NAME] + [c for _, c in L_COLS]),
                          where="%s in %s" % (CODE, codes), order="%s,%s" % (CODE, DATE)))
     detail = {}
     for kind, ds in (("tff", TFF), ("dis", DIS)):
@@ -132,7 +158,7 @@ def build(out):
                                   where="%s in %s" % (CODE, mine), order="%s,%s" % (CODE, DATE))))
     os.makedirs(out, exist_ok=True)
     index, bad, bad_d, gaps, rows_n, newest, chart = [], [], [], [], 0, "", None
-    for key, code, group, kind in MARKETS:
+    for key, code, group, kind, title, unit in MARKETS:
         L = legacy.get(code) or {}
         if not L:
             print("  no rows for", key, code, file=sys.stderr)
@@ -159,7 +185,7 @@ def build(out):
             sums = [side + sp + sum(g[n][i] for g in groups.values()) for n, side in (("l", rl), ("s", rs))]
             if sums != [oi, oi]:
                 bad_d.append([key, d, oi] + sums)
-        doc = {"v": 1, "key": key, "code": code, "group": group,
+        doc = {"v": 2, "k": key, "t": title, "c": code, "g": group,
                "legacy": dict({"d": days}, **{n: [t[i] for t in table] for i, (n, _) in enumerate(L_COLS)}),
                "detail": {"kind": kind, "d": dd, "oi": [num(D[d]["open_interest_all"]) for d in dd], "g": groups}}
         write(os.path.join(out, key + ".json"), doc)
@@ -173,7 +199,7 @@ def build(out):
             w = [n for d, n in zip(days, net) if d >= since]
             span[str(y)] = [min(w), max(w), len(w)]
         row = lambda i: None if i is None else [days[i]] + table[i]
-        index.append({"k": key, "c": code, "g": group, "first": days[0], "n": len(days), "last": row(-1),
+        index.append({"k": key, "t": title, "c": code, "g": group, "u": unit, "x": L[days[-1]][NAME].strip(), "first": days[0], "n": len(days), "last": row(-1),
                       "prev": row(-2) if len(days) > 1 else None, "week": row(near(days, last - dt.timedelta(days=7), 2)),
                       "span": span, "year": weekly(days, net, last)})
         if key == FEATURED:
