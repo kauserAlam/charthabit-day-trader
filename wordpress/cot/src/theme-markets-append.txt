@@ -1,0 +1,199 @@
+
+/* ---------------- COT report page (/cot-report/): the newest CFTC figures, printed into the page ----------------
+   A job on GitHub ("COT backup") copies each new report of the CFTC. The overview of that copy is kept in the database
+   and swapped into the page, so search engines and visitors without JavaScript see the newest report as well. The page
+   itself also asks the CFTC on every visit. */
+
+/**
+ * A complete overview? In every row the longs and the shorts must both add up to open interest.
+ */
+function ch_cot_ok( $d ) {
+	if ( ! is_array( $d ) || empty( $d['made'] ) || empty( $d['date'] ) || ! preg_match( '/^\d{4}-\d\d-\d\d$/', (string) $d['date'] ) || empty( $d['markets'] ) || count( (array) $d['markets'] ) < 50 ) {
+		return false;
+	}
+	foreach ( $d['markets'] as $m ) {
+		$r = isset( $m['last'] ) ? (array) $m['last'] : array();
+		if ( 9 !== count( $r ) || empty( $m['k'] ) || empty( $m['t'] ) || empty( $m['span']['3'] ) || $r[2] + $r[4] + $r[5] + $r[7] !== $r[1] || $r[3] + $r[4] + $r[6] + $r[8] !== $r[1] ) {
+			return false;
+		}
+	}
+	return true;
+}
+
+/**
+ * Look for a newer copy (runs with the 15-minute job, at most every 25 minutes, so no visitor waits for it).
+ */
+function ch_cot_refresh() {
+	if ( get_transient( 'ch_cot_lock' ) ) {
+		return;
+	}
+	set_transient( 'ch_cot_lock', 1, 25 * MINUTE_IN_SECONDS );
+	$new = ch_get_json( 'https://raw.githubusercontent.com/kauserAlam/charthabit-day-trader/cot/public/cot/index.json' );
+	$old = get_option( 'ch_cot' );
+	if ( ! ch_cot_ok( $new ) || ( is_array( $old ) && $new['made'] <= $old['made'] ) ) {
+		return;
+	}
+	update_option( 'ch_cot', $new, false );
+	$page = get_page_by_path( 'cot-report' );
+	if ( ! $page || 'publish' !== $page->post_status || ( is_array( $old ) && $new['date'] <= $old['date'] ) ) {
+		return;
+	}
+	/* New numbers: a new "modified" date for the sitemap, and a fresh page. Not wp_update_post(): without a logged-in
+	   user it would strip the scripts from the page. */
+	global $wpdb;
+	$wpdb->update( // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+		$wpdb->posts,
+		array(
+			'post_modified'     => current_time( 'mysql' ),
+			'post_modified_gmt' => current_time( 'mysql', true ),
+		),
+		array( 'ID' => $page->ID )
+	);
+	clean_post_cache( $page->ID );
+	do_action( 'litespeed_purge_post', $page->ID );
+	if ( is_callable( array( '\RankMath\Sitemap\Cache', 'invalidate_storage' ) ) ) {
+		\RankMath\Sitemap\Cache::invalidate_storage();
+	}
+}
+add_action( 'ch_outlook_cron', 'ch_cot_refresh' );
+
+/**
+ * Figures of one market: net position of the large speculators, change in a week, COT index over three years.
+ */
+function ch_cot_calc( $m ) {
+	$r   = $m['last'];
+	$w   = isset( $m['week'] ) ? $m['week'] : null;
+	$net = $r[2] - $r[3];
+	list( $lo, $hi ) = $m['span']['3'];
+	return array(
+		'net' => $net,
+		'chg' => $w ? $net - ( $w[2] - $w[3] ) : null,
+		'pct' => $r[1] ? $net / $r[1] * 100 : 0,
+		'lo'  => $lo,
+		'hi'  => $hi,
+		'i'   => $hi > $lo ? (int) floor( ( $net - $lo ) / ( $hi - $lo ) * 100 + 0.5 ) : 50,
+	);
+}
+
+/**
+ * +1,234 or −1,234.
+ */
+function ch_cot_num( $n ) {
+	return ( $n > 0 ? '+' : ( $n < 0 ? "\u{2212}" : '' ) ) . number_format( abs( $n ) );
+}
+
+/**
+ * The table of all markets.
+ */
+function ch_cot_rows( $d ) {
+	$o = '';
+	foreach ( $d['markets'] as $m ) {
+		$c    = ch_cot_calc( $m );
+		$k    = sanitize_title( $m['k'] );
+		$edge = $c['i'] >= 90 || $c['i'] <= 10;
+		$o   .= '<tr data-cm="' . $k . '"><th scope="row"><a href="#' . $k . '">' . esc_html( $m['t'] ) . '</a></th>'
+			. '<td class="w1">' . number_format( $m['last'][2] ) . '</td><td class="w1">' . number_format( $m['last'][3] ) . '</td><td class="nt">' . ch_cot_num( $c['net'] ) . '</td>'
+			. '<td class="ch"><span class="' . ( $c['chg'] > 0 ? 'up' : ( $c['chg'] < 0 ? 'dn' : '' ) ) . '">' . ( null === $c['chg'] ? 'n/a' : ch_cot_num( $c['chg'] ) ) . '</span></td>'
+			. '<td class="w2">' . ( $c['pct'] < 0 ? "\u{2212}" : '' ) . number_format( abs( $c['pct'] ), 1 ) . '%</td>'
+			. '<td class="tk"><span class="cot-tr' . ( $edge ? ' is-far' : '' ) . '" role="img" aria-label="COT index ' . $c['i'] . ' of 100. 3-year low ' . ch_cot_num( $c['lo'] ) . ', high ' . ch_cot_num( $c['hi'] ) . '">'
+			. ( $c['hi'] > 0 && $c['lo'] < 0 ? '<u style="left:' . number_format( -$c['lo'] / ( $c['hi'] - $c['lo'] ) * 100, 1 ) . '%"></u>' : '' ) . '<b style="left:' . $c['i'] . '%"></b></span></td>'
+			. '<td class="ix"><b>' . $c['i'] . '</b>' . ( $edge ? '<em class="cot-flag">Near the ' . ( $c['i'] >= 90 ? 'high' : 'low' ) . '</em>' : '' ) . '</td><td class="w1 sp"></td></tr>';
+	}
+	return $o;
+}
+
+/**
+ * The parts of the page that change with every report: marker => HTML.
+ */
+function ch_cot_parts( $d, $content ) {
+	$far = 0;
+	$au  = null;
+	foreach ( $d['markets'] as $m ) {
+		$c    = ch_cot_calc( $m );
+		$far += $c['i'] >= 90 || $c['i'] <= 10 ? 1 : 0;
+		if ( 'gold' === $m['k'] ) {
+			$au = array( $m['last'], $c );
+		}
+	}
+	$parts = array(
+		'asof' => gmdate( 'M j, Y', strtotime( $d['date'] . ' UTC' ) ),
+		'rows' => ch_cot_rows( $d ),
+		'far'  => (string) $far,
+		'data' => '<script type="application/json" id="cot-data">' . wp_json_encode( $d, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP ) . '</script>',
+	);
+	if ( $au ) {
+		list( $r, $c ) = $au;
+		$i = $c['i'];
+		if ( $i >= 90 ) {
+			$at = 'close to their most bullish position in three years';
+		} elseif ( $i <= 10 ) {
+			$at = 'close to their most bearish position in three years';
+		} else {
+			$at = $i > 65 ? 'in the upper part of their 3-year range' : ( $i < 35 ? 'in the lower part of their 3-year range' : 'near the middle of their 3-year range' );
+		}
+		$parts['net'] = number_format( abs( $c['net'] ) ) . ' <small>' . ( $c['net'] > 0 ? 'net long' : ( $c['net'] < 0 ? 'net short' : 'flat' ) ) . '</small>';
+		$parts['ix']  = (string) $i;
+		$parts['say'] = 'They hold ' . number_format( $r[2] ) . ' long and ' . number_format( $r[3] ) . ' short contracts, which puts them ' . $at . '.' . ( $c['chg'] ? ' In a week they were net ' . ( $c['chg'] > 0 ? 'buyers' : 'sellers' ) . ' of ' . number_format( abs( $c['chg'] ) ) . ' contracts.' : '' );
+	}
+	/* Release days of the CFTC (3:30 PM in New York) stand in the page itself. */
+	if ( preg_match( '/data-days="([\d\- ]+)"/', $content, $x ) ) {
+		$now  = ( new DateTime( 'now', new DateTimeZone( 'America/New_York' ) ) )->format( 'Y-m-d H:i' );
+		$days = array();
+		foreach ( explode( ' ', trim( $x[1] ) ) as $s ) {
+			if ( $s . ' 15:30' > $now && count( $days ) < 6 ) {
+				$days[] = $s;
+			}
+		}
+		if ( $days ) {
+			$parts['next'] = gmdate( 'D, M j', strtotime( $days[0] . ' UTC' ) );
+			$by            = array();
+			foreach ( $days as $s ) {
+				$by[ substr( $s, 0, 7 ) ][] = (int) substr( $s, 8 );
+			}
+			$txt  = array();
+			$keys = array_keys( $by );
+			foreach ( $keys as $n => $ym ) {
+				$l     = $by[ $ym ];
+				$end   = array_pop( $l );
+				$same  = isset( $keys[ $n + 1 ] ) && substr( $keys[ $n + 1 ], 0, 4 ) === substr( $ym, 0, 4 );
+				$txt[] = gmdate( 'F', strtotime( $ym . '-01 UTC' ) ) . ' ' . ( $l ? implode( ', ', $l ) . ' and ' : '' ) . $end . ( $same ? '' : ', ' . substr( $ym, 0, 4 ) );
+			}
+			$parts['dates'] = implode( count( $txt ) > 2 ? '; ' : ' and ', $txt );
+		}
+	}
+	return $parts;
+}
+
+add_filter(
+	'the_content',
+	function ( $content ) {
+		if ( ! is_page( 'cot-report' ) || ! in_the_loop() || false === strpos( $content, '<!--cot:data-->' ) ) {
+			return $content;
+		}
+		$d = get_option( 'ch_cot' );
+		if ( ch_cot_ok( $d ) ) {
+			foreach ( ch_cot_parts( $d, $content ) as $key => $html ) {
+				$open = '<!--cot:' . $key . '-->';
+				$shut = '<!--/cot:' . $key . '-->';
+				$bits = explode( $open, $content );
+				foreach ( $bits as $n => $bit ) {
+					$end = $n ? strpos( $bit, $shut ) : false;
+					if ( false !== $end ) {
+						$bits[ $n ] = $html . substr( $bit, $end + strlen( $shut ) );
+					}
+				}
+				$content = implode( '', $bits );
+			}
+		}
+		/* Ads: below the tool, and twice in the text in front of a new section. */
+		foreach ( array( ' id="versions"' => 'article2', ' id="release"' => 'article', 'wp-block-group cot-art' => 'tool' ) as $mark => $place ) {
+			$at = strpos( $content, $mark );
+			$at = false === $at ? false : strrpos( substr( $content, 0, $at ), '<' );
+			if ( false !== $at ) {
+				$content = substr( $content, 0, $at ) . ch_ad( $place ) . substr( $content, $at );
+			}
+		}
+		return $content;
+	},
+	40
+);
