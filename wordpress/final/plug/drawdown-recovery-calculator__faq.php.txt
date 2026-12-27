@@ -1,0 +1,44 @@
+<?php
+/**
+ * FAQ data for the Drawdown Recovery Calculator page.
+ * Consumed by cht_faq_json_ld() in includes/render.php via the registry
+ * faq_callback ('cht_dd_faq'). The same questions appear visibly in article.html.
+ *
+ * @package ChartHabit_Tools
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+/**
+ * @return array<int,array{q:string,a:string}>
+ */
+function cht_dd_faq() {
+	return array(
+		array(
+			'q' => __( 'How much gain do I need to recover a 50% loss?', 'charthabit-tools' ),
+			'a' => __( 'A 50% loss needs a 100% gain to recover. Losing half of $10,000 leaves $5,000, and getting back to $10,000 means doubling what is left. The formula is gain needed = drawdown divided by (1 minus drawdown).', 'charthabit-tools' ),
+		),
+		array(
+			'q' => __( 'Why does a 20% loss need a 25% gain?', 'charthabit-tools' ),
+			'a' => __( 'Because percentages are measured from different starting points. A 20% loss on $10,000 is $2,000, leaving $8,000. Winning $2,000 back is 25% of $8,000, even though it was 20% of the original $10,000.', 'charthabit-tools' ),
+		),
+		array(
+			'q' => __( 'How many trades does it take to recover a drawdown?', 'charthabit-tools' ),
+			'a' => __( 'It depends on risk per trade, win rate and reward-to-risk. This calculator estimates it from geometric (log) growth: at 1% risk, 45% wins and 2R average wins, expectancy is +0.35R per trade and expected log growth is about 0.00338 per trade, so a 20% drawdown takes roughly 66 trades on average. If log growth is zero or negative it shows Never instead. It is an estimate, not a promise.', 'charthabit-tools' ),
+		),
+		array(
+			'q' => __( 'What if my expectancy is negative?', 'charthabit-tools' ),
+			'a' => __( 'Then there is no recovery on average: the account drifts further down the more you trade, and the calculator shows Never instead of a trades figure. Fix the strategy, cut risk, or stop; trading more cannot repair a negative edge.', 'charthabit-tools' ),
+		),
+		array(
+			'q' => __( 'Is drawdown measured from balance or equity?', 'charthabit-tools' ),
+			'a' => __( 'For your own planning, measure from the highest equity (balance plus floating profit), because that is the real peak. Prop firms usually measure daily and maximum loss on equity too, including open trades, so check your firm rules in the Prop Firm Calculator.', 'charthabit-tools' ),
+		),
+		array(
+			'q' => __( 'Should I increase risk to recover faster?', 'charthabit-tools' ),
+			'a' => __( 'Increasing risk makes the estimate look faster but deepens the hole quickly during a losing streak, and a deeper drawdown needs a disproportionately larger gain. Most recovery plans cut risk first and rebuild in stages.', 'charthabit-tools' ),
+		),
+	);
+}

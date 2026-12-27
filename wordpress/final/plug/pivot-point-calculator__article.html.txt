@@ -1,0 +1,128 @@
+<!-- Pivot Point Calculator article fragment. Rendered below the calculator; the page H1 and intro live in the template. -->
+<p>A pivot point calculator turns three numbers from the previous trading period (the <strong>high, the low and the close</strong>) into a set of price levels for the next period: one central pivot (P), resistance levels above it (R1, R2, R3) and support levels below it (S1, S2, S3). The classic formula is <strong>P = (High + Low + Close) ÷ 3</strong>. Day traders use these levels as a ready-made map before the session opens: where price might stall, where a breakout would be meaningful, and where a stop loss or a profit target makes sense. The calculator above works out all five common methods at once (Classic, Fibonacci, Woodie, Camarilla and DeMark), so you can compare them on the same candle.</p>
+<p>This guide explains what each level means, gives every formula with a worked example you can check by hand, shows how the five methods differ, and covers the practical details that change the result: which candle to use, broker server time, and what pivot points can and cannot tell you.</p>
+<nav aria-label="On this page">
+<p><strong>On this page</strong></p>
+<ul>
+<li><a href="#what">What is a pivot point?</a></li>
+<li><a href="#formula">The classic pivot point formula</a></li>
+<li><a href="#example">Worked example on EUR/USD</a></li>
+<li><a href="#how-to-use">How to use this pivot point calculator</a></li>
+<li><a href="#methods">The five methods compared</a></li>
+<li><a href="#timeframes">Daily, weekly and monthly pivots</a></li>
+<li><a href="#trading">How traders use pivot levels</a></li>
+<li><a href="#limits">Limits and common mistakes</a></li>
+<li><a href="#faq">Frequently asked questions</a></li>
+</ul>
+</nav>
+
+<h2 id="what">What is a pivot point?</h2>
+<p>A pivot point is the average price of the previous period, used as a dividing line for the next one. If the market trades above the pivot, traders treat the session as leaning bullish; below it, as leaning bearish. Around that central line sit support and resistance levels calculated from the same three prices. Because the inputs are fixed once the previous candle closes, the levels do not move during the session. That is the main difference from indicators such as moving averages, which keep changing as new prices arrive.</p>
+<p>Pivot points are a <em>leading</em> reference: they are known before the session starts. They are also objective. Two traders who use the same high, low and close and the same method will always get the same levels, which is why the levels are widely watched on indices, futures, forex and gold. They are a reference, not a forecast. Nothing in the arithmetic makes price turn at R1 or S1; the levels matter only to the extent that enough traders act on them.</p>
+
+<h2 id="formula">The classic pivot point formula</h2>
+<p>The classic method, also called floor pivots or standard pivots, uses the previous period's high (H), low (L) and close (C):</p>
+<table>
+<thead><tr><th>Level</th><th>Formula</th><th>Plain meaning</th></tr></thead>
+<tbody>
+<tr><td>Pivot (P)</td><td>(H + L + C) ÷ 3</td><td>Average price of the previous period</td></tr>
+<tr><td>R1</td><td>2 × P − L</td><td>The low reflected above the pivot</td></tr>
+<tr><td>S1</td><td>2 × P − H</td><td>The high reflected below the pivot</td></tr>
+<tr><td>R2</td><td>P + (H − L)</td><td>One full range above the pivot</td></tr>
+<tr><td>S2</td><td>P − (H − L)</td><td>One full range below the pivot</td></tr>
+<tr><td>R3</td><td>H + 2 × (P − L)</td><td>Extended resistance</td></tr>
+<tr><td>S3</td><td>L − 2 × (H − P)</td><td>Extended support</td></tr>
+</tbody>
+</table>
+<p>Two things follow directly from the formulas. First, the distance from S1 to R1 is always exactly one previous range (H − L), and so is the distance from the pivot to R2 or S2. A quiet previous day therefore produces tight levels and a volatile day produces wide ones. Second, the levels are always in order: S3 is below S2, which is below S1, then P, R1, R2 and R3. If your numbers are not in that order, one of the inputs is wrong.</p>
+
+<h2 id="example">Worked example on EUR/USD</h2>
+<p>Suppose yesterday EUR/USD made a high of 1.0850, a low of 1.0780 and closed at 1.0820. These are the default values in the calculator, so you can follow along. The range is 1.0850 − 1.0780 = 0.0070, or 70 pips.</p>
+<ul>
+<li><strong>Pivot:</strong> (1.0850 + 1.0780 + 1.0820) ÷ 3 = 3.2450 ÷ 3 = 1.08167</li>
+<li><strong>R1:</strong> 2 × 1.08167 − 1.0780 = 1.08533</li>
+<li><strong>S1:</strong> 2 × 1.08167 − 1.0850 = 1.07833</li>
+<li><strong>R2:</strong> 1.08167 + 0.0070 = 1.08867</li>
+<li><strong>S2:</strong> 1.08167 − 0.0070 = 1.07467</li>
+<li><strong>R3:</strong> 1.0850 + 2 × (1.08167 − 1.0780) = 1.09233</li>
+<li><strong>S3:</strong> 1.0780 − 2 × (1.0850 − 1.08167) = 1.07133</li>
+</ul>
+<p>The close of 1.0820 is just above the pivot of 1.08167, so the starting bias for the new day is slightly bullish. R1 is about 33 pips above the close and S1 about 37 pips below it. Notice that R1 minus S1 is 1.08533 − 1.07833 = 0.0070, the same 70 pips as yesterday's range, exactly as the formulas promise.</p>
+
+<h2 id="how-to-use">How to use this pivot point calculator</h2>
+<ol>
+<li><strong>Find the previous completed candle.</strong> For daily pivots open the daily chart on your platform and read yesterday's high, low and close. Do not use today's unfinished candle.</li>
+<li><strong>Type the three prices.</strong> Enter them exactly as your platform shows them. The calculator keeps the same number of decimals you type, so a five-digit forex quote gives five-digit levels.</li>
+<li><strong>Add the open only if you want DeMark levels.</strong> The other four methods ignore it. If you leave it empty, DeMark treats the open as equal to the close.</li>
+<li><strong>Choose a method.</strong> The result panel shows the levels for the method you pick, with resistances in red and supports in green. The table underneath shows all five methods side by side.</li>
+<li><strong>Copy the levels</strong> and draw them as horizontal lines on your chart before the session starts.</li>
+</ol>
+<p>The calculator checks the inputs for you. If the high is below the low, or the close is outside the high–low range, it shows a message instead of a wrong answer, because those prices cannot come from one real candle.</p>
+
+<h2 id="methods">The five methods compared</h2>
+<p>All five methods start from the same candle. They differ in how much weight they give the close and how far apart they place the levels.</p>
+<table>
+<thead><tr><th>Method</th><th>Pivot</th><th>How the levels are spaced</th><th>Typical use</th></tr></thead>
+<tbody>
+<tr><td>Classic</td><td>(H + L + C) ÷ 3</td><td>Reflections of the high and low, then full ranges</td><td>General day trading; the most widely quoted set</td></tr>
+<tr><td>Fibonacci</td><td>(H + L + C) ÷ 3</td><td>P ± 38.2%, 61.8% and 100% of the range</td><td>Traders who already use Fibonacci ratios</td></tr>
+<tr><td>Woodie</td><td>(H + L + 2C) ÷ 4</td><td>Same shape as classic, around a close-weighted pivot</td><td>Markets where the close matters most</td></tr>
+<tr><td>Camarilla</td><td>(H + L + C) ÷ 3</td><td>Close ± range × 1.1 ÷ 12, 6, 4 and 2</td><td>Intraday range and breakout trading</td></tr>
+<tr><td>DeMark</td><td>X ÷ 4</td><td>One resistance (X ÷ 2 − L) and one support (X ÷ 2 − H)</td><td>A single projected high and low</td></tr>
+</tbody>
+</table>
+<h3>Fibonacci pivot points</h3>
+<p>Fibonacci pivots keep the classic pivot and place the levels at fixed fractions of the previous range: R1 and S1 at 38.2%, R2 and S2 at 61.8%, R3 and S3 at 100%. On the EUR/USD example the range is 0.0070, so R1 = 1.08167 + 0.382 × 0.0070 = 1.08434, R2 = 1.08167 + 0.618 × 0.0070 = 1.08599 and R3 = 1.08867. The supports mirror them at 1.07899, 1.07734 and 1.07467. Fibonacci R3 always equals classic R2, because both are the pivot plus one full range.</p>
+<h3>Woodie pivot points</h3>
+<p>Woodie's method counts the close twice: P = (H + L + 2C) ÷ 4. In the example that gives (1.0850 + 1.0780 + 2 × 1.0820) ÷ 4 = 1.08175, with R1 = 1.0855 and S1 = 1.0785. When the close is near the middle of the range, Woodie and classic levels are almost identical; the gap widens when the market closes near its high or low. Some versions of Woodie's formula use the current session's open instead of the previous close. This calculator uses the previous-close version so that all levels are known before the session begins.</p>
+<h3>Camarilla pivot points</h3>
+<p>Camarilla levels are measured from the close, not from the pivot, and they sit much closer to price. Each level is the close plus or minus the range multiplied by 1.1 and divided by 12, 6, 4 or 2. In the example, 1.1 × 0.0070 = 0.0077, so R3 = 1.0820 + 0.0077 ÷ 4 ≈ 1.0839 and R4 = 1.0820 + 0.0077 ÷ 2 = 1.08585; S3 ≈ 1.0801 and S4 = 1.07815. A common way to read them is that R3 and S3 mark the edges of a normal range, where some traders look for a move back toward the close, while a break through R4 or S4 is treated as a possible breakout. That is a convention among traders, not a statistical rule.</p>
+<h3>DeMark pivot points</h3>
+<p>DeMark's method compares the close with the open. If the close is below the open, X = H + 2L + C; if it is above, X = 2H + L + C; if they are equal, X = H + L + 2C. The pivot is X ÷ 4, the resistance is X ÷ 2 − L and the support is X ÷ 2 − H. It produces only one level on each side, intended as a projected high and low for the next period rather than a ladder of levels.</p>
+
+<h2 id="timeframes">Daily, weekly and monthly pivots</h2>
+<p>The formulas do not care about the timeframe; only the candle changes. The usual pairing is:</p>
+<ul>
+<li><strong>Daily pivots</strong> from yesterday's high, low and close, used on 5-minute to 1-hour charts by day traders.</li>
+<li><strong>Weekly pivots</strong> from last week's candle, used on 1-hour to 4-hour charts by swing traders.</li>
+<li><strong>Monthly pivots</strong> from last month's candle, used on daily charts for position trades.</li>
+</ul>
+<p>Longer-period pivots are further apart because the range is larger. When a daily level and a weekly level fall close together, many traders treat that area as more important than either level alone.</p>
+<p><strong>Broker server time matters.</strong> Stock and futures markets have an official daily close, so everyone uses the same candle. Forex and crypto trade around the clock, and each broker decides where its daily candle ends. Many forex brokers set their server clock so that the day closes at 5 p.m. New York time, which gives five daily candles a week; others use a different offset. A different cut-off gives a different high, low and close, and therefore slightly different pivots. Always take the three prices from the platform you actually trade on.</p>
+
+<h2 id="trading">How traders use pivot levels</h2>
+<p>There are three common ways to use the levels. None of them is a complete strategy by itself; each still needs a stop loss and a position size.</p>
+<ul>
+<li><strong>Bias filter.</strong> Above the pivot, look mainly for long trades; below it, mainly for shorts. This keeps a trader on the side of the session's balance point.</li>
+<li><strong>Range trading.</strong> On a quiet day price often stays between S1 and R1. Range traders look for rejection at one level and aim for the pivot or the opposite level.</li>
+<li><strong>Breakout trading.</strong> A clean move through R1 with the next level as the target, or through S1 on the downside. A level that was resistance is often watched as support after it breaks.</li>
+</ul>
+<p>Levels are also practical for trade management. A profit target placed just before the next pivot level, and a stop placed beyond the level behind the entry, gives a defined reward and risk. You can check that ratio in the <a href="/risk-reward-calculator/">Risk-Reward Calculator</a>, then turn the stop distance into a trade size with the <a href="/lot-size-calculator/">Lot Size Calculator</a>. If you trade forex, the <a href="/pip-value-calculator/">Pip Value Calculator</a> shows what the distance between two levels is worth in money.</p>
+
+<h2 id="limits">Limits and common mistakes</h2>
+<ul>
+<li><strong>Using the wrong candle.</strong> Pivots for today come from yesterday's completed candle. Using the current, unfinished candle gives levels that keep changing.</li>
+<li><strong>Mixing sources.</strong> Taking the high and low from one broker and the close from another, or from a website with a different day cut-off, produces levels nobody else is watching.</li>
+<li><strong>Treating levels as exact.</strong> Price often turns a few pips before a level or pushes a few pips through it. Think of each level as a zone, and place stops beyond it rather than on it.</li>
+<li><strong>Ignoring the trend and the news.</strong> On a strong trend day or after a major data release, price can run through R1, R2 and R3 without pausing. Pivot levels describe yesterday's range; they do not know about today's news.</li>
+<li><strong>Expecting one method to be right.</strong> There is no evidence that one formula predicts turning points better than the others in every market. Pick one, test it on your instrument and timeframe, and stay consistent.</li>
+</ul>
+<p>Sunday candles are a small but real trap in forex. Some brokers show a short Sunday candle of only a few hours. Using it as "yesterday" on Monday gives very tight pivots. Most traders use Friday's candle for Monday's levels, or a platform that folds Sunday into Monday.</p>
+
+<p><strong>Related tools:</strong> <a href="/risk-reward-calculator/">Risk-Reward Calculator</a>, <a href="/lot-size-calculator/">Lot Size Calculator</a>, <a href="/pip-value-calculator/">Pip Value Calculator</a> and <a href="/forex-market-hours/">Forex Market Hours</a> for session opens, when pivot levels are tested most often.</p>
+
+<h2 id="faq">Frequently asked questions</h2>
+<h3>What is the pivot point formula?</h3>
+<p>The classic pivot point is the average of the previous period's high, low and close: P = (High + Low + Close) ÷ 3. The first resistance is R1 = 2P − Low and the first support is S1 = 2P − High. R2 and S2 sit one full range (High minus Low) above and below the pivot.</p>
+<h3>Which prices do I use for daily pivot points?</h3>
+<p>Use the high, low and close of the previous completed day. For weekly pivots use last week's high, low and close, and for monthly pivots use last month's. Take them from your own trading platform, because the daily candle depends on the broker's server time.</p>
+<h3>Which pivot point method is best?</h3>
+<p>No method is proven best. Classic pivots are the most widely watched, Fibonacci pivots space the levels by 38.2%, 61.8% and 100% of the range, Camarilla keeps levels close to the close for intraday range trading, Woodie weights the close more heavily, and DeMark gives one support and one resistance. Test the method on your own market before relying on it.</p>
+<h3>Do pivot points work for forex, gold and crypto?</h3>
+<p>The formulas work on any market with a high, low and close. In forex and crypto, which trade around the clock, the result depends on where the day is cut, so two brokers can show slightly different pivots. A pivot level is a reference price, not a guarantee that price will react there.</p>
+<h3>What is the difference between classic and Fibonacci pivot points?</h3>
+<p>Both use the same pivot, (High + Low + Close) ÷ 3. Classic levels are built by reflecting the high and low around the pivot, while Fibonacci levels add and subtract 38.2%, 61.8% and 100% of the previous range. Fibonacci R1 and S1 are therefore closer to the pivot than the classic ones when the close is near the middle of the range.</p>
+<h3>What does it mean when price is above the pivot point?</h3>
+<p>Traders read price above the pivot as a bullish bias for the session and price below it as a bearish bias. It is a rule of thumb, not a signal on its own: many traders combine it with trend, a stop loss and a fixed risk per trade.</p>
+
+<p><strong>Risk note:</strong> This calculator is an educational tool, not financial advice. The levels are exact arithmetic from the prices you enter, but they do not predict where price will go. Trading leveraged products carries a high risk of loss; never risk money you cannot afford to lose.</p>

@@ -1,0 +1,46 @@
+<?php
+/**
+ * FAQ data for the trading journal (registry faq_callback).
+ * Rendered as FAQPage JSON-LD by includes/render.php; the same
+ * questions appear in article.html for readers.
+ *
+ * @package ChartHabit_Tools
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+/**
+ * Questions and answers for the trading journal page.
+ *
+ * @return array<int,array{q:string,a:string}>
+ */
+function cht_journal_faq() {
+	return array(
+		array(
+			'q' => 'Is this trading journal really free, and do I need an account?',
+			'a' => 'Yes, it is free and there is no account or sign-up. The journal runs entirely in your browser: trades you add are stored in your browser storage on your own device and are never uploaded to ChartHabit.',
+		),
+		array(
+			'q' => 'Where are my trades stored, and can I lose them?',
+			'a' => 'Trades are stored in your browser under the localStorage key cht-journal-v1. Clearing site data or cache, using private/incognito mode, or switching browser or device can remove them, so export a CSV backup regularly and keep it somewhere safe.',
+		),
+		array(
+			'q' => 'What should I record for every trade?',
+			'a' => 'At minimum: date, instrument, side, size, entry, exit, stop loss, fees, your actual profit or loss, a setup tag, and a short note on why you took the trade and whether you followed your plan. The stop loss is what makes the R multiple possible.',
+		),
+		array(
+			'q' => 'Why enter the actual P/L instead of letting the journal calculate it?',
+			'a' => 'Contract sizes differ between forex lots, gold, oil, indices and crypto, so price move times size is often wrong. Copying the closed P/L from your broker is always correct, so the manual figure wins. Leave it blank only when size is in units and the estimate formula fits your market.',
+		),
+		array(
+			'q' => 'What is an R multiple?',
+			'a' => 'One R is the distance from your entry to your stop loss, the amount you planned to risk. A trade that moves twice that distance in your favour is +2R; a full stop-out is about -1R. R lets you compare trades of different sizes fairly.',
+		),
+		array(
+			'q' => 'Can I move my journal to Excel or Google Sheets?',
+			'a' => 'Yes. Export CSV downloads your trades with columns for date, instrument, side, size, entry, exit, stopLoss, fees, manualPl, notes and tags, which opens directly in Excel, Google Sheets or LibreOffice. You can import that same CSV back here to restore your journal.',
+		),
+	);
+}

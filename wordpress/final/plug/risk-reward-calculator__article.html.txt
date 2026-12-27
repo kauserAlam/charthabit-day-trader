@@ -1,0 +1,98 @@
+<!-- Risk-Reward Calculator article fragment. Rendered below the calculator; the page H1 and 50-100 word intro live in the template. -->
+<p>A risk-reward calculator answers the question every trader should ask before clicking buy or sell: <strong>if this trade loses, how much do I lose, and if it wins, how much do I make, and is that trade-off worth it?</strong> The answer is expressed as a ratio such as 1:2, or in "R" units, where 1R is the amount you risk. A 1:2 trade risks 1R to make 2R. Risk $100 to make $200 and you have a 1:2 trade, whether you are trading EUR/USD, gold, an index or crypto, and whether your lot size is 0.01 or 10. The calculator above goes further than a simple ratio: it sizes the position from your balance and risk percentage, supports up to three take-profit targets with partial exits, and converts the ratio into the two numbers that actually decide whether a strategy makes money: the break-even win rate and expectancy.</p>
+<p>This guide explains the formula, what a good risk-reward ratio really means, how partial take profits change the maths, and the mistakes that make a beautiful ratio worthless in live trading. Every example is worked through in full so you can check the calculator against your own arithmetic.</p>
+<nav aria-label="On this page">
+<p><strong>On this page</strong></p>
+<ul>
+<li><a href="#formula">The risk-reward formula</a></li>
+<li><a href="#how-to-use">How to use this risk-reward calculator</a></li>
+<li><a href="#good-ratio">What is a good risk-reward ratio?</a></li>
+<li><a href="#breakeven">Break-even win rate</a></li>
+<li><a href="#expectancy">Expectancy: ratio plus win rate</a></li>
+<li><a href="#partials">Partial take profits and blended R</a></li>
+<li><a href="#examples">Worked examples: forex, gold and a short trade</a></li>
+<li><a href="#costs">Costs change the ratio</a></li>
+<li><a href="#mistakes">Common mistakes</a></li>
+<li><a href="#faq">Frequently asked questions</a></li>
+</ul>
+</nav>
+
+<h2 id="formula">The risk-reward formula</h2>
+<p>The risk-reward ratio compares two distances on the chart. Risk is the distance from your entry price to your stop loss, the point where the trade idea is wrong and you exit. Reward is the distance from entry to your take-profit target. The formula is:</p>
+<p><strong>Reward-to-risk (R) = |target − entry| ÷ |entry − stop loss|</strong></p>
+<p>Take a simple example. You buy at 100, place a stop loss at 95 and a target at 110. Risk is 5, reward is 10, and 10 ÷ 5 = 2, so the trade is 1:2, or 2R. Notice that money does not appear in the formula at all. The ratio is the same at 0.01 lots and at 5 lots, because both the possible loss and the possible profit scale with position size. That is exactly why the ratio is useful for comparing trade ideas, and also why it is not enough on its own: a 1:3 trade risking 10% of your account is far more dangerous than a 1:1.5 trade risking 0.5%, even though the ratio looks better. The calculator therefore always shows the ratio next to the money at risk, the lot size and the blended reward, so you judge the trade in account terms, not just chart terms.</p>
+<p>Direction does not change the maths. For a long (buy) trade the stop sits below entry and targets above it. For a short (sell) trade the stop sits above entry and targets below it. The calculator detects direction automatically from your entry and stop prices, and it ignores any target placed on the loss side of entry, because a "target" you reach by losing money is really just a second stop loss.</p>
+
+<h2 id="how-to-use">How to use this risk-reward calculator</h2>
+<p>Start with the three prices from your chart: entry, stop loss and at least one target. Place the stop where the trade idea is invalidated (below support for a long, above resistance for a short), not where it makes the ratio look good. Then enter your account balance and the percentage you are willing to risk on this one trade. One percent is a common starting point; many prop firm traders risk less because of daily loss limits. Choose your instrument so the calculator can convert the stop distance into a lot size using the correct contract size, and add your expected win rate from your journal or backtest to see expectancy. If you plan to close part of the position at several targets, fill in target 2 and target 3 with the percent you will close at each. The result updates instantly: blended R at the top, lot size, money at risk, money reward, break-even win rate and expectancy below, and a per-target table showing exactly what each exit pays if it is hit.</p>
+<p>Two details are worth knowing. First, the displayed lot size is rounded <em>down</em> to the shown precision, never up: an exact size of 0.209 lots is shown as 0.20, not 0.21, so trading the displayed size can never risk more than your plan; still round down again to your broker's own lot step (usually 0.01) if it differs. The <a href="/lot-size-calculator/">Lot Size Calculator</a> does that rounding and the margin check in detail. Second, if your close percentages add up to less than 100%, the calculator treats the remainder as closed at entry for 0R. That is deliberately conservative: an unplanned remainder usually exits at break-even or worse, not at the final target.</p>
+
+<h2 id="good-ratio">What is a good risk-reward ratio?</h2>
+<p>Search for "good risk reward ratio" and you will mostly find 1:2 or 1:3. That advice is a useful filter, not a law of nature. A minimum ratio forces you to skip trades where the target is barely farther than the stop, and it gives your win rate room to be ordinary. At 1:2 you can lose two trades for every winner and still break even before costs, which suits trend-following and breakout styles where many attempts fail. But a ratio is only good relative to how often the target is actually reached. A 1:4 target placed beyond a major resistance level may be hit so rarely that the strategy loses money, while a 1:1 target at a high-probability level, hit 65% of the time, can be strongly profitable. Farther targets are, all else equal, less likely to be reached (price has more chances to reverse on the way), so raising R by dragging the target further away always trades probability for payoff.</p>
+<p>Judge a ratio with your own numbers. Record your last 50–100 trades: average win in R, average loss in R, and win rate. If your average winner is 1.8R and you win 42% of the time, you have a working combination whatever the textbooks say. If you have no records yet, use 1:2 as a planning filter, risk small, and build the journal that will replace the guess. What you should never do is set the target from the ratio ("my stop is 30 pips, so my target must be 60 pips") without checking whether anything on the chart supports price travelling that far. Targets belong at logical levels: previous highs and lows, supply and demand zones, measured moves. The ratio then tells you whether the trade is worth taking at those levels, not where the levels should be.</p>
+
+<h2 id="breakeven">Break-even win rate: the number the ratio really gives you</h2>
+<p>The most useful thing a risk-reward ratio tells you is the win rate you need just to break even. If every loss costs 1R and every win pays R, you break even when wins × R equals losses × 1, which rearranges to:</p>
+<p><strong>Break-even win rate = 1 ÷ (1 + R)</strong></p>
+<table>
+<thead><tr><th>Risk-reward</th><th>Break-even win rate</th><th>Wins needed in 10 trades to be ahead</th></tr></thead>
+<tbody>
+<tr><td>1 : 0.5</td><td>66.7%</td><td>7</td></tr>
+<tr><td>1 : 1</td><td>50.0%</td><td>6</td></tr>
+<tr><td>1 : 1.5</td><td>40.0%</td><td>5</td></tr>
+<tr><td>1 : 2</td><td>33.3%</td><td>4</td></tr>
+<tr><td>1 : 2.5</td><td>28.6%</td><td>3</td></tr>
+<tr><td>1 : 3</td><td>25.0%</td><td>3</td></tr>
+<tr><td>1 : 4</td><td>20.0%</td><td>3</td></tr>
+</tbody>
+</table>
+<p>Read the table from your strategy's point of view. A scalper taking 1:0.5 trades must win two out of three trades forever, after costs, just to stand still, a demanding standard that explains why small-target strategies feel profitable for weeks and then give it back in one bad session. A swing trader at 1:3 needs only one winner in four, but must sit through long losing streaks without abandoning the plan, which is psychologically demanding in a different way. Neither is automatically better. The question is which break-even rate your method demonstrably beats, with margin to spare, because trading costs raise every figure in the table.</p>
+
+<h2 id="expectancy">Expectancy: where ratio and win rate meet</h2>
+<p>Expectancy is the average result per trade, and it is the closest thing trading has to a bottom line. In R units:</p>
+<p><strong>Expectancy = (win rate × R) − (loss rate × 1)</strong></p>
+<p>Win 40% of trades at 1:2 and expectancy is 0.40 × 2 − 0.60 = +0.20R per trade. Risking $100 per trade, that is an average of +$20 per trade, or about +$2,000 over 100 trades before costs, with plenty of variance along the way. Now compare a trader who wins 70% of the time but takes small profits, averaging 0.4R per win: expectancy is 0.70 × 0.4 − 0.30 = −0.02R. Despite winning seven trades in ten, that trader slowly loses money. This is why win rate alone is a vanity metric and why the calculator asks for your win rate: a ratio means nothing until it is multiplied by how often you actually achieve it. Positive expectancy also does not mean smooth profits. At 40% wins, a run of eight losses in a row will happen eventually, and at 1% risk per trade that is roughly an 8% drawdown. The <a href="/drawdown-recovery-calculator/">Drawdown Recovery Calculator</a> shows what recovering from such a run requires, and it is the reason risk per trade stays small even when expectancy looks attractive.</p>
+
+<h2 id="partials">Partial take profits and blended R</h2>
+<p>Many traders do not exit a whole position at one target. They close part at the first logical level, move the stop to break-even, and let the rest run to a farther target. This feels safer (profit is banked early), but it changes the maths, and the change is often bigger than traders realise. The correct figure is the blended R: each target's R weighted by the percent of the position closed there.</p>
+<p>Suppose you buy gold at $3,600 with a stop at $3,590, risking $10 per ounce. Closing half at $3,610 (1R) and half at $3,630 (3R) gives a blended R of 0.5 × 1 + 0.5 × 3 = 2R. On $100 of risk that pays $50 + $150 = $200 if both targets are hit, exactly the same as closing everything at $3,620, and $100 less than holding the full position to $3,630. What you bought with that $100 is a much higher chance of banking something and a trade that cannot turn into a full loss once the first target is hit and the stop is moved. That can be a perfectly good trade-off, especially for prop firm accounts where protecting the daily loss limit matters, but it should be a conscious one. Traders who plan "1:3" in their journal while actually scaling out at 1R and 2R are measuring a strategy they are not trading, and their expectancy calculations will be fiction. Enter your real exit plan into the calculator (up to three targets with close percentages) and judge the blended number, not the farthest target.</p>
+
+<h2 id="examples">Worked examples: forex, gold and a short trade</h2>
+<h3>EUR/USD long, 1:2 with position size</h3>
+<p>You buy EUR/USD at 1.1000 with a stop at 1.0950 and a target at 1.1100. Risk distance is 50 pips, reward distance is 100 pips, so the trade is 1:2 (2R) and the break-even win rate is 33.3%. Your balance is $10,000 and you risk 1%, which is $100. One lot of EUR/USD moves $10 per pip, so the lot size is $100 ÷ (50 × $10) = 0.20 lots. If the stop is hit you lose $100; if the target is hit you make $200. At a 45% win rate, expectancy is 0.45 × 2 − 0.55 = +0.35R, about +$35 per trade on average before costs. Those are the calculator's default numbers, so you can reproduce every figure above.</p>
+<h3>Gold (XAU/USD) with partial exits</h3>
+<p>Gold trades in dollars, not pips, which confuses many beginners. Buy at $3,600, stop at $3,590: the risk distance is a $10 move. One lot of gold is 100 ounces, so a $10 move on one lot is $1,000. Risking $100 therefore means 0.10 lots, where each $1 move is worth $10. Close 50% at $3,610 and 50% at $3,630 and, as shown above, the blended result is 2R and $200 if both targets fill. Before opening, also check the margin: 0.10 lots of gold at $3,600 is a $36,000 position, needing $360 of margin at 1:100 leverage. The <a href="/forex-margin-calculator/">Forex Margin Calculator</a> works that out for any instrument and leverage, including how far price can move before a margin call.</p>
+<h3>GBP/USD short</h3>
+<p>Short trades mirror the same maths. Sell GBP/USD at 1.3000 with a stop above entry at 1.3050 and a target below at 1.2900. Risk is 50 pips, reward is 100 pips, ratio 1:2. The calculator detects the short direction from the stop being above entry; if you accidentally place a target above entry on a short, it flags and ignores that target instead of producing a meaningless ratio.</p>
+
+<h2 id="costs">Costs change the ratio</h2>
+<p>Every figure so far is before spread, commission and overnight swap, and costs always work against you: you enter at the ask and exit at the bid, so the real risk distance is slightly larger and the real reward slightly smaller than the chart distances. On a 50-pip stop with a 1-pip spread and commission equivalent to another pip, costs are about 0.04R, which you notice but can live with. On a 10-pip scalping stop, the same costs are 0.2R, which lifts the break-even win rate at 1:2 from 33.3% to (1 + 0.2) ÷ (2 + 1) = 40%. Small stops and small targets are therefore taxed hardest, which is a mathematical reason, beyond psychology, why very short-term trading is so difficult to make profitable. Slippage during news releases works the same way: a stop filled 5 pips late on a 25-pip stop turns a planned 1R loss into 1.2R. Build a cost allowance into your journal's average win and loss figures rather than trusting planned R, and be suspicious of any strategy whose edge disappears when you subtract a realistic cost per trade.</p>
+
+<h2 id="mistakes">Common mistakes this calculator helps you avoid</h2>
+<p>Before you place the trade, run through this short checklist. Each item is a planning error the numbers above expose immediately, while changing your mind is still free:</p>
+<ul>
+<li><strong>Target beyond a logical level</strong> just to reach a favourite ratio. Skip the trade instead.</li>
+<li><strong>Stop inside normal noise</strong> to flatter the ratio; let position size absorb the stop distance the chart needs.</li>
+<li><strong>Planning around the farthest partial target</strong> rather than the blended R you will actually realise.</li>
+<li><strong>Typing a hoped-for win rate</strong> instead of one from your journal; test a pessimistic rate too.</li>
+<li><strong>Sizing by ratio alone</strong> while ignoring account risk, daily loss limits and required margin.</li>
+</ul>
+<p>If any item applies, adjust the plan or pass on the trade rather than adjusting the inputs until the result looks comforting.</p>
+
+<p>The risk-reward calculator plans a single trade, and its expectancy figure is only as good as the win rate you enter. Keep a <a href="/trading-journal/">trading journal</a> so that number comes from your own closed trades, and check the <a href="/forex-market-hours/">forex market hours</a> before entering, since a target that is realistic in the London and New York overlap can be out of reach in a quiet session. Then come back to the risk-reward calculator with real inputs.</p>
+
+<h2 id="faq">Frequently asked questions</h2>
+<h3>How do I calculate the risk-reward ratio?</h3>
+<p>Divide the distance from entry to target by the distance from entry to stop loss. An entry at 100 with a stop at 95 and a target at 110 risks 5 to make 10, so the ratio is 1:2, or 2R.</p>
+<h3>What win rate do I need to break even at 1:2?</h3>
+<p>Break-even win rate is 1 divided by (1 + R). At 1:2 that is 33.3%, at 1:1 it is 50%, and at 1:3 it is 25%, before spread, commission and swap, which all push the real figure higher.</p>
+<h3>What is a good risk-reward ratio?</h3>
+<p>There is no universal good ratio, because a farther target is usually hit less often. Many traders use 1:2 as a minimum filter, but the ratio only helps if your actual win rate stays above the break-even rate for that ratio.</p>
+<h3>How does the calculator handle partial take profits?</h3>
+<p>Enter up to three targets with the percent of the position closed at each. The blended R weights each target by its close percent, so closing 50% at 2R and 50% at 3R gives a blended 2.5R. Any percent not assigned to a target is treated as closed at entry.</p>
+<h3>Does a higher risk-reward ratio mean the trade is more likely to win?</h3>
+<p>No. The ratio says nothing about probability; it only sets the win rate you need. Moving a target farther away raises R but normally lowers the chance of reaching it, which is why expectancy combines ratio with your real win rate.</p>
+<h3>How is the lot size worked out here?</h3>
+<p>Lot size equals the money you risk divided by the stop distance times the contract size, converted into your account currency. Risking $100 with a 0.0050 stop on EUR/USD (100,000 units per lot) gives 0.20 lots. The displayed size is always rounded down, never up, so it cannot exceed your planned risk; check it against your broker's lot step and minimum.</p>
+
+<p><strong>Risk note:</strong> This calculator is an educational planning tool, not financial advice. It assumes stops and targets fill at the prices you enter, which is not guaranteed during fast markets, gaps or low liquidity. Trading forex, gold and other leveraged products carries a high risk of loss, and past win rates do not guarantee future results. Only trade with money you can afford to lose, and verify contract sizes and margin requirements with your broker.</p>

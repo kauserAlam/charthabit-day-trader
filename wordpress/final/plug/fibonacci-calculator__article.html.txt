@@ -1,0 +1,118 @@
+<!-- Fibonacci Calculator article fragment. Rendered below the calculator; the page H1 and intro live in the template. -->
+<p>A Fibonacci calculator takes one price swing (a <strong>swing high and a swing low</strong>) and returns the Fibonacci retracement and extension levels for it. The method is simple: find the range (high minus low) and multiply it by fixed ratios. In an uptrend the retracement level is <strong>high − range × ratio</strong>; in a downtrend it is <strong>low + range × ratio</strong>. For a rise from 1.0800 to 1.1000, the 61.8% retracement is 1.1000 − 0.0200 × 0.618 = <strong>1.08764</strong>. Traders use these levels to judge where a pullback might end and where the next leg of the trend might run to.</p>
+<p>The calculator above gives every standard level for both directions, plus projections from a pullback if you enter one. This guide explains where the ratios come from, how to pick the swing, how to read retracements, extensions and projections, and the limits you should know before putting money behind a Fibonacci level.</p>
+<nav aria-label="On this page">
+<p><strong>On this page</strong></p>
+<ul>
+<li><a href="#what">What are Fibonacci levels?</a></li>
+<li><a href="#ratios">Where the ratios come from</a></li>
+<li><a href="#formula">Retracement formula and worked example</a></li>
+<li><a href="#extensions">Extensions and projections</a></li>
+<li><a href="#how-to-use">How to use this Fibonacci calculator</a></li>
+<li><a href="#swing">Choosing the right swing</a></li>
+<li><a href="#trading">How traders use the levels</a></li>
+<li><a href="#limits">Limits and common mistakes</a></li>
+<li><a href="#faq">Frequently asked questions</a></li>
+</ul>
+</nav>
+
+<h2 id="what">What are Fibonacci levels?</h2>
+<p>Markets rarely move in a straight line. A trend advances, pulls back part of the way, and then continues or fails. Fibonacci levels are horizontal prices that divide the previous move into fixed fractions, so a trader can describe a pullback precisely: "price has retraced 38.2% of the rally" instead of "price has come back a bit". There are two families of levels:</p>
+<ul>
+<li><strong>Retracements</strong> lie inside the swing, between the high and the low. They answer the question "how deep might this pullback go?" The standard set is 23.6%, 38.2%, 50%, 61.8% and 78.6%.</li>
+<li><strong>Extensions</strong> lie outside the swing, beyond the high in an uptrend or below the low in a downtrend. They answer "how far might the next leg travel?" Common levels are 127.2%, 161.8%, 200% and 261.8%.</li>
+</ul>
+<p>The levels are fixed the moment you choose the two swing points. They do not change as new candles form, which makes them easy to plan around and easy for many traders to see at the same prices.</p>
+
+<h2 id="ratios">Where the ratios come from</h2>
+<p>The Fibonacci sequence starts 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144 and continues by adding the last two numbers. Divide any number by the one after it and the result approaches 0.618: 55 ÷ 89 = 0.618 and 89 ÷ 144 = 0.618. Divide a number by the one two places later and you get 0.382 (34 ÷ 89). Three places later gives 0.236 (34 ÷ 144). Going the other way, a number divided by the one before it approaches 1.618, the golden ratio.</p>
+<table>
+<thead><tr><th>Level</th><th>Where it comes from</th><th>Type</th></tr></thead>
+<tbody>
+<tr><td>23.6%</td><td>0.618 × 0.618 × 0.618</td><td>Retracement</td></tr>
+<tr><td>38.2%</td><td>0.618 × 0.618, or 1 − 0.618</td><td>Retracement</td></tr>
+<tr><td>50%</td><td>Half of the move, not a Fibonacci ratio</td><td>Retracement</td></tr>
+<tr><td>61.8%</td><td>The inverse of the golden ratio (1 ÷ 1.618)</td><td>Retracement</td></tr>
+<tr><td>78.6%</td><td>Square root of 0.618</td><td>Retracement</td></tr>
+<tr><td>127.2%</td><td>Square root of 1.618</td><td>Extension</td></tr>
+<tr><td>161.8%</td><td>The golden ratio</td><td>Extension</td></tr>
+<tr><td>261.8%</td><td>1.618 × 1.618</td><td>Extension</td></tr>
+</tbody>
+</table>
+<p>Two levels in common use are not Fibonacci numbers at all. The 50% level is simply the midpoint, kept because traders have long watched half-way pullbacks. The 141.4% extension is the square root of 2. Both are included in the calculator because charting platforms show them by default and traders expect to see them.</p>
+
+<h2 id="formula">Retracement formula and worked example</h2>
+<p>Let H be the swing high, L the swing low and range = H − L.</p>
+<ul>
+<li><strong>Uptrend</strong> (price rose from L to H, now pulling back): level = H − range × ratio.</li>
+<li><strong>Downtrend</strong> (price fell from H to L, now bouncing): level = L + range × ratio.</li>
+</ul>
+<p>Take EUR/USD rising from 1.0800 to 1.1000, the default values in the calculator. The range is 0.0200, or 200 pips.</p>
+<table>
+<thead><tr><th>Level</th><th>Calculation</th><th>Price</th><th>Pips below the high</th></tr></thead>
+<tbody>
+<tr><td>23.6%</td><td>1.1000 − 0.0200 × 0.236</td><td>1.09528</td><td>47.2</td></tr>
+<tr><td>38.2%</td><td>1.1000 − 0.0200 × 0.382</td><td>1.09236</td><td>76.4</td></tr>
+<tr><td>50%</td><td>1.1000 − 0.0200 × 0.500</td><td>1.09000</td><td>100.0</td></tr>
+<tr><td>61.8%</td><td>1.1000 − 0.0200 × 0.618</td><td>1.08764</td><td>123.6</td></tr>
+<tr><td>78.6%</td><td>1.1000 − 0.0200 × 0.786</td><td>1.08428</td><td>157.2</td></tr>
+</tbody>
+</table>
+<p>If the same 200 pips had been a fall from 1.1000 to 1.0800, the levels would be counted upward from the low: 38.2% at 1.08764, 50% at 1.09000 and 61.8% at 1.09236. Notice the mirror: the 38.2% level of a downtrend is the same price as the 61.8% level of an uptrend over the same swing. Choosing the wrong direction therefore does not give nonsense prices; it gives the right prices with the wrong labels, which is an easy mistake to miss.</p>
+
+<h2 id="extensions">Extensions and projections</h2>
+<p>Extensions use the same range but carry it beyond the swing. In an uptrend, <strong>extension = L + range × ratio</strong>; in a downtrend, <strong>extension = H − range × ratio</strong>. For the EUR/USD rally, the 127.2% extension is 1.0800 + 0.0200 × 1.272 = 1.10544 and the 161.8% extension is 1.0800 + 0.0200 × 1.618 = 1.11236. The 200% extension, 1.1200, is simply the swing repeated once more above the high.</p>
+<p>These two-point extensions are measured from the start of the move. Many traders prefer a three-point version, often called a projection or a trend-based extension, which is measured from where the pullback actually ended. If the rally from 1.0800 to 1.1000 pulls back to 1.0900 and then turns up again, the projections are the pullback low plus the range times the ratio: 61.8% at 1.10236, 100% at 1.11000, 127.2% at 1.11544 and 161.8% at 1.12236. The 100% projection is the classic "equal legs" target, where the second leg of the trend is the same size as the first. Enter the pullback price in the optional field and the calculator adds this table.</p>
+
+<h2 id="how-to-use">How to use this Fibonacci calculator</h2>
+<ol>
+<li><strong>Choose the direction.</strong> Pick uptrend if the move you are measuring went from a low to a later high, or downtrend if it went from a high to a later low.</li>
+<li><strong>Enter the swing high and the swing low</strong> exactly as your chart shows them. The results keep the same number of decimals you type.</li>
+<li><strong>Read the retracement table</strong> to see where a pullback would reach each level. The 61.8% level is highlighted and shown as the headline figure, with the 38.2% to 61.8% zone in the line beneath it.</li>
+<li><strong>Read the extension table</strong> for targets beyond the swing.</li>
+<li><strong>Optional: enter the pullback price</strong> once the pullback has ended, to get projections measured from that point.</li>
+<li><strong>Copy the result</strong> and mark the levels on your chart as horizontal lines.</li>
+</ol>
+
+<h2 id="swing">Choosing the right swing</h2>
+<p>The arithmetic is exact, but the two prices you feed it are a judgment call, and that judgment decides whether the levels are useful. A few rules keep the choice consistent:</p>
+<ul>
+<li><strong>Use an obvious swing.</strong> If you have to search for the high and low, other traders are not looking at the same points. The best swings are the ones visible at a glance on the timeframe you trade.</li>
+<li><strong>Measure a completed move.</strong> A retracement only exists once price has clearly turned from the high (or low). Drawing levels on a move that is still extending means redrawing them with every new candle.</li>
+<li><strong>Decide on wicks or bodies and stay with it.</strong> Most traders use the extreme of the wick. Using candle closes gives slightly different levels. Either is defensible; switching between them to make a level "fit" is not.</li>
+<li><strong>Match the timeframe to the trade.</strong> A swing on the daily chart gives levels that matter for days; a swing on the 5-minute chart gives levels that matter for an hour.</li>
+</ul>
+
+<h2 id="trading">How traders use the levels</h2>
+<p>The most common use is the pullback entry in a trend. A trader who believes the uptrend will continue waits for price to fall back into the 38.2% to 61.8% area, often called the golden zone, and looks for signs that the decline is ending there. The stop loss goes beyond the next deeper level or beyond the swing low, and the target is the previous high or an extension such as 127.2% or 161.8%.</p>
+<p>In the EUR/USD example, a buy at the 50% level of 1.0900 with a stop below the 78.6% level at 1.0840 risks 60 pips. A target at the 127.2% extension of 1.10544 is about 154 pips away, a reward-to-risk ratio of roughly 2.6 to 1. You can test combinations like this in the <a href="/risk-reward-calculator/">Risk-Reward Calculator</a> and convert the 60-pip stop into a position size with the <a href="/lot-size-calculator/">Lot Size Calculator</a>.</p>
+<p>Depth of the pullback is also read as information. A shallow retracement that holds near 23.6% or 38.2% suggests a strong trend. A pullback beyond 61.8% suggests the trend is weakening, and a move through 78.6% often leads traders to assume the whole swing will be retraced. These are habits of interpretation, not rules the market must follow.</p>
+<p>Fibonacci levels gain weight when they line up with something else: a previous support or resistance level, a round number, a moving average or a <a href="/pivot-point-calculator/">pivot point</a>. Traders call this confluence. A level that stands alone in empty space is a weaker reason to trade than one that coincides with a price the market has already reacted to.</p>
+
+<h2 id="limits">Limits and common mistakes</h2>
+<ul>
+<li><strong>Treating a level as a signal.</strong> A Fibonacci level tells you where to watch, not what will happen. Price pauses at some levels and runs straight through others.</li>
+<li><strong>Hindsight fitting.</strong> With five retracement levels on every swing and many possible swings, some level will always appear to have "worked" on a past chart. That is not evidence it will work next time.</li>
+<li><strong>Drawing in the wrong direction.</strong> As shown above, this swaps the 38.2% and 61.8% labels and puts extensions on the wrong side.</li>
+<li><strong>Stops exactly on a level.</strong> Levels are approximate zones. A stop placed a little beyond the level, sized to your risk limit, survives the small overshoots that are common.</li>
+<li><strong>Ignoring costs and volatility.</strong> On a small intraday swing the distance between two levels can be only a few pips, which the spread alone can cover.</li>
+</ul>
+<p>In short, Fibonacci levels are a framework for planning entries, stops and targets with defined risk. Their value comes from the discipline they impose and from the fact that many traders watch the same prices, not from any mathematical necessity that price must turn there.</p>
+
+<p><strong>Related tools:</strong> <a href="/pivot-point-calculator/">Pivot Point Calculator</a>, <a href="/risk-reward-calculator/">Risk-Reward Calculator</a>, <a href="/lot-size-calculator/">Lot Size Calculator</a> and <a href="/pip-value-calculator/">Pip Value Calculator</a>.</p>
+
+<h2 id="faq">Frequently asked questions</h2>
+<h3>How do you calculate Fibonacci retracement levels?</h3>
+<p>Subtract the swing low from the swing high to get the range, then multiply the range by each ratio. In an uptrend, level = high − range × ratio. In a downtrend, level = low + range × ratio. For a move from 1.0800 to 1.1000 the 61.8% retracement is 1.1000 − 0.0200 × 0.618 = 1.08764.</p>
+<h3>What are the main Fibonacci retracement levels?</h3>
+<p>The standard levels are 23.6%, 38.2%, 50%, 61.8% and 78.6%. The 38.2% and 61.8% levels come from the golden ratio, 78.6% is the square root of 0.618, and 50% is not a Fibonacci ratio but is included because traders watch the halfway point of a move.</p>
+<h3>What is the golden ratio in trading?</h3>
+<p>The golden ratio is about 1.618. Its inverse, 0.618, gives the 61.8% retracement level, and 1.618 itself gives the 161.8% extension. The zone between the 38.2% and 61.8% retracements is often called the golden zone.</p>
+<h3>What is the difference between a Fibonacci retracement and an extension?</h3>
+<p>A retracement measures how far a pullback goes back into the previous move, so its levels sit between the swing high and low. An extension measures how far price might travel beyond the move, so its levels sit outside the swing, for example at 127.2% and 161.8% of the range.</p>
+<h3>Do I draw Fibonacci from high to low or low to high?</h3>
+<p>Draw in the direction of the move you are measuring. In an uptrend draw from the swing low up to the swing high, so the retracement levels fall below the high. In a downtrend draw from the swing high down to the swing low, so the levels sit above the low.</p>
+<h3>Do Fibonacci levels actually work?</h3>
+<p>They are a way to mark likely reaction areas, not a law of the market. Price respects a level on some occasions and ignores it on others, and the result depends on which swing you choose. Most traders use the levels together with trend, support and resistance, and a defined stop loss rather than on their own.</p>
+
+<p><strong>Risk note:</strong> This calculator is an educational tool, not financial advice. The levels are exact arithmetic from the two prices you enter and do not predict where price will turn. Trading leveraged products carries a high risk of loss; never risk money you cannot afford to lose.</p>

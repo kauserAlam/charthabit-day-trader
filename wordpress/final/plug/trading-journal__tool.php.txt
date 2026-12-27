@@ -1,0 +1,52 @@
+<?php
+/**
+ * Single-column template for the trading journal page.
+ * Structure matches the Lot Size Calculator page: intro card with the
+ * H1 core-keyword title and a 50-100 word intro, the tool card, an ad
+ * slot, then the article card - no sidebar. The theme header already
+ * opened <main id="main">, so this prints plain divs to keep a single
+ * main landmark. Title/meta stay with Rank Math; FAQ JSON-LD comes
+ * from faq.php via the registry faq_callback.
+ *
+ * @package ChartHabit_Tools
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+get_header();
+
+while ( have_posts() ) :
+	the_post();
+	$cht_journal_intro = __( 'This free trading journal helps you log every forex, gold, index or crypto trade and instantly see your win rate, profit factor, expectancy, average R multiple, maximum drawdown and equity curve. Add each trade with its entry, exit, stop loss and actual profit or loss, tag your setup, then review which instruments and days make or lose money. No sign-up: your journal is stored only in your browser, and you can export a CSV backup any time. Use the trading journal after every session: a few lines per trade are enough to show which setups, instruments and weekdays actually pay, and which habits cost you money.', 'charthabit-tools' );
+	?>
+	<div class="cht-page">
+		<div class="cht-wrap">
+			<section class="cht-card">
+				<nav class="cht-breadcrumb" aria-label="<?php esc_attr_e( 'Breadcrumb', 'charthabit-tools' ); ?>">
+					<a href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php esc_html_e( 'Home', 'charthabit-tools' ); ?></a>
+					<span aria-hidden="true">›</span>
+					<span aria-current="page"><?php echo esc_html( get_the_title() ); ?></span>
+				</nav>
+				<h1 class="cht-h1"><?php echo esc_html( get_the_title() ); ?></h1>
+				<p class="cht-intro"><?php echo esc_html( $cht_journal_intro ); ?></p>
+			</section>
+
+			<section class="cht-card" aria-label="<?php esc_attr_e( 'Trading journal', 'charthabit-tools' ); ?>">
+				<?php include __DIR__ . '/markup.php'; ?>
+			</section>
+
+			<?php cht_ad_slot( 'trading-journal', 'below_calculator' ); ?>
+
+			<article class="cht-card">
+				<div class="cht-article">
+				<?php cht_render_article( 'trading-journal' ); ?>
+				</div>
+			</article>
+		</div>
+	</div>
+	<?php
+endwhile;
+
+get_footer();

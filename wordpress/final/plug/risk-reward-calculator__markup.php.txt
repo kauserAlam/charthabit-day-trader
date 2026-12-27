@@ -1,0 +1,170 @@
+<?php
+/**
+ * Risk-Reward Calculator markup. Pure HTML after the guard;
+ * all behaviour lives in tool.js, styling in core.css + tool.css.
+ *
+ * @package ChartHabit_Tools
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+?>
+<div id="cht-rr-calculator" class="cht-rr">
+	<div class="cht-tool-head">
+		<h2 class="cht-tool-title">Risk-reward calculator</h2>
+		<p class="cht-micro">Up to 3 targets · runs in your browser · nothing is uploaded</p>
+	</div>
+	<div class="cht-layout">
+		<div class="cht-panel">
+			<h2><?php esc_html_e( 'Your trade plan', 'charthabit-tools' ); ?></h2>
+
+			<div class="cht-row2">
+				<div class="cht-field">
+					<label for="cht-rr-entry"><?php esc_html_e( 'Entry price', 'charthabit-tools' ); ?></label>
+					<input class="cht-input" id="cht-rr-entry" type="number" step="any" min="0" value="1.1000" inputmode="decimal">
+				</div>
+				<div class="cht-field">
+					<label for="cht-rr-stop"><?php esc_html_e( 'Stop loss price', 'charthabit-tools' ); ?></label>
+					<input class="cht-input" id="cht-rr-stop" type="number" step="any" min="0" value="1.0950" inputmode="decimal">
+					<p class="cht-help" id="cht-rr-direction"><?php esc_html_e( 'Direction is detected automatically from entry and stop.', 'charthabit-tools' ); ?></p>
+				</div>
+			</div>
+
+			<div class="cht-field">
+				<label><?php esc_html_e( 'Take-profit targets (close % at each)', 'charthabit-tools' ); ?></label>
+				<div class="cht-rr-target-head" aria-hidden="true"><span><?php esc_html_e( 'Target price', 'charthabit-tools' ); ?></span><span><?php esc_html_e( 'Close %', 'charthabit-tools' ); ?></span></div>
+				<div class="cht-rr-target-row">
+					<input class="cht-input" id="cht-rr-target-1" type="number" step="any" min="0" value="1.1100" inputmode="decimal" aria-label="<?php esc_attr_e( 'Target 1 price', 'charthabit-tools' ); ?>">
+					<input class="cht-input" id="cht-rr-close-1" type="number" step="any" min="0" max="100" value="100" inputmode="decimal" aria-label="<?php esc_attr_e( 'Percent closed at target 1', 'charthabit-tools' ); ?>">
+				</div>
+				<div class="cht-rr-target-row">
+					<input class="cht-input" id="cht-rr-target-2" type="number" step="any" min="0" value="" placeholder="<?php esc_attr_e( 'Target 2 (optional)', 'charthabit-tools' ); ?>" inputmode="decimal" aria-label="<?php esc_attr_e( 'Target 2 price', 'charthabit-tools' ); ?>">
+					<input class="cht-input" id="cht-rr-close-2" type="number" step="any" min="0" max="100" value="0" inputmode="decimal" aria-label="<?php esc_attr_e( 'Percent closed at target 2', 'charthabit-tools' ); ?>">
+				</div>
+				<div class="cht-rr-target-row">
+					<input class="cht-input" id="cht-rr-target-3" type="number" step="any" min="0" value="" placeholder="<?php esc_attr_e( 'Target 3 (optional)', 'charthabit-tools' ); ?>" inputmode="decimal" aria-label="<?php esc_attr_e( 'Target 3 price', 'charthabit-tools' ); ?>">
+					<input class="cht-input" id="cht-rr-close-3" type="number" step="any" min="0" max="100" value="0" inputmode="decimal" aria-label="<?php esc_attr_e( 'Percent closed at target 3', 'charthabit-tools' ); ?>">
+				</div>
+				<p class="cht-help"><?php esc_html_e( 'Partial exits: for example close 50% at target 1 and 50% at target 2. Any percent not assigned to a target is treated as closed at entry (0R), so the blended result stays conservative.', 'charthabit-tools' ); ?></p>
+			</div>
+
+			<div class="cht-row2">
+				<div class="cht-field">
+					<label for="cht-rr-balance"><?php esc_html_e( 'Account balance', 'charthabit-tools' ); ?></label>
+					<input class="cht-input" id="cht-rr-balance" type="number" step="any" min="0" value="10000" inputmode="decimal">
+				</div>
+				<div class="cht-field">
+					<label for="cht-rr-risk-pct"><?php esc_html_e( 'Risk per trade (%)', 'charthabit-tools' ); ?></label>
+					<input class="cht-input" id="cht-rr-risk-pct" type="number" step="any" min="0" max="100" value="1" inputmode="decimal">
+				</div>
+			</div>
+
+			<div class="cht-row2">
+				<div class="cht-field">
+					<label for="cht-rr-instrument"><?php esc_html_e( 'Instrument (for lot size)', 'charthabit-tools' ); ?></label>
+					<select class="cht-select" id="cht-rr-instrument"></select>
+				</div>
+				<div class="cht-field">
+					<label for="cht-rr-currency"><?php esc_html_e( 'Account currency', 'charthabit-tools' ); ?></label>
+					<select class="cht-select" id="cht-rr-currency">
+						<option value="USD" selected>USD</option><option value="EUR">EUR</option>
+						<option value="GBP">GBP</option><option value="JPY">JPY</option>
+						<option value="AUD">AUD</option><option value="CAD">CAD</option>
+						<option value="CHF">CHF</option><option value="NZD">NZD</option>
+						<option value="INR">INR</option>
+					</select>
+				</div>
+			</div>
+
+			<div class="cht-field">
+				<label for="cht-rr-winrate"><?php esc_html_e( 'Your expected win rate (%), for expectancy', 'charthabit-tools' ); ?></label>
+				<input class="cht-input" id="cht-rr-winrate" type="number" step="any" min="0" max="100" value="45" inputmode="decimal">
+				<p class="cht-help"><?php esc_html_e( 'Use the win rate from your own journal or backtest, not a guess. Expectancy is shown before spread, commission and swap.', 'charthabit-tools' ); ?></p>
+			</div>
+
+			<details class="cht-rr-advanced">
+				<summary><?php esc_html_e( 'Advanced: contract size and conversion rate', 'charthabit-tools' ); ?></summary>
+				<div class="cht-row2">
+					<div class="cht-field">
+						<label for="cht-rr-contract"><?php esc_html_e( 'Contract size (units per lot)', 'charthabit-tools' ); ?></label>
+						<input class="cht-input" id="cht-rr-contract" type="number" step="any" min="0" value="100000" inputmode="decimal">
+					</div>
+					<div class="cht-field">
+						<label for="cht-rr-conversion" id="cht-rr-conversion-label"><?php esc_html_e( 'Conversion rate', 'charthabit-tools' ); ?></label>
+						<input class="cht-input" id="cht-rr-conversion" type="number" step="any" min="0" value="1" inputmode="decimal">
+					</div>
+				</div>
+				<p class="cht-help" id="cht-rr-conversion-hint"></p>
+			</details>
+		</div>
+
+		<div>
+			<p class="cht-result-label">Your result</p>
+			<div class="cht-hero" aria-live="polite">
+				<div class="cht-micro"><?php esc_html_e( 'Blended reward-to-risk', 'charthabit-tools' ); ?></div>
+				<div class="cht-big" id="cht-rr-big">–</div>
+				<div class="cht-verdict" id="cht-rr-verdict"></div>
+			</div>
+			<div class="cht-bar" aria-hidden="true">
+				<span id="cht-rr-bar-risk" style="background:var(--cht-red);width:33%"></span>
+				<span id="cht-rr-bar-reward" style="background:var(--cht-green);width:67%"></span>
+			</div>
+			<p class="cht-micro" id="cht-rr-bar-legend"></p>
+			<div class="cht-note" id="cht-rr-warn" hidden></div>
+
+			<div class="cht-tiles">
+				<div class="cht-tile">
+					<div class="cht-tile-label"><?php esc_html_e( 'Lot size', 'charthabit-tools' ); ?></div>
+					<div class="cht-tile-val" id="cht-rr-lots">–</div>
+					<div class="cht-tile-sub" id="cht-rr-lots-sub"></div>
+				</div>
+				<div class="cht-tile">
+					<div class="cht-tile-label"><?php esc_html_e( 'Money at risk (stop hit)', 'charthabit-tools' ); ?></div>
+					<div class="cht-tile-val" id="cht-rr-risk-money">–</div>
+					<div class="cht-tile-sub" id="cht-rr-risk-sub"></div>
+				</div>
+				<div class="cht-tile">
+					<div class="cht-tile-label"><?php esc_html_e( 'Blended reward (all targets)', 'charthabit-tools' ); ?></div>
+					<div class="cht-tile-val" id="cht-rr-reward-money">–</div>
+					<div class="cht-tile-sub" id="cht-rr-reward-sub"></div>
+				</div>
+				<div class="cht-tile">
+					<div class="cht-tile-label"><?php esc_html_e( 'Break-even win rate', 'charthabit-tools' ); ?></div>
+					<div class="cht-tile-val" id="cht-rr-breakeven">–</div>
+					<div class="cht-tile-sub"><?php esc_html_e( 'Before trading costs', 'charthabit-tools' ); ?></div>
+				</div>
+				<div class="cht-tile">
+					<div class="cht-tile-label"><?php esc_html_e( 'Expectancy per trade', 'charthabit-tools' ); ?></div>
+					<div class="cht-tile-val" id="cht-rr-expectancy">–</div>
+					<div class="cht-tile-sub" id="cht-rr-expectancy-sub"></div>
+				</div>
+				<div class="cht-tile">
+					<div class="cht-tile-label"><?php esc_html_e( 'Stop distance', 'charthabit-tools' ); ?></div>
+					<div class="cht-tile-val" id="cht-rr-stop-dist">–</div>
+					<div class="cht-tile-sub" id="cht-rr-stop-sub"></div>
+				</div>
+			</div>
+
+			<div class="cht-table-wrap">
+				<table class="cht-table">
+					<thead><tr>
+						<th><?php esc_html_e( 'Target', 'charthabit-tools' ); ?></th>
+						<th><?php esc_html_e( 'Price', 'charthabit-tools' ); ?></th>
+						<th><?php esc_html_e( 'Close', 'charthabit-tools' ); ?></th>
+						<th><?php esc_html_e( 'R multiple', 'charthabit-tools' ); ?></th>
+						<th><?php esc_html_e( 'Profit if hit', 'charthabit-tools' ); ?></th>
+					</tr></thead>
+					<tbody id="cht-rr-targets-body"></tbody>
+				</table>
+			</div>
+
+			<p>
+				<button type="button" class="cht-btn cht-btn-primary" id="cht-rr-copy"><?php esc_html_e( 'Copy result', 'charthabit-tools' ); ?></button>
+				<button type="button" class="cht-btn" id="cht-rr-reset"><?php esc_html_e( 'Reset', 'charthabit-tools' ); ?></button>
+			</p>
+			<p class="cht-micro"><?php esc_html_e( 'A good ratio does not make a trade likely to win. It only sets the win rate you need. Check the exact lot size for any stop distance with the', 'charthabit-tools' ); ?>
+				<a href="<?php echo esc_url( home_url( '/lot-size-calculator/' ) ); ?>"><?php esc_html_e( 'Lot Size Calculator', 'charthabit-tools' ); ?></a>.</p>
+		</div>
+	</div>
+</div>

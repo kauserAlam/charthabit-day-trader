@@ -1,0 +1,46 @@
+<?php
+/**
+ * FAQ data for the Forex profit calculator page.
+ * Mirrors the FAQ section of article.html exactly; used by render.php
+ * for FAQ JSON-LD when the registry faq_callback points here.
+ *
+ * @package ChartHabit_Tools
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+/**
+ * Frequently asked questions.
+ *
+ * @return array<int,array{q:string,a:string}>
+ */
+function cht_profit_faq() {
+	return array(
+		array(
+			'q' => 'How is forex profit calculated?',
+			'a' => 'Profit equals the price move in your favour, multiplied by the contract size and your lots, converted into your account currency, minus costs. Buying 1 lot of EUR/USD at 1.1000 and exiting at 1.1050 gives 0.0050 × 100,000 × 1 = +$500 before costs, the same as 50 pips × $10 per pip. A sell over the same prices gives −$500, because the direction flips the sign.',
+		),
+		array(
+			'q' => 'How much profit is 50 pips?',
+			'a' => 'It depends entirely on your lot size and instrument. On EUR/USD with a dollar account, 50 pips is $5 on 0.01 lots, $50 on 0.10 lots and $500 on 1.00 lot. On USD/JPY at 150.00, 50 pips on a standard lot is ¥50,000, about $333. On gold, where this calculator counts a $0.01 move as one pip, 50 pips is only a $0.50 price move, worth $50 on a standard lot. Always convert pips to money for your exact position.',
+		),
+		array(
+			'q' => 'Does the calculator include spread, commission and swap?',
+			'a' => 'Commission and swap are entered in Advanced options and deducted from the result, with swap signed so credits add and charges subtract. Spread is not deducted separately because it is already inside real entry and exit fill prices; if you enter chart prices instead of fills, expect your real result to be slightly worse than shown, by about the spread.',
+		),
+		array(
+			'q' => 'How do I calculate profit on gold (XAU/USD)?',
+			'a' => 'Multiply the price move by 100 ounces per lot and by your lots. Buying 0.10 lots at 4,000.00 and exiting at 4,012.50 earns 12.50 × 100 × 0.10 = +$125. A $1 move in gold is worth $100 on a standard lot, $10 on 0.10 lots and $1 on 0.01 lots, whatever your broker calls a pip. If your broker\'s gold contract is not 100 ounces, change the contract size in Advanced options.',
+		),
+		array(
+			'q' => 'Why is my broker\'s profit figure different from the calculator?',
+			'a' => 'Usually one of four reasons: your broker\'s contract size differs from the common value used here, the conversion rate at closing differed from the rate entered, commission or swap was not included, or slippage and spread widening changed your actual fills. Enter your real fill prices and costs, check the contract size in your platform\'s symbol specification, and the figures should match closely.',
+		),
+		array(
+			'q' => 'What lot size should I use for this trade?',
+			'a' => 'Work backwards from risk: decide the money you can lose if your stop is hit, then divide by the stop distance and the pip value per lot. Risking $10 with a 25-pip stop on EUR/USD means 0.04 lots. The lot size calculator does this for every instrument, the pip value calculator shows what each pip is worth, and this page then shows the profit or loss at any exit price.',
+		),
+	);
+}

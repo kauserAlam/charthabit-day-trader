@@ -1,0 +1,121 @@
+<!-- Crypto Profit Calculator article fragment. Rendered below the calculator; the page H1 and intro live in the template. -->
+<p>A crypto profit calculator answers one question: <strong>if you bought a coin at one price and sold it at another, how much money did you make or lose after fees?</strong> The arithmetic has three steps. Divide the amount invested by the buy price to get the number of coins. Multiply the coins by the sell price to get the sale value. Subtract what you invested and every fee. Invest $1,000 in Bitcoin at $40,000 and you hold 0.025 BTC; sell at $50,000 and the coins are worth $1,250, a <strong>$250 profit and a 25% return</strong> before fees. With a 0.1% trading fee on each side the profit is $247.50.</p>
+<p>The calculator above does this for any coin and any price, shows the return on investment, the total fees and the break-even sell price, and lists what the same position would be worth at other prices. This guide walks through each formula with numbers you can check, explains how fees and spread change the result, and covers the mistakes that make people think they earned more than they did.</p>
+<nav aria-label="On this page">
+<p><strong>On this page</strong></p>
+<ul>
+<li><a href="#formula">The crypto profit formula</a></li>
+<li><a href="#example">Worked example with fees</a></li>
+<li><a href="#how-to-use">How to use this crypto profit calculator</a></li>
+<li><a href="#fees">How fees and spread reduce profit</a></li>
+<li><a href="#breakeven">Break-even price</a></li>
+<li><a href="#roi">ROI and price change are not the same</a></li>
+<li><a href="#average">Several buys: your average price</a></li>
+<li><a href="#losses">Losses, recovery and risk</a></li>
+<li><a href="#mistakes">Common mistakes</a></li>
+<li><a href="#faq">Frequently asked questions</a></li>
+</ul>
+</nav>
+
+<h2 id="formula">The crypto profit formula</h2>
+<p>For a simple spot trade (buy the coin, hold it, sell it) these are the formulas the calculator uses. Fees are entered as a percentage of the trade value, which is how exchanges charge them.</p>
+<table>
+<thead><tr><th>Step</th><th>Formula</th></tr></thead>
+<tbody>
+<tr><td>Buy fee</td><td>Amount invested × buy fee %</td></tr>
+<tr><td>Coins bought</td><td>(Amount invested − buy fee) ÷ buy price</td></tr>
+<tr><td>Sale value</td><td>Coins bought × sell price</td></tr>
+<tr><td>Sell fee</td><td>Sale value × sell fee %</td></tr>
+<tr><td>You receive</td><td>Sale value − sell fee</td></tr>
+<tr><td>Profit or loss</td><td>You receive − amount invested</td></tr>
+<tr><td>ROI</td><td>Profit ÷ amount invested × 100</td></tr>
+</tbody>
+</table>
+<p>"Amount invested" here means the total you paid, including the buy fee. That matches what most people mean when they say "I put $1,000 into Bitcoin": $1,000 left their account, and slightly less than $1,000 of coin arrived. Measuring profit against the money that actually left your account is the only version that matches your bank balance at the end.</p>
+
+<h2 id="example">Worked example with fees</h2>
+<p>You invest $1,000 at a Bitcoin price of $40,000 and later sell at $50,000. The exchange charges 0.1% per trade. These are the default values in the calculator.</p>
+<ol>
+<li><strong>Buy fee:</strong> $1,000 × 0.1% = $1.00.</li>
+<li><strong>Coins bought:</strong> ($1,000 − $1.00) ÷ $40,000 = 0.024975 BTC.</li>
+<li><strong>Sale value:</strong> 0.024975 × $50,000 = $1,248.75.</li>
+<li><strong>Sell fee:</strong> $1,248.75 × 0.1% = $1.25.</li>
+<li><strong>You receive:</strong> $1,248.75 − $1.25 = $1,247.50.</li>
+<li><strong>Profit:</strong> $1,247.50 − $1,000 = $247.50, an ROI of 24.75%.</li>
+</ol>
+<p>The price rose 25%, but the return was 24.75%, and total fees were $2.25. The gap is small here because the fee is low. It is not always small, as the next sections show.</p>
+<p>The formulas do not care what the coin costs. Put $500 into a token priced at $0.50 and you hold 1,000 tokens; sell at $0.80 and they are worth $800, a $300 profit and a 60% return before fees. The calculator shows prices below one dollar with extra decimal places so small-cap tokens display properly.</p>
+
+<h2 id="how-to-use">How to use this crypto profit calculator</h2>
+<ol>
+<li><strong>Enter the amount invested</strong>, the total you paid in dollars, or read the dollar sign as your own currency.</li>
+<li><strong>Enter the buy price</strong> per coin. Use the price you were actually filled at, shown in your order history, not the price on a chart.</li>
+<li><strong>Enter the sell price.</strong> For a closed trade use the real fill. For an open position enter the current price to see unrealised profit, or a target price to see what a move would be worth.</li>
+<li><strong>Enter the fees.</strong> The default is 0.1% on each side. Replace it with your exchange's real rate; set both to 0 to see the result before costs.</li>
+<li><strong>Read the result.</strong> The headline is profit or loss after fees. The tiles show ROI, the price change, coins bought, the amount you receive, total fees and the break-even sell price.</li>
+<li><strong>Check the scenario table</strong> underneath to see the outcome from a 75% fall to a tenfold rise without retyping anything.</li>
+</ol>
+
+<h2 id="fees">How fees and spread reduce profit</h2>
+<p>Trading fees differ widely between platforms and between order types on the same platform. Exchanges with an order book usually charge a small percentage, often lower for "maker" orders that add liquidity than for "taker" orders that fill immediately. Simple "instant buy" services and card purchases usually cost considerably more. The only reliable figure is the one on your own exchange's fee page and on your order confirmation, so check it before you rely on any result.</p>
+<p>The table shows the same trade, $1,000 bought at $40,000 and sold at $50,000, at three fee levels.</p>
+<table>
+<thead><tr><th>Fee per side</th><th>You receive</th><th>Profit</th><th>ROI</th><th>Break-even sell price</th></tr></thead>
+<tbody>
+<tr><td>0%</td><td>$1,250.00</td><td>$250.00</td><td>25.00%</td><td>$40,000.00</td></tr>
+<tr><td>0.1%</td><td>$1,247.50</td><td>$247.50</td><td>24.75%</td><td>$40,080.12</td></tr>
+<tr><td>0.5%</td><td>$1,237.53</td><td>$237.53</td><td>23.75%</td><td>$40,403.02</td></tr>
+<tr><td>1.49%</td><td>$1,213.03</td><td>$213.03</td><td>21.30%</td><td>$41,219.18</td></tr>
+</tbody>
+</table>
+<p>Three other costs do not appear as a line called "fee" but reduce profit in the same way:</p>
+<ul>
+<li><strong>Spread.</strong> The price you can buy at is higher than the price you can sell at. On instant-buy services the spread can be larger than the stated fee. The fix is simple: enter the prices you were really filled at, and the spread is already included.</li>
+<li><strong>Network and withdrawal fees.</strong> Moving coins to a wallet or cashing out to a bank often carries a fixed charge. On a small position a fixed fee is a large percentage.</li>
+<li><strong>Slippage.</strong> A market order in a thin market fills at a worse average price than the one displayed. Again, the real fill price captures it.</li>
+</ul>
+
+<h2 id="breakeven">Break-even price</h2>
+<p>The break-even price is the sell price at which you get back exactly what you invested. Without fees it is the buy price. With fees it is higher, because you paid a fee to get in and will pay another to get out:</p>
+<p><strong>Break-even = buy price ÷ ((1 − buy fee) × (1 − sell fee))</strong></p>
+<p>At 0.1% per side and a $40,000 entry, break-even is $40,000 ÷ (0.999 × 0.999) = $40,080.12, which is 0.2% above the buy price. At 0.5% per side it is $40,403.02, about 1% above. So on a 0.5% platform, selling at your exact buy price is not "getting out flat". It is a loss of $9.98 on a $1,000 position. Short-term traders feel this most: the smaller the price move you are aiming for, the larger the share of it that fees consume. A 10% price rise at 0.5% per side yields an 8.9% return, not 10%.</p>
+
+<h2 id="roi">ROI and price change are not the same</h2>
+<p>Price change describes the coin: (sell price − buy price) ÷ buy price. ROI describes your money: profit ÷ amount invested. They are equal only when there are no costs. ROI is also the figure to use when comparing trades of different sizes, because a $200 profit on $1,000 (20%) is a better result than a $300 profit on $5,000 (6%).</p>
+<p>Neither figure includes time. A 25% return in a month and a 25% return over three years are very different outcomes, and ROI by itself does not distinguish them. If you want to compare a trade with other uses of the money, note how long the position was open.</p>
+
+<h2 id="average">Several buys: your average price</h2>
+<p>Many people buy the same coin more than once. The calculator takes one buy price, so use your <strong>average entry price</strong>: total money invested divided by total coins held. Suppose you invest $500 at $40,000 and another $500 at $30,000. You hold 0.0125 + 0.016667 = 0.029167 BTC for $1,000, so the average price is $1,000 ÷ 0.029167 = $34,285.71. Note that this is lower than the simple average of the two prices ($35,000), because the same dollars bought more coins at the lower price. Enter $1,000 and $34,285.71 and the result is correct for the whole position; at $50,000 those coins are worth $1,458.33.</p>
+<p>If you sell only part of a position, the profit on that part is the coins sold multiplied by the difference between the sell price and your average entry price, less fees. Tax rules in some countries require a specific matching method instead of a simple average, which is one more reason to keep a record of every fill.</p>
+
+<h2 id="losses">Losses, recovery and risk</h2>
+<p>The scenario table shows losses as plainly as gains, and it is worth reading both halves. Crypto prices move far more than currencies or major stock indices, and large declines are a normal part of the market's history, not a rare accident. The percentages are also asymmetric. A coin that falls 50% must then rise 100% to return to the starting price; a coin that falls 75% needs 300%. A position that is "only down by half" is therefore much further from break-even than it looks. The <a href="/drawdown-recovery-calculator/">Drawdown Recovery Calculator</a> gives the gain needed for any loss.</p>
+<p>Two practical consequences follow. Decide how much you can afford to lose before you buy, not after the price has dropped. And judge a planned trade by both columns of the table: what you gain if the target is reached and what you lose if the price falls by a similar distance. The <a href="/risk-reward-calculator/">Risk-Reward Calculator</a> turns an entry, a stop and a target into that ratio.</p>
+
+<h2 id="mistakes">Common mistakes</h2>
+<ul>
+<li><strong>Using chart prices instead of fill prices.</strong> The chart shows the last trade, not the price you received. Your order history is the correct source.</li>
+<li><strong>Counting only one fee.</strong> A round trip has two trades and therefore two fees, plus any withdrawal charge.</li>
+<li><strong>Treating unrealised profit as earned.</strong> The figure for an open position is what you would have if you sold now. It can change before you do.</li>
+<li><strong>Mixing currencies.</strong> If you bought with euros and the coin is quoted in dollars, part of your result is the change in the euro–dollar rate. Enter both prices in the currency you actually paid with.</li>
+<li><strong>Forgetting tax.</strong> The calculator shows profit before tax. In many countries a profitable sale creates a tax liability, and rules differ widely.</li>
+<li><strong>Using it for leveraged positions.</strong> Futures and margin trades add funding payments, liquidation risk and position sizes larger than the money deposited. This calculator is for spot trades. For leveraged trades on a broker account, the <a href="/forex-profit-calculator/">Profit Calculator</a> and the <a href="/forex-margin-calculator/">Margin Calculator</a> are the right tools.</li>
+</ul>
+
+<p><strong>Related tools:</strong> <a href="/forex-profit-calculator/">Profit Calculator</a> for lot-based trades, <a href="/risk-reward-calculator/">Risk-Reward Calculator</a>, <a href="/drawdown-recovery-calculator/">Drawdown Recovery Calculator</a> and the <a href="/trading-journal/">Trading Journal</a> to keep a record of every trade.</p>
+
+<h2 id="faq">Frequently asked questions</h2>
+<h3>How do I calculate crypto profit?</h3>
+<p>Divide the amount invested by the buy price to get the number of coins, multiply the coins by the sell price to get the sale value, then subtract the amount invested and all fees. For example, $1,000 of Bitcoin bought at $40,000 is 0.025 BTC; sold at $50,000 it is worth $1,250, a profit of $250 before fees.</p>
+<h3>How do trading fees affect crypto profit?</h3>
+<p>Fees are charged on both the buy and the sell. With a 0.1% fee each side, $1,000 bought at $40,000 and sold at $50,000 returns $1,247.50, so the profit falls from $250.00 to $247.50 and the total fees are $2.25. With a 1.49% fee each side the same trade makes $213.03.</p>
+<h3>What is the break-even price in crypto?</h3>
+<p>It is the sell price at which you get back exactly what you invested after fees: break-even = buy price divided by ((1 − buy fee) × (1 − sell fee)). With a 0.1% fee each side and a $40,000 buy price it is $40,080.12; with 0.5% each side it is $40,403.02.</p>
+<h3>How is ROI calculated for a crypto trade?</h3>
+<p>ROI = net profit divided by the amount invested, times 100. A $247.50 profit on $1,000 invested is an ROI of 24.75%. ROI after fees is always a little lower than the percentage change in the coin price.</p>
+<h3>Does this calculator work for any coin?</h3>
+<p>Yes. The maths only needs the amount invested, the buy price and the sell price, so it works for Bitcoin, Ethereum, Solana, XRP, Dogecoin or any token, including coins priced at a fraction of a cent.</p>
+<h3>Is crypto profit taxable?</h3>
+<p>In many countries selling crypto for more than you paid is a taxable event, but the rules, rates and allowances differ by country and by how long you held the asset. This calculator shows profit before tax; check the rules of your own tax authority or ask a qualified adviser.</p>
+
+<p><strong>Risk note:</strong> This calculator is an educational tool, not financial or tax advice. Results are arithmetic from the numbers you enter and do not predict any price. Crypto assets are highly volatile and you can lose all the money you invest. Never invest money you cannot afford to lose.</p>

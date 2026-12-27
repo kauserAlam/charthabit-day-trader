@@ -1,0 +1,44 @@
+<?php
+/**
+ * FAQ data for the Forex Margin Calculator page.
+ * Consumed by cht_faq_json_ld() in includes/render.php via the registry
+ * faq_callback ('cht_margin_faq'). The same questions appear visibly in article.html.
+ *
+ * @package ChartHabit_Tools
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+/**
+ * @return array<int,array{q:string,a:string}>
+ */
+function cht_margin_faq() {
+	return array(
+		array(
+			'q' => __( 'How is required margin calculated in forex?', 'charthabit-tools' ),
+			'a' => __( 'Required margin equals lots times contract size times price, converted into your account currency, divided by leverage. One lot of EUR/USD at 1.1000 is a $110,000 position, so at 1:100 leverage the required margin is $1,100.', 'charthabit-tools' ),
+		),
+		array(
+			'q' => __( 'How much margin do I need for 1 lot of gold?', 'charthabit-tools' ),
+			'a' => __( 'One lot of gold (XAU/USD) is typically 100 ounces. At a gold price of $3,600 the position is worth $360,000, so margin is $3,600 at 1:100 leverage or $12,000 at 1:30. Contract sizes differ by broker, so confirm yours.', 'charthabit-tools' ),
+		),
+		array(
+			'q' => __( 'What is margin level, and what is a margin call?', 'charthabit-tools' ),
+			'a' => __( 'Margin level is equity divided by required margin, as a percentage. Many brokers issue a margin call at 100% (equity equals margin) and stop out positions at 50%, but levels vary by broker, so enter your broker levels in the calculator, with margin call higher than stop-out. Its distances recalculate required margin at the threshold price, and if a small long position cannot reach a level before price hits zero, it says so rather than showing a negative price.', 'charthabit-tools' ),
+		),
+		array(
+			'q' => __( 'Does higher leverage reduce my risk?', 'charthabit-tools' ),
+			'a' => __( 'No. Higher leverage reduces the margin held, but profit and loss per pip for the same lot size are identical. Risk comes from position size and stop distance, which is why you should size from your stop loss, not from available margin.', 'charthabit-tools' ),
+		),
+		array(
+			'q' => __( 'What is free margin?', 'charthabit-tools' ),
+			'a' => __( 'Free margin is equity minus required margin: the amount available to absorb losses or open new positions. When free margin reaches zero, most brokers block new trades even before a stop-out.', 'charthabit-tools' ),
+		),
+		array(
+			'q' => __( 'Why does my broker show a different margin figure?', 'charthabit-tools' ),
+			'a' => __( 'Broker rules differ: contract sizes, margin percentages per instrument, leverage tiers by position size, hedging rules and weekend or news increases all change the figure. Use this calculator as a close estimate and confirm in your platform before trading.', 'charthabit-tools' ),
+		),
+	);
+}

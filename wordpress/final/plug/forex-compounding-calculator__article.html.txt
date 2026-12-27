@@ -1,0 +1,95 @@
+<!-- Forex Compounding Calculator article fragment. Rendered below the calculator; the page H1 and intro live in the template. -->
+<p>A forex compounding calculator shows how a trading account grows when each period's profit is left in the account and traded again. The formula is <strong>ending balance = starting balance × (1 + gain per period)<sup>number of periods</sup></strong>. Start with $1,000, gain 5% a month, reinvest everything, and after 12 months the balance is 1,000 × 1.05<sup>12</sup> = <strong>$1,795.86</strong>, not $1,600, which is what 12 separate gains of $50 would give. The extra $195.86 is profit earned on earlier profit. That is all compounding is, and it is the reason a small, steady percentage can grow into a large number over time.</p>
+<p>It is also the reason compounding calculators are easy to misuse. The same arithmetic that turns 5% a month into 79.6% a year turns 1% a day into more than 1,100% a year, a figure no trader keeps up. This guide explains the formula, gives tables you can check with the calculator above, shows how deposits, withdrawals and losing periods change the result, and sets out how to use compounding as a planning tool rather than a promise.</p>
+<nav aria-label="On this page">
+<p><strong>On this page</strong></p>
+<ul>
+<li><a href="#what">What compounding means in forex trading</a></li>
+<li><a href="#formula">The compounding formula</a></li>
+<li><a href="#table">Growth table: $1,000 at different monthly gains</a></li>
+<li><a href="#how-to-use">How to use this forex compounding calculator</a></li>
+<li><a href="#double">How long until the account doubles?</a></li>
+<li><a href="#deposits">Deposits and withdrawals</a></li>
+<li><a href="#losses">Losses compound too</a></li>
+<li><a href="#realistic">What is a realistic compounding rate?</a></li>
+<li><a href="#plan">Building a compounding plan you can follow</a></li>
+<li><a href="#faq">Frequently asked questions</a></li>
+</ul>
+</nav>
+
+<h2 id="what">What compounding means in forex trading</h2>
+<p>In a savings account, compounding means interest is added to the balance and the next interest payment is calculated on the larger amount. In trading there is no interest; the "rate" is your own percentage return for the day, week or month. Compounding happens when you size your trades as a percentage of the current balance instead of a fixed amount of money. If you risk 1% per trade, a $1,000 account risks $10 and a $2,000 account risks $20. As the account grows, so does the trade size, and so does the money made by the same percentage gain.</p>
+<p>The opposite approach is fixed-size trading: always the same lot size, with profits taken out or left idle. That produces straight-line growth, which this calculator shows as "Without compounding" so you can compare the two. Most retail traders who use percentage risk are already compounding whether they call it that or not. If you size positions with the <a href="/lot-size-calculator/">Lot Size Calculator</a> from a fixed risk percentage, every new trade is automatically based on the latest balance.</p>
+
+<h2 id="formula">The compounding formula</h2>
+<p><strong>End = Start × (1 + r)<sup>n</sup></strong>, where r is the gain per period as a decimal (5% = 0.05) and n is the number of periods. The total profit is End − Start, and the total growth as a percentage is (End ÷ Start − 1) × 100.</p>
+<p>Worked by hand for three months at 10%: month 1 is 1,000 × 1.10 = $1,100; month 2 is 1,100 × 1.10 = $1,210; month 3 is 1,210 × 1.10 = $1,331. The profit in each month is $100, then $110, then $121. The percentage never changed; the money did, because each month started from a bigger balance. The calculator's period-by-period table shows exactly this sequence for any inputs.</p>
+<p>The period can be anything as long as the rate and the count use the same unit. Five percent a month for 12 months, 1% a week for 52 weeks and 0.25% a trading day for 252 days are three different plans. A common mistake is to mix units, for example entering a monthly gain with a count of trading days, which inflates the answer enormously.</p>
+
+<h2 id="table">Growth table: $1,000 at different monthly gains</h2>
+<p>Every figure below comes from the formula and can be reproduced in the calculator by entering $1,000, the monthly gain and 12 months.</p>
+<table>
+<thead><tr><th>Monthly gain</th><th>Balance after 12 months</th><th>Yearly return</th><th>Months to double</th></tr></thead>
+<tbody>
+<tr><td>1%</td><td>$1,126.83</td><td>12.7%</td><td>69.7</td></tr>
+<tr><td>2%</td><td>$1,268.24</td><td>26.8%</td><td>35.0</td></tr>
+<tr><td>3%</td><td>$1,425.76</td><td>42.6%</td><td>23.4</td></tr>
+<tr><td>5%</td><td>$1,795.86</td><td>79.6%</td><td>14.2</td></tr>
+<tr><td>10%</td><td>$3,138.43</td><td>213.8%</td><td>7.3</td></tr>
+</tbody>
+</table>
+<p>Time matters as much as the rate. At 5% a month, $1,000 becomes $1,795.86 after one year, $3,225.10 after two, $5,791.82 after three and $18,679.19 after five. Most of the money arrives late: the fifth year alone adds more than the first three combined. That back-loading is why compounding rewards staying in the game far more than chasing a higher rate for a short time.</p>
+
+<h2 id="how-to-use">How to use this forex compounding calculator</h2>
+<ol>
+<li><strong>Enter your starting balance</strong> in dollars. The maths is the same for any currency, so read the dollar sign as your own account currency if it differs.</li>
+<li><strong>Enter the gain per period</strong> as a percentage, and choose whether a period is a trading day, a week or a month. Use a figure you have actually achieved on average, not your best month.</li>
+<li><strong>Enter the number of periods.</strong> One year is 12 months, 52 weeks or about 252 trading days.</li>
+<li><strong>Add a deposit or a withdrawal if you plan one.</strong> The deposit is a fixed amount added at the end of each period. The withdrawal is a percentage of that period's profit taken out before the rest is reinvested.</li>
+<li><strong>Read the result.</strong> The large figure is the ending balance. The tiles show total profit, growth, the no-compounding comparison, the time to double, and the totals withdrawn and deposited. The table underneath lists every period.</li>
+</ol>
+<p>If the rate you entered works out to more than 100% a year, the calculator adds a reality check with the yearly equivalent. It is not there to stop you; it is there so the number on the screen is not mistaken for a forecast.</p>
+
+<h2 id="double">How long until the account doubles?</h2>
+<p>The exact doubling time is <strong>ln(2) ÷ ln(1 + r)</strong>. At 5% per period that is 0.6931 ÷ 0.04879 = 14.2 periods. A quick mental version is the rule of 72: divide 72 by the percentage gain. For 5% it gives 14.4, for 2% it gives 36 against an exact 35.0, and for 10% it gives 7.2 against an exact 7.3. The rule is accurate enough for planning at small rates and drifts as the rate rises.</p>
+<p>Doubling time is a good way to think about a compounding plan, because it converts a percentage into something you can picture. "Two percent a month" sounds small; "double the account roughly every three years" is the same statement and sets a realistic expectation.</p>
+
+<h2 id="deposits">Deposits and withdrawals</h2>
+<p>Regular deposits often matter more than the rate while an account is small. Starting with $1,000 at 5% a month and adding $100 at the end of each month gives $3,387.57 after a year. Of that, $1,200 is money you paid in, so compare it with the $1,795.86 from the same plan without deposits before crediting the trading with the difference. The calculator reports growth on the starting balance with deposits excluded for exactly this reason.</p>
+<p>Withdrawals work the other way. Taking out half of each month's profit halves the effective rate: at 5% a month the account compounds at 2.5%, ending the year at $1,344.89 with $344.89 paid out along the way. Taking out all of the profit leaves the balance flat at $1,000 and pays $600 over the year, which is the no-compounding case. Neither choice is wrong. Withdrawing reduces growth but moves money out of market risk, and for a funded prop account regular payouts are usually the whole point. If you trade a challenge account, the <a href="/prop-firm-calculator/">Prop Firm Calculator</a> is the better tool for that question.</p>
+
+<h2 id="losses">Losses compound too</h2>
+<p>The formula assumes the same gain every period. Real trading does not look like that, and the difference always works against you. Gain 10% and then lose 10%, and $1,000 becomes $1,100 and then $990, a net loss, although the average of +10% and −10% is zero. This is sometimes called volatility drag: uneven results compound to less than the same average earned evenly.</p>
+<p>A larger example makes the point. Twelve months of a steady 5% ends at $1,795.86. Six months of +25% alternating with six months of −15% also averages 5% a month, but ends at $1,438.71. Same average, about $357 less. The deeper the losing months, the wider the gap, because a loss needs a larger percentage gain to recover: a 20% loss needs 25%, a 50% loss needs 100%. The <a href="/drawdown-recovery-calculator/">Drawdown Recovery Calculator</a> shows that relationship in full.</p>
+<p>You can test a losing run directly by entering a negative gain. At −5% a month, $1,000 falls to $540.36 in a year. The calculator does not apply withdrawals in losing periods, since there is no profit to take.</p>
+
+<h2 id="realistic">What is a realistic compounding rate?</h2>
+<p>There is no single correct number, and anyone who quotes one with certainty is guessing. What the arithmetic can do is show which inputs are implausible. One percent every trading day for 252 days turns $1,000 into $12,274.00, a yearly return of about 1,127%. Half a percent a day is about 251% a year. Ten percent a month is 213.8% a year. These are not targets a retail trader should plan around, because they require every single period to be a winner.</p>
+<p>A more useful approach is to work backwards from your own records. Take your monthly results for the last year or more, including the losing months, and find the constant monthly rate that would have produced the same ending balance. That figure, your compound monthly growth rate, is the only rate worth entering. A <a href="/trading-journal/">trading journal</a> gives you the raw numbers. If you do not have a year of results yet, enter a deliberately low figure and treat the output as an upper bound.</p>
+
+<h2 id="plan">Building a compounding plan you can follow</h2>
+<ul>
+<li><strong>Fix the risk per trade, not the profit target.</strong> You control how much you risk; you do not control how much the market pays. A plan built on "5% a month" pushes traders to force trades near month end. A plan built on "risk 1% per trade" compounds automatically when the trading is good.</li>
+<li><strong>Recalculate position size from the current balance.</strong> That is what makes growth compound and, just as importantly, what shrinks trade size during a drawdown.</li>
+<li><strong>Plan for losing periods.</strong> Run the calculator with a lower rate than you expect and see whether the result is still worth the effort. If the plan only works at the optimistic rate, it is not a plan.</li>
+<li><strong>Decide the withdrawal rule in advance.</strong> A fixed share of profit each month is easier to follow than a decision made after a good or bad week.</li>
+<li><strong>Review yearly, not daily.</strong> Compounding is a long-run effect. Checking the table every day invites exactly the overtrading that breaks it.</li>
+</ul>
+
+<p><strong>Related tools:</strong> <a href="/lot-size-calculator/">Lot Size Calculator</a> for percentage-based position sizing, <a href="/drawdown-recovery-calculator/">Drawdown Recovery Calculator</a> for the cost of losses, <a href="/risk-reward-calculator/">Risk-Reward Calculator</a> for expectancy per trade, and the <a href="/trading-journal/">Trading Journal</a> for your real monthly results.</p>
+
+<h2 id="faq">Frequently asked questions</h2>
+<h3>What is the forex compounding formula?</h3>
+<p>Ending balance = starting balance × (1 + gain per period) raised to the number of periods. For example, $1,000 growing 5% a month for 12 months is 1,000 × 1.05^12 = $1,795.86.</p>
+<h3>How much is $1,000 compounded at 5% a month for a year?</h3>
+<p>$1,795.86. Without compounding, 5% of $1,000 for 12 months would be $600 of profit and a balance of $1,600, so reinvesting the profit adds $195.86 in the first year.</p>
+<h3>How long does it take to double a forex account?</h3>
+<p>Doubling time = ln(2) divided by ln(1 + gain per period). At 5% per month it is 14.2 months, at 10% per month 7.3 months, and at 2% per month 35 months. A quick estimate is 72 divided by the percentage gain.</p>
+<h3>Is 1% a day realistic in forex?</h3>
+<p>As a steady result, no. 1% every trading day for 252 days compounds to about 1,127% a year, turning $1,000 into $12,274. Real trading includes losing days and losing months, and losses compound as well, so a calculator result at a fixed daily rate is arithmetic rather than a realistic forecast.</p>
+<h3>Does compounding work with losses too?</h3>
+<p>Yes. A 10% gain followed by a 10% loss leaves $990 from $1,000, not $1,000, because the loss is taken on a larger balance. Uneven results always compound to less than the same average earned steadily.</p>
+<h3>Should I withdraw profits or reinvest them?</h3>
+<p>Withdrawing slows growth but takes money out of risk. Withdrawing half of each month's profit at 5% a month grows $1,000 to $1,344.89 in a year instead of $1,795.86, while paying out $344.89. The right split depends on your income needs and how much risk you want to keep in the account.</p>
+
+<p><strong>Risk note:</strong> This calculator is an educational planning tool, not financial advice and not a forecast. It applies the same percentage to every period, which real trading never delivers; actual results include losing periods, spread, commission and swap. Trading leveraged products carries a high risk of loss. Never trade with money you cannot afford to lose.</p>
