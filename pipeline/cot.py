@@ -1,0 +1,221 @@
+#!/usr/bin/env python3
+"""Backup copy of the CFTC Commitments of Traders data for charthabit.com/cot-report/.
+
+The page reads the CFTC's own public API in the visitor's browser. This script keeps a second copy, so the page
+still has every number when that API is slow or down: the full history of each market, one file per market, and one
+small file with the figures of the overview.
+
+    python3 pipeline/cot.py --out public/cot            # only works when the CFTC has a newer report
+    python3 pipeline/cot.py --out public/cot --force    # rebuild everything
+
+Source: https://publicreporting.cftc.gov (US government data, public domain). Futures only. Nothing is estimated:
+rows go in as the CFTC publishes them, and every row is checked (longs and shorts must both add up to open interest).
+"""
+import argparse
+import csv
+import datetime as dt
+import io
+import json
+import os
+import sys
+import time
+import urllib.parse
+import urllib.request
+
+API = "https://publicreporting.cftc.gov/resource/%s.csv?%s"
+LEGACY, TFF, DIS = "6dca-aqww", "gpe5-46if", "72hh-3qpy"
+UA = "charthabit-cot/1.0 (+https://charthabit.com/cot-report/)"
+
+# key, CFTC contract code, group, detailed report
+MARKETS = [
+    ("gold", "088691", "metals", "dis"), ("silver", "084691", "metals", "dis"), ("copper", "085692", "metals", "dis"),
+    ("platinum", "076651", "metals", "dis"), ("palladium", "075651", "metals", "dis"),
+    ("us-dollar-index", "098662", "forex", "tff"), ("euro", "099741", "forex", "tff"),
+    ("british-pound", "096742", "forex", "tff"), ("japanese-yen", "097741", "forex", "tff"),
+    ("swiss-franc", "092741", "forex", "tff"), ("canadian-dollar", "090741", "forex", "tff"),
+    ("australian-dollar", "232741", "forex", "tff"), ("new-zealand-dollar", "112741", "forex", "tff"),
+    ("mexican-peso", "095741", "forex", "tff"), ("brazilian-real", "102741", "forex", "tff"),
+    ("south-african-rand", "122741", "forex", "tff"),
+    ("bitcoin", "133741", "crypto", "tff"), ("ether", "146021", "crypto", "tff"),
+    ("solana", "177741", "crypto", "tff"), ("xrp", "176740", "crypto", "tff"),
+    ("sp-500", "13874A", "indices", "tff"), ("nasdaq-100", "209742", "indices", "tff"),
+    ("dow-jones", "124603", "indices", "tff"), ("russell-2000", "239742", "indices", "tff"),
+    ("vix", "1170E1", "indices", "tff"), ("nikkei-225", "240743", "indices", "tff"),
+    ("msci-emerging-markets", "244042", "indices", "tff"),
+    ("crude-oil", "067651", "energy", "dis"), ("brent-oil", "06765T", "energy", "dis"),
+    ("natural-gas", "023651", "energy", "dis"), ("gasoline", "111659", "energy", "dis"),
+    ("heating-oil", "022651", "energy", "dis"),
+    ("us-2-year-note", "042601", "rates", "tff"), ("us-5-year-note", "044601", "rates", "tff"),
+    ("us-10-year-note", "043602", "rates", "tff"), ("us-30-year-bond", "020601", "rates", "tff"),
+    ("us-ultra-bond", "020604", "rates", "tff"), ("sofr-3-month", "134741", "rates", "tff"),
+    ("fed-funds", "045601", "rates", "tff"),
+    ("corn", "002602", "farm", "dis"), ("wheat", "001602", "farm", "dis"), ("kansas-wheat", "001612", "farm", "dis"),
+    ("soybeans", "005602", "farm", "dis"), ("soybean-oil", "007601", "farm", "dis"),
+    ("soybean-meal", "026603", "farm", "dis"), ("sugar", "080732", "farm", "dis"), ("coffee", "083731", "farm", "dis"),
+    ("cocoa", "073732", "farm", "dis"), ("cotton", "033661", "farm", "dis"), ("orange-juice", "040701", "farm", "dis"),
+    ("live-cattle", "057642", "farm", "dis"), ("lean-hogs", "054642", "farm", "dis"),
+    ("feeder-cattle", "061641", "farm", "dis"),
+]
+
+# columns of the legacy rows in our files, in this order
+L_COLS = [("oi", "open_interest_all"), ("nl", "noncomm_positions_long_all"), ("ns", "noncomm_positions_short_all"),
+          ("np", "noncomm_postions_spread_all"), ("cl", "comm_positions_long_all"), ("cs", "comm_positions_short_all"),
+          ("rl", "nonrept_positions_long_all"), ("rs", "nonrept_positions_short_all")]
+# groups of the detailed reports: name, long, short, spreading
+D_GROUPS = {
+    "tff": [("dealer", "dealer_positions_long_all", "dealer_positions_short_all", "dealer_positions_spread_all"),
+            ("asset", "asset_mgr_positions_long", "asset_mgr_positions_short", "asset_mgr_positions_spread"),
+            ("lev", "lev_money_positions_long", "lev_money_positions_short", "lev_money_positions_spread"),
+            ("other", "other_rept_positions_long", "other_rept_positions_short", "other_rept_positions_spread")],
+    "dis": [("prod", "prod_merc_positions_long", "prod_merc_positions_short", None),
+            ("swap", "swap_positions_long_all", "swap__positions_short_all", "swap__positions_spread_all"),
+            ("mm", "m_money_positions_long_all", "m_money_positions_short_all", "m_money_positions_spread"),
+            ("other", "other_rept_positions_long", "other_rept_positions_short", "other_rept_positions_spread")],
+}
+DATE, CODE = "report_date_as_yyyy_mm_dd", "cftc_contract_market_code"
+
+
+def get(dataset, **q):
+    """All rows of a query, page by page, as dicts."""
+    out, page = [], 50000
+    while True:
+        params = {"$" + k: v for k, v in q.items()}
+        params.update({"$limit": page, "$offset": len(out)})
+        url = API % (dataset, urllib.parse.urlencode(params))
+        for i in range(5):
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": UA})
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    rows = list(csv.DictReader(io.StringIO(r.read().decode("utf-8"))))
+                break
+            except Exception as e:
+                if i == 4:
+                    raise
+                print("  retry %d: %s" % (i + 1, e), file=sys.stderr)
+                time.sleep(5 * (i + 1))
+        out += rows
+        if len(rows) < page:
+            return out
+
+
+def num(x):
+    return int(round(float(x))) if x not in (None, "") else 0
+
+
+def years_back(day, n):
+    try:
+        return day.replace(year=day.year - n)
+    except ValueError:  # Feb 29
+        return day.replace(year=day.year - n, day=28)
+
+
+def by_code(rows):
+    d = {}
+    for r in rows:
+        d.setdefault(r[CODE].strip(), {})[r[DATE][:10]] = r
+    return d
+
+
+def build(out):
+    codes = "(" + ",".join("'%s'" % m[1] for m in MARKETS) + ")"
+    print("legacy ...")
+    legacy = by_code(get(LEGACY, select=",".join([DATE, CODE] + [c for _, c in L_COLS]),
+                         where="%s in %s" % (CODE, codes), order="%s,%s" % (CODE, DATE)))
+    detail = {}
+    for kind, ds in (("tff", TFF), ("dis", DIS)):
+        print(kind, "...")
+        cols = [c for g in D_GROUPS[kind] for c in g[1:] if c]
+        mine = "(" + ",".join("'%s'" % m[1] for m in MARKETS if m[3] == kind) + ")"
+        detail.update(by_code(get(ds, select=",".join([DATE, CODE, "open_interest_all", "nonrept_positions_long_all",
+                                                       "nonrept_positions_short_all"] + cols),
+                                  where="%s in %s" % (CODE, mine), order="%s,%s" % (CODE, DATE))))
+    os.makedirs(out, exist_ok=True)
+    index, bad, gaps, rows_n, newest = [], [], [], 0, ""
+    for key, code, group, kind in MARKETS:
+        L = legacy.get(code) or {}
+        if not L:
+            print("  no rows for", key, code, file=sys.stderr)
+            continue
+        days = sorted(L)
+        table = [[num(L[d][c]) for _, c in L_COLS] for d in days]
+        rows_n += len(days)
+        for d, (oi, nl, ns, sp, cl, cs, rl, rs) in zip(days, table):
+            if nl + sp + cl + rl != oi or ns + sp + cs + rs != oi:
+                bad.append([key, d, oi, nl + sp + cl + rl, ns + sp + cs + rs])
+        for a, b in zip(days, days[1:]):
+            gap = (dt.date.fromisoformat(b) - dt.date.fromisoformat(a)).days
+            if a >= "1993-01-01" and gap > 10:
+                gaps.append([key, a, b, gap])
+        D = detail.get(code) or {}
+        dd = sorted(D)
+        groups = {}
+        for g, lo, sh, sp in D_GROUPS[kind]:
+            groups[g] = {"l": [num(D[d][lo]) for d in dd], "s": [num(D[d][sh]) for d in dd],
+                         "p": [num(D[d][sp]) for d in dd] if sp else None}
+        doc = {"v": 1, "key": key, "code": code, "group": group,
+               "legacy": dict({"d": days}, **{n: [t[i] for t in table] for i, (n, _) in enumerate(L_COLS)}),
+               "detail": {"kind": kind, "d": dd, "oi": [num(D[d]["open_interest_all"]) for d in dd], "g": groups}}
+        write(os.path.join(out, key + ".json"), doc)
+        # the overview: the last reports, and the lowest and highest net position of the speculators per window
+        last = dt.date.fromisoformat(days[-1])
+        net = [t[1] - t[2] for t in table]
+        span = {}
+        for y in (1, 3, 5, 10):
+            since = years_back(last, y).isoformat()
+            w = [n for d, n in zip(days, net) if d >= since]
+            span[str(y)] = [min(w), max(w), len(w)]
+        index.append({"k": key, "c": code, "g": group, "first": days[0], "n": len(days), "span": span,
+                      "tail": [[d] + t for d, t in list(zip(days, table))[-10:]],
+                      "year": weekly(days, net, last)})
+        newest = max(newest, days[-1])
+    quality = {"rows": rows_n, "markets": len(index), "rows_that_do_not_add_up": bad, "holes_over_10_days": gaps}
+    write(os.path.join(out, "index.json"), {"v": 1, "made": now(), "date": newest, "cols": [n for n, _ in L_COLS],
+                                            "source": "CFTC, publicreporting.cftc.gov, legacy report, futures only",
+                                            "markets": index})
+    write(os.path.join(out, "quality.json"), dict({"made": now(), "date": newest}, **quality), indent=1)
+    print("markets %d, rows %d, not adding up %d, holes %d, newest %s" % (len(index), rows_n, len(bad), len(gaps), newest))
+
+
+def weekly(days, net, last):
+    """Net position once a week over the past year, for the small line in the overview."""
+    out, want, i = [], last, len(days) - 1
+    while i >= 0 and len(out) < 53:
+        d = dt.date.fromisoformat(days[i])
+        if d <= want:
+            out.append(net[i])
+            want = d - dt.timedelta(days=5)
+        i -= 1
+    return out[::-1]
+
+
+def now():
+    return dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+
+
+def write(path, doc, indent=None):
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(doc, f, separators=(",", ":") if indent is None else None, indent=indent)
+        f.write("\n")
+    os.replace(tmp, path)
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--out", default="public/cot")
+    p.add_argument("--force", action="store_true")
+    a = p.parse_args()
+    try:
+        have = json.load(open(os.path.join(a.out, "index.json"), encoding="utf-8")).get("date", "")
+    except (OSError, ValueError):
+        have = ""
+    newest = max(r["d"][:10] for r in get(LEGACY, select="max(%s) as d" % DATE, where="%s='088691'" % CODE))
+    print("we have %s, the CFTC has %s" % (have or "nothing", newest))
+    if newest <= have and not a.force:
+        return 0
+    build(a.out)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

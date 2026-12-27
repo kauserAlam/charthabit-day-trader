@@ -1,0 +1,66 @@
+name: COT backup
+
+# Keeps a copy of the CFTC Commitments of Traders data for charthabit.com/cot-report/ on the branch "cot".
+# The page reads the CFTC directly; this copy is what it falls back to. New reports come out on Wednesday and Friday at
+# 3:30 PM New York (19:30 or 20:30 UTC), on Monday after a holiday. A run that finds nothing new ends in seconds.
+on:
+  schedule:
+    - cron: "37 19 * * 1-5"
+    - cron: "37 20 * * 1-5"
+    - cron: "12 21 * * 1-5"
+    - cron: "12 23 * * 1-5"
+    - cron: "24 6 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Rebuild even when there is no newer report"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - "pipeline/cot.py"
+      - ".github/workflows/cot.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cot-backup
+  cancel-in-progress: false
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Get the cot branch
+        run: |
+          if git ls-remote --exit-code --heads origin cot > /dev/null; then
+            git fetch --depth 1 origin cot
+            git worktree add ../cot FETCH_HEAD
+          else
+            mkdir ../cot
+          fi
+
+      - name: Copy the newest reports
+        run: python3 pipeline/cot.py --out ../cot/public/cot ${{ (github.event_name == 'push' || inputs.force) && '--force' || '' }}
+
+      - name: Save them
+        run: |
+          cd ../cot
+          [ -f public/cot/index.json ] || { echo "nothing to save"; exit 1; }
+          rm -rf ../save && mkdir ../save && cp -r public ../save/
+          cd ../save
+          git init -q -b cot
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          printf '%s\n' "Copy of the CFTC Commitments of Traders data (public domain) for charthabit.com/cot-report/." \
+            "Written by .github/workflows/cot.yml, do not edit by hand." > README.md
+          git add -A
+          git commit -q -m "COT data, report of $(python3 -c "import json;print(json.load(open('public/cot/index.json'))['date'])")"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" cot
