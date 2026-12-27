@@ -1,5 +1,8 @@
 window.themeJob=async()=>{const R=[];
 R.push(await deploy("parts/single-product.php","1770456ac144","a1b95813f404",[[511, 71, "kind    = preg_match( '/(^|-)ea(-|$)/', $ch_post->post_name ) ? 'Expert Advisors' : ( preg_match( '/(^|-)strategy(-|$)/', $ch_post->post_name ) && false === strpos( $ch_post->post_name, 'indicator' ) ? 'strategies' : 'indicators' );\n\t$ch_crumb[] = array( ( $ch_it['paid'] ? 'Paid ' : 'Free ' ) . $ch_kind"]]));
 R.push(await deploy("inc/markets.php","6d35837c15b7","6eaf9770a5d7",[[73906, 4, "' . ( $compact ? 'lazy' : 'eager' ) . '\" onload=\"this.parentNode.className+=\\' is-in\\'"]]));
+R.push(await deploy("inc/author.php","0ae7cb21f1d0","b77196ec0e4d",[[2461, 52, "str_replace( ' — ', ': ', (string) get_user_meta( $user_id, 'ch_tagline', true )"]]));
 R.push(await deploy("assets/css/site.css","414fe9dc0d73","618639925d75",[[88919, 0, "\n/* 27 Dec 2026: text while the calendar loads, and the whole menu on small laptop and tablet screens */\n.ecx-w{position:relative}\n.ecx-w::before{content:\"Loading the economic calendar. This can take a few seconds.\";position:absolute;left:0;right:0;top:64px;padding:0 16px;text-align:center;font-size:14px;color:#5b6470}\n.ecx-w iframe{position:relative}\n.ecx-w:not(.is-in) iframe{background:transparent}\n.ecx-w.is-in::before{display:none}\n@media (min-width:901px) and (max-width:1060px){.nav>ul>li>a{padding:0 6px;font-size:14px;letter-spacing:0}.nav>ul>li.is-active>a::after{inset-inline:6px}}\n"]]));
+R.push(await deploy("functions.php","0b0c8f8591ef","24d421b1cb95",[[197, 1, "7"]]));
+R.push(await deploy("style.css","d91c7f93a7a6","661cf1925d66",[[474, 1, "7"]]));
 return R};
