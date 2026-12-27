@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T12:08:29.583787+00:00",
+ "checked": "2026-12-27T12:14:09.460964+00:00",
  "moves": [],
  "items": [
   {
@@ -31,6 +31,23 @@
    ],
    "tags": [
     "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:aa18ab41-c2ab-3e9a-8dda-7a97a2dcb34d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Jim Chanos Asks Why Any “AI Business Wholly-Dependent” on Nvidia Should Trade Above It. That’s Bad News for CoreWeave",
+   "summary": "Key TakeawaysJim Chanos asked on X why any AI business wholly dependent on Nvidia’s chips should trade above Nvidia, which controls what those chips cost and who gets them. CoreWeave, the biggest neocloud, has no forward earnings to price, and its third-quarter operating income covered about a quarter of its interest bill.",
+   "link": "https://www.tikr.com/blog/jim-chanos-asks-why-any-ai-business-wholly-dependent-on-nvidia-should-trade-above-it-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261227-hv48xj68&.tsrc=rss",
+   "time": "2026-12-27T11:07:45+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "earnings"
    ],
    "new": true
   },
@@ -404,21 +421,6 @@
    "summary": "SoftBank has a big customer and a famous backer. It is still missing a key thing it needs to start building at full speed.",
    "link": "https://www.thestreet.com/latest-news/softbank-paused-ipo-ohio-funding-gap?.tsrc=rss",
    "time": "2026-12-27T03:17:00+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:96e3ae4f-14c2-39b8-8466-e89db1db0e0f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027?",
-   "summary": "Is Archer Aviation a better stock to own than Nvidia for 2027?",
-   "link": "https://www.fool.com/investing/2026/12/26/cathie-wood-just-sold-nvidia-stock-and-bought-archer-aviation-should-investors-follow-suit-for-2027/?.tsrc=rss",
-   "time": "2026-12-27T02:52:01+00:00",
    "touches": [
     "NVDA"
    ],
@@ -1326,13 +1328,13 @@
    "new": true
   },
   {
-   "id": "rss:11c619e2-d8cf-3dda-b8d0-09602c0aa0d5",
+   "id": "rss:3e7977ae-ec65-3742-b7ba-57751308d94e",
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "TSLA",
    "title": "Tesla gears up for UK household energy launch",
    "summary": "Elon Musk’s Tesla is gearing up to enter Britain’s energy market before a March deadline.",
-   "link": "https://www.telegraph.co.uk/business/2026/12/26/tesla-gears-up-for-household-energy-launch/?.tsrc=rss",
+   "link": "https://uk.finance.yahoo.com/news/tesla-gears-uk-household-energy-120000094.html?.tsrc=rss",
    "time": "2026-12-26T12:00:00+00:00",
    "touches": [
     "TSLA"
@@ -1821,21 +1823,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:b538fd37-5c22-35e0-bee6-24874e563b00",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
-   "summary": "Netflix, Apple, Verizon, and American Express are all worth owning going into 2027, but I think one is the most attractive of the four.",
-   "link": "https://www.fool.com/investing/2026/12/25/the-best-4-stocks-to-own-for-2027-that-aren-t-nvidia/?.tsrc=rss",
-   "time": "2026-12-25T18:03:01+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [],
    "new": true
   },
   {
