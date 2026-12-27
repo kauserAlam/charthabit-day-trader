@@ -83,6 +83,11 @@ MARKETS = [
     ("feeder-cattle", "061641", "farm", "dis", "Feeder cattle", "50,000 pounds"),
 ]
 
+# Codes that carried a different contract in earlier years. Those rows are left out, they would not be comparable:
+# 099741 was the ECU until 1986, 239742 a $100 contract until 2008, 061641 44,000 pounds until 1992, 095741 1,000,000
+# pesos for its first three reports.
+START = {"euro": "1999-01-01", "russell-2000": "2017-08-01", "feeder-cattle": "1992-06-15", "mexican-peso": "1995-06-13"}
+
 # columns of the legacy rows in our files, in this order
 L_COLS = [("oi", "open_interest_all"), ("nl", "noncomm_positions_long_all"), ("ns", "noncomm_positions_short_all"),
           ("np", "noncomm_postions_spread_all"), ("cl", "comm_positions_long_all"), ("cs", "comm_positions_short_all"),
@@ -163,7 +168,7 @@ def build(out):
         if not L:
             print("  no rows for", key, code, file=sys.stderr)
             continue
-        days = sorted(L)
+        days = [d for d in sorted(L) if d >= START.get(key, "")]
         table = [[num(L[d][c]) for _, c in L_COLS] for d in days]
         rows_n += len(days)
         for d, (oi, nl, ns, sp, cl, cs, rl, rs) in zip(days, table):
@@ -174,7 +179,7 @@ def build(out):
             if a >= "1993-01-01" and gap > 10:
                 gaps.append([key, a, b, gap])
         D = detail.get(code) or {}
-        dd = sorted(D)
+        dd = [d for d in sorted(D) if d >= START.get(key, "")]
         groups = {}
         for g, lo, sh, sp in D_GROUPS[kind]:
             groups[g] = {"l": [num(D[d][lo]) for d in dd], "s": [num(D[d][sh]) for d in dd],
