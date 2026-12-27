@@ -1,0 +1,59 @@
+<div class="cot-head">
+<nav class="cot-crumb" aria-label="Breadcrumb"><a href="https://charthabit.com/">Home</a><a href="https://charthabit.com/free-trading-tools-calculators/">Tools</a><span>COT report</span></nav>
+<div class="cot-title" aria-hidden="true">COT Report: Commitments of Traders Charts</div>
+<dl class="cot-meta"><div><dt>Positions as of</dt><dd id="cot-asof"><!--cot:asof-->{{ASOF}}<!--/cot:asof--></dd></div><div><dt>Next report</dt><dd id="cot-next"><!--cot:next-->{{NEXT}}<!--/cot:next--></dd><small id="cot-when">3:30 PM New York</small></div><div><dt>Source</dt><dd>CFTC</dd><small>US futures regulator</small></div></dl>
+<div class="cot-inbox"><p class="cot-intro" id="cot-intro">{{INTRO}}</p><button type="button" class="cot-rm" id="cot-rm" aria-expanded="false" aria-controls="cot-intro">Read more</button></div>
+</div>
+
+<section class="cot-tool" aria-labelledby="cot-h">
+<div class="cot-bar"><label class="cot-pick"><span>Market</span><select id="cot-sel" autocomplete="off">{{OPTIONS}}</select></label>
+<div class="cot-quick" id="cot-quick" role="group" aria-label="Popular markets">{{QUICK}}</div></div>
+<div class="cot-main">
+<div class="cot-left">
+<h2 id="cot-h">Gold futures: who is long and who is short</h2>
+<p class="cot-stat" id="cot-stat">Report of <!--cot:asof-->{{ASOF}}<!--/cot:asof-->.</p>
+<div class="cot-ctl"><div class="cot-seg" id="cot-view" role="group" aria-label="What the chart shows"><button type="button" data-cv="net" aria-pressed="true">Net</button><button type="button" data-cv="ls" aria-pressed="false">Long / short</button><button type="button" data-cv="ix" aria-pressed="false">COT index</button><button type="button" data-cv="oi" aria-pressed="false">Open interest</button></div>
+<div class="cot-seg" id="cot-range" role="group" aria-label="How far back"><button type="button" data-cr="1" aria-pressed="false">1Y</button><button type="button" data-cr="3" aria-pressed="true">3Y</button><button type="button" data-cr="5" aria-pressed="false">5Y</button><button type="button" data-cr="10" aria-pressed="false">10Y</button><button type="button" data-cr="all" aria-pressed="false">All</button></div></div>
+<div class="cot-cap"><h3 id="cot-ct">Net positions</h3><p class="cot-note" id="cot-cn">Contracts held long minus contracts held short, per group.</p></div>
+<ul class="cot-lg" id="cot-lg"></ul>
+<div class="cot-plot" id="cot-plot"><noscript><p class="cot-none">The chart needs JavaScript. The table of all markets below works without it.</p></noscript></div>
+<p class="cot-err" id="cot-err" hidden>The full history could not be loaded. The numbers beside it are from the last report we have.<button type="button" id="cot-again">Try again</button></p>
+</div>
+<aside class="cot-pan" aria-labelledby="cot-pl">
+<h3 id="cot-pl">Large speculators on <!--cot:asof-->{{ASOF}}<!--/cot:asof--></h3>
+<p class="cot-big" id="cot-net"><!--cot:net-->{{NET}}<!--/cot:net--></p>
+<p class="cot-say" id="cot-say"><!--cot:say-->{{SAY}}<!--/cot:say--></p>
+<div class="cot-ixb"><div class="cot-ixh"><label>COT index over <select class="cot-yrs" autocomplete="off"><option value="1">1 year</option><option value="3" selected>3 years</option><option value="5">5 years</option></select></label><b id="cot-ix"><!--cot:ix-->{{IX}}<!--/cot:ix--></b></div>
+<div id="cot-trk"></div><div class="cot-lohi"><span id="cot-lo"></span><span id="cot-hi"></span></div>
+<p class="cot-late" id="cot-late" hidden></p></div>
+<dl class="cot-fx"><div><dt>Change in a week</dt><dd id="cot-f1"></dd></div><div><dt id="cot-f2l">Since last report</dt><dd id="cot-f2"></dd></div><div><dt>Share of open interest</dt><dd id="cot-f3"></dd></div><div><dt>Open interest</dt><dd id="cot-f4"></dd></div></dl>
+<p class="cot-hint" id="cot-hint" hidden></p>
+<div class="cot-act"><button type="button" id="cot-csv">Download CSV</button><button type="button" id="cot-link">Copy link</button></div>
+</aside>
+</div>
+<div class="cot-low">
+<div><h3>Who holds what</h3><p class="cot-note">The three groups of the COT report. The small figure is the share of all open contracts.</p>
+<table class="cot-t"><thead><tr><th scope="col">Group</th><th scope="col">Long</th><th scope="col">Short</th><th scope="col">Net</th><th scope="col">In a week</th></tr></thead><tbody id="cot-who"></tbody></table></div>
+<div id="cot-detbox" hidden><h3>The big traders in more detail</h3><p class="cot-note" id="cot-detn"></p>
+<table class="cot-t"><thead><tr><th scope="col">Group</th><th scope="col">Long</th><th scope="col">Short</th><th scope="col">Net</th><th scope="col">In a week</th></tr></thead><tbody id="cot-det"></tbody></table></div>
+</div>
+<details class="cot-dd"><summary>The last 12 reports in numbers (large speculators)<span class="cot-chev" aria-hidden="true"></span></summary>
+<div><table class="cot-t"><thead><tr><th scope="col">Positions of</th><th scope="col">Long</th><th scope="col">Short</th><th scope="col">Net</th><th scope="col">Change</th><th scope="col">Open interest</th></tr></thead><tbody id="cot-last"></tbody></table></div></details>
+<div class="cot-foot"><button type="button" id="cot-price" aria-expanded="false" aria-controls="cot-tv">Show the price chart</button><p id="cot-src"></p></div>
+<div id="cot-tv"></div>
+<div class="cot-sr" aria-live="polite" id="cot-live"></div>
+</section>
+
+<section class="cot-card" id="cot-all" aria-labelledby="cot-ah">
+<div class="cot-allh"><div><h2 id="cot-ah">COT report today: all markets side by side</h2>
+<p class="cot-note">Net position of large speculators. The dot shows where it stands between its lowest and highest level of the past <span class="cot-y">3</span> years, the thin line marks zero. Click a row for the chart.</p></div>
+<div class="cot-find"><label class="cot-sr" for="cot-find">Find a market</label><input id="cot-find" type="search" placeholder="Find a market" autocomplete="off" spellcheck="false"></div></div>
+<div class="cot-tl"><div class="cot-tabs" id="cot-tabs" role="group" aria-label="Which markets">{{TABS}}</div><label class="cot-yl">Compare with the past<select class="cot-yrs" autocomplete="off"><option value="1">1 year</option><option value="3" selected>3 years</option><option value="5">5 years</option></select></label></div>
+<label class="cot-srt">Sort by<select id="cot-sort" autocomplete="off"><option value="">List order</option><option value="i-">COT index, highest first</option><option value="i+">COT index, lowest first</option><option value="chgn-">Change in a week, most bought</option><option value="chgn+">Change in a week, most sold</option></select></label>
+<table class="cot-a"><thead><tr><th scope="col"><button type="button" data-cs="name">Market</button></th><th scope="col" class="w1"><button type="button" data-cs="long">Long</button></th><th scope="col" class="w1"><button type="button" data-cs="short">Short</button></th><th scope="col"><button type="button" data-cs="net">Net</button></th><th scope="col"><button type="button" data-cs="chgn">In a week</button></th><th scope="col" class="w2"><button type="button" data-cs="pct">Net, % of all</button></th><th scope="col" class="tk"><span class="cot-y">3</span>-year low to high</th><th scope="col" class="ix"><button type="button" data-cs="i">COT index</button></th><th scope="col" class="w1 sp">Past year</th></tr></thead>
+<tbody id="cot-rows"><!--cot:rows-->{{ROWS}}<!--/cot:rows--></tbody></table>
+<div class="cot-more" id="cot-more" hidden><h3>More markets in the CFTC report</h3><ul id="cot-morel"></ul></div>
+<p class="cot-all-f">Futures only, legacy report. Large speculators are the traders the CFTC calls non-commercial. {{N}} markets here, and the search box also finds the rest of the CFTC list.</p>
+</section>
+<span id="cot-rel" data-days="{{RELEASES}}" hidden></span>
+<!--cot:data--><script type="application/json" id="cot-data">{{DATA}}</script><!--/cot:data-->
