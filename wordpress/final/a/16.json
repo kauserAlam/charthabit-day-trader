@@ -1,0 +1,498 @@
+{
+"1000871": [
+[
+"The Calendar Is Loaded, Not Quiet",
+"What Is on the Calendar in Christmas Week 2026"
+],
+[
+"Welcome to the Christmas liquidity trap: the week when the calendar is crowded, the humans are absent, and the machines keep running at full speed.",
+"This is the Christmas liquidity trap: a crowded calendar in a week when most desks are empty and the bots keep running at full size."
+],
+[
+"starting, note, on the same morning as the PCE and GDP releases.",
+"starting on the same day as the PCE and GDP releases."
+],
+[
+"and a stop that should have cost $500 fills $1,150 worse than planned.",
+"and a stop that should have cost $500 costs $1,150."
+],
+[
+"without a single trade idea being especially wrong. The execution environment was the loss.",
+"without a single trade idea being especially wrong. Execution did the damage."
+],
+[
+"If your year-end plan requires Santa to show up, you do not have a plan. You have a hope with a ticker symbol.",
+"If your year-end plan only works when Santa shows up, change the plan."
+],
+[
+"A full year of profit deserves a bodyguard.",
+"Write that number down before the week starts."
+],
+[
+"Respect max pain as a map, not a magnet. Check where",
+"Read max pain as information about positions. Check where"
+],
+[
+"Christmas week contains the only trade in finance with a hard annual deadline, and it is not a prediction. It is paperwork with a payoff.",
+"Christmas week is also the last chance of the year for tax-loss harvesting, a trade with a hard deadline. It needs no forecast, only paperwork."
+],
+[
+"Completely. Forex, futures, crypto and prop-firm accounts",
+"Yes. Forex, futures, crypto and prop-firm accounts"
+],
+[
+"turning a profitable system into a machine for donating to whoever is still quoting.",
+"turning a profitable system into a losing one."
+],
+[
+"Same market, same week, same starting profit. The difference is not forecasting skill. Trader B simply refused to pay full price for execution in the worst liquidity of the year.",
+"The market, the week and the starting profit were the same. Trader B simply traded less in the worst liquidity of the year."
+]
+],
+"1000887": [
+[
+"Say it slowly, because the number deserves it. On Friday 18 December 2026, roughly $7.6 trillion of US options notional expired in a single session:",
+"That is how much US options notional expired in a single session on Friday 18 December 2026:"
+],
+[
+"About $5.7 trillion of that mountain was tied",
+"About $5.7 trillion of it was tied"
+],
+[
+"So the market went up on the day a record number of contracts expired. Positioning, not the calendar, decided what those expiry flows did. That sentence is the whole article in miniature, and the rest of it is about turning it into rules your system can actually execute.",
+"So the market went up on the day of a record expiry. How dealers were positioned decided what the expiry flows did, and the rest of this article turns that into rules your system can execute."
+],
+[
+"On Friday the push was up, and the machine did what the machine does.",
+"On Friday the push was up, so the hedging added to it."
+],
+[
+"and some of it was arithmetic wearing a dealing desk's clothes.",
+"and some of it was dealers hedging."
+],
+[
+"Many index options settle against a morning print; equity options and futures effectively run into the close.",
+"The quarterly index futures and many index options settle against a special opening print on Friday morning; stock options run into the close."
+],
+[
+"Abstractions are cheap; account statements are not. Take a hypothetical",
+"Numbers make this easier to see. Take a hypothetical"
+],
+[
+"@re",
+"Our <a([^>]*)>Trading Bot Cost .{1,5} ROI Estimator</a> is built for exactly this sanity check \\(feed it the smaller size and wider stop and see what the risk actually is\\), and the <a([^>]*)>AI Trading Agent Risk Checker</a> will flag the concentration and leverage assumptions hiding inside a setup\\.",
+"The sum is money at risk divided by stop distance, and our <a href=\"/position-sizing-1-percent-rule-risk-management/\">position sizing guide</a> works it through with examples. The <a$2>AI Trading Agent Risk Checker</a> asks about the leverage and loss limits of a setup, and the <a$1>Trading Bot Cost &amp; ROI Estimator</a> shows what it costs to have rules like these built."
+],
+[
+"Both sit in the",
+"Both tools sit in the"
+],
+[
+"Boring, repeatable, survivable: the three adjectives that separate bot operators who last from screenshots that circulate.",
+"It is boring work, and it keeps the account alive until the next expiry."
+],
+[
+"Notional is not cash, expiry is not destiny, and pinning is not magic. Positioning is the story, and positioning changes the market's response to every impulse your strategy trades on.",
+"The notional figure is not cash, and the expiry date decides nothing by itself. What counts is how dealers are positioned, because that changes the market's response to every impulse your strategy trades on."
+],
+[
+"The good news is that expiry is the most polite risk in markets: it publishes its schedule a year in advance.",
+"The good news is that the expiry schedule is published a year in advance."
+],
+[
+"The machine will do what the machine does. Make sure your bot already knows.",
+"The next quarterly expiry is on Friday 19 March 2027, so that date can go in now."
+],
+[
+"This distinction is not pedantry; it is risk management.",
+"The distinction matters for your risk."
+],
+[
+"If the bot cannot name the next witching Friday, it is not finished.",
+"The bot should be able to tell you the date of the next witching Friday."
+]
+],
+"1000890": [
+[
+"If that sentence sounds like a misprint, you have understood exactly why this article exists.",
+"That looks like a misprint until you see what had been priced in before the meeting."
+],
+[
+"Now the next test is already on the calendar. On Wednesday 23 December at 8:30 a.m. ET, November PCE inflation arrives alongside the third estimate of third-quarter GDP.",
+"The next test was November PCE inflation on Wednesday 23 December at 8:30 a.m. ET, released together with the third estimate of third-quarter GDP. The result is in the update at the end of this page. The playbook below was written before the release and works the same way for every month's report."
+],
+[
+"which is revenge trading wearing a macro costume.",
+"which is plain revenge trading."
+],
+[
+"A cool number can still bring a wild morning. Cool is a different direction of violent, and a bot short into it with normal size discovers that symmetry the hard way.",
+"A cool number can still bring a wild morning, and a bot that is short at normal size can lose as much on it as a long loses on a hot one."
+],
+[
+"Think of CPI as the scout and PCE as the judge. But for a bot operator, the hierarchy has a practical consequence:",
+"CPI sets expectations, and PCE confirms or corrects them. For a bot operator, that order has a practical consequence:"
+],
+[
+"Price gaps 0.9% through the stop in the first minute; the fill arrives 0.4% beyond it after slippage. The planned $250 loss becomes roughly $460,",
+"Price gaps 0.9% against the position in the first minute, straight through the stop, and after slippage the fill arrives 1.1% from the entry. The planned $250 loss becomes roughly $460,"
+],
+[
+"and the backtest, filling stops at their levels, never reports the crime.",
+"and the backtest, filling stops at their levels, never shows it."
+],
+[
+"@re",
+"The <a([^>]*)>Trading Bot Cost .{1,5} ROI Estimator</a> lets you test what a halved position and a wider, slippage-aware stop do to dollar risk, and the <a([^>]*)>AI Trading Agent Risk Checker</a> flags the leverage and concentration assumptions that turn a data surprise into an account event\\. Both are in the",
+"Position size is money at risk divided by stop distance, and our <a href=\"/position-sizing-1-percent-rule-risk-management/\">position sizing guide</a> has worked examples of a halved position and a wider stop. The <a$2>AI Trading Agent Risk Checker</a> asks about the leverage and loss limits that decide how much a data surprise can cost, and the <a$1>Trading Bot Cost &amp; ROI Estimator</a> covers what the bot costs to build and run. Both tools are in the"
+],
+[
+"Standing aside is a position, and usually the profitable one.",
+"Standing aside is usually the cheaper choice."
+],
+[
+"That is the evergreen defence, and it works every month: a written blackout window,",
+"The defence is the same every month: a written blackout window,"
+],
+[
+"a little above the 3.3% that banks expected.",
+"the top of the 3.3–3.4% range that banks had expected."
+]
+],
+"1000926": [
+[
+"Add this gold indicator TradingView script to an XAUUSD chart and you get:",
+"Add this gold indicator to an XAUUSD chart on TradingView and you get:"
+],
+[
+"Gold indicator TradingView setup: install in seven steps",
+"How to install the gold indicator on TradingView: seven steps"
+],
+[
+"Not financial advice: this gold indicator TradingView script is an educational tool,",
+"Not financial advice: this TradingView gold indicator is an educational tool,"
+]
+],
+"1000931": [
+[
+"EURUSD is two currencies wearing one price.",
+"EURUSD is two currencies in one price."
+],
+[
+"Clean states cover about 18% of daily bars.",
+"Clean states cover about 17% of daily bars."
+],
+[
+"The Canadian dollar was itself strong against both.",
+"The Canadian dollar held up best of the six: it gained on the euro and lost only a little to the US dollar."
+]
+],
+"1000935": [
+[
+"the evening before, hence the Sundays; your MT5 broker",
+"the evening before, so a date here can be one day earlier than the trading day; your MT5 broker"
+],
+[
+"This is where most MT5 installs go wrong, because the indicator needs data from symbols other than the chart it sits on.",
+"Take care with this step, because the indicator needs data from symbols other than the chart it sits on."
+],
+[
+"This gold indicator MT5 version shows its settings under three group headings.",
+"The MT5 version shows its settings under three group headings."
+],
+[
+"Why this gold indicator MT5 build rebuilds the dollar index",
+"Why the MT5 gold indicator rebuilds the dollar index"
+]
+],
+"1000939": [
+[
+"about 18% of all bars, against",
+"about 17% of all bars, against"
+],
+[
+"That is the main practical difference between this currency strength indicator MT5 traders run and its TradingView sibling, and the reason a currency strength meter MT5 setup needs a little care.",
+"That is the main practical difference between the MT5 meter and its TradingView sibling, and the reason the MT5 setup needs a little care."
+],
+[
+"Only the defaults of the currency strength meter MT5 file were tested.",
+"Only the defaults of the MT5 file were tested."
+],
+[
+"in the replica history of this currency strength meter MT5 port, blue arrows did worse than amber ones.",
+"in the replica history, blue arrows did worse than amber ones."
+]
+],
+"1000981": [
+[
+"Most failed installs of this XAUUSD indicator MT4 build come down to the extra pairs: MT4 keeps history current only for symbols and timeframes in use.",
+"If something is wrong after the install, check the extra pairs first: MT4 keeps history current only for symbols and timeframes in use."
+],
+[
+"The MQL4 code of this gold indicator MT4 build was reviewed by hand.",
+"The MQL4 code was reviewed by hand."
+]
+],
+"1000989": [
+[
+"the clean corners hold roughly 18% of bars.",
+"the clean corners hold roughly 17% of bars."
+],
+[
+"This trips up most multi-pair MT4 tools.",
+"This can trip up any multi-pair MT4 tool."
+],
+[
+"no intraday figures exist for this currency strength meter MT4 port, and",
+"no intraday figures exist for this MT4 port, and"
+]
+],
+"1001039": [
+[
+"Most day traders pick the day's trades from that group,",
+"Many day traders pick the day's trades from that group,"
+],
+[
+"The next US jobs report is due on 8 January 2027 and the next CPI report on 13 January 2027, both at 8:30 a.m. ET.",
+"The December jobs report comes out on 8 January 2027 and the December CPI report on 13 January 2027, both at 8:30 a.m. ET."
+]
+],
+"1001560": [
+[
+"This week is a good example: US stocks close at 1:00 p.m. ET on Thursday 24 December 2026 and stay shut on Friday 25 December,",
+"Christmas week 2026 was a good example: US stocks closed at 1:00 p.m. ET on Thursday 24 December and stayed shut on Friday 25 December,"
+],
+[
+"@re",
+"Our list of <a([^>]*)>2026 trading holidays</a> has the rest of the year\\.",
+"Our list of <a$1>trading holidays</a> has the other dates."
+],
+[
+"The Earnings tab is switched off until we add the contact details that its SEC data source needs, so use a public earnings calendar for now.",
+"The Earnings tab shows the latest reported quarter of a few very large companies, taken from SEC filings. It has no upcoming dates, so use a public earnings calendar for those."
+],
+[
+"A good list of stocks to watch today starts wide and ends narrow.",
+"A good list starts wide and ends narrow."
+],
+[
+"Cutting your stocks to watch today down to a handful takes more discipline.",
+"Cutting the list down to a handful takes more discipline."
+],
+[
+"A stock earns a place among your stocks to watch today only when you can write one sentence about it:",
+"A stock earns a place on the list only when you can write one sentence about it:"
+],
+[
+"You can follow that list of stocks to watch today on a single screen.",
+"You can follow a list like that on a single screen."
+],
+[
+"Your final list of stocks to watch today should fit on an index card.",
+"Your final list should fit on an index card."
+],
+[
+"Twenty stocks to watch today is a screener result.",
+"Twenty names is a screener result."
+],
+[
+"over the weakest on Monday's list of stocks to watch today.",
+"over the weakest on Monday's list."
+],
+[
+"which of the published stocks to watch today are not worth your attention at the open.",
+"which of the published names are not worth your attention at the open."
+],
+[
+"Your list of stocks to watch today will probably be messy for the first week or two,",
+"Your list will probably be messy for the first week or two,"
+],
+[
+"Start your stocks to watch today the evening before, with",
+"Start it the evening before, with"
+],
+[
+"A routine for your stocks to watch today, from the evening before to the review after the close.",
+"A watchlist routine, from the evening before to the review after the close."
+]
+],
+"1001586": [
+[
+"a 1% index move is not a tail event. It is Tuesday.",
+"a 1% index move is an ordinary day."
+],
+[
+"Silver, frankly, moves like it has a grudge: anyone who has traded it through a squeeze knows the percentage swings can embarrass people who assumed metals are sleepy.",
+"Silver can move far more than its reputation suggests: in a squeeze, its percentage swings surprise people who assumed metals are sleepy."
+],
+[
+"One leverage number across all four, applied blindly by code, is four different risk profiles pretending to be one.",
+"One leverage number across all four, applied blindly by code, hides four different risk profiles."
+],
+[
+"because they have existed for about five minutes.",
+"because the contracts only started on 21 December 2026."
+],
+[
+"Not knowing is not a decision at all. It is an oversight with leverage on it.",
+"Not knowing is an oversight, and at this leverage an expensive one."
+],
+[
+"On a high-leverage position that is not a cost of doing business. It is the business, eating the margin.",
+"On a high-leverage position that can eat the whole margin."
+],
+[
+"The market will happily test every one of those rules in your first week: launch week, of all weeks, guarantees it.",
+"Test every one of those rules at the smallest size before you rely on it."
+]
+],
+"1002258": [
+[
+"Anyone who bought that day is still waiting for the bounce.",
+"Anyone who bought at that day's close of $174.77 was still waiting for the bounce on 24 December, when the stock closed at $156.67."
+],
+[
+"When it covered the 18 December close it checked 1,019 stocks priced at $5 or more with at least a million shares traded that day. It tagged 36 as oversold and 38 as an oversold bounce, meaning RSI was under 30 the day before and the stock then closed higher. The page lists only the 40 most traded setups of every kind, which is why Salesforce was the one oversold name you could see.",
+"How many stocks it checks depends on the day's volume. For the 23 December close it was 1,239 stocks priced at $5 or more with at least a million shares traded that day. It tagged 40 of them as oversold and 32 as an oversold bounce, meaning RSI was under 30 the day before and the stock then closed higher. The page lists only the 40 most traded setups of every kind, which is why Salesforce was the one oversold name you could see for 18 December."
+],
+[
+"The Earnings tab is switched off for now.",
+"The Earnings tab shows the last reported quarter of a few very large companies, so it will not warn you about an upcoming report."
+]
+],
+"1002271": [
+[
+"without the size filter, New York broke even and London lost heavily.",
+"without the size filter, New York lost a little and London lost heavily."
+]
+],
+"1002275": [
+[
+"@re",
+"<p>Below we go through each one with real numbers and five charts built from market data, then look at the dates that will decide whether the slide carries on into January\\. We trade gold ourselves at ChartHabit, so we've also marked the levels we're watching on the chart\\.</p>",
+"<p>Below we go through each one with real numbers and five charts built from market data, then look at the dates that will decide whether the slide carries on into January. We've also marked the levels we're watching on the chart.</p>\n<p><strong>Update, 28 December 2026:</strong> November PCE came out on 23 December. Core prices rose 0.2% on the month, in line with the forecast further down this page, and 3.4% on the year. Gold hardly reacted: it closed at $3,626 that day and at $3,637 on 24 December, still between the two levels marked on the daily chart. The rest of the article is as we wrote it on 22 December.</p>"
+],
+[
+"This is the checklist we use at ChartHabit. We're sharing it so you can see the reasoning behind each line.",
+"The checklist covers the weeks until the January meeting, with the reasoning behind each line."
+]
+],
+"1002292": [
+[
+"still −6.01% below the record,",
+"still 6.01% below the record,"
+],
+[
+"was −13.5% below the signal week, against −7.7% for the others.",
+"was 13.5% below the signal week, against 7.7% below for the others."
+],
+[
+"a doubling of volatility doubles the chance of being stopped out by noise.",
+"a doubling of volatility makes it much easier for ordinary noise to reach it."
+],
+[
+"These are our own scenarios, built from the data above, and we'll update them as new numbers come in.",
+"These are our own scenarios, built from the data above."
+]
+],
+"1002298": [
+[
+"There is a particular kind of confidence that only looks brave from a distance. Up close, it is usually a balance sheet.",
+"On 21 December 2026 Strategy reported another Bitcoin purchase: 1,500 coins at an average price of $45,551. Its 855,000 coins had cost $75,340 each on average, so it was adding to a position that was about 40% under water."
+],
+[
+"Strategy bought more Bitcoin while its existing stack was deep underwater. Not a token top-up for the press release, either: 1,500 BTC. If you trade with a bot,",
+"If you trade with a bot,"
+],
+[
+"That is a very long way for any asset to travel. That is a long road back, and the company bought more anyway.",
+"That is a long way for any asset to travel, and the company bought more anyway."
+],
+[
+"A real add, not a symbolic one",
+"About 0.2% on top of what it already held"
+],
+[
+"Usually it was arithmetic wearing a disguise.",
+"Usually it was built into the numbers from the start."
+],
+[
+"per level is a martingale in a nicer jacket. A martingale with wide spacing and a hard step limit starts to resemble a grid with conviction.",
+"per level is a martingale under another name. A martingale with wide spacing and a hard step limit starts to behave like a grid."
+],
+[
+"you do not have risk management. You have hope with an API key.",
+"the system has no exit."
+],
+[
+"is technically true and practically misleading, like calling a garden hose and a burst dam both water.",
+"is technically true and practically misleading."
+],
+[
+"A martingale is not a money printer with occasional accidents. It is a short-volatility, short-tail-risk position that collects rent until the storm arrives.",
+"A martingale is a short-volatility position: it collects small amounts most days and gives them back, and more, in one large move."
+],
+[
+"Averaging down is not forbidden fruit. Scaled entries are",
+"Averaging down can be done sensibly. Scaled entries are"
+],
+[
+"I have seen traders top up a dying martingale three times because the bot was \"almost back to break-even\" each time. That is not automation. That is a person averaging down through a machine, with extra steps and worse records.",
+"A dying martingale can get topped up three times because the bot was \"almost back to break-even\" each time. At that point a person is averaging down through a machine, and keeping worse records than they would by hand."
+]
+],
+"1002660": [
+[
+"Those two reports were most of the earnings this week. Christmas week is usually close to empty, and 2026 is no different.",
+"Those two reports were most of the earnings in the week of 21 December. Christmas week is usually close to empty, and 2026 was no different. The last days of the year are quiet too."
+],
+[
+"If you came for this week's list, it is short and sits right below, with what the prices did next.",
+"The list for Christmas week is short and sits right below, with what the prices did next."
+],
+[
+"There are four sessions this week and one of them is short. US stock markets close at 1:00 p.m. Eastern on Thursday 24 December and stay shut on Friday for Christmas.",
+"Christmas week had four sessions, and one of them was short. US stock markets closed at 1:00 p.m. Eastern on Thursday 24 December and stayed shut on Friday."
+],
+[
+"Its first full session on the news is Wednesday, after this page goes live, so look at the open yourself before reading much into the after-hours price.",
+"Its first full session on the news was Wednesday 23 December. The stock opened at $39.01, above Tuesday's close, and finished at $39.59, up 2.3%, so nothing was left of the after-hours drop by the next morning."
+],
+[
+"Two smaller earnings reports this week were also on the schedule,",
+"Two smaller reports were on the schedule that week too,"
+],
+[
+"The scheduled risk that matters most this week is economic data.",
+"The scheduled risk that mattered most that week was economic data."
+],
+[
+"all land at 8:30 a.m. Eastern on Wednesday, according to",
+"all came out at 8:30 a.m. Eastern on Wednesday 23 December, according to"
+],
+[
+"Our SEC data shows the pattern this month.",
+"Our SEC data shows the pattern for December 2026."
+],
+[
+"was scheduled to report fourth-quarter results this week. Paychex is in the index",
+"was scheduled to report fourth-quarter results in Christmas week. Paychex is in the index"
+],
+[
+"Before any of that, the NYSE is closed on Friday 1 January for New Year's Day. Thursday 31 December is a normal full session.",
+"Before any of that, the NYSE is closed on Friday 1 January for New Year's Day. There is no early close for stocks on New Year's Eve."
+],
+[
+"which means the real damage depends on where Wednesday opens.",
+"which means the real damage depended on where Wednesday opened. It opened at $39.01, so this time a holder who sat through the night got away with it."
+],
+[
+"and earnings are the part it handles worst at the moment. Its Earnings tab is still switched off, so for earnings this week and next, use the calendars in the table above.",
+"and earnings are the part it covers least. Its Earnings tab shows the latest reported quarter of a few very large companies, taken from SEC filings. It has no list of upcoming reports, so for dates use the calendars in the table above."
+],
+[
+"A few small companies also had dates. Next week is close to empty, and the fourth-quarter season starts",
+"A few small companies also had dates. The last days of December are close to empty, and the fourth-quarter season starts"
+]
+]
+}
