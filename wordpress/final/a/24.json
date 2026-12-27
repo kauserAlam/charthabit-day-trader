@@ -1,0 +1,104 @@
+{
+"_img": {},
+"posts": {
+"2033": {
+"end": "<p><em>Correction, 28 December 2026: MT5 got the hedging option in 2016. An earlier version of this article said 2013.</em></p>"
+},
+"2522": {
+"end": "<p><em>Correction, 28 December 2026: the code in this article now uses close[1] together with lookahead_on, as TradingView’s manual does. An earlier version used lookahead_off, which shows one value on past bars and another one live.</em></p>"
+},
+"2525": {
+"end": "<p><em>Correction, 28 December 2026: the ATR sizing examples now use the right pip value. One standard lot of a pair that moves 40 pips a day swings by about $400. An earlier version said $40.</em></p>"
+},
+"2573": {
+"end": "<p><em>Correction, 28 December 2026: cTrader went live with its first broker in April 2011, and Finance Magnates put it on a list of several top platforms for brokers in 2026. An earlier version gave 2010 as the start and called it the single winner.</em></p>"
+},
+"2594": {
+"end": "<p><em>Correction, 28 December 2026: Tradovate launched in April 2016 and has belonged to NinjaTrader Group since January 2022. An earlier version gave 2011 as the founding year and described commission plans that are no longer on the pricing page.</em></p>"
+},
+"999042": {
+"end": "<p><em>Correction, 28 December 2026: the GBP/JPY example now converts the pip value with the USD/JPY rate. An earlier version used the GBP/JPY price, which made the pip value too low.</em></p>"
+},
+"999379": {
+"end": "<p><em>Correction, 28 December 2026: Pine Script has required the ta. prefix since version 5. An earlier version of this guide said version 6.</em></p>"
+},
+"999523": {
+"end": "<p><em>Correction, 28 December 2026: a 0.01 lot risks about 4 dollars over 40 pips. An earlier version said 40 cents, and the two sizing examples have been worked out again.</em></p>"
+},
+"999574": {
+"end": "<p><em>Correction, 28 December 2026: since 8 October 2025 retail investors in the UK can buy crypto exchange-traded notes that are listed on a UK exchange. An earlier version said they were still banned.</em></p>"
+},
+"999576": {
+"end": "<p><em>Correction, 28 December 2026: the UK ban on selling crypto exchange-traded notes to retail clients ended on 8 October 2025 for notes listed on a UK exchange. An earlier version left that out. The ban on crypto derivatives still applies.</em></p>"
+},
+"999578": {
+"end": "<p><em>Correction, 28 December 2026: two break-even win rates in the table were too low. They are about 48% and 39%. An earlier version said 46% and 35%.</em></p>"
+},
+"999607": {
+"end": "<p><em>Correction, 28 December 2026: an earlier version said that a stochastic chart can redraw its past signals. On closed candles it does not, so that sentence has been changed.</em></p>"
+},
+"999732": {
+"end": "<p><em>Correction, 28 December 2026: the overnight session that several US exchanges started on 6 December 2026 has been added. An earlier version listed only three sessions.</em></p>"
+},
+"999777": {
+"end": "<p><em>Correction, 28 December 2026: the part about the high water mark has been corrected. It stops a new performance fee until earlier losses are recovered. It does not refund a fee you have already paid, as an earlier version suggested.</em></p>"
+},
+"999825": {
+"end": "<p><em>Correction, 28 December 2026: the break-even test for scalping now compares the win rate times the average win with the loss rate times the average loss. An earlier version left out the win rate.</em></p>"
+},
+"999828": {
+"end": "<p><em>Correction, 28 December 2026: last look is the short window in which a liquidity provider can reject a trade. Pricing clients by how profitable their orders are is a separate practice, and an earlier version mixed up the two.</em></p>"
+},
+"999872": {
+"end": "<p><em>Correction, 28 December 2026: the ranking in the worked example was out of order. With the moves shown, the Australian dollar is the strongest of the five and the US dollar the weakest.</em></p>"
+},
+"999875": {
+"end": "<p><em>Correction, 28 December 2026: the small currency futures are CME’s Micro FX contracts, and the micro euro contract (M6E) is €12,500. An earlier version used another product name.</em></p>"
+},
+"999877": {
+"end": "<p><em>Correction, 28 December 2026: one answer near the end began with “No” where it should have said “Yes”. The explanation after it has not changed.</em></p>"
+},
+"999879": {
+"end": "<p><em>Correction, 28 December 2026: the gold examples now use a price near $3,600 and the real daily ranges of 2026, with a median of about $96. An earlier version used $2,650 and said that gold moves $15 to $40 a day.</em></p>"
+},
+"1000266": {
+"end": "<p><em>Correction, 28 December 2026: in the doubling example, the trade after ten losses risks 10,240 dollars. An earlier version called it the tenth trade.</em></p>"
+},
+"1000267": {
+"end": "<p><em>Correction, 28 December 2026: selling EUR/USD, GBP/USD and AUD/USD together is one long dollar trade. An earlier version had the direction the wrong way round.</em></p>"
+},
+"1000531": {
+"end": "<p><em>Correction, 28 December 2026: with a $40 daily limit, the example account stops after four losing trades of $10. An earlier version said three. The Bitcoin picture, which showed dates from 2024, has been replaced with a chart of December 2026.</em></p>"
+},
+"1000733": {
+"end": "<p><em>Correction, 28 December 2026: three more losing trades would cut the profit factor to about 1.4. An earlier version said 1.5.</em></p>"
+},
+"1000736": {
+"end": "<p><em>Correction, 28 December 2026: without its largest winner this backtest ends with a loss of about $200. An earlier version said that most of the profit would go.</em></p>"
+},
+"1000871": {
+"end": "<p><em>Correction, 28 December 2026: in the example, the stop costs $1,150 in total. An earlier version said $1,150 more than planned.</em></p>"
+},
+"1000887": {
+"end": "<p><em>Correction, 28 December 2026: the quarterly index futures settle against the opening prices on Friday morning. An earlier version said that they run into the close.</em></p>"
+},
+"1000890": {
+"end": "<p><em>Correction, 28 December 2026: in the stop example, the order is filled about 1.1% from the entry. An earlier version described the gap in a way that did not match the $460 loss.</em></p>"
+},
+"1000931": {
+"end": "<p><em>Correction, 28 December 2026: clean states cover about 17% of daily bars. An earlier version said 18%, here and in the picture.</em></p>"
+},
+"1000939": {
+"end": "<p><em>Correction, 28 December 2026: 1,017 of the 5,965 bars tested were clean, which is about 17%. An earlier version said 18%.</em></p>"
+},
+"1000989": {
+"end": "<p><em>Correction, 28 December 2026: the share of clean bars is about 17%. An earlier version said 18%.</em></p>"
+},
+"1001586": {
+"end": "<p><em>Correction, 28 December 2026: the picture of Christmas week showed dates and prices from 2025. It has been replaced with one for 2026.</em></p>"
+},
+"1002275": {
+"end": "<p><em>Correction, 28 December 2026: the World Gold Council’s weaker scenario is a fall of 10% to 15%. An earlier version said 10%, also in the table and in the picture.</em></p>"
+}
+}
+}
