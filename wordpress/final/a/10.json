@@ -1,0 +1,295 @@
+{
+"999314": [
+[
+"Rising price with falling cumulative delta can warn that the move is running on short covering, passive lifting or thinning offers rather than fresh aggressive buying.",
+"Rising price with falling cumulative delta can warn that the move rests on passive bids soaking up sellers, or on thinning offers, rather than on fresh aggressive buying."
+],
+[
+"Positive delta during a fall can mean buyers are absorbing, or buyers are being run over.",
+"Positive delta during a fall can mean passive sellers are absorbing the buying, or that buyers came in too early and are being run over."
+],
+[
+"who's passive, and if price is accepting or rejecting a level",
+"who's passive, and whether price is accepting or rejecting a level"
+]
+],
+"999318": [
+[
+"and it exposes if your levels were meaningful or merely decorative lines",
+"and it shows whether your levels were meaningful or merely decorative lines"
+]
+],
+"999319": [
+[
+"and an injunction concerning future violations of the registration provisions. Those are dated legal facts,",
+"and an injunction concerning future violations of the registration provisions. On 7 August 2025 both sides dropped their appeals, which closed the case and left the penalty and the injunction in place. Those are dated legal facts,"
+]
+],
+"999371": [
+[
+"@re",
+"<a([^>]*)>is TradingView free</a>",
+"<a$1>whether TradingView is free</a>"
+],
+[
+"@re",
+"explained in our guide to <a([^>]*)>forex VPS explained</a>",
+"explained in our <a$1>forex VPS guide</a>"
+],
+[
+"Sixteen gigabytes is the comfortable target for a new trading laptop as a sensible target, not because one chart needs it, but because the whole working day does.",
+"Sixteen gigabytes is a comfortable target for a new trading laptop, not because one chart needs it, but because the whole working day does."
+]
+],
+"999372": [
+[
+"@re",
+"The question explored in <a([^>]*)>can trading make you rich</a>",
+"The question of <a$1>whether trading can make you rich</a>"
+],
+[
+"@re",
+"<a([^>]*)>what is a pip in forex</a>",
+"<a$1>what a pip is worth</a>"
+],
+[
+"Read the table from the bottom up and it looks like a ladder of ambition.",
+"Read the table from top to bottom and it looks like a ladder of ambition."
+],
+[
+"@apos"
+]
+],
+"999373": [
+[
+"@re",
+"<a([^>]*)>what is a pip in forex</a>",
+"<a$1>what a pip is in forex</a>"
+],
+[
+"@re",
+"<a([^>]*)>forex spread explained</a>",
+"<a$1>the forex spread</a>"
+],
+[
+"treat its answer as an estimate for someone else account.",
+"treat its answer as an estimate for someone else's account."
+]
+],
+"999374": [
+[
+"So let's do forex spread explained from first principles",
+"So let's work through the forex spread from first principles"
+],
+[
+"@re",
+"<a([^>]*)>what is a pip in forex</a>",
+"<a$1>our pip guide</a>"
+],
+[
+"using live quotes at the times you trade, not advertised from prices.",
+"using live quotes at the times you trade, not the lowest spread printed in an advert."
+],
+[
+"@apos"
+]
+],
+"999375": [
+[
+"@re",
+"Understanding <a([^>]*)>forex leverage explained</a> in plain terms will",
+"Understanding <a$1>forex leverage</a> in plain terms will"
+],
+[
+"@re",
+"Our companion guide, <a([^>]*)>forex spread explained</a>, shows",
+"Our companion guide to <a$1>the forex spread</a> shows"
+],
+[
+"@re",
+"<a([^>]*)>is forex trading legit or a scam</a>",
+"<a$1>whether forex trading is legit or a scam</a>"
+],
+[
+"valuable in a crash, irrelevant to if you drive well.",
+"valuable in a crash, no help at all with how well you drive."
+],
+[
+"that difference decides if you have rights or merely hopes.",
+"that difference decides whether you have rights or merely hopes."
+]
+],
+"999376": [
+[
+"@re",
+"<p>Compare any candidate with deeper markets first: <a([^>]*)>price action trading</a> structure and assets such as <a([^>]*)>XRP trading</a> show what real liquidity looks like\\.</p>",
+"<p>Compare any candidate with a deeper market first. Our guides to <a$1>price action trading</a> and <a$2>XRP trading</a> show how a chart behaves when there is real liquidity behind it.</p>"
+]
+],
+"999377": [
+[
+"@re",
+"Traders comparing tools in <a([^>]*)>best trading apps for beginners</a> guides often discover the same ordering: a clear plan",
+"Our guide to the <a$1>best trading apps for beginners</a> reaches the same conclusion from another direction: a clear plan"
+],
+[
+"@re",
+"including the choice of machine itself in a <a([^>]*)>best trading laptop</a> comparison\\.",
+"including the choice of the machine itself, which our <a$1>trading laptop guide</a> covers."
+],
+[
+"In fast markets those small adjustments decide if you're filled at your planned price or left watching.",
+"In fast markets those small adjustments decide whether you're filled at your planned price or left watching."
+]
+],
+"999378": [
+[
+"@re",
+"start with <a([^>]*)>forex leverage explained</a>, then",
+"start with <a$1>our guide to forex leverage</a>, then"
+],
+[
+"Ordinary daily ranges in gold, indices or minor currency pairs cover two percent without asking permission.",
+"Gold, an index or a single share can cover two percent on an ordinary busy day, and a currency pair can do it on one surprise announcement."
+],
+[
+"@re",
+"Traders building foundations through <a([^>]*)>stock trading for beginners</a> material should practise these limits",
+"If you're still working through the basics of <a$1>stock trading</a>, practise these limits"
+]
+],
+"999379": [
+[
+"@re",
+"<a([^>]*)>is TradingView free</a>",
+"<a$1>whether TradingView is free</a>"
+],
+[
+"Ten lines, and you have built a tool that thousands of paid indicators merely repackage.",
+"Ten lines, and you have a working crossover indicator that you can read, change and trust, because you wrote it."
+],
+[
+"in v6 the namespace prefix is required, which is why old code using bare ema() fails.",
+"that prefix has been required since v5, which is why older code using bare ema() fails."
+],
+[
+"Using v5 habits in a v6 script, such as calling ema() instead of ta.ema(), produces unknown function errors.",
+"Copying v4 code into a v6 script, such as calling ema() instead of ta.ema(), produces unknown function errors."
+]
+],
+"999380": [
+[
+"@re",
+"Plenty of traders write a simple version of this into their plan for <a([^>]*)>day trading for beginners</a> style sessions: two failed attempts in one direction ends that direction for the day\\.",
+"A simple written version, which also suits the plan in our <a$1>day trading guide for beginners</a>, is this: two failed attempts in one direction end that direction for the day."
+],
+[
+"The first and most reliable setup for most traders is the trend pullback.",
+"The first setup, and the easiest one to plan, is the trend pullback."
+],
+[
+"They answer different questions and plenty of people trading use both, for different jobs.",
+"They answer different questions, and many traders keep both on the chart for different jobs."
+]
+],
+"999520": [
+[
+"conventionally 8 am to 5 pm local time.",
+"conventionally 8 am to 5 pm local time, or 9 am to 6 pm in Tokyo."
+],
+[
+"Short answer: for most major pairs, it's the London and New York overlap, roughly 13.00 to 17.00 GMT in winter and 12.00 to 16.00 GMT in summer, offers the tightest spreads and strongest follow through.",
+"For most major pairs, the London and New York overlap, roughly 13.00 to 17.00 GMT in winter and 12.00 to 16.00 GMT in summer, offers the tightest spreads and strongest follow through."
+],
+[
+"Look at the first 30 to 60 minutes after the 9.30 am Eastern open and the final hour before the 4.00 pm close concentrate volume and volatility.",
+"The first 30 to 60 minutes after the 9.30 am Eastern open and the final hour before the 4.00 pm close, because volume and volatility concentrate there."
+]
+],
+"999521": [
+[
+"and building a plan on it's a risk in itself.",
+"and building a plan on it is a risk in itself."
+],
+[
+"they're arithmetic certainty over a few hundred trades.",
+"they're close to certain over a few hundred trades."
+],
+[
+"and the trader must double the remaining money merely to break even,",
+"and the trader must nearly double the remaining money merely to break even,"
+]
+],
+"999522": [
+[
+"There'sn't one, whatever the forums claim.",
+"There isn't one, whatever the forums claim."
+],
+[
+"Three filters improve crossover results dramatically in most tests that include costs.",
+"Three filters remove many of the weakest crossover signals, though you still have to test them with your own costs."
+],
+[
+"Many professional trend traders ignore crossovers for entries",
+"Some trend traders ignore crossovers for entries"
+]
+],
+"999523": [
+[
+"@re",
+"(guide to <a[^>]*>)([^<]*?) explained</a>",
+"$1$2</a>"
+]
+],
+"999312": [
+[
+"Forex VPS explained in one breath: it’s a rented",
+"In one breath: a forex VPS is a rented"
+],
+[
+"@re",
+"(guide to <a[^>]*>)([^<]*?) explained</a>",
+"$1$2</a>"
+]
+],
+"999529": [
+[
+"@re",
+"our guide asking <a([^>]*)>can trading make you rich</a>",
+"our guide to <a$1>whether trading can make you rich</a>"
+]
+],
+"999524": [
+[
+"@re",
+"<a([^>]*)>is trading gambling</a>",
+"<a$1>whether trading is gambling</a>"
+],
+[
+"@re",
+"<a([^>]*)>forex leverage explained</a>",
+"<a$1>forex leverage</a>"
+]
+],
+"999315": [
+[
+"@re",
+"<a([^>]*)>what is trading</a>",
+"<a$1>our guide to trading</a>"
+]
+],
+"999316": [
+[
+"@re",
+"<a([^>]*)>what is a pip in forex</a>",
+"<a$1>the idea of a pip</a>"
+]
+],
+"999313": [
+[
+"@re",
+"while <a([^>]*)>options trading explained for beginners</a>",
+"while our guide to <a$1>options trading for beginners</a>"
+]
+]
+}
