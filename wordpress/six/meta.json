@@ -1,0 +1,109 @@
+{
+ "1003555": {
+  "hash": "18597df2e73c",
+  "tags": [
+   1022,
+   1410,
+   801,
+   190,
+   172,
+   397,
+   173,
+   595,
+   411,
+   800
+  ],
+  "desc": "Golden cross strategy for TradingView with free Pine v6 code: 50/200 rules, alerts, and every SPY trade since 1994, plus the bitcoin trade that lost 42%.",
+  "focus": "golden cross strategy,golden cross backtest,golden cross success rate,golden cross vs death cross",
+  "slug": "golden-cross-strategy-tradingview"
+ },
+ "1003557": {
+  "hash": "7dd187be38f4",
+  "tags": [
+   1022,
+   417,
+   1252,
+   172,
+   156,
+   173,
+   1411,
+   595,
+   411,
+   773
+  ],
+  "desc": "Turtle trading strategy explained: 20 and 55-day breakouts, N, units and 2N stops, with free TradingView code and tests on bitcoin, gold, SPY and EURUSD.",
+  "focus": "turtle trading strategy,turtle trading rules,turtle position sizing,turtle trading strategy backtest",
+  "slug": "turtle-trading-strategy-tradingview"
+ },
+ "1003559": {
+  "hash": "1ebafb0239e6",
+  "tags": [
+   1022,
+   1412,
+   1413,
+   172,
+   397,
+   173,
+   595,
+   411,
+   501
+  ],
+  "desc": "Heikin Ashi strategy for TradingView with free Pine v6 code: weekly rules, real fill prices, four backtests and the trap that can fake your results.",
+  "focus": "heikin ashi strategy,heikin ashi candles,heikin ashi backtest,best time frame for heikin ashi",
+  "slug": "heikin-ashi-strategy-tradingview"
+ },
+ "1003575": {
+  "hash": "32d3e80a6f72",
+  "tags": [
+   207,
+   801,
+   177,
+   190,
+   1019,
+   342,
+   66,
+   595,
+   210,
+   653
+  ],
+  "desc": "Free golden cross EA for MT5 (.mq5) that shows overnight swap in percent a year. Tested on US500, NAS100 and US30 since 2006, before and after swap.",
+  "focus": "golden cross ea,golden cross ea for mt5,overnight swap,death cross exit",
+  "slug": "golden-cross-ea-mt5"
+ },
+ "1003577": {
+  "hash": "cf06e8ca1f96",
+  "tags": [
+   207,
+   177,
+   1019,
+   1415,
+   1414,
+   1411,
+   595,
+   417,
+   210,
+   156
+  ],
+  "desc": "Free turtle trading EA for MT5: nine markets from one chart with the original unit limits, a 21-year test with and without them, and real account sizes.",
+  "focus": "turtle trading ea,turtle trading ea for mt5,turtle ea,mt5 robot",
+  "slug": "turtle-trading-ea-mt5"
+ },
+ "1003583": {
+  "hash": "d83366bfb340",
+  "tags": [
+   207,
+   1416,
+   1413,
+   1019,
+   317,
+   1163,
+   70,
+   177,
+   595,
+   94
+  ],
+  "desc": "Free Heikin Ashi EA for MT5, built for gold on H4. See what the spread does to H1, H4 and daily results, and four exits compared on four markets.",
+  "focus": "heikin ashi ea,heikin ashi ea for mt5,heikin ashi robot,gold h4",
+  "slug": "heikin-ashi-ea-mt5"
+ }
+}

@@ -1,0 +1,130 @@
+<p>Every time the <a href="/how-stock-indices-work-sp500-nasdaq-dow/">S&amp;P 500</a> prints a golden cross, the financial news writes the same headline. The 50-day average has climbed above the 200-day, and history says stocks go up from here. What the story usually leaves out is when you are supposed to sell. It also leaves out cases like bitcoin in September 2026, where the same signal ended in a 42% loss.</p>
+<p>So we turned the <strong>golden cross strategy</strong> into a TradingView script with fixed rules and ran it on five markets: 32 years of SPY, plus QQQ, gold, bitcoin and EURUSD. It did well on stocks, surprisingly well in fact, and it fell apart on currencies. You'll find every result below, a table with every SPY trade since 1994, and a walkthrough of how we would actually use it week to week. The free Pine Script v6 code is in the source code box at the end.</p>
+
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-fa81ec472b3ce61f.webp" alt="Golden cross strategy on SPY from 2019 to 2026 with the 50 and 200 day moving averages, golden crosses, death crosses and trade results" width="1200" height="675" /><figcaption>Four golden crosses on SPY since 2019. The first sold a week after the covid low, which is this strategy at its worst. The next two made more than 30% each, and the last is still open.</figcaption></figure>
+
+<h2>What a golden cross is, and what it is late for</h2>
+<p>Take the average closing price of the last 50 days and the average of the last 200. When the short one rises above the long one, that is a golden cross. When it drops back below, that is a death cross. The names sound dramatic, but all you need is two averages and a look at which one is higher.</p>
+<p>What the cross really says is that the last ten weeks have been better than the last ten months. By then the market has usually been rising for a while already. After the 2009 crash, SPY bottomed in March and the golden cross arrived in June. You will never buy the low with this signal, and you will never sell the top.</p>
+<p>That lag is the thing people complain about, and it is also why the method survives. A signal that needs months of evidence ignores the scary week in the middle of a good year. On SPY the average trade in our test lasted 417 trading days, which is about 20 months. If you are used to checking a 5-minute chart, that number takes some getting used to.</p>
+
+<h2>Golden cross strategy rules</h2>
+<p>There are only four, and the script applies them the same way on every chart.</p>
+<ol>
+<li><strong>Buy</strong> when the 50-day simple moving average closes above the 200-day. The order fills at the next day's open.</li>
+<li><strong>Hold</strong> as long as the 50 stays above the 200. Price can dip under either line and nothing happens.</li>
+<li><strong>Sell</strong> on the death cross, again at the next open.</li>
+<li><strong>Stay in cash</strong> until the next golden cross.</li>
+</ol>
+<p>One detail catches people out. The strategy needs a <em>fresh</em> cross. If you load it on a chart where the 50 is already above the 200, it does nothing and waits, perhaps for a year or more. We think that is the honest way to test it, because buying in the middle of an old signal is a different trade from buying the cross.</p>
+
+<h2>Every golden cross on SPY since 1994</h2>
+<p>We would rather show you the list than a single percentage. This is the default version on AMEX:SPY, daily chart. Results include the 0.05% fee on each side and leave out dividends.</p>
+<table>
+<thead><tr><th>Bought</th><th>Price</th><th>Sold</th><th>Price</th><th>Result</th></tr></thead>
+<tbody>
+<tr><td>Sep 15, 1994</td><td>47.19</td><td>Oct 1, 1998</td><td>103.48</td><td>+119.1%</td></tr>
+<tr><td>Dec 9, 1998</td><td>118.71</td><td>Nov 5, 1999</td><td>138.61</td><td>+16.6%</td></tr>
+<tr><td>Nov 12, 1999</td><td>139.27</td><td>Oct 31, 2000</td><td>141.00</td><td>+1.1%</td></tr>
+<tr><td>May 16, 2003</td><td>94.91</td><td>Aug 19, 2004</td><td>109.79</td><td>+15.6%</td></tr>
+<tr><td>Nov 8, 2004</td><td>117.00</td><td>Jul 20, 2006</td><td>126.10</td><td>+7.7%</td></tr>
+<tr><td>Sep 12, 2006</td><td>130.58</td><td>Dec 24, 2007</td><td>148.80</td><td>+13.8%</td></tr>
+<tr><td>Jun 24, 2009</td><td>90.18</td><td>Jul 7, 2010</td><td>103.11</td><td>+14.2%</td></tr>
+<tr><td>Oct 25, 2010</td><td>119.16</td><td>Aug 15, 2011</td><td>119.17</td><td>-0.1%</td></tr>
+<tr><td>Feb 1, 2012</td><td>132.31</td><td>Aug 31, 2015</td><td>198.09</td><td>+49.6%</td></tr>
+<tr><td>Dec 18, 2015</td><td>202.79</td><td>Jan 12, 2016</td><td>193.80</td><td>-4.5%</td></tr>
+<tr><td>Apr 26, 2016</td><td>209.06</td><td>Dec 10, 2018</td><td>263.35</td><td>+25.8%</td></tr>
+<tr><td>Apr 2, 2019</td><td>286.06</td><td>Mar 31, 2020</td><td>260.54</td><td>-9.0%</td></tr>
+<tr><td>Jul 10, 2020</td><td>314.33</td><td>Mar 15, 2022</td><td>419.75</td><td>+33.4%</td></tr>
+<tr><td>Feb 3, 2023</td><td>411.61</td><td>Apr 15, 2025</td><td>539.65</td><td>+31.0%</td></tr>
+<tr><td>Jul 2, 2025</td><td>617.26</td><td>still open</td><td>740.23 on Dec 24, 2026</td><td>open</td></tr>
+</tbody>
+</table>
+<p>Two rows tell you most of what there is to know. The strategy sold on Christmas Eve 2007 at 148.80 and did not come back until June 2009 at 90.18. It was in cash for most of the financial crisis, when SPY itself fell 57.4% from top to bottom. Between the sale and the next purchase the price dropped 39.4%, and this is the trade people have in mind when they praise the golden cross.</p>
+<p>Then look at 2019 to 2020. The covid crash took about a month, far too quick for a 200-day average. The death cross came on March 30, the order filled on March 31 at 260.54, and the market had already turned a week earlier. The strategy sold near the low and bought back in July at 314.33. SPY had gained 20.6% between those two orders, and that is the case critics bring up.</p>
+
+<h2>Golden cross backtest: five markets, one clear failure</h2>
+<p>Same rules everywhere, no tuning per market. The account starts with $10,000, puts 95% of equity in each trade, uses no borrowed money, and pays 2 ticks of slippage on every fill. Commission per side is 0.05% on SPY, QQQ and gold, 0.1% on bitcoin and 0.02% on EURUSD. We ran everything in the TradingView strategy tester on December 27, 2026.</p>
+
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-1b04f7896b4db2e8.webp" alt="Golden cross strategy backtest results for SPY, QQQ, gold, bitcoin and EURUSD with profit factor, win rate, net profit and drawdown" width="1200" height="675" /><figcaption>Profit factor is money won divided by money lost. The two highest bars rest on only 14 and 17 trades, so treat them as rough numbers.</figcaption></figure>
+
+<p><strong>SPY</strong> (AMEX:SPY, full daily history, first trade September 15, 1994, to December 24, 2026): 14 closed trades, 78.6% winners, profit factor 12.52, closed profit +974.0%, <a href="/maximum-drawdown-explained-recovery-maths-and-a-simple-calculator-table/">maximum drawdown</a> 22.5%. Buy and hold from the first trade made +1,462.3%. The open trade had another $20,290 of paper profit that we did not count.</p>
+<p><strong>QQQ</strong> (NASDAQ:QQQ, first trade January 27, 2003, to December 24, 2026): 17 trades, 64.7% winners, profit factor 22.32, +1,028.6%, drawdown 13.7%, against +2,678.0% for holding. TradingView's QQQ data starts in March 1999, and there was no fresh golden cross until January 2003, so the strategy sat out the end of the dot-com bubble and the whole bust. That was luck of the calendar as much as skill. Its last trade ran from June 25, 2025 at 542.08 to a death cross exit on December 16, 2026 at 635.34.</p>
+<p><strong>Gold</strong> (OANDA:XAUUSD, January 1, 2006 to December 25, 2026): 14 trades, 42.9% winners, profit factor 4.78, +330.1%, drawdown 30.5%, holding +483.8%. More losers than winners, and still profitable, because one trade from December 4, 2023 at 2,071.88 to June 29, 2026 at 4,075.86 made 96.5%.</p>
+<p><strong>Bitcoin</strong> (BITSTAMP:BTCUSD, January 1, 2015 to December 25, 2026): 10 trades, 60.0% winners, profit factor 1.82, +8,539.9%, drawdown 59.2%, holding +16,093.5%. We'll come back to that drawdown in a minute.</p>
+<p><strong>EURUSD</strong>, traded long and short (OANDA:EURUSD, January 1, 2006 to December 25, 2026): 49 closed trades, 18.4% winners, profit factor 0.74, <strong>a loss of 15.4%</strong> and a 24.4% drawdown. Both sides lost money. The euro did fall 23.5% from the first trade in September 2008, so you'd expect the shorts to win, but it fell in a zigzag and the averages kept arriving late to both legs. We would not trade this version, and we doubt a different pair of numbers would rescue it.</p>
+<p>Notice that holding beat the golden cross on all four of the markets where it made money. If total return is all you care about, you can stop reading and buy an index fund. What the strategy gave up in profit it partly paid back in comfort: 22.5% was its worst fall on SPY, against 57.4% for holding.</p>
+
+<h2>The golden cross success rate, and why we don't trust it</h2>
+<p>Add up the four markets that worked and 34 of 55 closed trades made money, a bit under 62%. On SPY alone it was 11 of 14. Those are nice numbers to quote. They are also tiny samples. Add just two more losses on SPY the size of its worst one and the profit factor of 12.52 falls to around 5.</p>
+<p>Your start date matters just as much. When we began the bitcoin test in January 2015, the strategy caught the 2017 bull run and ended at +8,539.9%. When we moved the start to January 2016, the averages were already crossed, so it waited until April 2019 for a new signal, missed 2017 completely, and ended at +304.4% with the same rules and the same 59.2% drawdown. So look for the start date whenever somebody shows you a golden cross backtest. Without it you can't tell how much of the result comes from the rule and how much from a lucky first trade.</p>
+
+<h2>Bitcoin, September 2026: when the exit comes far too late</h2>
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-32c2d12637a190dd.webp" alt="Golden cross on bitcoin in September 2026 with entry at 78,451 and a death cross exit in December at 45,437" width="1200" height="675" /><figcaption>The death cross arrived on December 4, after bitcoin had already lost more than $30,000. The blue marker shows where the faster exit would have sold.</figcaption></figure>
+<p>This is the trade to study before you put real money on a golden cross in crypto. The averages crossed on September 8, 2026 and the strategy bought the next open at $78,451. Price went on to the high 80s in late September. Then it rolled over, slid through the 200-day average in mid November and dropped below $50,000 in early December.</p>
+<p>The 50-day average needed until December 4 to catch up. The strategy sold on December 5 at $45,437, down 42.2% including fees. There was no error in the script. The rules did exactly what they say. On a market that can lose half its value in under three months, a sell signal built from a 50-day average and a 200-day average is simply too slow.</p>
+
+<h2>A faster exit: sell when price closes below the 200-day</h2>
+<p>The script has a second exit mode for this. Change <strong>Exit on</strong> from "Death cross" to "Close below slow average" and it leaves as soon as a daily candle closes under the 200-day line. It buys back when price closes above the line again while the 50 is still on top.</p>
+
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-67a993660406c2c2.webp" alt="Death cross exit compared with a close below the 200-day moving average on SPY and bitcoin, drawdown and profit" width="1200" height="675" /><figcaption>Leaving early cut bitcoin's worst fall from 59.2% to 36.9%. On SPY it mostly cost money.</figcaption></figure>
+
+<p>On bitcoin we prefer the faster exit. It gave up some profit (+7,702.4% instead of +8,539.9%) and shrank the drawdown from 59.2% to 36.9%. The September 2026 trade would have ended on November 13 at $71,379, a 9.2% loss instead of 42.2%. You pay for that with patience: only 28.6% of its 28 trades won.</p>
+<p>On SPY the picture flips. Trades went from 14 to 79, the win rate halved to 36.7%, profit dropped to +579.6%, and the drawdown only improved from 22.5% to 19.2%. All those small exits were mostly noise. For an index fund we would leave the death cross exit alone.</p>
+
+<h2>SMA or EMA golden cross?</h2>
+<p>A lot of traders swap the simple averages for exponential ones to get the signal sooner. We ran the 50/200 EMA version on SPY: 15 closed trades, 60.0% winners, profit factor 6.27, +859.9% and a 17.4% drawdown. A shallower worst fall, a bit less profit, fewer winners. Neither is clearly better, so pick one and stop switching. If the difference between the two is new to you, we explain it in <a href="/sma-vs-ema/">SMA vs EMA</a>.</p>
+
+<h2>How to add the golden cross strategy to TradingView</h2>
+<ol>
+<li>Copy the code from the source code box at the end of this page.</li>
+<li>Open TradingView and load a <strong>daily</strong> chart. SPY is a good first one, because you can compare your list of trades with the table above.</li>
+<li>Click <strong>Pine Editor</strong>, delete what is there, paste the code, then <strong>Save</strong> and <strong>Add to chart</strong>. First time in the editor? Our <a href="/tradingview-pine-editor/">Pine Editor guide</a> shows where everything is.</li>
+<li>You should see a gold line (the 50), a blue line (the 200), green shading while the gold line is on top, and small "Golden" and "Death" labels at the crosses.</li>
+<li>Open the <strong>Strategy Tester</strong> tab to see the trades. For longer history on gold or bitcoin, switch on <strong>Deep Backtesting</strong> and choose your dates, if your plan has it.</li>
+<li>Go to the gear icon, then <strong>Properties</strong>, and set the commission your broker really charges. The default is 0.05% per side.</li>
+</ol>
+<p>The chart needs at least 200 daily candles before the first signal can appear. A stock that listed last year won't show much.</p>
+
+<h2>Settings, one by one</h2>
+<ul>
+<li><strong>Average type (SMA):</strong> SMA is the classic golden cross. EMA reacts sooner.</li>
+<li><strong>Fast length (50) and Slow length (200):</strong> the traditional pair. We did not test other pairs, and we would be suspicious of anyone who found a perfect one.</li>
+<li><strong>Exit on (Death cross):</strong> the slow exit, or "Close below slow average" for the fast one.</li>
+<li><strong>Safety stop below entry (0 = off):</strong> an optional hard stop, in percent from your entry price. We have not tested it, so try it on your own market first.</li>
+<li><strong>Allow short trades on the death cross (off):</strong> sells short instead of going to cash. In our tests it was only used on EURUSD, where shorts lost money too.</li>
+<li><strong>Only trade after:</strong> a start date, handy for checking how much your result depends on when you began.</li>
+</ul>
+
+<h2>How we would use it week to week</h2>
+<p>You don't need to watch this strategy. On SPY it gives about one signal a year, buys and sells included. What you need is an alert and a plan written down before the signal comes.</p>
+<h3>Set the alert once</h3>
+<p>Click <strong>Alert</strong>, choose the strategy as the condition, and pick <strong>"alert() function calls only"</strong> for a message such as "Golden cross on AMEX:SPY" when a daily candle closes with a cross. Pick <strong>"Order fills only"</strong> if you want the buy and sell messages. Make one alert for each market. If alerts give you trouble, our <a href="/tradingview-alerts/">TradingView alerts guide</a> covers the usual reasons.</p>
+<h3>Decide the size before the signal</h3>
+<p>The backtest puts 95% of the account into one position. That is a test setting and not advice. Think about the 42% bitcoin loss and ask how much of your money you could watch do that. If the answer is that a 10% dent in your savings is the limit, then a market that can lose 42% in one trade should not get more than about a quarter of them, since 42% of 24% is roughly 10%.</p>
+<h3>Use it as a filter if you already trade</h3>
+<p>Plenty of traders never buy the cross itself. They only take long setups while the 50 is above the 200 and leave the market alone when it isn't. The green shading makes that a two-second check. It pairs well with an entry method that has a proper stop, like our <a href="/macd-strategy-tradingview/">MACD pullback strategy</a>, although we haven't backtested the two together.</p>
+<h3>Expect to feel silly sometimes</h3>
+<p>In October 2010 the strategy bought SPY at 119.16, held for ten months and sold at 119.17. In December 2015 it was in and out within a month for a 4.5% loss. The next trades made 49.6% and 25.8%, so skipping a signal after a disappointing one would have cost far more than the loss itself.</p>
+
+<h2>Golden cross or a quicker trend system?</h2>
+<p>If waiting 20 months for a trade to finish sounds unbearable, look at something faster. Our <a href="/supertrend-strategy-tradingview/">Supertrend strategy</a> flips when price moves a few average ranges against it, so it trades far more often. The <a href="/turtle-trading-strategy-tradingview/">Turtle trading strategy</a> buys 55-day highs with position sizes based on volatility and had much smaller drawdowns in our tests. For the general idea behind all of these, start with <a href="/trend-following-strategy/">trend following</a>. And if you trade the index as a CFD on margin, 20 months of overnight interest come on top. We measured what that does to the same idea in our <a href="/golden-cross-ea-mt5/">golden cross EA for MT5</a>.</p>
+
+<h2>What we have not checked</h2>
+<p>We have not traded this with real money. There was no walk-forward or out-of-sample test, no test of individual stocks, no test on intraday charts, and dividends are not included on SPY or QQQ. The safety stop is untested, and so are shorts on everything except EURUSD. Past results don't promise anything about the next cross. As of December 24, 2026, the two SPY averages were only a couple of dollars apart, so the open trade in the table may already be closed by the time you read this. Treat all of it as education and not as financial advice.</p>
+
+<h2>Small print about the code</h2>
+<ul>
+<li>Signals are read on closed candles and filled at the next open, so nothing repaints.</li>
+<li>TradingView's buy and hold figure starts at the strategy's first trade and not at the start of the chart. Keep that in mind when you compare.</li>
+<li>The code is open source under the Mozilla Public License 2.0. Change it and share it, just keep the licence line at the top.</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+<li>TradingView Help Center: <a href="https://www.tradingview.com/support/solutions/43000666265-how-does-deep-backtesting-work">How Deep Backtesting works</a> and <a href="https://www.tradingview.com/support/solutions/43000681736">how the buy and hold line is calculated</a></li>
+<li>Fidelity: <a href="https://www.fidelity.com/viewpoints/active-investor/moving-averages">moving averages and the golden cross on the S&amp;P 500</a></li>
+<li>Business Insider on AOL: <a href="https://www.aol.com/p-500-just-flashed-highly-144759832.html">the S&amp;P 500 golden cross of July 1, 2025</a></li>
+<li>Price data: SPY and QQQ, gold and EUR/USD from OANDA, bitcoin from Bitstamp, all through TradingView. The backtests are our own.</li>
+</ul>
+<p><em>Trading can lose you money, and past results say nothing certain about the next trade. This page is for learning.</em></p>

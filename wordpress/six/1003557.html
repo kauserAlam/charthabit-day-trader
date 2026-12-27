@@ -1,0 +1,145 @@
+<p>In 1983 two traders in Chicago had an argument. Richard Dennis thought trading could be taught, the way you teach someone to drive. His friend William Eckhardt thought you were born with it or you weren't. To settle it, Dennis trained 23 people in two groups, about two weeks each, and handed real money to the ones who could follow the rules. They were called the Turtles, and they reportedly made around $175 million over the next five years.</p>
+<p>The rules have been published since then, and they are refreshingly plain. The <strong>Turtle trading strategy</strong> buys when price breaks a multi-week high, sizes the position from recent volatility, adds to winners and gets out at a level that is known in advance. This page has our free TradingView version of it in Pine Script v6, with the full rules, the position sizing worked out by hand, and what happened when we ran it on bitcoin, gold, SPY and EURUSD. The short version is that it still works on markets that trend hard, and one trade made 71% of the bitcoin profit.</p>
+
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-81ebdc077c2d7c94.webp" alt="Turtle trading strategy on daily bitcoin in 2026 with a 55-day breakout, four added units, stops and the 20-day exit channel" width="1200" height="675" /><figcaption>A good trade and a bad one, a month apart. In August all four units went on within nine days. In September only the first one did.</figcaption></figure>
+
+<h2>The original Turtle trading rules, without the legend</h2>
+<p>The Turtles traded two systems side by side. System 1 was quick: buy a 20-day high, leave at a 10-day low. System 2 was slow: buy a 55-day high, leave at a 20-day low. Shorts were the mirror image. They could use either one or split their money between them.</p>
+<p>Everything else hangs on one number they called <strong>N</strong>. It is the 20-day <a href="/atr-indicator-explained/">average true range</a>, in other words how far this market usually moves in a day. N decided how big a position was, where the stop went and when to add more. A wild market got a small position and a wide stop. A quiet market got a bigger position and a tighter stop.</p>
+<ul>
+<li><strong>Entry:</strong> price breaks the 20-day high (System 1) or the 55-day high (System 2).</li>
+<li><strong>Size:</strong> one "unit" was set so that a move of 1N changed the account by about 1%.</li>
+<li><strong>Stop:</strong> 2N away from the entry, so one unit risked about 2%.</li>
+<li><strong>Adding:</strong> another unit for every half N in your favour, up to four in one market. The stop for everything moves up each time.</li>
+<li><strong>Limits:</strong> at most 4 units in one market, 6 in closely related ones such as gold and silver, 10 in loosely related ones, and 12 in one direction over everything. A script on one chart can only use the first of these. On the page of our <a href="/turtle-trading-ea-mt5/">Turtle EA for MT5</a> you can see what the limits of 6 and 12 change across nine markets.</li>
+<li><strong>Exit:</strong> the 10-day or 20-day low. No profit target, ever.</li>
+<li><strong>The skip rule:</strong> in System 1, ignore a breakout if the previous one would have made money. If price goes on to break the 55-day high, take it anyway so you don't miss a big trend.</li>
+</ul>
+<p>If the entry looks familiar, that's because it is a <a href="/donchian-channels/">Donchian channel</a> breakout, an idea older than the Turtles. What Dennis and Eckhardt added was everything around the entry.</p>
+
+<h2>What we changed in our version, and why</h2>
+<p>A script on one chart can't be the Turtles. They traded a whole range of futures at once, commodities, currencies and bonds among them, so a dull year in one market could be saved by another. You should know where ours is different before you judge the results.</p>
+<ul>
+<li><strong>Breakouts are confirmed on the close.</strong> The Turtles bought the moment price ticked through the high. We wait for the daily candle to close above it and buy the next open. You pay a little more on the good ones and skip some fakes. It also means the backtest only uses prices that were known at that moment.</li>
+<li><strong>No borrowed money.</strong> The whole position, all four units, is capped at 1x your account. Futures traders had leverage and we don't assume you do.</li>
+<li><strong>Long only by default.</strong> Shorts are one tick away in the settings, and on bitcoin they lost.</li>
+<li><strong>One market at a time.</strong> You'd need the script on several charts to get anywhere near the original idea.</li>
+</ul>
+
+<h2>Turtle position sizing with real numbers</h2>
+<p>Most articles give this part a single sentence, although it decides how much you can lose on every trade. Say you have $10,000, the price is $100 and N is $3.</p>
+
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-1b0594efedecc07d.webp" alt="Turtle trading position sizing example with four units, half N adds, 2N stops and the unit size calculation" width="1200" height="675" /><figcaption>A worked example. Follow the red lines from left to right: each new unit pulls the stop for the whole position up by half an N.</figcaption></figure>
+
+<ol>
+<li>You're willing to lose 2% on one unit. That is $200.</li>
+<li>The stop sits 2N away, so $6 per share.</li>
+<li>$200 divided by $6 gives 33.3 shares.</li>
+<li>Now the cap. Four units must fit inside your $10,000 with a little room for fees, so one unit can't be larger than $2,425, which is 24.25 shares.</li>
+<li>The script takes the smaller of the two: 24.25 shares.</li>
+</ol>
+<p>Your first unit is bought at $100 with a stop at $94. If price closes at $101.50 or higher, a second unit goes on and the stop for both moves to $95.50. Then $103 and $97. Then $104.50 and $98.50. The fourth unit is trimmed a little so the position never goes over your account size.</p>
+<p>Look at the last step again. With four units on, the average price is around $102 and the stop is at $98.50. If the market turns right there you lose about $360, or 3.6% of the account. Adding to winners helps in a long trend and hurts when price turns right after the fourth unit, and that will happen to you at some point.</p>
+
+<h2>Turtle trading strategy backtest on four markets</h2>
+<p>Every test ran in the TradingView strategy tester on December 27, 2026, on daily candles, with System 2 and the default settings: $10,000 to start, 2% risk per unit, four units at most, position capped at 1x equity, 2 ticks of slippage. Commission per side was 0.1% on bitcoin, 0.05% on gold and SPY, 0.02% on EURUSD.</p>
+
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-3a74134c55ea26c8.webp" alt="Turtle trading strategy backtest results on bitcoin, gold, SPY and EURUSD with profit factor, units won, net profit and drawdown" width="1200" height="675" /><figcaption>TradingView counts each unit as its own trade, so "121 trades" on bitcoin really means 43 positions.</figcaption></figure>
+
+<h3>Bitcoin: the numbers behind one enormous winner</h3>
+<p>From January 1, 2016 to December 25, 2026 on BITSTAMP:BTCUSD the strategy turned $10,000 into about $134,800, a gain of 1,248.2% with a maximum drawdown of 19.4% and a profit factor of 3.13. Bitcoin itself fell 84.1% at its worst in that window. It also gained 11,133.3%, so holding made far more if you had the stomach for it.</p>
+<p>Count positions and the picture gets less comfortable. Only 12 of 43 made money. Thirteen were stopped out before a second unit could be added. The longest losing run was five in a row.</p>
+
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-14432695e81e7c65.webp" alt="Equity curve of the Turtle trading strategy on bitcoin from 2016 to 2026 with profit by calendar year" width="1200" height="675" /><figcaption>If you had quit in September 2020 after a bad summer, you would have missed almost everything.</figcaption></figure>
+
+<p>And then there's this: one position, bought on October 22, 2020 at $12,805 and closed on April 18, 2021 at $54,675, made $88,285. That is 71% of eleven years of profit. Six of the eleven calendar years ended with a loss. The strategy was down $4,251 for 2020 on closed trades, on the way into its best trade ever.</p>
+<p>A win rate of 28% is easy to read and hard to sit through. You can lose several times in a row, win a little, lose again, and go on like that for a year or two without knowing whether the next signal is the big one. The Turtles had Dennis to answer to. If you trade this on your own, decide beforehand how long you will keep following the rules.</p>
+
+<h3>Gold: the quietest good result</h3>
+<p>On OANDA:XAUUSD from January 1, 2006 to December 25, 2026 it traded 150 units, won 52.0% of them, and made 159.5% with a profit factor of 4.06. The worst drawdown was 9.1%. Holding gold made 518.0% and fell 45.5% at its worst. Of the four charts in this test it was the easiest one to sit through.</p>
+
+<h3>SPY: hardly worth the effort</h3>
+<p>Since January 29, 1993 on AMEX:SPY it traded 293 units, won 41.3%, and made 75.6% in nearly 34 years, profit factor 1.71, drawdown 12.4%. Holding made 1,499.0%. Stock indexes climb slowly and dip often, while a breakout system needs a long move without deep pullbacks. The <a href="/golden-cross-strategy-tradingview/">golden cross</a> did far better on the same chart.</p>
+
+<h3>EURUSD: a lot of work for nothing</h3>
+<p>Trading long and short on OANDA:EURUSD from January 1, 2006 to December 25, 2026, it closed 252 units, won 35.7% and made 6.2% in total, with a profit factor of 1.12 and a drawdown of 10.4%. That works out at about 0.3% a year, before you count your own time.</p>
+
+<h2>System 1 or System 2?</h2>
+<p>We ran both. System 1 did better on bitcoin and worse on gold, so there's no clean winner.</p>
+<table>
+<thead><tr><th>Test</th><th>Units</th><th>Units won</th><th>Profit factor</th><th>Net profit</th><th>Max drawdown</th></tr></thead>
+<tbody>
+<tr><td>Bitcoin, System 2 (55/20)</td><td>121</td><td>43.8%</td><td>3.13</td><td>+1,248.2%</td><td>19.4%</td></tr>
+<tr><td>Bitcoin, System 1 (20/10), skip rule on</td><td>169</td><td>54.4%</td><td>3.31</td><td>+1,775.4%</td><td>9.7%</td></tr>
+<tr><td>Bitcoin, System 1 (20/10), skip rule off</td><td>194</td><td>47.9%</td><td>2.48</td><td>+1,829.2%</td><td>13.2%</td></tr>
+<tr><td>Gold, System 2 (55/20)</td><td>150</td><td>52.0%</td><td>4.06</td><td>+159.5%</td><td>9.1%</td></tr>
+<tr><td>Gold, System 1 (20/10), skip rule on</td><td>244</td><td>43.4%</td><td>1.78</td><td>+68.1%</td><td>14.4%</td></tr>
+</tbody>
+</table>
+<p>The skip rule surprised us. It sounds like superstition: don't take this trade because the last one won. On bitcoin it removed 25 units, cost a sliver of profit and brought the drawdown from 13.2% down to 9.7%. That's one market, so we wouldn't read too much into it.</p>
+<p>We kept System 2 as the default because it trades less, held up on both markets, and leaves you with fewer decisions to make. If you mostly trade crypto, System 1 deserves a look.</p>
+
+<h2>Should you take the shorts?</h2>
+<p>On bitcoin, no. With shorts allowed the short side closed 55 units at a profit factor of 0.87 and lost $6,607. The total came to +1,215.1% instead of +1,248.2%. To be fair, the last test ended with a short from November 15, 2026 at $64,108 still open and well in profit. The Turtles traded both directions across many futures markets, and we haven't tested those.</p>
+
+<h2>A trade from start to finish: August 2026</h2>
+<p>Have another look at the first chart on this page. Through early August bitcoin was stuck in the low 60s. On August 19 the daily candle closed at about $69,300, above the 55-day high of roughly $66,900. The script bought unit 1 at the next open, $69,300.</p>
+<p>The next two days were violent. Unit 2 went on at $73,002 and unit 3 at $78,327. Then price paused, and unit 4 had to wait until August 28, at $80,281. By now the stop had been pulled up behind all four. Two days later bitcoin dipped, touched $77,104 and took the whole position out.</p>
+<p>It made $3,627 on an account that had grown to about $133,000 by then, so a gain of under 3%. Units three and four lost money. The first two paid for everything. Three weeks later the next breakout filled at $86,589, never moved far enough to add, and was stopped at $81,809 for a loss of $1,895. Then the strategy went to cash on October 8 and stayed out of longs while bitcoin fell into the 40s by December.</p>
+<p>That last sentence is the best argument for this whole approach. The strategy didn't see the crash coming. After October 8 no daily close got above the 55-day high, so there was nothing to buy.</p>
+
+<h2>How to set it up in TradingView</h2>
+<ol>
+<li>Copy the code from the source code box at the bottom of the page.</li>
+<li>Open a <strong>daily</strong> chart of something that trends. Bitcoin and gold are the two we'd start with.</li>
+<li>Open the <strong>Pine Editor</strong>, paste, <strong>Save</strong>, then <strong>Add to chart</strong>.</li>
+<li>The green line is the 55-day high. While a trade is open you'll also see a yellow exit channel and a red line, which is the stop currently in force.</li>
+<li>Check the small table in the top right corner. It shows N, the size of the next unit, how many units are open and where the working stop is.</li>
+<li>In <strong>Settings, Properties</strong>, set your account size as initial capital and your real commission. The table uses the strategy's own equity to work out unit size, so this matters.</li>
+<li>Open the <strong>Strategy Tester</strong> and look at the losing streaks before you look at the profit.</li>
+</ol>
+
+<h2>The settings that matter</h2>
+<ul>
+<li><strong>Turtle system:</strong> System 2 (55 / 20) by default, or System 1 (20 / 10), or Custom with your own entry and exit channels.</li>
+<li><strong>System 1: skip a breakout after a winner:</strong> the original filter. It does nothing in System 2.</li>
+<li><strong>Risk per unit at the stop (2.0%):</strong> how much one unit may lose. For most people 0.5% to 1% is easier to live with, since up to four units can be open together.</li>
+<li><strong>Stop distance (2 x N)</strong> and <strong>Add a unit every (0.5 x N):</strong> the Turtle values. We did not test others.</li>
+<li><strong>Maximum units (4):</strong> set it to 1 if you want the breakout and the stop without the adding.</li>
+<li><strong>Position cap (1.0 x equity):</strong> keeps you off borrowed money. At 1.0 the cap decides the size whenever N is below roughly 4% of the price, which covers most stocks and gold on most days.</li>
+<li><strong>Allow short trades (off)</strong> and <strong>Only trade after:</strong> the first adds short selling, the second sets a start date for the test.</li>
+</ul>
+
+<h2>Using it day to day</h2>
+<p>This is an end-of-day method. Ten minutes after the daily close is plenty.</p>
+<h3>Let the alerts do the watching</h3>
+<p>Create an alert on the strategy with <strong>"alert() function calls only"</strong> and you'll get a line such as "Turtle long breakout on BITSTAMP:BTCUSD" with N and the first stop level in it. Choose <strong>"Order fills only"</strong> if you also want messages for added units and exits. More on the options in our <a href="/tradingview-alerts/">alerts guide</a>.</p>
+<h3>Put the stop with your broker</h3>
+<p>When unit 1 fills, place the 2N stop as a real order. Each time you add a unit, move that one order. Once the 20-day low climbs above your stop, use the 20-day low. The red line on the chart always shows the level the script is using, so you can copy it.</p>
+<h3>Run it on more than one thing</h3>
+<p>One market gives you a handful of breakouts a year, and most fail. The Turtles spread their bets so that somewhere, something was trending. Put the script on five or six markets that don't move together, and cut the risk per unit so that a bad week in all of them is still survivable. We haven't tested such a portfolio, and it's the first thing we would test next.</p>
+<h3>Write down when you'll quit</h3>
+<p>Decide now what would make you stop, for example a drawdown twice as deep as the backtest. Otherwise you'll stop after the fifth small loss, and we've seen where the big trade tends to be. Our piece on <a href="/maximum-drawdown-explained-recovery-maths-and-a-simple-calculator-table/">maximum drawdown</a> helps with choosing that number.</p>
+
+<h2>Does the Turtle trading strategy still work?</h2>
+<p>On trending markets with sensible sizing, our tests say yes, modestly. The entry is common knowledge by now and there are plenty of ways to play a breakout, some of which we compare in the <a href="/breakout-trading-strategy/">breakout trading guide</a>. What hasn't aged is the risk side: size from volatility, cut small, add to what works. Take those rules to a completely different entry and they still make sense.</p>
+<p>If you want a breakout system that filters out choppy markets first, see our <a href="/efficiency-breakout-trend-strategy-tradingview/">Efficiency Breakout Trend Strategy</a>. If a win rate of 28% is too low for you, the <a href="/heikin-ashi-strategy-tradingview/">Heikin Ashi strategy</a> trades weekly candles, so there is less to do, although its drawdowns were deeper.</p>
+
+<h2>What we did not test</h2>
+<p>No live trading, no walk-forward test, no futures, no portfolio of markets, no intraday entries like the originals took, no other channel lengths or stop distances. The bitcoin result leans on a single trade, and we have no way of knowing whether another one like it is coming. Gaps can jump over a stop. This is a study of a famous rule set and not financial advice.</p>
+
+<h2>About the code</h2>
+<ul>
+<li>Breakouts and adds are read on closed candles, so signals don't repaint. Stops are resting orders and can fill during the day.</li>
+<li>The rules were taught by Richard Dennis and William Eckhardt. The Pine v6 code is our own.</li>
+<li>Mozilla Public License 2.0: use it, change it, share it, and leave the licence line in place.</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+<li>OriginalTurtles.org, foreword by Curtis Faith: <a href="https://therobusttrader.com/wp-content/uploads/OriginalTurtle-Trading-Rules.pdf">The Original Turtle Trading Rules</a> (PDF, 2003)</li>
+<li>City AM: <a href="https://www.cityam.com/the-return-the-turtle-traders-nature-vs-nurture/">The return of the Turtle Traders</a>, and Wikipedia: <a href="https://en.wikipedia.org/wiki/Richard_Dennis">Richard Dennis</a>, for the 23 people, the two weeks and the reported $175 million</li>
+<li>TradingView Help Center: <a href="https://www.tradingview.com/support/solutions/43000666265-how-does-deep-backtesting-work">How Deep Backtesting works</a></li>
+<li>Price data: bitcoin from Bitstamp, gold and EUR/USD from OANDA, SPY, all through TradingView. The backtests are our own.</li>
+</ul>
+<p><em>Breakout trading loses more often than it wins, and you can lose money with it. Nothing here is a recommendation to buy or sell.</em></p>

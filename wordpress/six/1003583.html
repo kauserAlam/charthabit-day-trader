@@ -1,0 +1,89 @@
+<p>Put this <strong>Heikin Ashi EA</strong> on an hourly gold chart, forget about costs, and it makes 140.9% in five years. Add a normal <a href="/forex-spread-explained/">spread</a> and swap and that shrinks to 51.9%. Double the spread, which is what plenty of small accounts really pay, and you're left with 7.5%.</p>
+<p>On the four-hour chart the same robot goes from 59.4% to 42.0% to 35.9%. A smaller number at the start and a much better one at the end. That's why this EA is built for gold on H4, and why the first thing it does before buying is look at the spread.</p>
+
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-bc1ac4985fa68860.webp" alt="Heikin Ashi EA results on gold for H1, H4 and daily charts with no costs, normal spread and doubled spread" width="1200" height="675" /><figcaption>Gold from 2022 to 2026. The rules are the same for every bar in this chart, only the timeframe and the costs change.</figcaption></figure>
+
+<h2>H1, H4 or daily?</h2>
+<p>It comes down to one comparison: how far does price travel in a candle, and what does the broker take each time? From 2022 to 2026 a typical hourly gold candle covered about $6, a four-hour one about $12.50 and a daily one about $34. The spread is the same 40 cents on all three. On H1 you hand over a visible slice of every move, 1,287 times. On daily you hardly notice it, but you only get 66 trades in five years, so one lucky trend decides everything.</p>
+<p>H4 sits in the middle: 357 trades, about 1.7 days each, and a worst fall of 9.4% where H1 had 25.2%. If your broker charges 15 cents on gold, H1 deserves another look. If it charges 80, stay away from H1 completely.</p>
+<p>The robot has a guard for this, called "No entry while the spread is above this % of ATR", set to 10. <a href="/atr-indicator-explained/">ATR</a> is the average range of recent candles. Shortly after midnight server time, or in the minutes around a big news release, spreads get wide and the robot simply waits until they're normal again, as long as the signal candle is still the last one.</p>
+
+<h2>What the Heikin Ashi EA does when a candle closes</h2>
+<p>The robot wakes up once per candle. Between candles only the stop is working, and that one sits on the broker's server, so it also works while your computer is switched off.</p>
+<ul>
+<li><strong>To buy</strong> it wants a green Heikin Ashi candle with no lower wick, and the real closing price above the 200 EMA.</li>
+<li><strong>The first stop</strong> goes 2.5 ATR under the entry. The lot size is chosen so that hitting it costs 1% of the balance.</li>
+<li><strong>After every close</strong> the stop is pulled up to 3 ATR below that close, if that is higher than where it was. It never moves down.</li>
+<li><strong>It sells</strong> when the stop is hit or after two red Heikin Ashi candles in a row, whichever comes first.</li>
+</ul>
+<p>We explained how the candles are built, and why backtests on them so often lie, in the <a href="/heikin-ashi-strategy-tradingview/">TradingView version of this strategy</a>, which trades weekly candles and is a much slower animal. The short version for MT5: the robot calculates the candles itself, but it buys at the real ask and sells at the real bid. So use a normal candlestick chart.</p>
+
+<h3>Do you need MT5's own Heikin Ashi indicator?</h3>
+<p>Not for trading. MT5 ships with one, in the Navigator under Indicators, Examples, spelled Heiken_Ashi. The robot doesn't use it. It's still worth dropping on the chart, because then you can see the colours the robot is reacting to and check its trades by eye.</p>
+
+<h2>Four trades in two weeks</h2>
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-03f23db6e52d7f96.webp" alt="Four trades of the Heikin Ashi EA on XAUUSD H4 in August and September 2026 with the trailing stop" width="1200" height="675" /></figure>
+<p>On August 19, 2026 the robot bought gold at $4,439 and was out a day later at $4,475. Two small red candles, nothing dramatic. Gold kept climbing without it. It got back in at $4,520, higher than where it had sold, which feels stupid and is completely normal for this method. That second trade ran for four days and closed at $4,630.</p>
+<p>Then the top. A buy at $4,602 lost $18 an ounce. The next one, on September 1, lost $83 when gold dropped hard. Look at the last exit: two red candles closed it at $4,371, while the stop was still waiting below at about $4,350.</p>
+<p>Added up, the four trades made about $45 an ounce. Without the second one they would have lost $66. The other 654 trades in our test have the same character.</p>
+
+<h2>When should it sell?</h2>
+<p>This was the hardest decision, because the rule that did best on gold did badly almost everywhere else.</p>
+<table>
+<thead><tr><th>Exit rule</th><th>Gold H4, 2017-2026</th><th>NAS100 H4, 2022-2026</th><th>USDJPY H4, 2022-2026</th><th>EURUSD H4, 2022-2026</th></tr></thead>
+<tbody>
+<tr><td>Trailing stop only</td><td>+37.0% (16.1%)</td><td>+11.8% (11.0%)</td><td>+18.7% (11.5%)</td><td>-14.5% (15.4%)</td></tr>
+<tr><td>Two red candles only</td><td>+63.2% (10.3%)</td><td>+6.6% (13.7%)</td><td>+15.7% (13.8%)</td><td>-11.2% (13.0%)</td></tr>
+<tr><td><strong>Both, whichever is first</strong></td><td>+58.4% (10.8%)</td><td>+8.2% (13.7%)</td><td>+22.8% (10.0%)</td><td>-10.8% (13.1%)</td></tr>
+<tr><td>First red candle</td><td>+69.6% (10.0%)</td><td>-0.6% (16.2%)</td><td>+11.2% (12.2%)</td><td>-13.7% (15.5%)</td></tr>
+</tbody>
+</table>
+<p>Total return, with the worst fall in brackets. Selling on the first red candle wins on gold and is the weakest or second weakest everywhere else, so the good result on gold may well be luck. We went with both exits together. It wasn't the winner on gold, and it wasn't the worst in any of the four.</p>
+<p>And look at the last column. No exit saved EURUSD. If the market doesn't trend, the candles turn green and red just as nicely and you pay for every colour change.</p>
+
+<h2>Ten years of gold, one bar per year</h2>
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-490eb9c9d9c7bbb3.webp" alt="Yearly profit and loss of the Heikin Ashi EA on XAUUSD H4 from 2017 to 2026" width="1200" height="675" /></figure>
+<p>Two losing years to begin with, then a flat one, then 2020. Imagine starting in January 2017. After three years you'd have been about 4% below where you began, and most people would have deleted the robot by then. The whole test made 58.4% with 658 trades, a profit factor of 1.33 and a worst fall of 10.8%.</p>
+<p>It won 38.9% of its trades, lost ten in a row once, and the ten best trades brought in 72% of the profit. Also, just holding gold over the same years would have made 216%. You'd use the robot for the shallower falls and the defined risk per trade. You wouldn't use it to beat gold in a gold boom.</p>
+<p>One more thing we found and didn't hide: the "no lower wick" rule cost money on gold. Accepting any green candle gave 81.9%. The rule helped keep the number of trades down, and you can switch it off to compare.</p>
+
+<h2>Where we wouldn't use it</h2>
+<ul>
+<li><strong>EURUSD:</strong> it lost 10.8% in five years, see above.</li>
+<li><strong>US500 on daily candles:</strong> every version we tried lost money.</li>
+<li><strong>Selling short on gold:</strong> it's an option in the settings. It lowered the ten-year result to 37.5% and deepened the worst fall to 16.0%.</li>
+</ul>
+
+<h2>Is your account big enough?</h2>
+<p>Gold moves a lot these days. The smallest trade, 0.01 lot, is <a href="/xauusd-pip-value-lot-size/">one ounce of gold</a>, and the first stop is 2.5 ATR away. In the weeks before Christmas 2026 a normal H4 ATR was around $39, so that one ounce risked about $97. For 1% risk you'd need roughly $9,700.</p>
+<p>With less money the robot skips the trades that are too big. In our test a $10,000 account still took 653 of the 658 trades and a $5,000 account 587, because gold was much calmer in the early years. A $2,000 account only managed 324. If that is you, a <a href="/metatrader-account-types-standard-ecn-cent-swap-free/">cent account</a> or a broker with micro gold contracts is a better answer than raising the risk.</p>
+
+<h2>From the code box to a running robot</h2>
+<ol>
+<li>In MT5 press F4. MetaEditor opens. Choose File, New, Expert Advisor (template) and name it ChartHabit_Heikin_Ashi_EA.</li>
+<li>Select everything in the new file, delete it, paste our code and press F7. The bottom panel should say 0 errors.</li>
+<li>Open XAUUSD, H4, normal candles.</li>
+<li>Drag the robot from the Navigator onto the chart and allow algo trading in the window that opens. The Algo Trading button in the toolbar has to be green too.</li>
+<li>Read the text in the top left corner. "Flat. Heikin Ashi: 3 green in a row" means it is running. It never buys on the candle you attached it in. It waits for that one to close first.</li>
+</ol>
+
+<h2>Which settings to touch</h2>
+<p>Backtest the Heikin Ashi EA with these changes in the <a href="/mt5-strategy-tester-guide-how-backtesting-works/">Strategy Tester</a> (Ctrl+R), one at a time, on "Every tick based on real ticks" so your broker's own spread is in the result.</p>
+<ul>
+<li><strong>Trend EMA.</strong> At 200 it keeps you out of falling markets. Without it our gold test made 52.7% but fell 19.0%.</li>
+<li><strong>Close after this many opposite candles.</strong> With 1 the robot sells quickly, with 3 it waits longer, and 0 leaves everything to the trailing stop.</li>
+<li><strong>Risk per trade.</strong> Start at 0.5% if ten losses in a row at 1% would keep you awake.</li>
+</ul>
+
+<h2>Where these numbers come from</h2>
+<p>The numbers come from our own simulator. It compiles the same MQL5 source you see below and feeds it OANDA gold candles from January 2017 to December 24, 2026, with a 40 cent spread and 5% yearly swap. A TradingView version of the rules without costs produced nearly the same trades (676 against 688) and the same profit factor to within 0.01.</p>
+<p>MetaEditor (build 6361) compiles it without errors or warnings. What it hasn't seen yet is the real MT5 Strategy Tester. Our simulator also uses a fixed spread, while your broker's spread changes all day. So run it on your own broker's history, then leave it on a demo for a few weeks.</p>
+<p>Wondering how a slower robot copes with the same cost problem? The <a href="/golden-cross-ea-mt5/">Golden Cross EA</a> trades about twice a year and pays for it in overnight swap instead. If you'd rather see a trend line on the chart than coloured candles, try the <a href="/supertrend-ea-mt5/">Supertrend EA</a>. This is education and not financial advice. Gold can and does gap over stops.</p>
+
+<h2>Sources</h2>
+<ul>
+<li>TradingView Help Center: <a href="https://www.tradingview.com/support/solutions/43000619436">Understanding Heikin Ashi charts</a>, with the formula the robot uses</li>
+<li>MetaTrader 5 Help: <a href="https://www.metatrader5.com/en/terminal/help/algotrading/testing">Strategy testing</a> and <a href="https://www.metatrader5.com/en/terminal/help/algotrading/tick_generation">Real and generated ticks</a></li>
+<li>Price data: OANDA candles. The simulator and the results are our own.</li>
+</ul>
+<p><em>Gold on margin can move against you faster than a stop can fill. Run the robot on a demo account before you risk money.</em></p>

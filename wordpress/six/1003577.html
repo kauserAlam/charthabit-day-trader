@@ -1,0 +1,102 @@
+<p>Everybody copies the Turtles' entry. Buy the 55-day high, done, there are plenty of robots that do just that. The part that gets left out is a small table from the same rulebook: at most 4 units in one market, 6 in markets that move closely together, 10 in markets that are loosely related, and 12 in one direction across the whole account.</p>
+<p>We wanted to know if that table matters. So we built a <strong>turtle trading EA</strong> that runs nine markets from a single MT5 chart, tested it over 21 years, then switched the limits off and tested it again. With the limits the account grew 113.3%. Without them, same signals, it grew 19.8% and fell further along the way.</p>
+
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-a02ddcfed5adb869.webp" alt="Turtle trading EA equity on nine markets from 2006 to 2026 with unit limits and without them" width="1200" height="675" /><figcaption>Same signals, same costs. The version with limits closed 1,217 units, the other one 1,537.</figcaption></figure>
+
+<h2>Why refusing trades helped</h2>
+<p>Breakouts come in clusters. When the dollar slides, gold, silver, the euro and the pound can all hit new highs in the same week. Without limits the robot buys all of them, four units each, and on paper it holds sixteen trades. Really it's one bet against the dollar, sixteen times over, and when the dollar bounces all sixteen lose together.</p>
+<p>In our test without limits the robot had up to 30 units open at once. With limits it never went past 12, and that ceiling was hit often. Between September 2025 and December 2026 it sat at exactly 12 on 65 days.</p>
+
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-75e4537ac6a7a988.webp" alt="Units held by the turtle trading EA in gold, silver, oil, two indices and four currency pairs from September 2025 to December 2026" width="1200" height="675" /><figcaption>Read it like a calendar. In autumn 2025 gold, silver and the two indices used up nearly every slot, so later breakouts had to wait.</figcaption></figure>
+
+<p>We didn't want to be fooled by one lucky run, so we split the history. From 2006 to 2015 the limited version made 28.9% and the unlimited one lost 24.1%. From 2016 to 2026 they earned nearly the same, 65.3% against 62.0%, but the worst fall was 27.6% with limits and 34.7% without. So in the first ten years the limits turned a loss into a gain, and in the years after that they mainly made the worst fall smaller.</p>
+<p>There is some luck inside them, though. When only one slot is left, the market higher up in your list gets it. We shuffled the list 24 times and the result landed anywhere from 76.4% to 130.3%, with the worst fall always close to 35%. Every order beat the unlimited version. Just don't believe the 113.3% down to the decimal.</p>
+
+<h2>The rules this turtle trading EA follows</h2>
+<p>If you want the story of Richard Dennis and the sizing worked out by hand, we wrote that up with the <a href="/turtle-trading-strategy-tradingview/">Turtle strategy for TradingView</a>. The robot goes through its list once per day, and for every market it checks these three things in this order:</p>
+<ol>
+<li><strong>Holding something?</strong> First it checks the stop, which is the higher of two levels: 2N below the newest unit, or the lowest low of the last 20 days. If price is already below that, it sells everything in that market. If the level has climbed, it moves the stop for all units.</li>
+<li><strong>Room to add?</strong> If the close is at least half an N above the last unit, and none of the three limits is full, it buys another unit.</li>
+<li><strong>Holding nothing?</strong> A close at a new 55-day high, with room left on the limits, gets unit one with a stop 2N away.</li>
+</ol>
+<p>N is the 20-day average range, smoothed the way the Turtles did it. We calculate it in the code because MT5's own <a href="/atr-indicator-explained/">ATR indicator</a> uses a plain average of the last bars, which gives a slightly different number.</p>
+<p>Each unit <a href="/position-sizing-by-volatility-atr/">risks 0.5% of the account</a>. The Turtles risked about 2% per unit, but they traded futures and the money belonged to Dennis.</p>
+
+<h2>Setting up your list of markets</h2>
+<p>This is the setting you will spend time on. The default looks like this:</p>
+<p><code>XAUUSD,XAGUSD;USOIL;US500,NAS100;EURUSD,GBPUSD;USDJPY,GBPJPY</code></p>
+<p>Commas separate markets inside a group, semicolons separate the groups. Everything in one group shares the limit of 6 units, so put markets together that <a href="/currency-correlation-in-forex-how-to-read-and-use-it/">tend to move together</a>. The Turtles' limit of 10 units for loosely related markets is not in the robot, and our tests ran without it. The names have to match your broker's Market Watch exactly. If your broker writes XAUUSD.m, type .m into the suffix box and leave the list as it is. A name the broker doesn't have is skipped, with a line in the Experts tab.</p>
+<p>You attach the robot to one chart only, any symbol. It looks after the rest with a timer. If you attach it to nine charts, you get nine copies that all try to manage the same positions.</p>
+
+<h2>What nine markets did in 21 years</h2>
+<p>January 2006 to December 24, 2026, $100,000 to start, daily bars, long only. Spread is included, and so is <a href="/swap-rollover-forex/">overnight swap</a>: 5% a year on metals, oil and indices, 2% on currencies.</p>
+<table>
+<thead><tr><th>Market</th><th>Units traded</th><th>Units won</th><th>Profit factor</th><th>Profit or loss</th></tr></thead>
+<tbody>
+<tr><td>XAUUSD</td><td>127</td><td>48.0%</td><td>4.14</td><td>+$109,081</td></tr>
+<tr><td>NAS100</td><td>175</td><td>45.1%</td><td>1.72</td><td>+$36,105</td></tr>
+<tr><td>XAGUSD</td><td>111</td><td>32.4%</td><td>1.41</td><td>+$16,977</td></tr>
+<tr><td>USDJPY</td><td>142</td><td>30.3%</td><td>1.21</td><td>+$12,136</td></tr>
+<tr><td>USOIL</td><td>154</td><td>34.4%</td><td>1.10</td><td>+$4,799</td></tr>
+<tr><td>EURUSD</td><td>101</td><td>39.6%</td><td>1.01</td><td>+$198</td></tr>
+<tr><td>US500</td><td>170</td><td>31.8%</td><td>0.90</td><td>-$6,863</td></tr>
+<tr><td>GBPJPY</td><td>126</td><td>24.6%</td><td>0.59</td><td>-$19,577</td></tr>
+<tr><td>GBPUSD</td><td>111</td><td>19.8%</td><td>0.21</td><td>-$40,067</td></tr>
+</tbody>
+</table>
+<p>Look at the top line, then at the rest. Gold made almost all the money. When we took gold off the list, the other eight markets together lost 0.8% in 21 years. When we ran gold alone, it made 108.1% with a worst fall of 18.6%, about half the pain of the full portfolio.</p>
+<p>So was spreading out pointless? Looking back, gold alone would have made almost as much with about half the fall. But in 2006 nobody could know that it would be gold. A trend portfolio is a way of being present when something runs, and you pay for that with eight markets of small losses. If the next twenty years have no gold in them, this robot could easily go nowhere.</p>
+<p>The rest of the report is just as blunt. The account fell 34.8% from its best point at the worst moment. Counted as whole positions it won 112 out of 501, about 22%, and once lost 24 in a row. In 2015 alone it lost $23,559. Swap cost $138,649 over the years, twelve times as much as the spread, and without it the account would have grown 439.2%. If your broker offers low-swap or futures symbols, use them here, because this robot often holds a position for weeks.</p>
+
+<h3>Short trades</h3>
+<p>There's a switch for them and we'd leave it off. With shorts allowed the total dropped to 25.3% and the worst fall grew to 55.4%.</p>
+
+<h2>How much money does it need?</h2>
+<p>More than most people hope. Every broker has a smallest lot, and if that lot risks more than 0.5% of your account, the robot skips the trade. It never rounds up.</p>
+
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-ac5a870895b62010.webp" alt="Number of units the turtle trading EA could open and its result with accounts from 1,000 to 100,000 dollars" width="1200" height="675" /><figcaption>The $1,000 account traded 125 of 1,217 units. It could only take the trades with the smallest risk per lot, so its result says little about the full strategy.</figcaption></figure>
+
+<p>And those are 21-year averages. Markets move in bigger steps now than they did in 2006. This is what one minimum-size unit risked at the end of December 2026, and the account you would need to stay at 0.5%:</p>
+<table>
+<thead><tr><th>Market</th><th>Smallest trade</th><th>Risk at 2N</th><th>Account needed</th></tr></thead>
+<tbody>
+<tr><td>USDJPY</td><td>0.01 lot</td><td>$9.65</td><td>$1,930</td></tr>
+<tr><td>EURUSD</td><td>0.01 lot</td><td>$12.98</td><td>$2,597</td></tr>
+<tr><td>GBPUSD</td><td>0.01 lot</td><td>$14.83</td><td>$2,965</td></tr>
+<tr><td>GBPJPY</td><td>0.01 lot</td><td>$15.68</td><td>$3,135</td></tr>
+<tr><td>US500</td><td>0.1 lot</td><td>$27.13</td><td>$5,425</td></tr>
+<tr><td>USOIL</td><td>0.01 lot</td><td>$63.77</td><td>$12,753</td></tr>
+<tr><td>NAS100</td><td>0.1 lot</td><td>$151.34</td><td>$30,267</td></tr>
+<tr><td>XAUUSD</td><td>0.01 lot</td><td>$186.20</td><td>$37,240</td></tr>
+<tr><td>XAGUSD</td><td>0.01 lot</td><td>$213.73</td><td>$42,746</td></tr>
+</tbody>
+</table>
+<p>These use common contract sizes: 100 ounces of gold, 5,000 of silver, 1,000 barrels, 1 x the index. Check yours, because some brokers offer micro contracts that change everything. If they don't and your account is small, remove the metals and the NAS100 yourself instead of letting the robot drop them silently. Raising the risk per unit is the other way out. At 1% our worst fall was 58.4%.</p>
+
+<h2>Installing it</h2>
+<ol>
+<li>Copy the code at the bottom of the page.</li>
+<li>Open MetaEditor (F4 in MT5), create a new Expert Advisor called ChartHabit_Turtle_Portfolio_EA, paste over the template and press F7.</li>
+<li>Back in MT5, add all nine symbols to Market Watch and open each chart once, so the terminal downloads their daily history.</li>
+<li>Drag the robot onto any one chart, fix the symbol list and suffix, and allow algo trading.</li>
+<li>Look at the top left corner. You should see every market with "flat" or its number of units, and the total against the limit of 12.</li>
+</ol>
+<p>To backtest the turtle trading EA, pick the Daily timeframe and "1 minute OHLC" in the <a href="/mt5-strategy-tester-guide-how-backtesting-works/">Strategy Tester</a>, and use a deposit you would really have. The first run takes a while, since MT5 has to fetch data for nine symbols.</p>
+
+<h2>If the terminal restarts in the middle of a trade</h2>
+<p>Pyramiding robots tend to break here. They keep "I have three units, the last one at 3,560" in memory, the VPS reboots, and suddenly they start counting from zero. Ours keeps nothing in memory. It counts its own entries from the trade history every time, finds the last fill price there, and works out N as it was on the day of the first unit. An order your broker fills in pieces still counts as one unit.</p>
+<p>We tested that by restarting the simulated robot at the start of every single day for 21 years. The final balance differed by $4. Then we restarted it three more times in the middle of each day, and it ended at 107.4% instead of 113.3%, because a slot that comes free at noon gets filled at noon and not the next morning. What it never did was buy a breakout again on the day it had been stopped out. Our first version made that mistake.</p>
+<p>We also ran it on a hedging account, where every unit is a separate position, and on a <a href="/mt5-hedging-vs-netting/">netting account</a>, where MT5 merges them. Same trades, same balance.</p>
+
+<h2>What you should know before trusting any of this</h2>
+<p>The tests did not run in MetaTrader. We compiled the MQL5 code against our own simulator and gave it OANDA daily prices, then compared the gold trades with a TradingView version of the rules, where the most recent fills agreed. MetaEditor (build 6361) compiles the code without errors or warnings. The MT5 Strategy Tester is still ahead of us, so test it on your broker's data before you rely on these numbers.</p>
+<p>Daily bars also hide the order of events inside a day, and a gap can jump over a stop. We chose the nine markets because nearly every MT5 broker has them, and we never tried to find a better set. The original Turtles bought during the day, the moment the high broke. We wait for the close.</p>
+<p>If one market is enough for you, the <a href="/efficiency-breakout-ea-mt5/">Efficiency Breakout EA</a> buys 55-bar highs too, but only when the move leading up to them was clean. And before you pick a risk number, have a look at how long a 35% loss takes to win back in our <a href="/maximum-drawdown-explained-recovery-maths-and-a-simple-calculator-table/">drawdown table</a>. This page is for education and is no financial advice.</p>
+
+<h2>Sources</h2>
+<ul>
+<li>OriginalTurtles.org, foreword by Curtis Faith: <a href="https://therobusttrader.com/wp-content/uploads/OriginalTurtle-Trading-Rules.pdf">The Original Turtle Trading Rules</a> (PDF, 2003), with the table of unit limits and the formula for N</li>
+<li>MetaTrader 5 Help: <a href="https://www.metatrader5.com/en/terminal/help/indicators/oscillators/atr">Average True Range</a> and <a href="https://www.metatrader5.com/en/terminal/help/algotrading/testing_features">testing robots that trade several symbols</a></li>
+<li>Price data: daily OANDA bars. The simulator and the results are our own.</li>
+</ul>
+<p><em>Trading with leverage can cost you your whole deposit. Run the robot on a demo account first.</em></p>

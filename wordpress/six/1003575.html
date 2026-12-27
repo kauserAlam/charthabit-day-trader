@@ -1,0 +1,97 @@
+<p>On January 30, 2023 our test robot bought the US500 at 4,071.1. It was set to wait for the death cross, so it held for 804 nights and sold at 5,426.9. On the chart that is a lovely trade: 1,355.8 points, or $4,745 on the 3.5 lots it was holding. The account kept $1,608.</p>
+<p>The rest, $3,137, went to the broker as overnight interest. Nobody made a mistake. That is simply what it costs to borrow an index position for two years, and hardly any page about the golden cross brings it up. So this free <strong>golden cross EA</strong> for MetaTrader 5 does the usual 50/200 job, and it also tells you what the waiting costs, in percent per year, before it buys anything.</p>
+
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-cece833610d89fc8.webp" alt="Golden cross EA trade on US500 from January 2023 to April 2025 with the profit before and after 804 nights of swap" width="1200" height="675" /><figcaption>The gap between the two lines is swap. It grows every night, including the nights when price goes nowhere.</figcaption></figure>
+
+<h2>Why a slow robot and a CFD account don't get along</h2>
+<p>Most MT5 accounts trade the S&amp;P 500 as a cash <a href="/cfd-trading/">CFD</a>. You put down a small margin and the broker finances the full position. For that loan you pay <a href="/swap-rollover-forex/">swap</a> every night, on the full value and not on your margin.</p>
+<p>The price of the loan follows central bank rates. On December 9, 2026 the Federal Reserve <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">raised its target range</a> to 4 to 4.25%, and brokers add their own fee on top. <a href="https://www.ig.com/en/help-and-support/cfds/fees-and-charges/why-is-overnight-funding-charged-and-how-is-it-calculated-">IG lists 3% plus the benchmark rate</a> for long index positions, and <a href="https://www.oanda.com/bvi-en/cfds/financing-costs">OANDA lists 2.5% plus the benchmark</a>. So holding the US500 long costs something near 7% a year right now.</p>
+<p>A day trader never notices. A strategy that stays in for a year or two pays the whole bill. On $10,000 worth of index, 7% is about $1.94 a night, and the market has to climb 7% a year before you earn your first dollar.</p>
+
+<h2>What the golden cross EA does each morning</h2>
+<p>It looks at the chart once per bar, right after a daily candle closes, and asks two questions. Is the 50-day average above the 200-day? Did price close above the 200-day? Two yeses and it buys. When price later closes back below the 200-day, or the averages cross down, it sells.</p>
+<p>That exit is quicker than the textbook death cross. You can switch to the death cross in the settings, and further down you'll see what each choice did.</p>
+
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-269973c8050a417f.webp" alt="Golden cross EA trades on US500 from June 2025 to December 2026 with the 50 and 200 day moving averages" width="1200" height="675" /><figcaption>Five trades in eighteen months. Two carried the account and three were in and out within days.</figcaption></figure>
+
+<p>March 2026 shows the annoying side. Price dipped under the 200-day, the robot sold at 6,618.4, bought back a day later at 6,703.2 and was out again two days after that at 6,626.4. Then the index fell for a few weeks while it watched from the sidelines, and it got back in on April 9 at 6,788.0.</p>
+<p>There is no profit target and no short selling. An emergency stop sits 20% below the entry on the broker's server, for the day your internet dies during a crash. With the default exit it never fired in our US500, NAS100 and US30 tests. With the death cross exit it fired twice, both times in March 2020. On the US500 that sale went through on March 23, which turned out to be the day of the low.</p>
+
+<h2>Read your own swap in two minutes</h2>
+<p>In MT5, right-click the symbol in Market Watch and choose Specification. You'll find a line for the swap type, one for "Swap long", and the weekday that is charged three times to cover the weekend. The awkward bit is that brokers quote the number in different ways. These three all describe the same cost on a US500 at 7,400:</p>
+<table>
+<thead><tr><th>Swap type</th><th>Swap long shows</th><th>How to get percent per year</th></tr></thead>
+<tbody>
+<tr><td>In points (point size 0.1)</td><td>-14.4</td><td>1.44 index points x 365 / 7,400 = 7.1%</td></tr>
+<tr><td>In money per lot (1 lot = 1 index)</td><td>-1.44</td><td>$1.44 x 365 / $7,400 = 7.1%</td></tr>
+<tr><td>Annual interest</td><td>-7.1</td><td>Already 7.1%</td></tr>
+</tbody>
+</table>
+<p>You can skip the maths if you like. The robot does the same conversion and prints a line such as "Overnight swap on longs: -7.10% a year" in the corner of the chart. Load it on your broker's US500, then on its US500 future if there is one, and compare.</p>
+
+<h2>21 years with the bill included</h2>
+<p>We ran the robot on three <a href="/how-stock-indices-work-sp500-nasdaq-dow/">US indices</a> from January 2006 to December 24, 2026, first on price alone and then with interest charged at the real monthly Fed funds rate plus 3%. The account started at $10,000 and the position was always worth about one times the account, so there was no extra leverage.</p>
+
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-33894f33095700b3.webp" alt="Golden cross EA equity on US500 from 2006 to 2026 with and without overnight swap, and the swap rate below" width="1200" height="675" /><figcaption>In the cheap-money years the two accounts stay fairly close. After 2022 they part ways.</figcaption></figure>
+
+<table>
+<thead><tr><th>Index and exit</th><th>Trades</th><th>Price only</th><th>After swap</th><th>Worst fall after swap</th></tr></thead>
+<tbody>
+<tr><td>US500, close below the 200-day</td><td>51</td><td>+256.3%</td><td>+66.1%</td><td>23.4%</td></tr>
+<tr><td>US500, death cross</td><td>10</td><td>+275.1%</td><td>+71.7%</td><td>35.8%</td></tr>
+<tr><td>NAS100, close below the 200-day</td><td>46</td><td>+699.4%</td><td>+275.4%</td><td>24.7%</td></tr>
+<tr><td>NAS100, death cross</td><td>13</td><td>+977.3%</td><td>+389.1%</td><td>33.6%</td></tr>
+<tr><td>US30, close below the 200-day</td><td>56</td><td>+193.8%</td><td>+39.7%</td><td>22.2%</td></tr>
+<tr><td>US30, death cross</td><td>9</td><td>+132.9%</td><td>+17.6%</td><td>37.3%</td></tr>
+</tbody>
+</table>
+<p>Read the US500 row again. The strategy earned 256% and the account got 66%. On the US30 seven of every ten dollars earned went into swap.</p>
+<p>It gets worse if you assume today's rates for the whole period. At a flat 7% a year the US30 version made 2.7% in 21 years, and with the death cross exit it lost 19.3%. The Japanese index was the weakest of the lot. Even with only 3% a year charged, JP225 made 17.9%, went through a 40.1% fall and won just 10 of its 67 trades.</p>
+<p>Two things make our numbers look harsher than your account might. Brokers usually credit long index positions when shares pay dividends, and we left that out. If we knock 1.5 points off the yearly cost as a rough stand-in for dividends, the US500 result rises to +110.0%. And your broker's fee may be lower than 3%. It may also be higher.</p>
+
+<h2>Close below the 200-day, or wait for the death cross?</h2>
+<p>For someone holding an ETF with no financing cost, waiting for the death cross is a respectable choice. We tested that side separately for TradingView in our <a href="/golden-cross-strategy-tradingview/">golden cross strategy</a> article, on SPY and other markets.</p>
+<p>On a margin account we prefer the quicker exit. It gave up some profit on the US500 and NAS100, and it cut the worst fall by a quarter or more on all three indices. A 35% hole is hard enough to sit through with your own money. When the position is financed and the broker can close it for you, it's worse. The price you pay is boredom and small losses: only 16 of the 51 US500 trades ended in profit after swap, and the longest losing streak was eight.</p>
+
+<h2>Three ways to make a golden cross EA cheaper to run</h2>
+<h3>Trade something that isn't financed nightly</h3>
+<p>Dated futures, and CFDs on those futures, don't charge overnight funding the way cash indices do. IG says so on the same page we linked above, and adds that their spreads are wider. Some MT5 brokers also offer real shares and ETFs. If your broker has either, start there. You will have to move the robot to the next contract when a future expires.</p>
+<h3>Set a limit on what you'll pay</h3>
+<p>The setting "Skip buys when swap costs more than" does what it says. With a 5% limit the US500 result went from +66.1% to +95.0% on 22 trades instead of 51, and the US30 from +39.7% to +73.0%. Before you copy that number, look at the NAS100, where the same limit cut the result from +275.4% to +207.9%. The limit probably looked good on two indices because expensive money and bad markets happened to arrive together in 2007 and 2022. We don't know that they will again, so it is off by default.</p>
+<h3>Hold less</h3>
+<p>Swap is charged on position size, so a smaller position pays less of it. At half the exposure the US500 made 32.5% with a worst fall of 12.7%. At three times the exposure it made 173.9%, but the worst fall was 53.9%. With leverage you hold more of the index, and you pay swap on the whole, larger position.</p>
+
+<h2>Getting it onto a chart</h2>
+<ol>
+<li>Copy the code from the box at the end of this page.</li>
+<li>In MT5 press F4 to open MetaEditor. Choose File, New, Expert Advisor (template), name it ChartHabit_Golden_Cross_EA, and replace everything in the new file with the code you copied.</li>
+<li>Press F7. The line at the bottom should say 0 errors.</li>
+<li>Go back to MT5, open a <strong>daily</strong> chart of the index and drag the robot from the Navigator onto it.</li>
+<li>In the Common tab allow algo trading, then switch on the Algo Trading button in the toolbar.</li>
+</ol>
+<p>The chart needs about 200 daily bars of history before anything can happen. If the uptrend is already running when you attach the robot, it waits for the next bar and then buys. If you use the death cross setting, it waits for a fresh cross instead, and that can take a year.</p>
+
+<h2>Rehearse it before it touches money</h2>
+<p>Open the <a href="/mt5-strategy-tester-guide-how-backtesting-works/">Strategy Tester</a> (Ctrl+R), choose the golden cross EA, your index, the Daily timeframe and "1 minute OHLC". Then keep one thing in mind: MT5's tester charges <a href="https://www.mql5.com/en/blogs/post/775419">today's swap rate on every year of history</a>. With current rates that makes 2012 look much more expensive than it was. For a fair picture, run it once as it is, then look at the swap column in the report and ask yourself how much of the result depends on it.</p>
+<p>If the tester takes no trades at all, open the Journal. The usual reason is a minimum lot worth more than your account. The robot writes the exact amount there. For the rest of the checks, see how to <a href="/how-to-evaluate-a-forex-expert-advisor-before-live/">evaluate an Expert Advisor before running it live</a>.</p>
+
+<h2>Small things we built in because daily robots need them</h2>
+<p>A daily bar opens at the worst possible minute. Spreads are wide and some indices are closed for an hour. If the broker refuses an order, the robot tries again every 30 seconds until the day ends instead of giving up. We made our simulator refuse half of all orders at random, and it ended up with 49 trades on the US500 instead of 51.</p>
+<p>It also doesn't rely on memory. Restart MT5, move to another VPS, lose power for a night: when it comes back it reads its open position by magic number and carries on. In death cross mode it accepts a cross that is up to three bars old, so a weekend offline doesn't cost you the signal you waited a year for.</p>
+<p>Use one robot per symbol if your account is a <a href="/mt5-hedging-vs-netting/">netting account</a>, since MT5 merges positions there.</p>
+
+<h2>How these tests were made, and what's missing</h2>
+<p>We did not get these numbers from MetaTrader. We fed the robot's own MQL5 code daily OANDA prices in a simulator we wrote, with a 0.6 point spread on the US500, 2 on the NAS100 and 3 on the US30. As a cross-check we rebuilt the same rules on TradingView, and the last five trades matched to the day, and to the price once you allow for the spread. MetaEditor (build 6361) compiles the code without errors or warnings. It has not been through the MT5 Strategy Tester on our side yet, so your own test is the first real check, and please tell us in the comments if something looks off.</p>
+<p>There was no commission in the test, no dividends, no live trading, and no attempt to hunt for better averages than 50 and 200. If you want to see how a pair of faster averages behaves in a robot, we did that on gold with the <a href="/ema-crossover-ea-mt5/">EMA crossover EA</a>. For the idea behind all of these, read <a href="/trend-following-strategy/">trend following</a>.</p>
+<p>All of this is education and not advice. Before you run the robot with real money, look up the swap of your symbol, because on a trade that lasts two years it can cost more than a bad entry.</p>
+
+<h2>Sources</h2>
+<ul>
+<li>Federal Reserve: <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">FOMC statement of December 9, 2026</a></li>
+<li>IG: <a href="https://www.ig.com/en/help-and-support/cfds/fees-and-charges/why-is-overnight-funding-charged-and-how-is-it-calculated-">Why is overnight funding charged and how is it calculated?</a></li>
+<li>OANDA: <a href="https://www.oanda.com/bvi-en/cfds/financing-costs">Financing costs</a></li>
+<li>MQL5 blog, Kenichiro Sakamoto: <a href="https://www.mql5.com/en/blogs/post/775419">The Cost Nobody Backtests</a>, on swap in the Strategy Tester</li>
+<li>MQL5 book: <a href="https://www.mql5.com/en/book/automation/symbols/symbols_swaps">the ways a broker can quote swap</a></li>
+<li>Price data: daily OANDA bars. The simulator and the results are our own.</li>
+</ul>
+<p><em>CFDs on margin carry a high risk of loss. The results come from a simulator and are no promise for your account.</em></p>

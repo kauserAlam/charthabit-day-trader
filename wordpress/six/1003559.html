@@ -1,0 +1,137 @@
+<p>Search for a <strong>Heikin Ashi strategy</strong> on TradingView and you'll find backtests that look too good to be true, with a smooth curve, hardly any drawdown and a win rate well above what a trend system normally reaches. We built one of those on purpose. A simple rule on daily bitcoin turned $10,000 into about $1.5 trillion.</p>
+<p>It's nonsense, of course. The test was buying at prices that never existed. Run the identical signals at real prices and the win rate drops from 64.7% to 35.3%. This page explains that trap, because it catches a lot of people, and then gives you a version that doesn't fall into it: a weekly Heikin Ashi strategy that reads the smooth candles but only ever trades at real opening prices. The free Pine Script v6 code is at the end, along with tests on bitcoin, gold, SPY and EURUSD. One of the four lost money.</p>
+
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-b3f3aaa1ab8c62bf.webp" alt="Heikin Ashi strategy on weekly bitcoin in 2026 showing flat-bottom buy candles, two red candle exits and trade results" width="1200" height="675" /><figcaption>All four bitcoin trades of 2026. Not a pretty year: one small winner, three losers, and a well-timed exit before the November crash.</figcaption></figure>
+
+<h2>How Heikin Ashi candles work</h2>
+<p>Heikin Ashi is Japanese for "average bar", and that is literally what you're looking at. Every candle is mixed with the one before it:</p>
+<ul>
+<li><strong>Close</strong> = (open + high + low + close) / 4</li>
+<li><strong>Open</strong> = the midpoint of the previous Heikin Ashi candle's body</li>
+<li><strong>High</strong> = the highest of the real high, the Heikin Ashi open and the Heikin Ashi close</li>
+<li><strong>Low</strong> = the lowest of the real low, the Heikin Ashi open and the Heikin Ashi close</li>
+</ul>
+<h3>One real candle, worked out</h3>
+<p>Take bitcoin in the week of August 24, 2026, rounded to the nearest $10. It opened at $77,720, went as high as $81,450 and as low as $76,660, and closed at $77,700. On a normal chart that is a tiny red candle, and you'd scroll straight past it.</p>
+<p>Now the Heikin Ashi version. The close is the average of those four prices, about $78,380. The week before had a Heikin Ashi open of $64,000 and a close of $70,670, so this week's open is halfway between them, about $67,330. That gives a big green candle. And since the real low of $76,660 never came anywhere near $67,330, there is no lower wick. A week that looked like nothing on the normal chart was the buy signal for the last trade of 2026.</p>
+<p>Averaging the open with the past is what makes the colours stick. A normal chart flickers between green and red. A Heikin Ashi chart turns green and tends to stay green until the move loses strength.</p>
+
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-64f71fc912103bc7.webp" alt="Normal candles compared with Heikin Ashi candles on the same 40 weeks of bitcoin, 19 colour changes against 6" width="1200" height="675" /><figcaption>Same 40 weeks of bitcoin. The normal chart changed colour 19 times, the Heikin Ashi chart 6 times.</figcaption></figure>
+
+<p>Traders read three things from them. A run of green candles with <strong>no lower wick</strong> means buyers are in charge. A run of red ones with no upper wick means the opposite. Small bodies with wicks on both sides mean nobody is.</p>
+<h3>Is Heikin Ashi better than normal candlesticks?</h3>
+<p>For seeing a trend, we think so. For knowing the price, definitely not. The close of a Heikin Ashi candle isn't where the market closed, gaps vanish from view, and <a href="/candlestick-patterns-the-ones-that-matter-and-how-to-trade-them/">candlestick patterns</a> such as the hammer don't mean the same thing on averaged prices. The difference between the two prices is also what causes the backtest trap in the next section.</p>
+
+<h2>The Heikin Ashi backtest trap</h2>
+<p>When you put a strategy on a Heikin Ashi chart, TradingView feeds it Heikin Ashi prices. Your order "fills at the next open", but that open is an average of last candle's body. In an uptrend it sits below the real market. So the test buys cheaper than anybody could have, does it again on the next trade, and then compounds the difference.</p>
+
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-b7e281e8bdf70a6d.webp" alt="Heikin Ashi backtest trap: the same 468 bitcoin trades filled at real opening prices and at Heikin Ashi prices" width="1200" height="675" /><figcaption>The scale on this chart multiplies by 100 at each line. On a normal scale the bar with the real prices would be too small to see.</figcaption></figure>
+
+<p>To measure it we wrote a small script that takes one set of signals and fills them both ways. Buy after a green Heikin Ashi candle, sell after a red one, daily bitcoin (BITSTAMP:BTCUSD) from January 2016 to December 2026, 95% of the account per trade, 0.1% commission per side and no slippage. There were 468 trades in both columns.</p>
+<ul>
+<li><strong>Real opening prices:</strong> +5,856%, 35.3% winners, profit factor 1.13.</li>
+<li><strong>Heikin Ashi prices:</strong> +15,118,243,023%, 64.7% winners, profit factor 8.99.</li>
+</ul>
+<p>On weekly candles with a slower exit the gap is smaller and still absurd: +6,337% at real prices against +584,159%. If you've ever wondered why a Heikin Ashi script looked brilliant in the tester and fell flat live, this is the likely reason.</p>
+<p>TradingView knows about it. Its <a href="https://www.tradingview.com/support/solutions/43000481029-strategy-produces-unrealistic-results-on-non-standard-chart-types-heikin-ashi-renko-etc/">help page on non-standard charts</a> says strategies on these charts can produce unrealistic results and points to a setting in the strategy's Properties, called "Fill orders using standard OHLC", that makes orders fill at real prices. It's off unless you or the script's author switched it on. We went a step further and avoided the problem. Our script calculates the Heikin Ashi candles itself from real prices, so you run it on a <strong>normal</strong> candle chart. If you forget and load it on a Heikin Ashi chart, a red warning shows up at the top.</p>
+
+<h2>The Heikin Ashi strategy rules</h2>
+<p>Weekly candles, long only, three rules:</p>
+<ol>
+<li><strong>Buy</strong> when a week closes with a green Heikin Ashi candle that has no lower wick. In other words, price never dipped below the Heikin Ashi open that week. The order fills at next week's real opening price.</li>
+<li><strong>Hold</strong> through a single red candle. One red week in a trend is common and usually means little.</li>
+<li><strong>Sell</strong> after two red candles in a row, again at the next real open.</li>
+</ol>
+<p>That's the whole thing. No indicator on top and no profit target. By default there isn't a stop either, which deserves its own paragraph further down.</p>
+
+<h2>Best time frame for Heikin Ashi: why we went weekly</h2>
+<p>We started on the daily chart like everybody does. An early daily version on bitcoin (two green candles, price above the 200 EMA, two red candles to leave) made 180 trades from 2016 to 2026 with a profit factor of 1.34, +1,709.7% and a 42.7% drawdown. Not terrible, but lots of small losses, and holding made more than four times as much.</p>
+<p>On weekly candles the same idea had fewer trades and a better profit factor. It also turns the whole job into a few minutes on Sunday evening, or Monday morning before stocks open. We didn't test 5-minute or 15-minute charts, so if you came here for Heikin Ashi scalping, we can't tell you it works. On gold we did run H1 and H4 candles, with a robot and other exits, and those results are on the page of our <a href="/heikin-ashi-ea-mt5/">Heikin Ashi EA for MT5</a>. Costs hurt more the faster you go, and that's a warning sign on its own.</p>
+
+<h2>Heikin Ashi strategy backtest: four markets</h2>
+<p>All of this ran in the TradingView strategy tester on December 27, 2026, on normal weekly candles. The account started at $10,000 with 95% of equity per trade, no leverage and 2 ticks of slippage. Commission per side: 0.1% on bitcoin, 0.05% on gold and SPY, 0.02% on EURUSD.</p>
+
+<figure><img loading="lazy" src="https://charthabit.com/wp-content/uploads/2026/12/upload-eda9fdcc16b7d820.webp" alt="Heikin Ashi strategy backtest results on weekly bitcoin, gold, SPY and EURUSD with profit factor, win rate and drawdown" width="1200" height="675" /><figcaption>Three markets made money, one didn't. Look at the drawdown column before the profit column.</figcaption></figure>
+
+<h3>Bitcoin</h3>
+<p>BITSTAMP:BTCUSD, January 1, 2016 to December 25, 2026: 38 trades, 42.1% winners, profit factor 1.95, net profit +10,451.6%, maximum drawdown 53.0%. Holding made +11,208.6% and fell 84.1% at its worst. So you nearly kept up with bitcoin with a smaller worst fall, though 53% is still a drop that most people would not sit through.</p>
+<p>The profit is lopsided. A single trade from October 19, 2020 at $11,521 to May 3, 2021 at $56,598 brought in 62% of everything. The largest loss was recent: bought on January 12, 2026 at $90,874, sold three weeks later at $76,886, down 15.6% with fees.</p>
+<h3>Gold</h3>
+<p>OANDA:XAUUSD, January 1, 2006 to December 25, 2026: 70 trades, 51.4% winners, profit factor 1.84, +154.7%, drawdown 33.3%. Holding made +554.0%. Slightly more winners than losers, and still less than a third of what holding made.</p>
+<h3>SPY</h3>
+<p>AMEX:SPY, January 1993 to December 24, 2026: 125 trades, 47.2% winners, profit factor 1.61, +243.6%, drawdown 32.1%, against +1,543.4% for holding. For an index fund this is a poor trade-off. The <a href="/golden-cross-strategy-tradingview/">golden cross strategy</a> made four times as much on SPY with a smaller drawdown.</p>
+<h3>EURUSD</h3>
+<p>OANDA:EURUSD, long and short, January 1, 2006 to December 25, 2026: 159 closed trades, 28.9% winners, profit factor 0.99, <strong>net loss 1.6%</strong>, drawdown 31.4%. Longs scraped a small profit and shorts gave it back. After 21 years it had gone nowhere. We only tested this one pair, but we would not run the strategy on other major currency pairs without checking them first.</p>
+
+<h2>Does the "no lower wick" rule help?</h2>
+<p>Most Heikin Ashi tutorials say the flat-bottom candle is the strong one. We wanted to see it, so we ran each market with the rule on and off.</p>
+<table>
+<thead><tr><th>Market and rule</th><th>Trades</th><th>Profit factor</th><th>Net profit</th><th>Max drawdown</th></tr></thead>
+<tbody>
+<tr><td>Bitcoin, no lower wick</td><td>38</td><td>1.95</td><td>+10,451.6%</td><td>53.0%</td></tr>
+<tr><td>Bitcoin, any green candle</td><td>51</td><td>1.81</td><td>+6,012.0%</td><td>68.2%</td></tr>
+<tr><td>Gold, no lower wick</td><td>70</td><td>1.84</td><td>+154.7%</td><td>33.3%</td></tr>
+<tr><td>Gold, any green candle</td><td>101 + 1 open</td><td>1.82</td><td>+237.7%</td><td>34.8%</td></tr>
+<tr><td>SPY, no lower wick</td><td>125</td><td>1.61</td><td>+243.6%</td><td>32.1%</td></tr>
+<tr><td>SPY, any green candle</td><td>153</td><td>1.50</td><td>+266.2%</td><td>37.7%</td></tr>
+</tbody>
+</table>
+<p>The drawdown was smaller with the rule on in all three markets, and the profit factor a little higher. Total profit went up on bitcoin and down on gold and SPY, because waiting for a clean candle means missing some weeks. We left it on.</p>
+<p>You should know we made that choice <em>after</em> seeing this table. It's a mild form of picking the winner in hindsight, so assume the real advantage is smaller than it looks.</p>
+
+<h2>Four trades in 2026, including the bad ones</h2>
+<p>The chart near the top of this page shows them. The January trade bought $90,874 right before bitcoin fell apart and lost 15.6%. The April one drifted for six weeks and lost 0.6%. In late July it bought, got two red candles straight away and lost 0.9%. Three losers in a row, and it was already August.</p>
+<p>In mid August bitcoin jumped, and the last full week of August closed as a green candle with a flat bottom. The strategy bought on August 31 at $77,661 and rode the September push. October brought two red candles, and it sold on October 26 at $80,046 for a 2.9% gain. Less than 3% for eight weeks doesn't sound like much. The exit is the more interesting part, because six weeks later bitcoin was trading in the 40s and the strategy was in cash.</p>
+
+<h2>Setting it up on TradingView</h2>
+<ol>
+<li>Copy the code from the source code box at the end of the article.</li>
+<li>Open a chart, set the timeframe to <strong>1W</strong>, and make sure the chart type is <strong>normal candles</strong>. Not Heikin Ashi. This is the step people get wrong.</li>
+<li>Open the <strong>Pine Editor</strong>, paste the code, click <strong>Save</strong>, then <strong>Add to chart</strong>.</li>
+<li>The script draws its own Heikin Ashi candles over the normal ones. If the overlap bothers you, hide the chart's own candles with the eye icon, or untick "Draw Heikin Ashi candles over the chart".</li>
+<li>Green triangles mark buy signals and yellow crosses mark exits.</li>
+<li>In the <strong>Properties</strong> tab enter the commission you really pay. The default is 0.05% per side.</li>
+</ol>
+
+<h2>What each setting does</h2>
+<ul>
+<li><strong>Green Heikin Ashi candles to buy (1):</strong> set 2 if you want more proof and don't mind arriving later.</li>
+<li><strong>Buy candle must have no lower wick (on):</strong> the flat-bottom rule from the table above.</li>
+<li><strong>Trend EMA on real closes (0 = off):</strong> only buys while price is above this average. On daily charts a 200 EMA is a sensible start.</li>
+<li><strong>Red Heikin Ashi candles to exit (2):</strong> with 1 you leave sooner. On bitcoin, with the wick rule off, that gave 65 trades, a profit factor of 1.80 and a 63.5% drawdown, about the same as waiting for two.</li>
+<li><strong>Safety stop (x ATR 14, 0 = off):</strong> a hard stop measured in average ranges below the signal candle's close.</li>
+<li><strong>Allow short trades (off):</strong> mirror rules, with a flat top needed to sell short.</li>
+<li><strong>Draw Heikin Ashi candles</strong> and <strong>Only trade after:</strong> display and test window.</li>
+</ul>
+
+<h2>A weekly routine that takes ten minutes</h2>
+<h3>Check once, after the week closes</h3>
+<p>Bitcoin's weekly candle closes at midnight UTC on Sunday. Stocks finish on Friday. Look once, act at the next open, and ignore the candle in between. A Heikin Ashi candle that's still forming can change colour ten times before it closes.</p>
+<h3>Or let an alert do it</h3>
+<p>Create an alert on the strategy with <strong>"alert() function calls only"</strong> and you'll get "Heikin Ashi buy on BITSTAMP:BTCUSD" or an exit message when the week closes. "Order fills only" sends the order messages. If an alert goes quiet, see our <a href="/tradingview-alerts/">TradingView alerts guide</a>.</p>
+<h3>Respect the missing stop</h3>
+<p>Two red weekly candles can cover a lot of ground in a crash. In the version with the wick rule off, one bitcoin trade in May 2021 lost 40.6% before the exit triggered. So either size the position for a loss like that, or switch on the safety stop. A stop of 3 or 4 average ranges is where we'd begin looking. We have not tested the stop, so run it on your own market first. Our <a href="/atr-indicator-explained/">ATR guide</a> explains how the distance is measured.</p>
+<h3>Use it as a filter</h3>
+<p>If you already trade on a daily chart, the weekly Heikin Ashi colour can tell you which side to look at. After a green week you look for longs, and after two red ones you stop. You can combine it with something that has clearer entries, such as the <a href="/ema-trading-strategy/">EMA trading strategy</a> or <a href="/supertrend-strategy-tradingview/">Supertrend</a>. We haven't tested those pairs together.</p>
+
+<h2>Checking any Heikin Ashi strategy you find online</h2>
+<p>Before you trust somebody else's script, do this. Load it on a normal candle chart and compare the result with the one in the screenshot. If the profit collapses, you've found the trap. Then open the list of trades, pick three, and check that the entry prices sit inside the real high and low of those days. It takes five minutes. We go through more checks like this in <a href="/how-to-choose-and-test-a-trading-indicator/">how to choose and test a trading indicator</a>.</p>
+
+<h2>What we left out</h2>
+<p>There was no live trading here, no walk-forward or out-of-sample test, no individual stocks and nothing below the daily chart. Shorts were tested on EURUSD only. The trap comparison is our own simulation in Pine, not a run of the strategy tester on a Heikin Ashi chart, and its rule is simpler than the strategy's default. Bitcoin's result depends heavily on one trade from 2020. None of this is financial advice, and past results don't promise future ones.</p>
+
+<h2>Notes on the code</h2>
+<ul>
+<li>Signals come from closed candles and orders fill at the next real open. Nothing repaints.</li>
+<li>The Heikin Ashi formula is the standard one, so the candles should match TradingView's own Heikin Ashi chart apart from rounding and the very first bars of history.</li>
+<li>Prefer daily breakouts with built-in position sizing? Have a look at the <a href="/turtle-trading-strategy-tradingview/">Turtle trading strategy</a>.</li>
+<li>Licence: Mozilla Public License 2.0. Change it, share it, keep the header.</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>
+<li>TradingView Help Center: <a href="https://www.tradingview.com/support/solutions/43000619436">Understanding Heikin Ashi charts</a>, with the formula</li>
+<li>TradingView Help Center: <a href="https://www.tradingview.com/support/solutions/43000481029-strategy-produces-unrealistic-results-on-non-standard-chart-types-heikin-ashi-renko-etc/">Strategy produces unrealistic results on non-standard chart types</a> and <a href="https://www.tradingview.com/support/solutions/43000666265-how-does-deep-backtesting-work">How Deep Backtesting works</a></li>
+<li>Price data: bitcoin from Bitstamp, gold and EUR/USD from OANDA, SPY, all through TradingView. The backtests and the comparison of the two price types are our own.</li>
+</ul>
+<p><em>All of these tests look back. The next trade can lose money, so try the script on paper first. This is no investment advice.</em></p>
