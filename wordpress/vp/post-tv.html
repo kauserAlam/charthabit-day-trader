@@ -36,7 +36,7 @@
 <h2>How the script calculates the profile</h2>
 <p>A 15-minute bar gives you its high, its low and its volume. Where inside the bar the volume traded, it keeps to itself. So the script asks for smaller bars, one-minute bars as long as no more than 20,000 of them are needed, and spreads the volume of each small bar evenly from its low to its high. TradingView <a href="https://www.tradingview.com/support/solutions/43000502040-volume-profile-indicators-basic-concepts/" target="_blank" rel="noopener">builds its own profiles from lower timeframes</a> too.</p>
 <p>For the value area it starts at the POC, looks at the next row above and the next row below, adds the bigger one and goes on until 70% is reached. The small box in the corner of the chart shows the levels and says which bars the volume came from.</p>
-<p>We checked the numbers with a second calculation outside TradingView. For the last 200 bars of a 15-minute gold chart (OANDA, up to 24 December 2026) both read 2,992 one-minute bars, and both came to a POC of 3,606.29 and a value area from 3,575.55 to 3,627.57. Daily, weekly and fixed range profiles gave the same levels in both as well.</p>
+<p>We checked the numbers with a second calculation outside TradingView. For the last 200 bars of a 15-minute gold chart (OANDA, up to 24 December 2026) both read 2,992 one-minute bars, and both came to a POC of 3,606.29 and a value area from 3,575.55 to 3,627.57. Daily, weekly, monthly, anchored and fixed range profiles gave the same levels in both as well. Of the monthly ones we compared all eleven finished months of 2026.</p>
 <h2>Best settings for the volume profile</h2>
 <p>The defaults work on most charts. These are the ones worth a try:</p>
 <ul>
