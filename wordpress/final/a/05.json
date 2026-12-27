@@ -1,0 +1,120 @@
+{
+"1038": [
+[
+"@re",
+"You would round down to 0\\.17 or 0\\.18 depending on your (?:<a[^>]*>)?broker(?:</a>)?'s lot step\\.",
+"That already fits a lot step of 0.01, so no rounding is needed here."
+]
+],
+"2177": [
+[
+"A trailing drawdown prop firm rule moves the floor up as the account makes new profit highs",
+"A trailing drawdown moves the floor up as the account makes new profit highs"
+],
+[
+"is the trailing drawdown prop firm rule. Confusing it for",
+"is the trailing drawdown. Confusing it for"
+],
+[
+"Stated precisely, a trailing drawdown prop firm rule measures",
+"Stated precisely, a trailing drawdown measures"
+],
+[
+"A trailing drawdown prop firm rule instead measures loss",
+"A trailing drawdown instead measures loss"
+],
+[
+"A trader who understands the trailing drawdown prop firm rule correctly",
+"A trader who understands the trailing drawdown correctly"
+],
+[
+"Reach $120,000 in profit, and the floor is still $90,000.",
+"Grow the balance to $120,000, and the floor is still $90,000."
+],
+[
+"can be sitting on a large unrealised gain over their starting balance and still breach",
+"can be well above their starting balance and still breach"
+],
+[
+"@re",
+"once the account reaches its original starting balance plus the required <a[^>]*>profit target</a>: effectively converting to a static-style floor from that point forward\\.",
+"once the floor itself has climbed to the original starting balance, sometimes with a small buffer on top. From that point on it behaves like a static floor."
+],
+[
+"At some firms, yes: once the account reaches a certain profit level, often matching the required target, the trailing floor can convert to a fixed level.",
+"At some firms, yes: once the floor has climbed to the starting balance, or slightly above it, it stops there and becomes a fixed level."
+]
+],
+"2180": [
+[
+"@re",
+"The honest answer to is <a([^>]*)>prop firm</a> trading legit cannot be a single yes or no for the whole industry, because",
+"The honest answer about any <a$1>prop firm</a> cannot be a single yes or no for the whole industry, because"
+],
+[
+"Answering Is Prop Firm Trading Legit, Firm by Firm",
+"Why You Have to Judge It Firm by Firm"
+],
+[
+"or rule wording vague enough to be interpreted against the trader after the fact. These are the actual red flags, and they vary",
+"or rule wording vague enough to be interpreted against the trader after the fact: these are the actual red flags, and they vary"
+],
+[
+"They are doing exactly what the question is prop firm trading legit is actually asking them to do, which is to verify rather than simply trust or simply dismiss the entire industry outright.",
+"They are doing what the question calls for, which is to check one firm at a time and leave the verdict on the whole industry to others."
+],
+[
+"publish aggregated data across many firms, checking at least one of these before paying",
+"publish aggregated data across many firms. Checking at least one of these before paying"
+]
+],
+"2186": [
+[
+"@apos"
+],
+[
+"is not automatically compatible with prop firm trading strategies allowed under a specific firm's rules.",
+"is not automatically allowed under a prop firm's rules."
+]
+],
+"2204": [
+[
+"in a way that survives the mechanical chaos it creates",
+"in a way that survives the mechanical chaos they create"
+]
+],
+"2233": [
+[
+"a lightly positioned market can absorb an in-line surprise with little reaction",
+"a lightly positioned market can absorb an in-line number with little reaction"
+]
+],
+"2239": [
+[
+"requires computational work from the thousands of computers, called validators, that maintain the network",
+"requires computational work from the computers that keep the network running"
+]
+],
+"2240": [
+[
+"even though both might look similarly exciting in a social media post.",
+"even though both might look similarly exciting in a social media post. The first token is ahead on product, code and liquidity, but its tokenomics are the weak spot: with 80 percent still to unlock, new supply will keep reaching the market for two years. The second has almost no unlock risk left and fails nearly everything else. Neither passes every line, and seeing exactly where each one is weak is what the checklist is for."
+]
+],
+"2260": [
+[
+"@re",
+"\\(a 9-period EMA crossing a 21-period EMA, filtered by RSI so it does not fire crossovers deep inside overbought or oversold territory\\) gives you",
+"(a 9-period EMA crossing a 21-period EMA, filtered by RSI so it does not fire crossovers deep inside overbought or oversold territory), gives you"
+],
+[
+"@re",
+"was compiled and backtested directly through (?:<a[^>]*>)?TradingView(?:</a>)?'s engine, not hand-waved\\.",
+"was compiled and backtested in TradingView's own engine."
+],
+[
+"It is not \"not tested\" or \"should work\". It was run, and the result is above, downside included.",
+"The test was run on real price history, and the table shows the losing side as well as the winning side."
+]
+]
+}
