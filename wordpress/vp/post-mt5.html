@@ -1,0 +1,70 @@
+<p>MetaTrader 5 has a Volumes indicator, and it does what the name says: one bar of volume under every candle. It doesn't tell you at which prices that volume changed hands. A volume profile does, and MT5 <a href="https://www.mql5.com/en/blogs/post/774932" target="_blank" rel="noopener">doesn't include one as standard</a>.</p>
+<p>This <strong>volume profile indicator for MT5</strong> is a free download with open source code. It draws the profile of the visible chart, of the last bars, of each day, week or month, from an anchor, or as a fixed range between two lines that you drag with the mouse. You get the point of control (POC) and the value area with price tags at the right edge, and the levels sit in buffers where your own Expert Advisor can read them. It uses real volume if your broker sends it and tick volume if not. We also put the best known rule about the value area to the test, the 80% rule, with 321 cases from the past year. It did not do well.</p>
+<figure class="wp-block-image size-full"><img class="wp-image-1003601" src="https://charthabit.com/wp-content/uploads/2026/12/volume-profile-mt5-each-day.webp" alt="Volume profile indicator on a gold M30 chart in MetaTrader 5 style, one profile per day with POC, VAH and VAL tags" width="1350" height="800" /><figcaption>One profile per day on gold. The value area of 23 December and its untouched POC run on over the 24th. Drawn by the indicator's code from one-minute bars.</figcaption></figure>
+<h2>How to add a volume profile in MT5</h2>
+<p>Download the .mq5 file on this page, or copy the code into MetaEditor and press F7 to compile it. The install steps are in the box further down, and if you've never done it, our guide shows <a href="https://charthabit.com/how-to-install-and-use-metatrader-5-step-by-step/">how to install indicators in MetaTrader 5</a> with every click. Then drag the indicator from the Navigator onto a chart and pick what you want in "Volume profile of".</p>
+<p>On a symbol you've never opened before, the lower left corner may say that it is waiting for price history. MT5 is loading one-minute bars from your broker in that moment. The indicator checks again every two seconds and redraws itself when they arrive.</p>
+<h2>Fixed range volume profile in MT5, with two lines</h2>
+<p>Choose "Fixed range" and two dotted vertical lines appear on the chart. Drag the first to the start of the move you care about and the second to its end. The profile follows as soon as you let go.</p>
+<figure class="wp-block-image size-full"><img class="wp-image-1003602" src="https://charthabit.com/wp-content/uploads/2026/12/volume-profile-mt5-fixed-range-lines.webp" alt="Fixed range volume profile in MT5 between two dotted vertical lines on a gold M30 chart" width="1350" height="800" /><figcaption>A fixed range from 22 December to the morning of the 24th. The levels stay on the chart after the range has ended.</figcaption></figure>
+<p>The lines keep their place when you switch the timeframe or change a colour. If you'd rather have exact dates, type them into "From" and "To" and no lines are drawn. An anchored volume profile works the same way with a single line: everything after it counts. Good anchors are the low of a sell-off, a central bank evening, or the first day of a contract.</p>
+<h2>Session volume profile: one per day, week or month</h2>
+<p>With "Each day" MT5 shows a session volume profile for every trading day, five of them by default. A day is a day of your broker's server, so it begins with the same candle as on your D1 chart. Two things run on into the next day: the value area of the last finished day, and every old POC until price touches it again.</p>
+<p>The daily profile needs a chart below D1, the weekly one a chart below W1. If the timeframe is too big, the indicator tells you.</p>
+<h2>Tick volume or real volume?</h2>
+<p>Forex and most CFDs trade away from any central exchange, so nobody can send you the number of lots traded worldwide. What MT5 shows there is tick volume, the number of price changes during the bar. For futures and stocks from an exchange many brokers send real volume too. The indicator looks at the symbol: if real volume is there, it takes it, otherwise ticks. The second info line on the chart tells you which one you are looking at. You can force tick volume in the settings, for instance to compare two brokers.</p>
+<p>Tick volume from two brokers is never identical, because each has its own price feed. The shape of the profile is usually close, while the POC can differ by a row or two. Our <a href="https://charthabit.com/volume-pressure-oscillator-mt5-indicator/">Volume Pressure Oscillator for MT5</a> compares both kinds of volume in more depth.</p>
+<h2>Where the volume comes from</h2>
+<p>The profile isn't built from the candles you see. The indicator reads one-minute bars, spreads the volume of each minute over the prices between its low and its high, and adds everything up in 100 rows. If one-minute history doesn't reach back far enough, it takes the next bigger timeframe that does. MT5 keeps a limited number of bars per timeframe, set under Tools, Options, Charts, "Max bars in chart". With 100,000 bars, M1 reaches back <a href="https://www.mql5.com/en/code/80064" target="_blank" rel="noopener">three to four months</a> on a forex pair.</p>
+<p>Single hours can be missing too, after a weekend with the computer off for example. Then the chart's own candle steps in for that hour, so its volume stays in the profile, and the info line says how many bars were counted that way.</p>
+<h2>Volume profile for an Expert Advisor: the buffers</h2>
+<p>If you write robots, load the indicator with iCustom and read the levels with CopyBuffer. For daily, weekly and monthly profiles, buffers 3 to 5 hold what was already known at that moment. The levels of a finished day only appear on the bars of the next one, so a backtest can't look into the future.</p>
+<figure class="wp-block-table"><table>
+<thead><tr><th>Buffer</th><th>Level</th><th>Filled for</th></tr></thead>
+<tbody>
+<tr><td>0, 1, 2</td><td>POC, VAH, VAL of the current profile</td><td>The newest bar, in every setting</td></tr>
+<tr><td>3, 4, 5</td><td>POC, VAH, VAL of the last finished day, week or month</td><td>All bars of the profiles on the chart</td></tr>
+</tbody>
+</table></figure>
+<p>In the Strategy Tester use "Last bars" or one of the periods. "Visible chart" needs a chart that somebody looks at.</p>
+<h2>The 80% rule, tested on one year of data</h2>
+<p>The rule comes from the Market Profile world, <a href="https://nexusfi.com/a/concepts/80-percent-rule" target="_blank" rel="noopener">first printed in Dalton Capital's Profile Reports</a> around 1990. The market opens outside yesterday's value area. Then it comes back in and stays there for two half-hour periods. In 80% of the cases, says the rule, it will cross the whole value area to the other side.</p>
+<p>We checked it on gold, EUR/USD, USD/JPY, S&amp;P 500 futures and Bitcoin with 15-minute data from 28 December 2025 to 27 December 2026 (Bitcoin from 18 February). On 1,339 days the market opened outside the value area 490 times. In 321 of them it came back and closed inside twice in a row.</p>
+<figure class="wp-block-image size-full"><img class="wp-image-1003603" src="https://charthabit.com/wp-content/uploads/2026/12/volume-profile-80-percent-rule-test.webp" alt="Bar chart of the 80 percent rule: the other side of the value area was reached in 47 percent of 321 cases" width="1350" height="891" /><figcaption>None of the five markets came anywhere near 80%.</figcaption></figure>
+<p>The far side was reached 150 times, which makes 47%. The same distance in the other direction, measured from the same entry price, was reached 148 times. That's a coin flip, before spread and commission. With the regular New York hours of the S&amp;P 500 futures, the setting the rule was made for, it was 17 out of 32. Another author who tested ES, NQ and YM futures on TradingView with close to 300 signals each <a href="https://www.tradingview.com/script/obF1eDaW-80-Rule-by-EV/" target="_blank" rel="noopener">found 41 to 50%</a>.</p>
+<p>One year and five markets don't settle a rule for all time. They are enough to stop anyone from betting on "80%". What the value area still gives you is a map: where the market did business yesterday, and whether it accepts those prices today.</p>
+<h2>Settings that make a difference</h2>
+<ul>
+<li><strong>Rows:</strong> 100 suits most charts. More rows show finer steps and make the POC jumpier.</li>
+<li><strong>Ticks per row:</strong> fixes the height of a row, useful for futures and indices.</li>
+<li><strong>Width:</strong> 30% of the range for a single profile. Raise it on a wide screen.</li>
+<li><strong>Extend old POCs:</strong> switch it off if five red lines are too much for you.</li>
+<li><strong>Alerts:</strong> when a bar closes across the POC, leaves the value area or comes back into it. With the second switch they also go to your phone.</li>
+</ul>
+<h2>Volume profile on MT5 mobile</h2>
+<p>The MetaTrader apps for Android and iPhone <a href="https://help.axi.com/hc/en-us/articles/47372735905817" target="_blank" rel="noopener">don't run custom indicators</a>, this one included. The iPhone app has a tool of its own called <a href="https://www.metatrader5.com/en/mobile-trading/iphone/help/chart/indicators/volume_indicators" target="_blank" rel="noopener">Market Profile</a> among its volume indicators. What works everywhere: let the desktop terminal send the alerts to the app, or draw POC, VAH and VAL as horizontal lines by hand in the morning.</p>
+<h2>Limits you should know</h2>
+<ul>
+<li>A profile from one-minute bars is an estimate. Inside the minute the volume is spread evenly.</li>
+<li>The running profile moves with every tick. Decide on finished days if you need levels that stand still.</li>
+<li>When two price zones have nearly the same volume, a small change moves the POC from one to the other. Our <a href="https://charthabit.com/volume-profile-indicator-mt4/">MT4 article</a> shows such a day.</li>
+<li>Several profiles on a big screen mean a big picture to redraw. If scrolling gets slow, show fewer days.</li>
+</ul>
+<h2>Testing note</h2>
+<p>We ran the indicator's code outside MetaTrader on 24,261 one-minute bars of gold (OANDA, 1 to 24 December 2026) and compared 206 profiles in all settings, on charts from M1 to H4, with a separate calculation. Every POC, VAH and VAL was the same. Then we fed it six days minute by minute, as on a live chart. The result matched a fresh start, and all 124 alerts came where they should.</p>
+<h2>Related guides</h2>
+<ul>
+<li><a href="https://charthabit.com/volume-profile-indicator-tradingview/">Volume profile for TradingView</a>, with a test of the "POC magnet"</li>
+<li><a href="https://charthabit.com/order-flow-trading/">Order flow trading explained</a></li>
+<li><a href="https://charthabit.com/gold-breakout-strategy-first-hour-mt5-indicator/">Free first-hour breakout indicator for gold on MT5</a></li>
+<li><a href="https://charthabit.com/atr-trailing-stop-mt5-indicator/">ATR Trailing Stop for MT5</a>, for the exit</li>
+<li><a href="https://charthabit.com/lot-size-calculator/">Lot size calculator</a> for the distance to your stop</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li>MetaTrader 5 Help: <a href="https://www.metatrader5.com/en/terminal/help/indicators/volume_indicators" target="_blank" rel="noopener">Volume indicators</a></li>
+<li>MQL5 blog: <a href="https://www.mql5.com/en/blogs/post/774938" target="_blank" rel="noopener">What tick volume actually is in MetaTrader 5</a></li>
+<li>NexusFi: <a href="https://nexusfi.com/a/concepts/80-percent-rule" target="_blank" rel="noopener">The 80% Rule</a></li>
+<li>Price and volume data: OANDA, CME and Coinbase through TradingView, own calculation</li>
+</ul>
+<p><em>Trading carries a high risk of loss. This indicator and the test are for learning. They are no advice to buy or sell anything.</em></p>

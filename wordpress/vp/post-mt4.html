@@ -1,0 +1,87 @@
+<p>In MetaTrader 4 volume is a row of green sticks under the chart, one for every candle. Which prices the volume belongs to stays open, and there is no built-in tool that would tell you. That's the gap a volume profile fills.</p>
+<p>This <strong>volume profile indicator for MT4</strong> is a free download and comes with its full MQL4 source code. It shows the visible range, the last bars, a daily, weekly or monthly profile, an anchored one, or a fixed range between two lines you can drag. The point of control (POC), the value area high (VAH) and the value area low (VAL) are drawn as lines with price tags. MT4 has one weak spot when it comes to volume profiles, its short one-minute history, and most of this page is about what that does to your levels and how to fix it. We measured it on gold and EUR/USD.</p>
+<figure class="wp-block-image size-full"><img class="wp-image-1003604" src="https://charthabit.com/wp-content/uploads/2026/12/volume-profile-mt4-visible-range.webp" alt="Volume profile of the visible range on a gold M30 chart in MetaTrader 4 style with POC, VAH and VAL tags" width="1350" height="800" /><figcaption>The visible range profile on gold. It is made again whenever you scroll or zoom. Drawn by the indicator's code from one-minute bars.</figcaption></figure>
+<h2>What the volume profile shows on MT4</h2>
+<p>The bars at the right edge are price levels. The longer the bar, the more ticks were counted at that price. Blue comes from minutes that closed higher, orange from minutes that closed lower. The red line is the POC, the level with the most volume. The two dashed lines mark the value area, which holds 70% of all volume around it. Bars outside the value area are paler.</p>
+<p>At the bottom left there are two or three lines of text with the levels, the kind of volume and the timeframe it was read from. Have a look at them before you trust a profile. More on that below.</p>
+<h2>Install and first settings</h2>
+<p>Download the .mq4 file, put it into the MQL4\Indicators folder and restart MT4 or refresh the Navigator. The steps are listed further down on this page, and our guide helps when <a href="https://charthabit.com/mt4-indicators-install-attach-troubleshoot/">an MT4 indicator doesn't show up</a>. After that, "Volume profile of" decides what you see:</p>
+<figure class="wp-block-table"><table>
+<thead><tr><th>Setting</th><th>What you get</th><th>Typical use</th></tr></thead>
+<tbody>
+<tr><td>Visible chart</td><td>One profile of everything on the screen</td><td>Getting an overview</td></tr>
+<tr><td>Last bars</td><td>One profile of the last 200 bars</td><td>A rolling profile, alerts</td></tr>
+<tr><td>Each day</td><td>Session volume profile, five days</td><td>Day trading with yesterday's levels</td></tr>
+<tr><td>Each week, each month</td><td>One profile per week or month</td><td>Swing trading</td></tr>
+<tr><td>Anchored</td><td>Everything after one line</td><td>Since a high, a low or a rate decision</td></tr>
+<tr><td>Fixed range</td><td>Everything between two lines</td><td>One swing or one sideways phase</td></tr>
+</tbody>
+</table></figure>
+<p>For the fixed range volume profile two dotted lines appear on the chart. Drag them with the mouse, and the profile between them is made again. They stay where they are when you change the timeframe.</p>
+<h2>The one-minute history of MT4</h2>
+<p>A candle on H1 has one volume number for a whole hour. If gold ran 30 dollars in that hour, nobody can see from the candle where the ticks were counted. That's why the indicator reads one-minute bars and spreads the ticks of each minute over the few prices the minute covered.</p>
+<p>Many MT4 installations hold only <a href="https://www.mql5.com/en/forum/314563" target="_blank" rel="noopener">about two months of M1 bars</a>, some just a few days. For a profile that starts earlier, the indicator takes the next bigger timeframe that reaches back to the start: M5, M15 and so on. Holes are handled one by one. If your computer was off last night and M1 has nothing between 2 and 6 o'clock, the candles of your chart fill in for those hours. No volume gets lost, it is only spread a little coarser. The info text says "from M1 bars", "from M5 bars", or how many bars were counted in one piece.</p>
+<p>You can get more M1 history like this:</p>
+<ol>
+<li>Tools, Options, Charts: raise "Max bars in history" and "Max bars in chart", then restart MT4.</li>
+<li>Open an M1 chart of the symbol and hold the Home key until nothing new is loaded.</li>
+<li>Go back to your chart. The indicator picks up the new bars by itself within a few seconds.</li>
+</ol>
+<p>How far back it goes is up to your broker.</p>
+<h2>How far do the levels move with coarser data?</h2>
+<p>We took every full trading day from 1 to 24 December 2026, 16 on gold and 18 on EUR/USD, and calculated the daily profile from one-minute bars. Then we did it again from M5, M15, H1 and H4 bars and noted how far the POC moved.</p>
+<figure class="wp-block-table"><table>
+<thead><tr><th>Read from</th><th>Gold: typical day</th><th>Gold: average</th><th>EUR/USD: typical day</th><th>EUR/USD: average</th></tr></thead>
+<tbody>
+<tr><td>M5</td><td>0.83 dollars</td><td>10.02 dollars</td><td>0.0 pips</td><td>1.8 pips</td></tr>
+<tr><td>M15</td><td>1.04 dollars</td><td>10.07 dollars</td><td>0.4 pips</td><td>6.0 pips</td></tr>
+<tr><td>H1</td><td>2.10 dollars</td><td>10.97 dollars</td><td>1.2 pips</td><td>4.7 pips</td></tr>
+<tr><td>H4</td><td>4.50 dollars</td><td>11.90 dollars</td><td>2.5 pips</td><td>8.4 pips</td></tr>
+</tbody>
+</table></figure>
+<p>The typical day is the median, and it looks harmless: a dollar or two on a gold day that covered 88 dollars. The average is much bigger because of a few days on which the POC jumped to a different price zone. Friday 4 December was the worst of them.</p>
+<figure class="wp-block-image size-full"><img class="wp-image-1003605" src="https://charthabit.com/wp-content/uploads/2026/12/volume-profile-m1-against-m5.webp" alt="Volume profile of gold on 4 December 2026 from one-minute bars with a POC of 3,784 and from five-minute bars with a POC of 3,638" width="1350" height="1035" /><figcaption>From one-minute bars the POC of the day is 3,784. From five-minute bars it is 3,638, and the value area moves along with it.</figcaption></figure>
+<p>Gold had two busy zones that day, one near 3,640 before the rally and one near 3,785 after it. In the one-minute data the upper zone won, and the best level of the lower one had 8% less volume. With five-minute bars the order was the other way round. Neither is wrong. The day had no single fair price, and one red line can't show that. When you see two humps of similar size, treat both as important and don't give much for the POC between them.</p>
+<p>The same thing happens on every platform and with every volume profile, paid ones included. It's the reason why two traders can look at the same day and name different levels.</p>
+<h2>Is tick volume good enough for a volume profile?</h2>
+<p>MT4 has nothing else. Tick volume counts how often the price changed, whatever the size of the trades behind it. For spot forex there is no central count of lots, so real volume isn't available to anyone. Tick volume rises when trading gets busy, which makes the shape of the profile useful. It also depends on your broker's price feed: another broker will show you other numbers and sometimes a POC a few rows away. Compare a profile only with profiles from the same feed. If you need traded contracts, that's a job for <a href="https://charthabit.com/futures-trading-for-beginners/">futures</a> and a platform with exchange data.</p>
+<h2>Using the volume profile on forex pairs and gold</h2>
+<p>Set the indicator to "Each day" on M15 or M30 and look at it before London opens. Three questions are enough:</p>
+<ul>
+<li>Is price inside or outside yesterday's value area? Inside, expect more back and forth between VAH and VAL. Outside, see whether it holds there before you do anything.</li>
+<li>Which old POCs are still open nearby? They are places to watch. In our <a href="https://charthabit.com/volume-profile-indicator-tradingview/">test on five markets</a> price came back to the POC of the day before on 73% of the days, and to a level at the same distance on the other side on 71%. So don't count on it as a target.</li>
+<li>Where are the gaps, the prices with short bars? A stop behind a thick zone and a target in front of the next one make more sense than round numbers.</li>
+</ul>
+<p>The levels get more interesting where they meet others, say the VAL next to a <a href="https://charthabit.com/daily-pivot-points-mt4-indicator/">daily pivot point</a> or the low of the <a href="https://charthabit.com/forex-trading-sessions-london-new-york-tokyo-sydney/">Asian session</a>. The profile doesn't tell you a direction. It tells you where a decision is likely to be made.</p>
+<h2>Settings in the Inputs tab</h2>
+<ul>
+<li><strong>Rows:</strong> 100 by default. On a daily profile of a quiet pair 50 is easier on the eyes.</li>
+<li><strong>Ticks per row:</strong> 0 is off. On a five-digit EUR/USD chart 10 makes each row one pip high.</li>
+<li><strong>Opacity:</strong> lower it if the bars disturb you behind the candles.</li>
+<li><strong>Price tags and info lines:</strong> can be switched off for a clean chart.</li>
+<li><strong>Alerts:</strong> off at the start. When on, MT4 reports a bar that closed across the POC, left the value area or came back into it, on the phone too if you like.</li>
+</ul>
+<h2>Limits you should know</h2>
+<ul>
+<li>The profile is an estimate from bars, no list of trades.</li>
+<li>Some brokers have a short Sunday candle on D1. It gets a small profile of its own.</li>
+<li>The profile of the running day changes until the day is over.</li>
+<li>Custom indicators don't run in the MT4 app on a phone. Draw the three levels there by hand.</li>
+</ul>
+<h2>Testing note</h2>
+<p>We ran the indicator's code outside MetaTrader on 24,261 one-minute bars of gold and compared 208 profiles with a separate calculation: no differences. In other runs we took the one-minute history away, cut holes of several hours into it and let it arrive late. The total volume was right every time.</p>
+<h2>Related guides</h2>
+<ul>
+<li><a href="https://charthabit.com/volume-profile-indicator-mt5/">Volume profile for MT5</a>, with real volume and buffers for robots</li>
+<li><a href="https://charthabit.com/volume-pressure-oscillator-mt4-indicator/">Volume Pressure Oscillator for MT4</a>, buying and selling pressure from ticks</li>
+<li><a href="https://charthabit.com/best-time-to-trade-gold/">Best time to trade gold</a>, session by session</li>
+<li><a href="https://charthabit.com/mt5-vs-mt4-differences-that-matter-for-traders/">MT5 vs MT4</a>: the differences that matter</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li>MQL5 forum: <a href="https://www.mql5.com/en/forum/314563" target="_blank" rel="noopener">M1 data for only 2 months in MT4</a></li>
+<li>MetaTrader 4 Help: <a href="https://www.metatrader4.com/en/trading-platform/help/service/history_center" target="_blank" rel="noopener">History Center</a></li>
+<li>TradingView Help Center: <a href="https://www.tradingview.com/support/solutions/43000502040-volume-profile-indicators-basic-concepts/" target="_blank" rel="noopener">Volume profile indicators: basic concepts</a></li>
+<li>Price and tick volume: OANDA through TradingView, own calculation</li>
+</ul>
+<p><em>Trading carries a high risk of loss. This indicator and the measurements are for learning. They are no advice to buy or sell anything.</em></p>

@@ -1,0 +1,101 @@
+<p>The volume bars under a chart tell you when people traded. A volume profile lays them on their side and tells you at which price. On TradingView that tool belongs to the paid plans: the <a href="https://www.tradingview.com/pricing/" target="_blank" rel="noopener">pricing page</a> lists the built-in volume profile indicators from Essential upwards, and the free Basic plan goes without them.</p>
+<p>This free <strong>volume profile indicator for TradingView</strong> does the job with a script you can read. It draws the visible range, a fixed range, one profile per day, week or month, or an anchored volume profile from any date, always with the point of control (POC) and the value area. Copy the Pine Script from the box on this page, paste it into the Pine Editor, and it runs on your chart. Below you'll find the settings worth changing, the usual reasons why a profile does not show, and a test over 1,339 trading days of the oldest story about it, that price comes back to yesterday's POC.</p>
+<figure class="wp-block-image size-full"><img class="wp-image-1003593" src="https://charthabit.com/wp-content/uploads/2026/12/volume-profile-how-to-read.webp" alt="Volume profile of gold with the point of control at 3,606, the value area from 3,576 to 3,619 and a price zone where little was traded" width="1350" height="1068" /><figcaption>Most of the business was done around 3,606 dollars. Above 3,620 the bars get short: price went through there quickly.</figcaption></figure>
+<h2>What a volume profile shows</h2>
+<p>Every horizontal bar stands for a price level, and its length is the volume that traded there. Blue is volume from minutes that closed higher, orange from minutes that closed lower. From these bars come the levels traders talk about:</p>
+<ul>
+<li><strong>POC (point of control):</strong> the level with the most volume, drawn as a red line.</li>
+<li><strong>Value area:</strong> the levels around the POC that hold 70% of the volume. The upper edge is called VAH, the lower one VAL.</li>
+<li><strong>Volume nodes:</strong> long bars are high volume nodes, where price stayed and traded. Short bars are low volume nodes, where hardly anyone wanted to deal.</li>
+</ul>
+<p>The picture covers gold from 21 to 24 December 2026. Price moved between 3,568 and 3,663 dollars in that time, yet 70% of the volume sits between 3,576 and 3,619. Most of Christmas Eve was spent above that, in prices that had seen little business so far.</p>
+<h2>Fixed range, visible range, session and anchored volume profile in one script</h2>
+<p>TradingView spreads its profiles over several tools. In this script it is one dropdown called "Volume profile of".</p>
+<figure class="wp-block-table"><table>
+<thead><tr><th>Name on TradingView</th><th>Choose here</th><th>Good for</th></tr></thead>
+<tbody>
+<tr><td>Visible Range (VPVR)</td><td>Visible chart</td><td>A quick look. It follows you when you scroll or zoom.</td></tr>
+<tr><td>Fixed Range (FRVP)</td><td>Fixed range: between two dates</td><td>One swing, one news move, one sideways phase</td></tr>
+<tr><td>Session Volume Profile</td><td>Each day</td><td>Yesterday's levels next to today's price</td></tr>
+<tr><td>Periodic Volume Profile</td><td>Each week, each month</td><td>Levels for swing trades</td></tr>
+<tr><td>Anchored Volume Profile</td><td>Anchored: from a date</td><td>Everything since a high, a low or an earnings report</td></tr>
+<tr><td>No direct match</td><td>Last bars</td><td>A fixed number of bars, handy for alerts</td></tr>
+</tbody>
+</table></figure>
+<p>The daily, weekly and monthly profiles do two more things. An old POC runs on to the right until price trades there again; traders call such a level a naked or virgin POC. The value area of the last finished day is carried over the next one, so you can see at a glance whether today trades inside or outside of it.</p>
+<figure class="wp-block-image size-full"><img class="wp-image-1003594" src="https://charthabit.com/wp-content/uploads/2026/12/volume-profile-gold-each-day.webp" alt="Four daily volume profiles of gold in December 2026 with the untouched point of control of 23 December running to the right" width="1350" height="1035" /><figcaption>The red line of 21 December ends on the 24th, when price came back to it. The POC of 23 December is still open.</figcaption></figure>
+<h2>How to add a volume profile on TradingView for free</h2>
+<ol>
+<li>Copy the code from the source code box on this page.</li>
+<li>Open a chart, open the <a href="https://charthabit.com/tradingview-pine-editor/">Pine Editor</a>, delete what is in it, paste the code and click "Add to chart".</li>
+<li>Save it under a name you'll recognise. Next time it waits for you among your own scripts.</li>
+<li>Open the settings with the gear next to the indicator's name and choose the range.</li>
+</ol>
+<p>For the fixed range and the anchor you can type the dates into the settings. You can also click the indicator on the chart: TradingView then shows a vertical marker for each date, and you <a href="https://www.tradingview.com/pine-script-docs/concepts/inputs/" target="_blank" rel="noopener">move the marker</a> to where the profile should start or end.</p>
+<p>Two limits of the free plan stay. The script takes one of your two indicator slots, and the history ends after 5,000 bars. Alerts that come from an indicator need a paid plan as well, but you can put one of your three free price alerts on the POC by hand. The details are in our guide to <a href="https://charthabit.com/is-tradingview-free/">what TradingView's free plan includes</a>, and <a href="https://charthabit.com/tradingview-alerts/">setting up alerts</a> has its own.</p>
+<h2>How the script calculates the profile</h2>
+<p>A 15-minute bar gives you its high, its low and its volume. Where inside the bar the volume traded, it keeps to itself. So the script asks for smaller bars, one-minute bars as long as no more than 20,000 of them are needed, and spreads the volume of each small bar evenly from its low to its high. TradingView <a href="https://www.tradingview.com/support/solutions/43000502040-volume-profile-indicators-basic-concepts/" target="_blank" rel="noopener">builds its own profiles from lower timeframes</a> too.</p>
+<p>For the value area it starts at the POC, looks at the next row above and the next row below, adds the bigger one and goes on until 70% is reached. The small box in the corner of the chart shows the levels and says which bars the volume came from.</p>
+<p>We checked the numbers with a second calculation outside TradingView. For the last 200 bars of a 15-minute gold chart (OANDA, up to 24 December 2026) both read 2,992 one-minute bars, and both came to a POC of 3,606.29 and a value area from 3,575.55 to 3,627.57. Daily, weekly and fixed range profiles gave the same levels in both as well.</p>
+<h2>Best settings for the volume profile</h2>
+<p>The defaults work on most charts. These are the ones worth a try:</p>
+<ul>
+<li><strong>Rows:</strong> 100 is the start. One day reads better with 50 to 100, a few months can take 200 or more.</li>
+<li><strong>Ticks per row:</strong> for futures. With 4 ticks per row on the E-mini S&amp;P 500, every row is exactly one point high.</li>
+<li><strong>Value area:</strong> 70% is what nearly everyone uses. Change it only if you know why.</li>
+<li><strong>Lower timeframe data:</strong> leave it on. Without it the volume of a one-hour candle is smeared over the whole candle.</li>
+<li><strong>Place:</strong> "Right of the last bar" keeps the candles free.</li>
+</ul>
+<h2>How to use a volume profile in your trading</h2>
+<h3>Start the day with yesterday's value area</h3>
+<p>Look where price opens. Inside yesterday's value area the market still agrees with yesterday's prices, and the edges often mark the day's range. An open outside means that something has changed since, and you can wait to see whether price is accepted there or falls back in.</p>
+<h3>Put stops behind volume</h3>
+<p>A stop in the middle of a fat zone gets touched by ordinary back and forth. Behind the zone, where the bars get thin, it has a better chance to survive the noise. The level then sets the distance, and the distance sets the position size.</p>
+<h3>Look for thin zones as the way ahead</h3>
+<p>The idea is that price passes quickly through levels where little was traded before, because few old positions are waiting there. If your target lies behind such a zone, that helps you. If your entry lies inside it, wait. A profile knows nothing about direction, so most traders pair it with trend, <a href="https://charthabit.com/support-and-resistance-levels-explained/">support and resistance</a> or a <a href="https://charthabit.com/vwap-trading-strategy/">VWAP</a>.</p>
+<h2>Tested: does price come back to yesterday's POC?</h2>
+<p>You read it everywhere: the POC is a magnet. We took one year of 15-minute data for five markets (28 December 2025 to 27 December 2026, Bitcoin from 18 February), calculated the POC of every day and checked whether price traded there on the next day.</p>
+<p>A bare percentage would flatter the POC, because it often lies close to the next open and gets hit by accident. So we measured a second level each time, exactly as far from the open, on the other side.</p>
+<figure class="wp-block-image size-full"><img class="wp-image-1003600" src="https://charthabit.com/wp-content/uploads/2026/12/volume-profile-poc-magnet-test.webp" alt="Bar chart of how often the previous day&#x27;s point of control was touched compared with a level at the same distance on the other side" width="1350" height="963" /><figcaption>The POC was touched on 73% of the days. The level on the other side, which has no volume story at all, on 71%.</figcaption></figure>
+<figure class="wp-block-table"><table>
+<thead><tr><th>Market</th><th>Days</th><th>POC touched next day</th><th>Mirrored level touched</th></tr></thead>
+<tbody>
+<tr><td>Gold</td><td>256</td><td>170 (66%)</td><td>164 (64%)</td></tr>
+<tr><td>EUR/USD</td><td>257</td><td>179 (70%)</td><td>167 (65%)</td></tr>
+<tr><td>USD/JPY</td><td>257</td><td>182 (71%)</td><td>179 (70%)</td></tr>
+<tr><td>S&amp;P 500 futures</td><td>257</td><td>210 (82%)</td><td>190 (74%)</td></tr>
+<tr><td>Bitcoin</td><td>312</td><td>238 (76%)</td><td>245 (79%)</td></tr>
+<tr><td><strong>Together</strong></td><td><strong>1,339</strong></td><td><strong>979 (73%)</strong></td><td><strong>945 (71%)</strong></td></tr>
+</tbody>
+</table></figure>
+<p>A gap of two and a half points on 1,339 days can come from chance alone (sign test, p = 0.14). After five days the two levels were at 87% and 86%. The S&amp;P 500 futures show the biggest difference in favour of the POC, Bitcoin points the other way. So the POC gets touched so often mainly because it is near. Use it as a place where trading may get busy, and don't hold a loser because "price has to come back to it".</p>
+<h2>Volume profile not showing? The usual reasons</h2>
+<ul>
+<li><strong>The symbol has no volume.</strong> The US Dollar Index (TVC:DXY) is one of them. The box in the corner says so. Take a future or an ETF on the same market.</li>
+<li><strong>The chart timeframe is too big.</strong> One profile per day needs a chart below one day.</li>
+<li><strong>The dates lie outside the chart's history.</strong> On the free plan 5,000 bars of a 15-minute gold chart reach back about eleven weeks.</li>
+<li><strong>The levels differ from the built-in tool.</strong> Another number of rows moves the POC by a few ticks. That's normal.</li>
+</ul>
+<h2>Limits you should know</h2>
+<ul>
+<li>Every profile made from bars is an estimate, ours and the built-in one. The exact split inside a minute isn't in the data.</li>
+<li>For forex and CFDs the volume is the number of price changes at one data provider. Futures, stocks and crypto exchanges report traded volume.</li>
+<li>When two levels have almost the same volume, the POC can jump from one to the other. We show a day when it jumped by 146 dollars in the <a href="https://charthabit.com/volume-profile-indicator-mt4/">MT4 version of this indicator</a>.</li>
+<li>The profile that is still running changes with every bar. A finished day keeps its levels.</li>
+<li>In the "Visible chart" setting TradingView starts the script again whenever you scroll, so the bars vanish for a moment.</li>
+</ul>
+<h2>Related guides</h2>
+<ul>
+<li><a href="https://charthabit.com/volume-profile-indicator-mt5/">Volume profile for MT5</a> and <a href="https://charthabit.com/volume-profile-indicator-mt4/">for MT4</a>, with the same calculation</li>
+<li><a href="https://charthabit.com/order-flow-trading/">Order flow trading explained</a>: footprint, delta and the order book</li>
+<li><a href="https://charthabit.com/volume-pressure-tradingview-volume-indicator/">Volume Pressure Oscillator</a>, our free indicator for buying and selling pressure</li>
+<li><a href="https://charthabit.com/session-range-boxes-tradingview-indicator/">Session Range Boxes</a> for Asia, London and New York</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li>TradingView: <a href="https://www.tradingview.com/pricing/" target="_blank" rel="noopener">Pricing and plan comparison</a></li>
+<li>TradingView Help Center: <a href="https://www.tradingview.com/support/solutions/43000502040-volume-profile-indicators-basic-concepts/" target="_blank" rel="noopener">Volume profile indicators: basic concepts</a></li>
+<li>TradingView Pine Script documentation: <a href="https://www.tradingview.com/pine-script-docs/concepts/inputs/" target="_blank" rel="noopener">Inputs</a></li>
+<li>Price and volume data: OANDA, CME and Coinbase through TradingView, own calculation</li>
+</ul>
+<p><em>Trading carries a high risk of loss. This indicator and the test are for learning. They are no advice to buy or sell anything.</em></p>
