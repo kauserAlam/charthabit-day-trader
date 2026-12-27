@@ -1,0 +1,577 @@
+{
+"_img": {
+"bitcoin-daily-november-december-2026": "Daily bitcoin candles from 20 November to 27 December 2026 with the low of $40,782 on 5 December",
+"ai-agent-safety-checklist-v2": "Checklist before an AI agent trades: permissions, written limits, paper trading, readable logs and a tested kill switch",
+"bitcoin-hourly-16-december-2026": "Hourly bitcoin candles from 15 to 17 December 2026 with the low of $42,456 on 16 December",
+"bot-rules-when-a-headline-hits": "Five steps for a trading bot when a headline hits: notice, stop opening, manage, cut and restart",
+"funding-cap-cost-gold-perp": "Funding payments at the 0.50% cap on a $10,000 gold position compared with $100 of margin",
+"christmas-week-2026-perp-and-us-hours": "Christmas week 2026: the perpetual trades all week while US shares are closed from Thursday afternoon to Monday morning",
+"treasury-and-retail-bot-compared": "Strategy and a retail bot compared: new money, forced sale, time and a 40% fall",
+"safe-averaging-rules-v2": "Six checks before an averaging bot goes live, from the total cap to no rescue deposits",
+"deposit-states": "The four states of a deposit: seen, confirming, credited and withdrawable",
+"ledger-and-wallet-gap": "Example of a ledger that stays at $250,000 while the wallet falls, leaving a gap of $160,000",
+"withdrawal-limit-steps": "Steps when withdrawals run too fast: alert, throttle, pause and restart",
+"eurusd-strength-four-states-v2": "Scatter plot of daily euro and dollar strength for EURUSD with the two clean corners marked",
+"gold-first-hour-breakout-results-v2": "Backtest results card for the Gold First-Hour Breakout with the losing variants listed"
+},
+"posts": {
+"1000531": {
+"figs": [
+{
+"old": "bitcoin-selloff-extreme-fear",
+"nw": "bitcoin-daily-november-december-2026",
+"alt": "Daily bitcoin candles from 20 November to 27 December 2026 with the low of $40,782 on 5 December",
+"cap": "Bitcoin fell about 31% from its 2 December close to the low of 5 December, and it was back under $45,000 on the 15th. A bot’s limits have to be in place before days like these."
+},
+{
+"old": "ai-agent-safety-checklist",
+"nw": "ai-agent-safety-checklist-v2",
+"alt": "Checklist before an AI agent trades: permissions, written limits, paper trading, readable logs and a tested kill switch",
+"cap": "Go through the five checks in this order. If an agent setup fails one, it is not ready for real money."
+}
+],
+"ed": [
+[
+"you do not have a risk limit. You have a suggestion, addressed to software that is very good at finding exceptions.",
+"it is only a suggestion, and the software may find a reason to ignore it."
+],
+[
+"you do not have a kill switch. You have a hope with a nice name.",
+"you don’t know whether it works."
+]
+]
+},
+"1000712": {
+"figs": [
+{
+"old": "bitcoin-liquidation-cascade",
+"nw": "bitcoin-hourly-16-december-2026",
+"alt": "Hourly bitcoin candles from 15 to 17 December 2026 with the low of $42,456 on 16 December",
+"cap": "Hourly candles on Bitstamp, where the low was $42,456. Price stayed below $43,000 for about four hours and was back above $45,000 the next day."
+},
+{
+"old": "bot-headline-firewall",
+"nw": "bot-rules-when-a-headline-hits",
+"alt": "Five steps for a trading bot when a headline hits: notice, stop opening, manage, cut and restart",
+"cap": "What a bot can do on its own when a headline hits. Set the numbers on a calm day."
+}
+]
+},
+"1001586": {
+"figs": [
+{
+"old": "funding-bleed-liquidation",
+"nw": "funding-cap-cost-gold-perp",
+"alt": "Funding payments at the 0.50% cap on a $10,000 gold position compared with $100 of margin",
+"cap": "Funding on a $10,000 gold position with $100 of margin, if every payment is at the 0.50% cap."
+},
+{
+"old": "weekend-gap-perp",
+"nw": "christmas-week-2026-perp-and-us-hours",
+"alt": "Christmas week 2026: the perpetual trades all week while US shares are closed from Thursday afternoon to Monday morning",
+"cap": "The perpetual kept trading while the shares behind it were closed. A gap shows up when they open again on Monday 28 December."
+}
+],
+"ed": [
+[
+"The practical upshot is unglamorous: your bot needs two clocks.",
+"In practice your bot needs two clocks."
+]
+]
+},
+"1002298": {
+"figs": [
+{
+"old": "treasury-vs-retail",
+"nw": "treasury-and-retail-bot-compared",
+"alt": "Strategy and a retail bot compared: new money, forced sale, time and a 40% fall",
+"cap": "The same purchase carries a different risk. A listed company can raise money and wait, while a leveraged bot has only its deposit."
+},
+{
+"old": "safe-averaging-rules",
+"nw": "safe-averaging-rules-v2",
+"alt": "Six checks before an averaging bot goes live, from the total cap to no rescue deposits",
+"cap": "Six of the ten rules below. Settle them before the first order."
+}
+],
+"ed": [
+[
+"is built for exactly that unglamorous check:",
+"is built for exactly that check:"
+],
+[
+"A kill switch you have never pressed is a decoration.",
+"A kill switch you have never pressed may fail on the day you need it."
+],
+[
+"Martingale feels gentle at step one. By step six it owns the account.",
+"The first steps look harmless. The seventh needs more than the $10,000 account has left."
+]
+]
+},
+"1003534": {
+"figs": [
+{
+"old": "deposit-credit-lifecycle",
+"nw": "deposit-states",
+"alt": "The four states of a deposit: seen, confirming, credited and withdrawable",
+"cap": "The four states of a deposit. A user can trade at “credited” and withdraw only at the last one."
+},
+{
+"old": "reconciliation-gap",
+"nw": "ledger-and-wallet-gap",
+"alt": "Example of a ledger that stays at $250,000 while the wallet falls, leaving a gap of $160,000",
+"cap": "The example from the text: 40 false credits of $4,000 on average over a weekend. Invented numbers, not Coinbase data."
+},
+{
+"old": "withdrawal-kill-switch",
+"nw": "withdrawal-limit-steps",
+"alt": "Steps when withdrawals run too fast: alert, throttle, pause and restart",
+"cap": "Withdrawal limits in steps. The first one pages a human, the next two work without one."
+}
+],
+"ed": [
+[
+"The practice is unglamorous. On a schedule measured in minutes, not days, an independent process compares",
+"The work itself is simple. Every few minutes, an independent process compares"
+],
+[
+"It throttles, then pauses, then pages a human, in that order, automatically.",
+"It pages a human, throttles and then pauses, in that order, without waiting for an answer."
+]
+]
+},
+"1000931": {
+"figs": [
+{
+"old": "upload-8dfde2bf1776faf3",
+"nw": "eurusd-strength-four-states-v2"
+}
+],
+"stray": 1
+},
+"1000989": {
+"figs": [
+{
+"old": "upload-8dfde2bf1776faf3",
+"nw": "eurusd-strength-four-states-v2"
+}
+],
+"stray": 1
+},
+"1002271": {
+"figs": [
+{
+"old": "upload-800e161062eac3b2",
+"nw": "gold-first-hour-breakout-results-v2"
+}
+]
+},
+"2354": {
+"stray": 1
+},
+"2361": {
+"stray": 1
+},
+"2468": {
+"stray": 1
+},
+"2471": {
+"stray": 1
+},
+"2474": {
+"stray": 1
+},
+"2477": {
+"stray": 1
+},
+"2480": {
+"stray": 1
+},
+"2483": {
+"stray": 1
+},
+"2486": {
+"stray": 1
+},
+"2489": {
+"stray": 1
+},
+"2492": {
+"stray": 1
+},
+"2495": {
+"stray": 1
+},
+"2606": {
+"stray": 1
+},
+"2657": {
+"stray": 1
+},
+"2662": {
+"stray": 1
+},
+"2665": {
+"stray": 1
+},
+"2667": {
+"stray": 1
+},
+"2811": {
+"stray": 1
+},
+"2813": {
+"stray": 1
+},
+"2817": {
+"stray": 1
+},
+"2819": {
+"stray": 1
+},
+"2821": {
+"stray": 1
+},
+"2829": {
+"stray": 1
+},
+"1000926": {
+"stray": 1
+},
+"1000935": {
+"stray": 1
+},
+"1000939": {
+"stray": 1
+},
+"1000981": {
+"stray": 1
+},
+"1002275": {
+"stray": 1
+},
+"1002694": {
+"stray": 1
+},
+"1002703": {
+"stray": 1
+},
+"1010": {
+"ed": [
+[
+"Many traders find that their levels are good and their biases are weak, or the reverse. That knowledge tells you what to practise.",
+"It may turn out that your levels were good and your bias was weak, or the other way round. Either result tells you what to practise."
+]
+]
+},
+"1024": {
+"ed": [
+[
+"Many traders discover that the majority of their losses come from counter-trend entries taken after a small CHoCH on a low time frame. This kind of evidence is far more persuasive than any claim from a course, and it will guide you to the trades that suit your style.",
+"Look at the counter-trend entries you took after a small CHoCH on a low time frame as a group of their own. If most of the losses sit there, you know which trades to drop. Your own numbers are better evidence than any claim from a course, and they will guide you to the trades that suit your style."
+]
+]
+},
+"1026": {
+"ed": [
+[
+"Many traders find a strong pattern, for example that most losses come after 3 p.m. or after a losing trade.",
+"You may see a pattern, for example that most of your losses come after 3 p.m. or straight after a losing trade."
+]
+]
+},
+"2005": {
+"ed": [
+[
+"Many traders find that natural gas needs half or less of the size they would use in a major forex pair.",
+"Natural gas needs wide stops, so the answer is often half or less of the size you would use in a major forex pair."
+]
+]
+},
+"2008": {
+"ed": [
+[
+"Most traders discover that the aligned trades perform noticeably better, which is the strongest argument for following the method.",
+"If the aligned trades did better, keep the filter. If there is no difference after thirty or forty trades, the filter only costs you entries and you can drop it."
+]
+]
+},
+"2009": {
+"ed": [
+[
+"Many traders find that a single window delivers most of their profit.",
+"If one window brings in most of the profit, trade that one and leave the others alone."
+]
+]
+},
+"2025": {
+"ed": [
+[
+"Many traders fail because they adopt a low-win-rate style but cannot tolerate eight losses in a row, or choose a high-win-rate style and then hold losers too long.",
+"A low-win-rate style falls apart if you cannot sit through eight losses in a row, and a high-win-rate style falls apart if you hold losers too long."
+]
+]
+},
+"999119": {
+"ed": [
+[
+"Many beginners find it easier to fit around work, although overnight gaps still exist",
+"It fits around a job more easily, although overnight gaps still exist"
+]
+]
+},
+"999213": {
+"ed": [
+[
+"Most traders find the chased column is a steady leak, and your own numbers persuade in a way no article ever will.",
+"If the chased column loses money month after month, your own numbers will persuade you in a way no article can."
+]
+]
+},
+"999216": {
+"ed": [
+[
+"Plenty of beginners discover they like markets and investing but dislike active trading.",
+"You may find that you like markets and investing but dislike active trading."
+]
+]
+},
+"999380": {
+"ed": [
+[
+"Most traders discover that one of the three setups carries the others, and that their losses cluster in a specific misclassification, such as fading trend days. That discovery is worth more than any new indicator, because it tells you exactly which behaviour to remove.",
+"Look for two things in that list: whether one of the three setups earns most of the money, and whether the losses sit in one misreading of the day, such as fading trend days. That is worth more than any new indicator, because it tells you exactly which behaviour to remove."
+]
+]
+},
+"999520": {
+"ed": [
+[
+"Most traders discover their profits concentrate in one or two windows and their losses in another, often the bored late session or the revenge trades after the planned window ends. Cutting the worst window is frequently the single fastest improvement available, faster than any new indicator.",
+"Check whether the profits come from one or two windows and the losses from another, for example the bored late session or the revenge trades after the planned window ends. If they do, cutting the worst window is a quicker improvement than any new indicator."
+]
+]
+},
+"999525": {
+"ed": [
+[
+"Plenty of traders discover their earnings-day trades lose money while quiet trend pullbacks fund the account, or the reverse.",
+"It could be that your earnings-day trades lose money while quiet trend pullbacks fund the account, or the reverse."
+],
+[
+"The maths is unglamorous. It also decides how the trade ends.",
+"The maths is dull, and it decides how the trade ends."
+],
+[
+"Do those unglamorous things consistently and",
+"Do those things consistently and"
+]
+]
+},
+"999573": {
+"ed": [
+[
+"Most people discover their best window is narrower than they thought, and that removing their worst hour improves results more than adding any indicator.",
+"Then compare the hours with each other. Dropping the worst one costs nothing and is easier to test than a new indicator."
+]
+]
+},
+"999575": {
+"ed": [
+[
+"Plenty of beginners find fifteen-minute and one-hour charts easier than one-minute charts, because there is less noise",
+"Fifteen-minute and one-hour charts are easier to start with than one-minute charts, because there is less noise"
+],
+[
+"It's a slow, unglamorous loop. It's also how durable strategies actually get built.",
+"The loop is slow, and it is how durable strategies get built."
+]
+]
+},
+"999632": {
+"ed": [
+[
+"Plenty of traders find their normal method works again thirty to sixty minutes after the print, once the market has chosen an interpretation.",
+"A normal method usually has a fair chance again thirty to sixty minutes after the print, once the market has settled on one reading of the numbers."
+],
+[
+"Preparation is unglamorous. It's also decisive.",
+"Preparation is dull work, and it decides how the release goes for you."
+]
+]
+},
+"999683": {
+"ed": [
+[
+"Plenty of traders discover they lose money on political headline trades and make it on quiet technical setups, or the reverse.",
+"Maybe you lose money on political headlines and make it on quiet technical setups, or the reverse."
+]
+]
+},
+"999685": {
+"ed": [
+[
+"Plenty of traders find their SOL results dominated by a handful of news driven entries, good and bad, while systematic setups perform steadily. That knowledge lets you cut the behaviour that hurts and keep the behaviour that pays.",
+"See whether a handful of news driven entries, good or bad, decides the total, and how the planned setups do without them. Then you can cut the behaviour that hurts and keep the behaviour that pays."
+]
+]
+},
+"999686": {
+"ed": [
+[
+"Plenty of traders discover a strategy that's profitable on price alone is break even after swap: a finding that changes pair selection, holding period or broker choice.",
+"A strategy that's profitable on price alone can turn out to be break even after swap, and that changes pair selection, holding period or broker choice."
+]
+]
+},
+"999732": {
+"ed": [
+[
+"Plenty of traders discover their extended-hours results are worse than their regular-hours results, and rationally restrict themselves. That self-knowledge is worth more than any single trade.",
+"If your extended-hours results are worse than your regular-hours results, trade fewer of them or none at all. Knowing that is worth more than any single trade."
+]
+]
+},
+"999830": {
+"ed": [
+[
+"Most traders find trend alignment the strongest filter.",
+"The first filter to add is trend alignment."
+],
+[
+"The arithmetic is unglamorous and decisive,",
+"The arithmetic is dull and it decides the result,"
+]
+]
+},
+"999917": {
+"ed": [
+[
+"Many beginners find the New York window easier because major data releases are scheduled and visible on the calendar, so at least you know when the fireworks are coming.",
+"For a beginner the New York window has one practical advantage: major data releases are scheduled and visible on the calendar, so you know when the big moves can come."
+]
+]
+},
+"1000200": {
+"ed": [
+[
+"Plenty of traders find the turn in ADX more useful than any fixed threshold, because it flags",
+"The turn in ADX can be more useful than a fixed threshold, because it flags"
+]
+]
+},
+"999041": {
+"ed": [
+[
+"Yes, in a limited, unglamorous sense.",
+"Yes, in a limited sense."
+]
+]
+},
+"999120": {
+"ed": [
+[
+"That unglamorous rhythm is the product swing traders are really buying.",
+"That slow rhythm is what swing trading offers."
+]
+]
+},
+"999210": {
+"ed": [
+[
+"Safer habits are unglamorous. Practise",
+"Safer habits are dull. Practise"
+]
+]
+},
+"999319": {
+"ed": [
+[
+"Pairs, spreads and orders: the unglamorous mechanics",
+"Pairs, spreads and orders: how XRP is quoted"
+]
+]
+},
+"999376": {
+"ed": [
+[
+"Tax is the unglamorous risk that arrives months later.",
+"The tax bill arrives months later."
+]
+]
+},
+"999377": {
+"ed": [
+[
+"Ergonomics is the unglamorous final argument.",
+"Ergonomics is the last argument."
+]
+]
+},
+"999378": {
+"ed": [
+[
+"The practical lesson is unglamorous. Your own stop loss",
+"In practice, your own stop loss"
+]
+]
+},
+"999529": {
+"ed": [
+[
+"and low fees are unglamorous ingredients that have historically built",
+"and low fees have historically built"
+]
+]
+},
+"999637": {
+"ed": [
+[
+"Battery, signal and other unglamorous limits",
+"Battery, signal and other practical limits"
+]
+]
+},
+"999682": {
+"ed": [
+[
+"Patience, position sizing and record keeping are unglamorous, and they're most of what separates surviving traders from former ones.",
+"Patience, position sizing and record keeping are dull, and they are most of what keeps a trader in business."
+]
+]
+},
+"999684": {
+"ed": [
+[
+"So let's compare all three properly, unglamorous details included:",
+"So let's compare all three properly, small print included:"
+]
+]
+},
+"999914": {
+"ed": [
+[
+"sits on one unglamorous ingredient: forex historical data.",
+"depends on one thing: forex historical data."
+]
+]
+},
+"1000263": {
+"ed": [
+[
+"These are the unglamorous rules that decide whether gap trading survives live markets.",
+"These rules decide whether gap trading survives live markets."
+]
+]
+},
+"2573": {
+"ed": [
+[
+"even as the overall non-MetaTrader platform landscape has become more crowded with newer entrants like",
+"even with more competition from newcomers like"
+]
+]
+}
+}
+}
