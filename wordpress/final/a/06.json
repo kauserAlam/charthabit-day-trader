@@ -1,0 +1,46 @@
+{
+"2261": [
+[
+"This is a materially weaker result than the gold version above, and it is reported here in full rather than left out.",
+"This is a materially weaker result than our <a href=\"/gold-scalping-strategy-ema-rsi-pine-script/\">gold scalping test</a>, and it is reported here in full."
+],
+[
+"a tighter risk-reward than the gold version, reflecting EURUSD's lower average volatility per bar",
+"both closer than in the gold version, because EURUSD moves less per bar"
+],
+[
+"Why is the profit factor so much worse than the gold version?",
+"Why is the profit factor so much worse than in the gold test?"
+],
+[
+"was compiled and run through TradingView's real backtesting engine, not simulated by hand.",
+"was compiled and run in TradingView's own backtesting engine."
+],
+[
+"@curl"
+]
+],
+"2354": [
+[
+"add it to your chart, and you're done. No account, login or payment required.",
+"add it to your chart, and you're done. There is nothing to pay and no sign-up on this site. All you need is a free TradingView account."
+]
+],
+"2361": [
+[
+"Hitting T1 closes half the position in spirit (the panel tracks it as a partial) and, optionally, moves the stop to breakeven automatically.",
+"When T1 is hit, the panel counts it as a partial close of half the position and, if you leave the option on, moves the stop to breakeven automatically."
+],
+[
+"@re",
+"T2 \\(final\\)(</strong>)?, the opposite side of the swept 1-Hour range(</strong>)?: the level that confirmed the setup in Step 2 becomes the final target in Step 4\\.",
+"T2 (final)$1: the opposite side of the swept 1-Hour range$2. The level that confirmed the setup in Step 2 becomes the final target in Step 4."
+]
+],
+"2520": [
+[
+"often filter their entries by zero-line direction instead, only take bullish signal crossovers while MACD is above zero, for example.",
+"often filter their entries by zero-line direction instead. For example, they only take bullish signal crossovers while MACD is above zero."
+]
+]
+}
