@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T12:14:09.460964+00:00",
+ "checked": "2026-12-27T12:16:19.435871+00:00",
  "moves": [],
  "items": [
   {
@@ -1328,13 +1328,13 @@
    "new": true
   },
   {
-   "id": "rss:3e7977ae-ec65-3742-b7ba-57751308d94e",
+   "id": "rss:11c619e2-d8cf-3dda-b8d0-09602c0aa0d5",
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "TSLA",
    "title": "Tesla gears up for UK household energy launch",
    "summary": "Elon Musk’s Tesla is gearing up to enter Britain’s energy market before a March deadline.",
-   "link": "https://uk.finance.yahoo.com/news/tesla-gears-uk-household-energy-120000094.html?.tsrc=rss",
+   "link": "https://www.telegraph.co.uk/business/2026/12/26/tesla-gears-up-for-household-energy-launch/?.tsrc=rss",
    "time": "2026-12-26T12:00:00+00:00",
    "touches": [
     "TSLA"
@@ -1823,6 +1823,21 @@
    "tags": [
     "earnings"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:b538fd37-5c22-35e0-bee6-24874e563b00",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
+   "summary": "Netflix, Apple, Verizon, and American Express are all worth owning going into 2027, but I think one is the most attractive of the four.",
+   "link": "https://www.fool.com/investing/2026/12/25/the-best-4-stocks-to-own-for-2027-that-aren-t-nvidia/?.tsrc=rss",
+   "time": "2026-12-25T18:03:01+00:00",
+   "touches": [
+    "AAPL"
+   ],
+   "tags": [],
    "new": true
   },
   {
