@@ -1,0 +1,121 @@
+{
+"2815": [
+[
+"@apos"
+]
+],
+"2819": [
+[
+"buy single features \"apart\".",
+"buy single features separately."
+],
+[
+"connects to their data servers, enforces nothing they do not want, and is cheap or free for traders.",
+"connects to their data servers and is cheap or free for the people who trade on it."
+],
+[
+"serious order-flow tools without paying NinjaTrader or Sierra Chart prices up front.",
+"serious order-flow tools."
+]
+],
+"999001": [
+[
+"Options trading explained properly is not complicated, but it",
+"Options trading is not complicated once someone explains it properly, but it"
+],
+[
+"Trading options explained in isolation can mislead, because the right comparison is with the alternatives a beginner already knows.",
+"Looking at options on their own can mislead. It helps to compare them with the alternatives a beginner already knows."
+]
+],
+"999041": [
+[
+"@all",
+"\\bai trading\\b",
+"AI trading"
+]
+],
+"999042": [
+[
+"at about 9.5 trillion US dollars in April 2025, on the final net-net basis.",
+"at about 9.5 trillion US dollars in April 2025 in its final figures. The first estimate, which many sites still quote, was 9.6 trillion."
+],
+[
+"At an illustrative GBP/JPY price of 195.00, 0.10 lots is 10,000 units. One pip is 0.01 yen, so a pip is worth 100 yen, about 0.51 US dollars at 195 yen per dollar. Sounds smaller, doesn't it? But a 70 pip stop risks about 36 dollars before costs, much like the EUR/USD example.",
+"Take 0.10 lots of GBP/JPY, again 10,000 units. One pip is 0.01 yen, so a pip is worth 100 yen. To turn that into dollars you need the USD/JPY rate, not the GBP/JPY price. At an illustrative 150 yen per dollar, 100 yen is about 0.67 US dollars. Sounds smaller than the 1 dollar in the first example, doesn't it? But a 70 pip stop risks about 47 dollars before costs, more than the 35 dollars there."
+],
+[
+"@re",
+"<img [^>]*pip-value-worked-example\\.webp[^>]*>",
+"<img src=\"https://charthabit.com/wp-content/uploads/2026/12/pip-value-worked-example-v2.webp\" alt=\"Pip value of 0.10 lots on EUR/USD and GBP/JPY with a 35 pip and a 70 pip stop\" width=\"1350\" height=\"861\" style=\"max-width:100%;height:auto;border-radius:10px;margin:18px 0\" />"
+],
+[
+"a wider stop on a faster pair can carry similar money risk to a narrower stop on a calmer one.",
+"a wider stop on a faster pair can cost more money even when each pip is worth less."
+]
+],
+"999045": [
+[
+"one truthful sentence about if you followed the plan",
+"one truthful sentence about whether you followed the plan"
+]
+],
+"999047": [
+[
+"@re",
+"why <strong>forex leverage explained</strong> properly has to start with risk",
+"why any honest explanation of <strong>forex leverage</strong> has to start with risk"
+],
+[
+"Second, if you're protected from owing more than your deposit depends on where, and with whom, you trade.",
+"Second, whether you're protected from owing more than your deposit depends on where, and with whom, you trade."
+],
+[
+"ask which legal entity your account is with, if you've been classified as a professional client, and which protections",
+"ask which legal entity your account is with, whether you've been classified as a professional client, and which protections"
+],
+[
+"Asking what is a pip in forex? It's the standard unit for quoting small price changes",
+"A pip is the standard unit for quoting small price changes"
+],
+[
+"position size is $10 divided by 50 multiplied by $10: 0.02 lot.",
+"position size is $10 ÷ (50 × $10) = 0.02 lot."
+],
+[
+"so a $11,000 position needs only",
+"so an $11,000 position needs only"
+]
+],
+"999114": [
+[
+"@re",
+"(guide to <a[^>]*>)([^<]*?) explained</a>",
+"$1$2</a>"
+],
+[
+"@re",
+"<a([^>]*)>is TradingView free</a>",
+"<a$1>whether TradingView is free</a>"
+],
+[
+"@re",
+"<a([^>]*)>what is trading</a>",
+"<a$1>what trading is</a>"
+]
+],
+"999115": [
+[
+"@re",
+"<a([^>]*)>what is trading</a>",
+"<a$1>what trading is</a>"
+],
+[
+"Most of the time, you rarely buy the physical stuff.",
+"You rarely buy the physical stuff."
+]
+],
+"_img": {
+"pip-value-worked-example-v2": "Pip value of 0.10 lots on EUR/USD and GBP/JPY with a 35 pip and a 70 pip stop"
+}
+}
