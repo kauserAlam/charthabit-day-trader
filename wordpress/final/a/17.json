@@ -1,0 +1,76 @@
+{
+"1002703": [
+[
+"Fed rate decisions come out at 14:00 New York on meeting days, so check the",
+"It was a Fed day: the first rate rise of 2026 was announced at exactly 14:00 New York, as Fed decisions always are, so check the"
+]
+],
+"1002713": [
+[
+"@all",
+"\\bcongress stock trades",
+"Congress stock trades"
+],
+[
+"and the Earnings tab stays switched off until an SEC data setting is added.",
+"and the Earnings tab shows only the latest reported quarter of a few very large companies."
+]
+],
+"1003524": [
+[
+"For bot and platform builders: classification is now a data field",
+"For bot and platform builders: store the classification"
+],
+[
+"Concretely: log each user's data entitlement and subscriber classification,",
+"If your platform or bot shows CME data to other people, the classification of each user becomes something you have to store. Log each user's data entitlement and subscriber classification,"
+],
+[
+"The evergreen lesson: how to read an exchange licence change",
+"How to read an exchange licence change"
+]
+],
+"1003534": [
+[
+"That is the most ordinary, most repeatable failure in this industry, and the one small platforms copy every day without knowing it. Because deposit processing is where two worlds collide:",
+"It is an ordinary failure, and small platforms can have it without knowing, because deposit processing is where two worlds meet:"
+],
+[
+"And a ledger lie does not stay a lie. The moment someone withdraws against it,",
+"A wrong ledger does not stay on paper either: the moment someone withdraws against it,"
+],
+[
+"@re",
+"I have built trading systems where money moves between users, <a([^>]*)>brokers</a> and bots, and the rule I keep coming back to is boring enough to fit on a sticky note:",
+"In any system where money moves between users, <a$1>brokers</a> and bots, one plain rule does most of the work:"
+],
+[
+"Three controls turn that sticky note into an actual system. None of them is exotic. All three are missing from most small platforms I get asked to review.",
+"Three controls turn that rule into an actual system. None of them is exotic, and all three are easy to put off while a platform is small."
+],
+[
+"walks through the permission and blast-radius questions I ask clients, and deposit crediting belongs on that list.",
+"walks through the questions about permissions and worst-case damage, and deposit crediting belongs on that list."
+],
+[
+"Same bug. Same attacker, or no attacker at all. The difference between a footnote and a funeral is whether something was comparing the books to reality while everyone was asleep.",
+"The bug is the same in both versions, with or without an attacker. What changes the outcome is whether something was comparing the books to reality while everyone was asleep."
+],
+[
+"Every serious trading system I build has a version of this:",
+"A serious trading system has a version of this:"
+],
+[
+"And test it. A kill switch nobody has ever pulled is a decoration.",
+"And test it on a quiet day, because an untested switch may not work on the day you need it."
+],
+[
+"Coinbase will patch, recover what it can, and move on; the final number",
+"Coinbase says the bug is patched and the recovery is under way; the final number"
+],
+[
+"Print this. Walk it with whoever owns your money-moving code. Any \"we'll get to it\" is a date with an incident.",
+"Go through this list with whoever owns your money-moving code, and put a date next to every item that is still open."
+]
+]
+}
