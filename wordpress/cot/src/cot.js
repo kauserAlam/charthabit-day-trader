@@ -172,11 +172,15 @@ const unpoint = () => { const g = q('#cot-plot .cur'), t = q('#cot-plot .cot-tip
 const at = e => { const r = q('#cot-plot').getBoundingClientRect(), x = e.clientX - r.left; let best = 0, o = Infinity; const a = G.d.length; for (let i = 0; a > i; i++) { const k = Math.abs(G.X(G.d[i]) - x); if (o > k) { o = k; best = i } } return best };
 
 /* ---------- tables of the chosen market ---------- */
+/* narrow phones: 1.69M instead of 1,686,991 in the markets with millions of contracts */
+let tight = false;
+const fit = n => { const a = Math.abs(n); return !tight || 1e5 > a ? abs(n) : a >= 1e6 ? (a / 1e6).toFixed(2) + 'M' : Math.round(a / 1e3) + 'K' };
+const fits = n => (n > 0 ? '+' : 0 > n ? '\u2212' : '') + fit(n);
 const pc = (n, oi) => oi ? Math.round(n / oi * 100) + '%' : '';
 function holders() {
   const h = S.h, m = S.m; if (!h) return;
-  const n = h.d.length - 1, w = near(h.d, day(h.d[n]) - 7, 2), oi = h.oi[n];
-  const line = (name, sub, l, s, l0, s0, dot) => '<tr><th scope="row">' + (dot ? '<i class="' + dot + '"></i>' : '') + name + '<small>' + sub + '</small></th><td>' + abs(l) + '<small>' + pc(l, oi) + '</small></td><td>' + abs(s) + '<small>' + pc(s, oi) + '</small></td><td class="' + (l - s >= 0 ? 'up' : 'dn') + '">' + signed(l - s) + '</td><td>' + (l0 == null ? 'n/a' : signed(l - s - (l0 - s0))) + '</td></tr>';
+  const n = h.d.length - 1, w = near(h.d, day(h.d[n]) - 7, 2), oi = h.oi[n]; tight = 480 > root.clientWidth && oi >= 1e6;
+  const line = (name, sub, l, s, l0, s0, dot) => '<tr><th scope="row">' + (dot ? '<i class="' + dot + '"></i>' : '') + name + '<small>' + sub + '</small></th><td>' + fit(l) + '<small>' + pc(l, oi) + '</small></td><td>' + fit(s) + '<small>' + pc(s, oi) + '</small></td><td class="' + (l - s >= 0 ? 'up' : 'dn') + '">' + fits(l - s) + '</td><td>' + (l0 == null ? 'n/a' : fits(l - s - (l0 - s0))) + '</td></tr>';
   const pick = (a, i) => 0 > i ? null : a[i];
   q('#cot-who').innerHTML = line('Large speculators', 'funds and other big traders without a business hedge', h.nl[n], h.ns[n], pick(h.nl, w), pick(h.ns, w), 'c1') + line('Commercials', 'producers, users and dealers who hedge', h.cl[n], h.cs[n], pick(h.cl, w), pick(h.cs, w), 'c2') + line('Small traders', 'too small to be listed by type', h.rl[n], h.rs[n], pick(h.rl, w), pick(h.rs, w), 'c3');
   const t = h.det, bx = q('#cot-detbox'); bx.hidden = !(t && t.d.length);
@@ -185,7 +189,7 @@ function holders() {
     q('#cot-det').innerHTML = Object.keys(t.g).map(g => { const v = t.g[g]; return line(WHO[g][0], WHO[g][1], v.l[e], v.s[e], pick(v.l, w2), pick(v.s, w2)) }).join('');
     q('#cot-detn').textContent = (t.kind === 'tff' ? 'The same day in the Traders in Financial Futures report' : 'The same day in the Disaggregated report') + ', which splits the big traders into four groups.';
   }
-  const rows = []; for (let i = n; i >= 0 && 12 > rows.length; i--) { const a = h.nl[i] - h.ns[i], b = i ? h.nl[i - 1] - h.ns[i - 1] : null; rows.push('<tr><th scope="row">' + dMed(h.d[i]) + '</th><td>' + abs(h.nl[i]) + '</td><td>' + abs(h.ns[i]) + '</td><td>' + signed(a) + '</td><td>' + (b == null ? '' : signed(a - b)) + '</td><td>' + abs(h.oi[i]) + '</td></tr>') }
+  const rows = []; for (let i = n; i >= 0 && 12 > rows.length; i--) { const a = h.nl[i] - h.ns[i], b = i ? h.nl[i - 1] - h.ns[i - 1] : null; rows.push('<tr><th scope="row">' + dMed(h.d[i]) + '</th><td>' + fit(h.nl[i]) + '</td><td>' + fit(h.ns[i]) + '</td><td>' + fits(a) + '</td><td>' + (b == null ? '' : fits(a - b)) + '</td><td>' + abs(h.oi[i]) + '</td></tr>') }
   q('#cot-last').innerHTML = rows.join('');
   q('#cot-src').textContent = 'CFTC name: ' + m.x + ', code ' + m.c + (m.u ? '. One contract is ' + m.u : '') + '. ' + abs(h.d.length) + ' reports since ' + dMonth(h.d[0]) + '.';
 }
@@ -358,7 +362,7 @@ let wait; q('#cot-find').addEventListener('input', e => { S.find = e.target.valu
 q('#cot-morel').addEventListener('click', e => { const b = e.target.closest('button'); if (b) openOther(b.dataset.cc) });
 const fromHash = () => { const k = decodeURIComponent(location.hash.slice(1)); return byKey[k] };
 window.addEventListener('hashchange', () => { const m = fromHash(); if (m && m !== S.m) open(m, true) });
-let rw = 0; const re = () => { const w = plot.clientWidth; if (w && w !== rw) { rw = w; if (S.h) draw() } }; if (window.ResizeObserver) new ResizeObserver(re).observe(plot); else window.addEventListener('resize', re);
+let rw = 0; const re = () => { const w = plot.clientWidth; if (w && w !== rw) { rw = w; if (S.h) { draw(); holders() } } }; if (window.ResizeObserver) new ResizeObserver(re).observe(plot); else window.addEventListener('resize', re);
 
 /* ---------- start ---------- */
 const POP = 'gold silver copper us-dollar-index euro british-pound japanese-yen canadian-dollar australian-dollar bitcoin ether sp-500 nasdaq-100 dow-jones vix crude-oil natural-gas us-10-year-note'.split(' '); markets.forEach(m => { m.p = POP.includes(m.k) });

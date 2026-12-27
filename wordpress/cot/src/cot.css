@@ -274,7 +274,7 @@ html[data-theme="dark"] .cot .cot-card{background:var(--card,#181A1E);border:1px
 .cot .cot-tabs{margin:0 -16px;padding:2px 16px}
 .cot .cot-tl .cot-yl{display:none}
 .cot .cot-srt{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;font-size:14px;color:var(--mute)}
-.cot .cot-srt select{height:40px;font-size:15px}
+.cot .cot-srt select{flex:1 1 auto;min-width:0;max-width:260px;height:40px;font-size:15px}
 .cot .cot-a,.cot .cot-a tbody{display:block}
 .cot .cot-a{margin-top:10px}
 .cot .cot-a thead{display:none}
@@ -359,5 +359,10 @@ html[data-theme="dark"] .cot-art{border:1px solid #23262B;box-shadow:none}
 .cot-art .cot-toc ol{grid-template-columns:minmax(0,1fr);gap:6px}
 .cot .cot-ql p{padding-right:0;font-size:15px}
 .cot .cot-mt{grid-template-columns:minmax(0,1fr);gap:8px}
+}
+@media (max-width:350px){
+.cot .cot-t{font-size:12.5px}
+.cot .cot-t th,.cot .cot-t td{padding-left:5px}
+.cot .cot-t small{font-size:12px}
 }
 @media (prefers-reduced-motion:reduce){.cot *,.cot *::before,.cot *::after{transition:none!important}}
