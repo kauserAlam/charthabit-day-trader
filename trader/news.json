@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T12:16:19.435871+00:00",
+ "checked": "2026-12-27T12:25:07.892053+00:00",
  "moves": [],
  "items": [
   {
@@ -138,6 +138,21 @@
    "touches": [
     "NVDA",
     "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2ae6cffa-f948-3153-bcb5-d7d949999884",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "‘What makes companies money tends to stick’: Top economist Nick Bloom says hybrid work survived the return-to-office wave because it pays",
+   "summary": "From Lego’s unassigned desks to ‘core weeks’ at the maker of Uncrustables, companies are still working out what the office is for.",
+   "link": "https://finance.yahoo.com/small-business/articles/makes-companies-money-tends-stick-093000028.html?.tsrc=rss",
+   "time": "2026-12-27T09:30:00+00:00",
+   "touches": [
+    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -1328,13 +1343,13 @@
    "new": true
   },
   {
-   "id": "rss:11c619e2-d8cf-3dda-b8d0-09602c0aa0d5",
+   "id": "rss:3e7977ae-ec65-3742-b7ba-57751308d94e",
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "TSLA",
    "title": "Tesla gears up for UK household energy launch",
    "summary": "Elon Musk’s Tesla is gearing up to enter Britain’s energy market before a March deadline.",
-   "link": "https://www.telegraph.co.uk/business/2026/12/26/tesla-gears-up-for-household-energy-launch/?.tsrc=rss",
+   "link": "https://uk.finance.yahoo.com/news/tesla-gears-uk-household-energy-120000094.html?.tsrc=rss",
    "time": "2026-12-26T12:00:00+00:00",
    "touches": [
     "TSLA"
