@@ -14,7 +14,6 @@ for p in P:
     t=re.sub(r'\{\{([^|}]+)\|([^|]*)\|([^}]*)\}\}',fig,t)
     t=t.replace('href="/','href="https://charthabit.com/')
     t=re.sub(r'<a href="(https://(?!charthabit\.com)[^"]+)">',r'<a href="\1" target="_blank" rel="noopener">',t)
-    t=t.replace('<table>','<figure class="wp-block-table"><table>').replace('</table>','</table></figure>')
     assert '{{' not in t and '—' not in t and '–' not in t
     open(R+'post-%s.html'%p['key'],'w').write(t)
     code=open(R+'code/'+p['code']).read()

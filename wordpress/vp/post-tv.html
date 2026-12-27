@@ -11,7 +11,7 @@
 <p>The picture covers gold from 21 to 24 December 2026. Price moved between 3,568 and 3,663 dollars in that time, yet 70% of the volume sits between 3,576 and 3,619. Most of Christmas Eve was spent above that, in prices that had seen little business so far.</p>
 <h2>Fixed range, visible range, session and anchored volume profile in one script</h2>
 <p>TradingView spreads its profiles over several tools. In this script it is one dropdown called "Volume profile of".</p>
-<figure class="wp-block-table"><table>
+<table>
 <thead><tr><th>Name on TradingView</th><th>Choose here</th><th>Good for</th></tr></thead>
 <tbody>
 <tr><td>Visible Range (VPVR)</td><td>Visible chart</td><td>A quick look. It follows you when you scroll or zoom.</td></tr>
@@ -21,7 +21,7 @@
 <tr><td>Anchored Volume Profile</td><td>Anchored: from a date</td><td>Everything since a high, a low or an earnings report</td></tr>
 <tr><td>No direct match</td><td>Last bars</td><td>A fixed number of bars, handy for alerts</td></tr>
 </tbody>
-</table></figure>
+</table>
 <p>The daily, weekly and monthly profiles do two more things. An old POC runs on to the right until price trades there again; traders call such a level a naked or virgin POC. The value area of the last finished day is carried over the next one, so you can see at a glance whether today trades inside or outside of it.</p>
 <figure class="wp-block-image size-full"><img class="wp-image-1003594" src="https://charthabit.com/wp-content/uploads/2026/12/volume-profile-gold-each-day.webp" alt="Four daily volume profiles of gold in December 2026 with the untouched point of control of 23 December running to the right" width="1350" height="1035" /><figcaption>The red line of 21 December ends on the 24th, when price came back to it. The POC of 23 December is still open.</figcaption></figure>
 <h2>How to add a volume profile on TradingView for free</h2>
@@ -57,7 +57,7 @@
 <p>You read it everywhere: the POC is a magnet. We took one year of 15-minute data for five markets (28 December 2025 to 27 December 2026, Bitcoin from 18 February), calculated the POC of every day and checked whether price traded there on the next day.</p>
 <p>A bare percentage would flatter the POC, because it often lies close to the next open and gets hit by accident. So we measured a second level each time, exactly as far from the open, on the other side.</p>
 <figure class="wp-block-image size-full"><img class="wp-image-1003600" src="https://charthabit.com/wp-content/uploads/2026/12/volume-profile-poc-magnet-test.webp" alt="Bar chart of how often the previous day&#x27;s point of control was touched compared with a level at the same distance on the other side" width="1350" height="963" /><figcaption>The POC was touched on 73% of the days. The level on the other side, which has no volume story at all, on 71%.</figcaption></figure>
-<figure class="wp-block-table"><table>
+<table>
 <thead><tr><th>Market</th><th>Days</th><th>POC touched next day</th><th>Mirrored level touched</th></tr></thead>
 <tbody>
 <tr><td>Gold</td><td>256</td><td>170 (66%)</td><td>164 (64%)</td></tr>
@@ -67,7 +67,7 @@
 <tr><td>Bitcoin</td><td>312</td><td>238 (76%)</td><td>245 (79%)</td></tr>
 <tr><td><strong>Together</strong></td><td><strong>1,339</strong></td><td><strong>979 (73%)</strong></td><td><strong>945 (71%)</strong></td></tr>
 </tbody>
-</table></figure>
+</table>
 <p>A gap of two and a half points on 1,339 days can come from chance alone (sign test, p = 0.14). After five days the two levels were at 87% and 86%. The S&amp;P 500 futures show the biggest difference in favour of the POC, Bitcoin points the other way. So the POC gets touched so often mainly because it is near. Use it as a place where trading may get busy, and don't hold a loser because "price has to come back to it".</p>
 <h2>Volume profile not showing? The usual reasons</h2>
 <ul>

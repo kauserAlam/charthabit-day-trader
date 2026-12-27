@@ -19,13 +19,13 @@
 <p>Single hours can be missing too, after a weekend with the computer off for example. Then the chart's own candle steps in for that hour, so its volume stays in the profile, and the info line says how many bars were counted that way.</p>
 <h2>Volume profile for an Expert Advisor: the buffers</h2>
 <p>If you write robots, load the indicator with iCustom and read the levels with CopyBuffer. For daily, weekly and monthly profiles, buffers 3 to 5 hold what was already known at that moment. The levels of a finished day only appear on the bars of the next one, so a backtest can't look into the future.</p>
-<figure class="wp-block-table"><table>
+<table>
 <thead><tr><th>Buffer</th><th>Level</th><th>Filled for</th></tr></thead>
 <tbody>
 <tr><td>0, 1, 2</td><td>POC, VAH, VAL of the current profile</td><td>The newest bar, in every setting</td></tr>
 <tr><td>3, 4, 5</td><td>POC, VAH, VAL of the last finished day, week or month</td><td>All bars of the profiles on the chart</td></tr>
 </tbody>
-</table></figure>
+</table>
 <p>In the Strategy Tester use "Last bars" or one of the periods. "Visible chart" needs a chart that somebody looks at.</p>
 <h2>The 80% rule, tested on one year of data</h2>
 <p>The rule comes from the Market Profile world, <a href="https://nexusfi.com/a/concepts/80-percent-rule" target="_blank" rel="noopener">first printed in Dalton Capital's Profile Reports</a> around 1990. The market opens outside yesterday's value area. Then it comes back in and stays there for two half-hour periods. In 80% of the cases, says the rule, it will cross the whole value area to the other side.</p>

@@ -6,7 +6,7 @@
 <p>At the bottom left there are two or three lines of text with the levels, the kind of volume and the timeframe it was read from. Have a look at them before you trust a profile. More on that below.</p>
 <h2>Install and first settings</h2>
 <p>Download the .mq4 file, put it into the MQL4\Indicators folder and restart MT4 or refresh the Navigator. The steps are listed further down on this page, and our guide helps when <a href="https://charthabit.com/mt4-indicators-install-attach-troubleshoot/">an MT4 indicator doesn't show up</a>. After that, "Volume profile of" decides what you see:</p>
-<figure class="wp-block-table"><table>
+<table>
 <thead><tr><th>Setting</th><th>What you get</th><th>Typical use</th></tr></thead>
 <tbody>
 <tr><td>Visible chart</td><td>One profile of everything on the screen</td><td>Getting an overview</td></tr>
@@ -16,7 +16,7 @@
 <tr><td>Anchored</td><td>Everything after one line</td><td>Since a high, a low or a rate decision</td></tr>
 <tr><td>Fixed range</td><td>Everything between two lines</td><td>One swing or one sideways phase</td></tr>
 </tbody>
-</table></figure>
+</table>
 <p>For the fixed range volume profile two dotted lines appear on the chart. Drag them with the mouse, and the profile between them is made again. They stay where they are when you change the timeframe.</p>
 <h2>The one-minute history of MT4</h2>
 <p>A candle on H1 has one volume number for a whole hour. If gold ran 30 dollars in that hour, nobody can see from the candle where the ticks were counted. That's why the indicator reads one-minute bars and spreads the ticks of each minute over the few prices the minute covered.</p>
@@ -30,7 +30,7 @@
 <p>How far back it goes is up to your broker.</p>
 <h2>How far do the levels move with coarser data?</h2>
 <p>We took every full trading day from 1 to 24 December 2026, 16 on gold and 18 on EUR/USD, and calculated the daily profile from one-minute bars. Then we did it again from M5, M15, H1 and H4 bars and noted how far the POC moved.</p>
-<figure class="wp-block-table"><table>
+<table>
 <thead><tr><th>Read from</th><th>Gold: typical day</th><th>Gold: average</th><th>EUR/USD: typical day</th><th>EUR/USD: average</th></tr></thead>
 <tbody>
 <tr><td>M5</td><td>0.83 dollars</td><td>10.02 dollars</td><td>0.0 pips</td><td>1.8 pips</td></tr>
@@ -38,7 +38,7 @@
 <tr><td>H1</td><td>2.10 dollars</td><td>10.97 dollars</td><td>1.2 pips</td><td>4.7 pips</td></tr>
 <tr><td>H4</td><td>4.50 dollars</td><td>11.90 dollars</td><td>2.5 pips</td><td>8.4 pips</td></tr>
 </tbody>
-</table></figure>
+</table>
 <p>The typical day is the median, and it looks harmless: a dollar or two on a gold day that covered 88 dollars. The average is much bigger because of a few days on which the POC jumped to a different price zone. Friday 4 December was the worst of them.</p>
 <figure class="wp-block-image size-full"><img class="wp-image-1003605" src="https://charthabit.com/wp-content/uploads/2026/12/volume-profile-m1-against-m5.webp" alt="Volume profile of gold on 4 December 2026 from one-minute bars with a POC of 3,784 and from five-minute bars with a POC of 3,638" width="1350" height="1035" /><figcaption>From one-minute bars the POC of the day is 3,784. From five-minute bars it is 3,638, and the value area moves along with it.</figcaption></figure>
 <p>Gold had two busy zones that day, one near 3,640 before the rally and one near 3,785 after it. In the one-minute data the upper zone won, and the best level of the lower one had 8% less volume. With five-minute bars the order was the other way round. Neither is wrong. The day had no single fair price, and one red line can't show that. When you see two humps of similar size, treat both as important and don't give much for the POC between them.</p>
