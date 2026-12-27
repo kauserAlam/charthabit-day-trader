@@ -72,6 +72,7 @@ D_GROUPS = {
             ("mm", "m_money_positions_long_all", "m_money_positions_short_all", "m_money_positions_spread"),
             ("other", "other_rept_positions_long", "other_rept_positions_short", "other_rept_positions_spread")],
 }
+FEATURED = "gold"  # its last three years go into index.json too, so the page can draw one chart without a second request
 DATE, CODE = "report_date_as_yyyy_mm_dd", "cftc_contract_market_code"
 
 
@@ -130,7 +131,7 @@ def build(out):
                                                        "nonrept_positions_short_all"] + cols),
                                   where="%s in %s" % (CODE, mine), order="%s,%s" % (CODE, DATE))))
     os.makedirs(out, exist_ok=True)
-    index, bad, gaps, rows_n, newest = [], [], [], 0, ""
+    index, bad, bad_d, gaps, rows_n, newest, chart = [], [], [], [], 0, "", None
     for key, code, group, kind in MARKETS:
         L = legacy.get(code) or {}
         if not L:
@@ -152,11 +153,18 @@ def build(out):
         for g, lo, sh, sp in D_GROUPS[kind]:
             groups[g] = {"l": [num(D[d][lo]) for d in dd], "s": [num(D[d][sh]) for d in dd],
                          "p": [num(D[d][sp]) for d in dd] if sp else None}
+        for i, d in enumerate(dd):
+            oi, rl, rs = (num(D[d][c]) for c in ("open_interest_all", "nonrept_positions_long_all", "nonrept_positions_short_all"))
+            sp = sum(g["p"][i] for g in groups.values() if g["p"])
+            sums = [side + sp + sum(g[n][i] for g in groups.values()) for n, side in (("l", rl), ("s", rs))]
+            if sums != [oi, oi]:
+                bad_d.append([key, d, oi] + sums)
         doc = {"v": 1, "key": key, "code": code, "group": group,
                "legacy": dict({"d": days}, **{n: [t[i] for t in table] for i, (n, _) in enumerate(L_COLS)}),
                "detail": {"kind": kind, "d": dd, "oi": [num(D[d]["open_interest_all"]) for d in dd], "g": groups}}
         write(os.path.join(out, key + ".json"), doc)
-        # the overview: the last reports, and the lowest and highest net position of the speculators per window
+        # the overview: the newest report, the one before it, the one a week earlier, and the lowest and highest net
+        # position of the large speculators per window of the COT index
         last = dt.date.fromisoformat(days[-1])
         net = [t[1] - t[2] for t in table]
         span = {}
@@ -164,28 +172,40 @@ def build(out):
             since = years_back(last, y).isoformat()
             w = [n for d, n in zip(days, net) if d >= since]
             span[str(y)] = [min(w), max(w), len(w)]
-        index.append({"k": key, "c": code, "g": group, "first": days[0], "n": len(days), "span": span,
-                      "tail": [[d] + t for d, t in list(zip(days, table))[-10:]],
-                      "year": weekly(days, net, last)})
+        row = lambda i: None if i is None else [days[i]] + table[i]
+        index.append({"k": key, "c": code, "g": group, "first": days[0], "n": len(days), "last": row(-1),
+                      "prev": row(-2) if len(days) > 1 else None, "week": row(near(days, last - dt.timedelta(days=7), 2)),
+                      "span": span, "year": weekly(days, net, last)})
+        if key == FEATURED:
+            i = next(i for i, d in enumerate(days) if d >= years_back(last, 3).isoformat())
+            chart = {"k": key, "d": days[i:], **{n: [t[j] for t in table[i:]] for j, (n, _) in enumerate(L_COLS)}}
         newest = max(newest, days[-1])
-    quality = {"rows": rows_n, "markets": len(index), "rows_that_do_not_add_up": bad, "holes_over_10_days": gaps}
-    write(os.path.join(out, "index.json"), {"v": 1, "made": now(), "date": newest, "cols": [n for n, _ in L_COLS],
+    quality = {"rows": rows_n, "markets": len(index), "rows_that_do_not_add_up": bad,
+               "detail_rows_that_do_not_add_up": bad_d, "holes_over_10_days": gaps}
+    write(os.path.join(out, "index.json"), {"v": 2, "made": now(), "date": newest, "cols": [n for n, _ in L_COLS],
                                             "source": "CFTC, publicreporting.cftc.gov, legacy report, futures only",
-                                            "markets": index})
+                                            "markets": index, "chart": chart})
     write(os.path.join(out, "quality.json"), dict({"made": now(), "date": newest}, **quality), indent=1)
-    print("markets %d, rows %d, not adding up %d, holes %d, newest %s" % (len(index), rows_n, len(bad), len(gaps), newest))
+    print("markets %d, rows %d, not adding up %d and %d, holes %d, newest %s" % (
+        len(index), rows_n, len(bad), len(bad_d), len(gaps), newest))
+
+
+def near(days, want, slack):
+    """Index of the report closest to a day, or None when there is none within `slack` days."""
+    best = None
+    for i in range(len(days) - 1, -1, -1):
+        off = (dt.date.fromisoformat(days[i]) - want).days
+        if abs(off) <= slack and (best is None or abs(off) < best[0]):
+            best = (abs(off), i)
+        if off < -slack:
+            break
+    return None if best is None else best[1]
 
 
 def weekly(days, net, last):
-    """Net position once a week over the past year, for the small line in the overview."""
-    out, want, i = [], last, len(days) - 1
-    while i >= 0 and len(out) < 53:
-        d = dt.date.fromisoformat(days[i])
-        if d <= want:
-            out.append(net[i])
-            want = d - dt.timedelta(days=5)
-        i -= 1
-    return out[::-1]
+    """Net position once a week over the past year (None where there was no report), for the small line."""
+    at = [near(days, last - dt.timedelta(days=7 * k), 3) for k in range(52, -1, -1)]
+    return [None if i is None else net[i] for i in at]
 
 
 def now():
