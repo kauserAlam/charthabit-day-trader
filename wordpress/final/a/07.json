@@ -1,0 +1,236 @@
+{
+"2521": [
+[
+"has taken a more case-by-case enforcement approach to classifying specific tokens as securities.",
+"decided for years case by case, mostly through lawsuits, which tokens count as securities, and only started working on general crypto rules in 2025."
+]
+],
+"2522": [
+[
+"@full",
+"<p><code>request.security()</code> is the function that lets a Pine Script indicator read a higher timeframe while your chart stays on a lower one, for example the daily close on a 15-minute chart. It is also the most common source of a frustrating bug: a signal looks perfect on the chart, fires in real time, and has moved or disappeared the next time you load the page. That is repainting, and in most scripts it comes from how the request is written, not from a flaw in Pine Script itself.</p>\n<figure><img src=\"https://charthabit.com/wp-content/uploads/2026/12/body_repaint.webp\" alt=\"Live forming candle versus confirmed candle on a higher timeframe\"/></figure>\n<p>The fix is one line of code, and TradingView's own manual recommends it. This guide shows that line, explains why it works, and goes through two popular \"fixes\" that do not solve the problem. The numbers below come from scripts we ran on Bitcoin's 1-hour chart.</p>\n<h2>Why Higher-Timeframe Data Repaints by Default</h2>\n<p>Say your 15-minute chart asks for the daily close while today's daily candle is still open. There is no final daily close yet, so on the live bar the function returns the price right now and keeps updating it with every tick until the day ends.</p>\n<p>On past bars it behaves differently. There it only returns values from daily candles that have already closed. So the same line of code gives you one kind of data live and another kind on history. When you reload the chart, the live bars become history, the changing values are replaced by the final ones, and any signal that depended on them is redrawn. A <a href=\"https://charthabit.com/how-to-backtest-a-trading-strategy-manually-step-by-step/\">backtest</a> only ever sees the tidy version, which is why it can look better than live trading will.</p>\n<h2>The Fix: close[1] With lookahead_on</h2>\n<p>Ask for the previous higher-timeframe bar, which can no longer change, and turn lookahead on so that the value is available from the first moment of the new day:</p>\n<pre><code>//@version=6\nindicator(\"Last confirmed daily close\", overlay = true)\nif timeframe.in_seconds() &gt;= timeframe.in_seconds(\"D\")\n    runtime.error(\"Use this on a chart below the daily timeframe.\")\n\nfloat dailyClose = request.security(syminfo.tickerid, \"D\", close[1], lookahead = barmerge.lookahead_on)\nbool longSignal = ta.crossover(close, dailyClose) and barstate.isconfirmed\n\nplot(dailyClose, \"Last confirmed daily close\", color.orange, 2, plot.style_stepline)\nplotshape(longSignal, \"Close above it\", shape.triangleup, location.belowbar, color.teal)\nalertcondition(longSignal, \"Crossed above the last daily close\")</code></pre>\n<p>Two parts work together here. The <code>[1]</code> makes sure you never read a candle that is still moving. The <code>lookahead_on</code> setting makes yesterday's close show up at today's first bar, on history and live alike. The manual is strict about this: remove either part and the result is no longer safe.</p>\n<p><code>lookahead_on</code> has a bad name because of what it does without the <code>[1]</code>. In that case, past bars receive the final close of a day that had not finished yet. That is a future leak, and TradingView does not allow it in published scripts. With the offset in place there is no leak, because the value you read was already final.</p>\n<h2>Why barstate.isconfirmed Alone Is Not Enough</h2>\n<p>The advice you see most often is to add <code>barstate.isconfirmed</code> to the signal:</p>\n<pre><code>dailyClose = request.security(syminfo.tickerid, \"D\", close)\nsignal = dailyClose &gt; dailyClose[1] and barstate.isconfirmed</code></pre>\n<p><code>barstate.isconfirmed</code> tells you that the bar on <em>your chart</em> has closed. It says nothing about the daily candle. On a 1-hour chart the hourly bar is confirmed 24 times a day while the daily candle is still open for 23 of them, so the live signal still reads an unfinished daily close.</p>\n<p>We ran exactly this code on BINANCE:BTCUSDT, 1-hour chart, over 43,722 closed bars up to 27 December 2026. On history it fired 899 times, and every single signal sat on the 23:00 UTC bar, the last hour of the day. Live, the same condition can be true at the close of any hour. The history you would judge the script by is not the script you would be trading.</p>\n<p>Keep <code>barstate.isconfirmed</code> for its real job, which is stopping a signal from appearing and vanishing inside the chart bar that is still forming. Use it together with the <code>close[1]</code> request, as in the first example.</p>\n<h2>Why close[1] With lookahead_off Is Also Wrong</h2>\n<p>The second popular version keeps the offset but leaves lookahead off, because \"off\" sounds safer:</p>\n<pre><code>dailyClose = request.security(syminfo.tickerid, \"D\", close[1], lookahead = barmerge.lookahead_off)</code></pre>\n<p>With lookahead off, past bars only get a new daily value when the day ends. Add the <code>[1]</code> and you are a further day behind. In the same Bitcoin test, this version showed an older close than the correct one on 41,901 of 43,722 hourly bars, about 96% of the time. The two agreed only in the last hour of each day. On the live bar the lag is one day instead of two, so history and live do not match here either.</p>\n<h2>A Side-by-Side Comparison</h2>\n<table>\n<thead>\n<tr>\n<th>Request</th>\n<th>On past bars</th>\n<th>On the live bar</th>\n<th>Result</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>close</code>, default settings</td>\n<td>Last finished day</td>\n<td>Today's price, changing</td>\n<td>Repaints</td>\n</tr>\n<tr>\n<td><code>close</code> plus <code>barstate.isconfirmed</code></td>\n<td>Last finished day</td>\n<td>Today's price, read once per chart bar</td>\n<td>Still repaints</td>\n</tr>\n<tr>\n<td><code>close[1]</code>, <code>lookahead_off</code></td>\n<td>One day later than necessary</td>\n<td>Yesterday's close</td>\n<td>History and live differ</td>\n</tr>\n<tr>\n<td><code>close</code>, <code>lookahead_on</code></td>\n<td>The final close before it happened</td>\n<td>Today's price, changing</td>\n<td>Future leak, never use it</td>\n</tr>\n<tr>\n<td><code>close[1]</code>, <code>lookahead_on</code></td>\n<td>Yesterday's close</td>\n<td>Yesterday's close</td>\n<td>Does not repaint</td>\n</tr>\n</tbody>\n</table>\n<h2>Multi-Timeframe Confirmation Done Correctly</h2>\n<p>A common and sensible use is to take 15-minute long signals only while price is above the 4-hour trend. The same pattern applies. The offset goes outside the calculation, so you get the finished value of the average:</p>\n<pre><code>float htfEma = request.security(syminfo.tickerid, \"240\", ta.ema(close, 50)[1], lookahead = barmerge.lookahead_on)\nbool longOK = close &gt; htfEma and barstate.isconfirmed</code></pre>\n<p>This gives you real <a href=\"https://charthabit.com/multi-timeframe-analysis-top-down-method-step-by-step/\">multi-timeframe</a> agreement without the live-data trap. The 4-hour average always comes from a 4-hour bar that has closed, and the signal locks in when the 15-minute bar closes. The price you pay is delay: a new 4-hour trend shows up only after the 4-hour bar that made it is finished.</p>\n<h2>When Live, Unconfirmed Data Is Fine</h2>\n<p>Not every use of an open candle is a bug. A small panel that says \"today's change so far: +1.2%\" is supposed to move, and the reader knows it. The problem starts when a value that can still change decides an entry, a strategy order or an alert. A simple rule covers most cases: anything that triggers something needs confirmed data from both timeframes, and anything that only informs may stay live as long as the label says so.</p>\n<h2>Testing Whether a Script Repaints</h2>\n<p>You do not need to read the code for this test. Put the indicator on a chart, wait for a signal to fire live, and take a screenshot. After the higher-timeframe candle has closed, reload the page and compare. If the signal moved, changed colour or disappeared, the script repaints. Repeat it a few times, because one lucky match proves nothing.</p>\n<p>If you do have the code, search it for <code>request.security</code> and look at each call. You are looking for the offset and <code>lookahead_on</code> together. One without the other is the warning sign.</p>\n<h2>Debugging Your Own Script Step by Step</h2>\n<p>Plot the raw request next to the corrected one, in two colours, and watch both on a live chart. The raw line moves with every tick. The corrected line stays flat and steps once, when the higher-timeframe bar changes. If your signal still jumps although the corrected line is flat, the cause is somewhere else in the script, for example a pivot that is drawn back in time. In a script with several conditions, test them one at a time, since the bug is often hiding in only one of them.</p>\n<h2>Why It Matters More in a Strategy</h2>\n<p>In an indicator, a repainting line is annoying. In a <code>strategy()</code> script it costs money. The Strategy Tester calculates win rate, profit factor and drawdown from the values on past bars. If those values were never available at that moment in real time, the report describes trades nobody could have taken. When a strategy looks excellent in the tester and falls apart live with the same rules, check the higher-timeframe requests first, then the commission and slippage settings.</p>\n<h2>A Checklist Before You Publish or Trade a Multi-Timeframe Script</h2>\n<ul>\n<li>Every <code>request.security()</code> call for a higher timeframe uses <code>[1]</code> on the expression and <code>lookahead = barmerge.lookahead_on</code>.</li>\n<li>No call uses <code>lookahead_on</code> without the offset.</li>\n<li>Signals and alerts also wait for <code>barstate.isconfirmed</code>, so they do not flicker inside the chart bar.</li>\n<li>The script stops with a clear message when the chart timeframe is not lower than the requested one.</li>\n<li>You watched it live across at least one full higher-timeframe bar and compared the result after a reload.</li>\n<li>A few trades from the strategy report were checked by hand against the chart.</li>\n</ul>\n<h2>What to Look For in Community Scripts</h2>\n<p>Many free scripts in TradingView's library read a higher timeframe, and some of them do it with the default settings. That is often harmless, because the author built a visual aid and never meant it to drive an automated alert. The risk appears when somebody connects an alert or a webhook to it and assumes the signal is final the moment it fires. Two minutes with the source code, looking only at the <code>request.security()</code> lines, will save you from inheriting that bug.</p>\n<h2>A Note on Pine Script Versions</h2>\n<p>The code here is written for <a href=\"https://charthabit.com/how-pine-script-works-execution-model-bars-and-series-explained/\">Pine Script</a> v6, where lookahead is off unless you turn it on. Very old scripts, from version 2 and earlier, had it on by default. If you convert one of those, check every request by hand and write the lookahead setting out in full, so that the next reader can see what you meant.</p>\n<h2>FAQ</h2>\n<h3>Does the correct version delay every signal?</h3>\n<p>Yes. You act on the last finished higher-timeframe bar, so a change of trend during the day shows up the next day. That delay is the cost of a signal that will still be there tomorrow.</p>\n<h3>Can I use request.security() for a lower timeframe than the chart?</h3>\n<p>It works, but it returns only one value per chart bar. For lower timeframes, Pine has a separate function, <code>request.security_lower_tf()</code>, which returns an array with all the smaller bars inside the chart bar.</p>\n<h3>Is repainting always a bug?</h3>\n<p>No. A display that shows the current state of an open candle is allowed to change. It becomes a bug when a trading signal, an alert or a strategy order depends on it.</p>\n<h3>Is lookahead_on not the dangerous setting?</h3>\n<p>Without the <code>[1]</code> offset, yes: it puts future data on past bars. With the offset it is the method TradingView recommends for higher timeframes, because the value it brings forward was already final.</p>\n<p><em>This is an educational walkthrough of Pine Script v6 behaviour and is not a recommendation to trade any specific strategy. The code was compiled and run on TradingView data on 28 December 2026. The live behaviour described here follows TradingView's manual; we did not record a live session for this article.</em></p>\n<h2>Related reading</h2>\n<ul>\n<li><a href=\"https://charthabit.com/how-pine-script-works-execution-model-bars-and-series-explained/\">How Pine Script Works: Bars, Series and the Execution Model</a></li>\n<li><a href=\"https://charthabit.com/tradingview-pine-editor/\">TradingView Basics: Pine Editor, Strategy Tester and Screener</a></li>\n<li><a href=\"https://charthabit.com/multi-timeframe-analysis-top-down-method-step-by-step/\">Multi-Timeframe Analysis: A Top-Down Method, Step by Step</a></li>\n<li><a href=\"https://charthabit.com/mtf-trend-dashboard-multi-timeframe-indicator/\">MTF Trend Dashboard: Free Multi Timeframe Indicator for TradingView</a></li>\n<li><a href=\"https://charthabit.com/pine-script-beginners-first-tradingview-indicator/\">Pine Script for Beginners: Build Your First TradingView Indicator</a></li>\n</ul>\n<h2>Sources</h2>\n<ul>\n<li><a href=\"https://www.tradingview.com/pine-script-docs/concepts/repainting/\" target=\"_blank\" rel=\"noopener\">TradingView, Pine Script user manual: repainting</a></li>\n<li><a href=\"https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/\" target=\"_blank\" rel=\"noopener\">TradingView, Pine Script user manual: other timeframes and data</a></li>\n</ul>"
+],
+[
+"@ex",
+"Why Pine Script request.security() repaints on higher timeframes, the close[1] plus lookahead_on fix, and tested code you can copy."
+],
+[
+"@rd",
+"Why Pine Script request.security() repaints on higher timeframes, the close[1] plus lookahead_on fix, and tested code you can copy."
+]
+],
+"2523": [
+[
+"Anyone can usually request a Swap-Free account, not only traders observing Islamic finance principles, but it's worth checking",
+"At many brokers anyone can request a Swap-Free account, though some ask for proof of faith. Either way it's worth checking"
+],
+[
+"No: most brokers make it available to any client who requests it, though it was originally designed to meet Islamic finance requirements.",
+"Not always. Many brokers give it to any client who asks, while others want proof of faith first. It was designed to meet Islamic finance requirements."
+]
+],
+"2524": [
+[
+"Traders who review this specific metric after a strong month consistently report catching the drift before it compounds into an oversized loss, simply because the data makes a gradual, barely-noticeable trend visible all at once.",
+"Look at this one number after a strong month. A drift that was too slow to notice from day to day is easy to see when all the sizes stand next to each other, and you can correct it before the next loss lands on an oversized position."
+],
+[
+"Traders who journal privately, without the added layer of public performance tracking, report this specific pressure less often, though it doesn't eliminate the underlying house-money effect on its own.",
+"Keeping the journal private takes that audience away. It does not remove the house-money effect, but it leaves you one reason less to hold on to a size that has grown too big."
+],
+[
+"Traders who treat the recovery period as a second, separate test of discipline, rather than a race to get back to even, are substantially less likely to compound one large loss into a series of smaller ones chasing it.",
+"Treat the recovery as a separate test of discipline. Racing to get back to even is how one large loss turns into a series of smaller ones."
+],
+[
+"@re",
+"A simple mechanical habit \\(pausing for a short, fixed period \\(even just sixty seconds\\) before confirming any trade placed during a visible winning streak, specifically to re-check the position size against the account's standing rule rather than against recent (<a [^>]+>momentum</a>)\\) interrupts the automatic, unexamined sizing decisions that drive the drift described throughout this article, without requiring the trader to somehow notice the bias in real time on their own\\.",
+"One simple habit interrupts the drift. Before you confirm any trade during a winning streak, wait for a fixed time, even just sixty seconds, and check the position size against your standing rule instead of against recent $1. You do not have to notice the bias in real time, because the pause makes you check every time."
+]
+],
+"2525": [
+[
+"The same 1-lot position can represent a $40 average daily swing on a calm pair and a $400 swing on a volatile one.",
+"One standard lot of a pair that moves 40 pips a day swings by about $400. The same lot on a pair that moves 120 pips a day swings by about $1,200."
+],
+[
+"Larger position (small ATR → smaller stop in $ terms)",
+"0.25 lot"
+],
+[
+"<td>Medium position</td>",
+"<td>0.14 lot</td>"
+],
+[
+"Smaller position (large ATR → larger stop in $ terms)",
+"0.08 lot"
+],
+[
+"In every row, the dollar risk if the stop is hit stays at $200, only the position size and the stop's pip distance adjust to match whatever the market is currently doing.",
+"The sizes assume a pair where one pip is worth $10 per standard lot, such as EURUSD, and are rounded down. In every row the loss at the stop is close to $200. Only the position size and the stop distance change with the market."
+],
+[
+"protect against a string of consecutive losses in a row",
+"protect against a string of losses in a row"
+]
+],
+"2526": [
+[
+"Order blocks are the single most-cited concept in Smart Money Concepts trading, and also one of the most frequently misidentified.",
+"Order blocks are one of the most-cited concepts in Smart Money Concepts trading, and one of the most frequently misidentified."
+],
+[
+"has a much lower success rate",
+"is often simply run over by the larger move"
+],
+[
+"</a> approach covered elsewhere on this site",
+"</a> approach in our <a href=\"https://charthabit.com/position-sizing-by-volatility-atr/\">volatility position sizing guide</a>"
+]
+],
+"2527": [
+[
+"not a guaranteed destination, treating it as a hard target",
+"not a guaranteed destination. Treating it as a hard target"
+],
+[
+"trades a higher-probability failure rate for an earlier entry price",
+"accepts a higher failure rate in exchange for an earlier entry price"
+]
+],
+"2528": [
+[
+"(covered in more detail elsewhere on this site)",
+"(explained in our guide to <a href=\"https://charthabit.com/metatrader-account-types-standard-ecn-cent-swap-free/\">MetaTrader account types</a>)"
+]
+],
+"2529": [
+[
+"independent of whether individual trades happened to work out.\"",
+"independent of whether individual trades happened to work out?\""
+],
+[
+"the social-validation pressure covered elsewhere on this site (",
+"the social pressure we describe in our article on <a href=\"https://charthabit.com/overconfidence-after-winning-streak-trading-psychology/\">overconfidence after a winning streak</a> ("
+]
+],
+"2573": [
+[
+"Built by Spotware Systems, a Cyprus-based technology company, cTrader has been running since 2010 and has built",
+"Built by Spotware Systems, a technology company founded in Cyprus in 2010, cTrader went live with its first broker, FxPro, in April 2011 and has built"
+],
+[
+"not a platform-wide constant, checking a specific broker's own current fee schedule remains necessary rather than relying on a single comparison site's headline figure.",
+"not a price that applies to the whole platform. Check the current fee schedule of the broker you want to use instead of relying on one comparison site's headline figure."
+],
+[
+"actually offers cTrader, not every broker that offers MetaTrader also offers cTrader.",
+"actually offers cTrader. Not every broker with MetaTrader has it."
+],
+[
+"covered on other MT4/MT5 account-type articles on this site",
+"described in our guide to <a href=\"https://charthabit.com/metatrader-account-types-standard-ecn-cent-swap-free/\">MetaTrader account types</a>"
+],
+[
+"Independent industry recognition has reinforced cTrader's standing beyond just trader word-of-mouth: Finance Magnates named cTrader the Top Trading Platform for Brokers in 2026, specifically citing its flexibility as an \"Open Trading Platform\" connecting to a wide range of broker-side CRM, liquidity, and reporting systems.",
+"The trade press rates cTrader highly as well. Finance Magnates put it on its 2026 list of top trading platforms for brokers, next to MetaTrader 5, DXtrade and Match-Trader. Spotware points to its \"Open Trading Platform\" approach, which connects to a wide range of broker-side CRM, liquidity and reporting systems."
+]
+],
+"2574": [
+[
+"best positioned to absorb that demand, within roughly a year, it grew from",
+"best positioned to absorb that demand. Within roughly a year it grew from"
+],
+[
+"has become a notable customer-acquisition tool for the prop firms using it, running a time-limited trading contest with its own leaderboard inside the same platform traders already use for their funded accounts lets a firm attract new signups without building separate contest infrastructure.",
+"has become a useful way for prop firms to win customers. A firm can run a time-limited contest with its own leaderboard inside the platform its traders already use, and attract new signups without building separate contest software."
+]
+],
+"2575": [
+[
+"Neither framing is absolute, both platforms serve overlapping use cases, but it's a reasonable starting point",
+"Neither description is absolute, because the two platforms overlap, but it's a reasonable starting point"
+],
+[
+"or cTrader's cBot Store:",
+"or the cTrader Store:"
+]
+],
+"2576": [
+[
+"which several brokers licensing DXtrade have cited as a factor in improved client retention, since traders who review their own performance data regularly tend to stay active longer than those who don't.",
+"and it helps the broker too, because a client who reviews trades inside the platform has one more reason to log in."
+]
+],
+"2577": [
+[
+"in a $1.5 billion deal, at the time, described as the largest-ever deal between",
+"in a $1.5 billion deal, described at the time as the largest ever between"
+],
+[
+"No, unlike cTrader or DXtrade, NinjaTrader operates its own brokerage directly",
+"No. Unlike cTrader or DXtrade, NinjaTrader operates its own brokerage directly"
+]
+],
+"2594": [
+[
+"Tradovate was founded in 2011 as an independent cloud-futures startup. At some point it was absorbed into NinjaTrader Group, LLC, with brokerage services provided by NinjaTrader Clearing, LLC, which does business as Tradovate, meaning the regulatory and clearing entity behind both platforms is the same company.",
+"Tradovate was founded by Rick Tomsic and launched in April 2016 as an independent, cloud-based futures broker. NinjaTrader Group, LLC bought it in January 2022 for $115 million. Brokerage services now come from NinjaTrader Clearing, LLC, which does business as Tradovate, so the regulated company behind both platforms is the same."
+],
+[
+"@re",
+"<img [^>]*chain_tradovate\\.webp[^>]*>",
+"<img src=\"https://charthabit.com/wp-content/uploads/2026/12/tradovate-ownership-timeline.webp\" alt=\"Timeline: Tradovate launched in 2016, bought by NinjaTrader Group in 2022, group bought by Kraken in 2025\" width=\"1350\" height=\"600\" style=\"max-width:100%;height:auto;border-radius:12px;margin:24px 0;\" />"
+],
+[
+"Pricing tiers and commission schedules are identical between the two, because they are billed by the same entity.",
+"Commissions and intraday margins are the same on both, because the same company bills them."
+],
+[
+"Tradovate's pricing is built around per-side commissions rather than a flat subscription, with three plans that trade a lower monthly cost for a lower per-contract commission:",
+"Tradovate charges a commission per contract, for each side of the trade. Older reviews describe three plans (free, monthly and lifetime) with different rates. The pricing page we read on 28 December 2026 no longer lists those plans and shows one price list, the same one that NinjaTrader publishes:"
+],
+[
+"@re",
+"<table style=\"width:100%;border-collapse[\\s\\S]*?</table>",
+"<table style=\"width:100%;border-collapse:collapse;margin:20px 0;\"><thead><tr style=\"background:#1f3864;color:#ffffff;\"><th style=\"padding:10px;border:1px solid #bfbfbf;text-align:left;\">Contract size</th><th style=\"padding:10px;border:1px solid #bfbfbf;text-align:left;\">Commission (per side)</th><th style=\"padding:10px;border:1px solid #bfbfbf;text-align:left;\">Lowest intraday margin</th></tr></thead><tbody><tr><td style=\"padding:10px;border:1px solid #bfbfbf;\">Nano (E-nano S&amp;P 500, Dow, Russell 2000)</td><td style=\"padding:10px;border:1px solid #bfbfbf;\">$0.09</td><td style=\"padding:10px;border:1px solid #bfbfbf;\">$10</td></tr><tr><td style=\"padding:10px;border:1px solid #bfbfbf;\">Micro</td><td style=\"padding:10px;border:1px solid #bfbfbf;\">$0.39</td><td style=\"padding:10px;border:1px solid #bfbfbf;\">$50 for the Micro E-mini S&amp;P 500, Dow and Russell 2000; $100 for Nasdaq-100, crude oil and Bitcoin micros</td></tr><tr><td style=\"padding:10px;border:1px solid #bfbfbf;\">Standard</td><td style=\"padding:10px;border:1px solid #bfbfbf;\">$0.99</td><td style=\"padding:10px;border:1px solid #bfbfbf;\">Higher, set for each contract</td></tr></tbody></table>"
+],
+[
+"On top of whichever plan is chosen, exchange, NFA, and clearing fees still apply. Those are set by the exchanges and regulators, not Tradovate, so they show up regardless of plan. There are no platform licensing fees and no order-routing fees layered on top, and day-trading margins on many contracts start as low as $10 for micros, which is one of the lower entry points among US futures",
+"Exchange, NFA and clearing fees come on top. They are not set by Tradovate, so you pay them at other brokers too. NinjaTrader's pricing page adds that market data, trade management and inactivity can bring extra account fees, so read the separate fee page before you fund an account. An intraday margin of $10 for an E-nano or $50 for a popular micro is one of the lower entry points among US futures"
+],
+[
+"@re",
+"There is also no account minimum and no monthly trading volume requirement, so a Free-plan account that trades rarely pays nothing beyond per-trade commissions and exchange fees\\.",
+"Keep in mind what that number means: it is the smallest deposit the broker accepts for one contract during the day, and the position can lose far more than that."
+],
+[
+"Tradovate is the single most commonly supported platform across active futures prop firms, by some counts, the large majority of listed firms support it on at least one account type, including",
+"Tradovate is one of the most widely supported platforms among futures prop firms. Many firms offer it on at least one account type, including"
+],
+[
+"It does not mean a Tradovate account is risk-free, futures trading itself carries leverage risk regardless of which broker holds the account, but it does mean the broker itself sits inside",
+"It does not make a Tradovate account risk-free, because futures carry leverage risk at any broker. It does mean that the broker sits inside"
+],
+[
+"No-commitment Free plan with no monthly fee and no account minimum",
+"No monthly platform fee on the current price list, only a commission per contract"
+],
+[
+"Not on the Free plan. The Free plan has no monthly fee and charges a per-side commission only when a trade is placed; the Monthly and Lifetime plans trade an upfront or recurring fee for lower per-contract commissions.",
+"The pricing page we read on 28 December 2026 shows no monthly platform fee. You pay a commission per contract and side ($0.09 nano, $0.39 micro, $0.99 standard) plus exchange, clearing and NFA fees. Market data and inactivity can cost extra."
+],
+[
+"@re",
+"(<li><a href=\"https://www.tradovate.com/\"[^>]*>Tradovate: official website</a></li>)",
+"$1<li><a href=\"https://www.tradovate.com/pricing/\" target=\"_blank\" rel=\"noopener\">Tradovate: pricing and intraday margins</a></li><li><a href=\"https://www.tradovate.com/press-releases/ninjatrader-acquires-tradovate/\" target=\"_blank\" rel=\"noopener\">Tradovate, 12 January 2022: NinjaTrader acquires Tradovate</a></li>"
+],
+[
+"@ex",
+"What Tradovate is, who owns it in 2026, what it charges per contract, which prop firms support it, and where it falls short."
+]
+],
+"_img": {
+"tradovate-ownership-timeline": "Timeline: Tradovate launched in 2016, bought by NinjaTrader Group in 2022, group bought by Kraken in 2025"
+}
+}
