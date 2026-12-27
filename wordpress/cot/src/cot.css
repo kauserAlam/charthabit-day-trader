@@ -39,7 +39,7 @@ html[data-theme="dark"] .cot{--surf:#1b1d22;--edge:#2f333a;--rule:#2f333a;--fiel
 .cot .cot-meta small{display:block;max-width:176px;font-size:13px;line-height:1.4;font-weight:400;color:var(--mute);white-space:normal}
 
 /* The tool */
-.cot .cot-tool{background:var(--surf);border:1px solid var(--edge);border-radius:18px;box-shadow:var(--lift);margin-bottom:34px;scroll-margin-top:calc(var(--hdr,94px) + 14px)}
+.cot .cot-tool{background:var(--surf);border:1px solid var(--edge);border-radius:18px;box-shadow:var(--lift);margin-bottom:34px}
 .cot .cot-bar{display:flex;align-items:center;gap:14px;padding:16px 30px;border-bottom:1px solid var(--rule)}
 .cot .cot-pick{flex:none;display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--mute)}
 .cot select{-webkit-appearance:none;appearance:none;height:44px;padding:0 38px 0 14px;border:1px solid var(--field);border-radius:11px;background:var(--surf) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%237A8290' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 4.5 6 8l3.5-3.5'/%3E%3C/svg%3E") right 13px center/12px no-repeat;color:var(--ink);font-size:16px;font-weight:650;cursor:pointer}
@@ -301,8 +301,8 @@ html[data-theme="dark"] .cot-art{border:1px solid #23262B;box-shadow:none}
 .cot-art p,.cot-art li{font-size:17px;line-height:1.7;color:var(--text-2,#3B424D)}
 .cot-art p{margin-top:0;margin-bottom:16px}
 .cot-art .cot-lead{font-size:18.5px;line-height:1.65;color:var(--text)}
-.cot-art h2{margin-top:38px;margin-bottom:12px;font-size:25px;line-height:1.3;font-weight:700;letter-spacing:-.012em;color:var(--text);scroll-margin-top:calc(var(--hdr,94px) + 18px)}
-.cot-art h3{margin-top:26px;margin-bottom:8px;font-size:19px;line-height:1.35;font-weight:700;color:var(--text);scroll-margin-top:calc(var(--hdr,94px) + 18px)}
+.cot-art h2{margin-top:38px;margin-bottom:12px;font-size:25px;line-height:1.3;font-weight:700;letter-spacing:-.012em;color:var(--text)}
+.cot-art h3{margin-top:26px;margin-bottom:8px;font-size:19px;line-height:1.35;font-weight:700;color:var(--text)}
 .cot-art ul,.cot-art ol{margin-top:0;margin-bottom:18px;padding-inline-start:1.25em}
 .cot-art li{margin:8px 0}
 .cot-art li::marker{color:var(--muted)}
