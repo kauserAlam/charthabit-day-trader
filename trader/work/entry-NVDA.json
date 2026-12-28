@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "NVDA",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-28",
+  "status": "triggered",
+  "time": "10:05 AM",
+  "bar_start": "10:00",
+  "bar_index": 6,
+  "price": 139.79,
+  "level": 139.42,
+  "interval": "5m",
+  "opening_range": {
+    "high": 139.42,
+    "low": 137.83,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-28T15:13:17Z",
+  "reason": "the 10:00 bar closed above the range high"
+}

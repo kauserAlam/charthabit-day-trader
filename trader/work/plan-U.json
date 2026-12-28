@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "U",
+  "side": "buy",
+  "date": "2026-12-28",
+  "setup": "orb",
+  "entry": 53.44,
+  "entry_time": "10:05 AM",
+  "entry_bar": 6,
+  "interval": "5m",
+  "opening_range": {
+    "high": 53.37,
+    "low": 52.14,
+    "minutes": 15
+  },
+  "stop": 52.75,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 54.82,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 0.69,
+  "reward_risk": 2.0,
+  "flat_by": "15:55",
+  "stop_detail": "($53.37 + $52.14) / 2 = $52.755, rounded down",
+  "created_at": "2026-12-28T15:13:19Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}

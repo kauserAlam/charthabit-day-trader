@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "CVX",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-28",
+  "status": "triggered",
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 211.8,
+  "level": 211.75,
+  "interval": "5m",
+  "opening_range": {
+    "high": 211.75,
+    "low": 210.34,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-28T15:13:20Z",
+  "reason": "the 9:55 bar closed above the range high"
+}
