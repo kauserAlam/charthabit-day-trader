@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "CMCSA",
+  "side": "buy",
+  "date": "2026-12-28",
+  "setup": "orb",
+  "entry": 27.6,
+  "entry_time": "9:50 AM",
+  "entry_bar": 3,
+  "interval": "5m",
+  "opening_range": {
+    "high": 27.57,
+    "low": 27.32,
+    "minutes": 15
+  },
+  "stop": 27.44,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 27.92,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 0.16,
+  "reward_risk": 2.0,
+  "flat_by": "15:55",
+  "stop_detail": "($27.57 + $27.32) / 2 = $27.445, rounded down",
+  "created_at": "2026-12-28T14:57:11Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}

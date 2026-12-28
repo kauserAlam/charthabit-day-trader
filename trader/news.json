@@ -1,17 +1,67 @@
 {
- "checked": "2026-12-28T14:48:58.519162+00:00",
+ "checked": "2026-12-28T14:57:13.692945+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:04021ba0-9d02-3dec-9a17-8a8e3a12fa45",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "Hacks and outages push investors to price in companies’ tech dependence",
+   "summary": "Investing.com -- A run of cyberattacks and technology outages is pushing investors to ask the question of how long a company could keep operating if its systems went down.",
+   "link": "https://finance.yahoo.com/technology/articles/hacks-outages-push-investors-price-145039261.html?.tsrc=rss",
+   "time": "2026-12-28T14:50:39+00:00",
+   "touches": [
+    "MSFT"
+   ],
+   "tags": [
+    "risk"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:ff393719-0716-3584-b9f1-9701c6747786",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Nvidia's $130 Billion Forecast Already Leaves Out Sales a New Chip Bill Covers",
+   "summary": "Shares fall 2.50% to $138.28 premarket as export rules for advanced AI chips near their January 1 effective date.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidias-130-billion-forecast-already-144728366.html?.tsrc=rss",
+   "time": "2026-12-28T14:47:28+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:b805280b-9476-3e32-af77-4ed0c6e4cbaf",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "If Democrats Cut the Pentagon's Budget in 2027, These Are the 2 Defense Stocks I Think Hold Up Best",
+   "summary": "If Democrats prioritize shrinking defense budgets, these two stocks can weather the storm.",
+   "link": "https://www.fool.com/investing/2026/12/28/if-democrats-cut-the-pentagons-budget-in-2027-these-are-the-2-defense-stocks-i-think-hold-up-best/?.tsrc=rss",
+   "time": "2026-12-28T14:46:01+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:847b1a2c-a221-3c9c-84b1-92240a24c52f",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "SPY",
+   "ticker": "QQQ",
    "title": "Russell 2000 Today: What Small-Cap Investors Need to Know at the Opening Bell",
    "summary": "Small caps held up better than their larger peers this morning, yet one pressure point keeps tightening around smaller companies as 2026 closes. Which number on your holdings' balance sheets could matter most in 2027?",
    "link": "https://247wallst.com/investing/2026/12/28/russell-2000-today-what-small-cap-investors-need-to-know-at-the-opening-bell/?.tsrc=rss",
    "time": "2026-12-28T14:35:46+00:00",
    "touches": [
+    "QQQ",
     "SPY"
    ],
    "tags": [],
@@ -47,6 +97,37 @@
    "time": "2026-12-28T14:35:06+00:00",
    "touches": [
     "WMT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:57d437ee-1761-393d-a771-e9df08e1d8f9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "QQQ",
+   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+   "summary": "A reported strike on a Cuban shipyard and a quiet decision on AI chip curbs hit Wall Street at the same moment. Cruise lines, defense stocks, and tech are reacting very differently, and the calm that carried markets into the holidays looks fragile.",
+   "link": "https://247wallst.com/investing/2026/12/28/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-13/?.tsrc=rss",
+   "time": "2026-12-28T14:33:31+00:00",
+   "touches": [
+    "QQQ",
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:05e5d25f-539e-3347-a1ef-a9c75f0d5b3b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Even on the Worst Day to Buy Amazon in the Dot-Com Bubble, $1,000 Still Became More Than $45,000",
+   "summary": "Amazon stock fell 94% right after the buyer's entry, and it took roughly a decade just to break even. What did that investor's patience eventually deliver, and what does the same story say about Amazon's $220 billion AI bet today?",
+   "link": "https://247wallst.com/investing/2026/12/28/even-on-the-worst-day-to-buy-amazon-in-the-dot-com-bubble-1000-still-became-more-than-45000/?.tsrc=rss",
+   "time": "2026-12-28T14:32:07+00:00",
+   "touches": [
+    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -385,8 +466,7 @@
    "touches": [
     "AAPL",
     "META",
-    "MSFT",
-    "NVDA"
+    "MSFT"
    ],
    "tags": [],
    "new": true
@@ -432,6 +512,21 @@
    "time": "2026-12-28T13:36:57+00:00",
    "touches": [
     "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2b66c211-52ec-3196-b361-bd11b19a9044",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "SK hynix’s HBM4E Could Mean “50% More Stacks” From the Same Wafers. That’s Good News for Nvidia",
+   "summary": "Key TakeawaysSK hynix began mass-producing its 8-layer, 32GB HBM4E ahead of its original 2027 schedule, with over 20% better power efficiency than HBM4. Getting the same bandwidth from a third fewer layers could, in theory, let SK hynix build 50% more stacks from the same wafers.",
+   "link": "https://www.tikr.com/blog/sk-hynixs-hbm4e-could-mean-50-more-stacks-from-the-same-wafers-thats-good-news-for-nvidia?ref=yahoofinance&tlnk=yf-261228-5wf3wwc4&.tsrc=rss",
+   "time": "2026-12-28T13:36:37+00:00",
+   "touches": [
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -497,23 +592,6 @@
     "AMZN",
     "META",
     "MSFT"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:ee09ed00-5ea4-36c2-a71e-2e3c121e1a98",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Quantum X Labs Announces a U.S. Patent Allowance for Its Exclusively Licensed Core AI-Powered Quantum Error Correction Decoder, Following Benchmark Results on Data from Multiple Quantum Hardware Platforms",
-   "summary": "The exclusively licensed patent was granted a U.S. patent allowance strengthening Quantum X Labs’ intellectual property position following its decoder’s achievement of the lowest observed logical error rates among the decoders evaluated in the Company’s comparative benchmark using NVIDIA CUDA-Q and experimental data from Google quantum hardware. TEL AVIV, Israel, Dec. 28, 2026 (GLOBE NEWSWIRE) -- Quantum X Labs Inc. (NASDAQ: QXL) (“Quantum X Labs” or the “Company”), a leading quantum technology",
-   "link": "https://finance.yahoo.com/technology/ai/articles/quantum-x-labs-announces-u-133200184.html?.tsrc=rss",
-   "time": "2026-12-28T13:32:00+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [
     "earnings"
@@ -738,12 +816,13 @@
    "id": "rss:815a7a5d-f725-3465-8a80-d367e58353a9",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "SPY",
+   "ticker": "BRK.B",
    "title": "Google Stock: Is A Vote Worth 1.3% More?",
    "summary": "Google's parent, Alphabet, has two stocks you can buy, GOOGL and GOOG. They own the same business and pay the same dividend, but GOOGL comes with a vote and costs 1.3% more. The vote can't decide anything today, because the two founders hold more than half of the votes.",
    "link": "https://www.trefis.com/stock/googl/articles/638033/google-stock-should-you-pay-1-4-more-for-a-vote/2026-12-28?.tsrc=rss",
    "time": "2026-12-28T12:52:13+00:00",
    "touches": [
+    "BRK.B",
     "SPY"
    ],
    "tags": [
@@ -896,6 +975,23 @@
    ],
    "tags": [
     "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:18861633-cd8c-38c8-aa26-9098d48fd2aa",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "Berkshire Hathaway Is Closing Out the Year Near an All-Time High. Here’s What Could Power the Stock in 2027.",
+   "summary": "Berkshire Hathaway handily beat the S&P 500 in Greg Abel’s first year as CEO, and several catalysts could help it do so again in 2027.",
+   "link": "https://www.fool.com/investing/2026/12/28/berkshire-hathaway-is-closing-out-the-year-near-an-all-time-high-here-s-what-could-power-the-stock-in-2027/?.tsrc=rss",
+   "time": "2026-12-28T12:35:01+00:00",
+   "touches": [
+    "BRK.B"
+   ],
+   "tags": [
+    "people"
    ],
    "new": true
   },
@@ -1053,6 +1149,21 @@
    "time": "2026-12-28T12:03:00+00:00",
    "touches": [
     "TSLA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:86664223-532e-37a6-a234-2350cf24639a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "Berkshire Hathaway's 9 Core Stock Holdings Paid It $2.5 Billion in Dividends Last Year, a 10% Yield on What It Bought Them For",
+   "summary": "Berkshire Hathaway offers some compelling lessons about the power of dividends.",
+   "link": "https://www.fool.com/investing/2026/12/28/berkshire-hathaway-s-9-core-stock-holdings-paid-it-usd2-5-billion-in-dividends-last-year-a-10-yield-on-what-it-bought-them-for/?.tsrc=rss",
+   "time": "2026-12-28T12:02:02+00:00",
+   "touches": [
+    "BRK.B"
    ],
    "tags": [],
    "new": true
@@ -1294,6 +1405,21 @@
    "time": "2026-12-28T10:20:49+00:00",
    "touches": [
     "TSLA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:78a46d44-0566-38a9-a4a0-aba2856be988",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "In 2005, an Indiana RV Maker Went to Omaha to Sell His Company. Warren Buffett Told Him to Name His Own Salary. He Asked for $100,000, Saying, “I Wouldn’t Want to Make More Than My Boss”",
+   "summary": "Warren Buffett offered to accept whatever number Pete Liegl named, and the RV founder paused while his family leaned in. The second half of his answer reveals how a smart owner splits salary from bonus, and why Buffett attached one condition.",
+   "link": "https://247wallst.com/investing/2026/12/28/in-2005-an-indiana-rv-maker-went-to-omaha-to-sell-his-company-warren-buffett-told-him-to-name-his-own-salary-he-asked-for-100000-saying-i-wouldnt-want-to-make-more-than-my-boss/?.tsrc=rss",
+   "time": "2026-12-28T10:03:28+00:00",
+   "touches": [
+    "BRK.B"
    ],
    "tags": [],
    "new": true
@@ -1625,16 +1751,16 @@
    "new": true
   },
   {
-   "id": "rss:b1ea0e30-24e5-3c65-9e84-24776d6a9fb7",
+   "id": "rss:884e0714-ae99-3154-92db-ef1f9b638add",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "MSFT",
-   "title": "What Could Trump’s Offshoring Memo Mean For Microsoft (MSFT) Stock?",
-   "summary": "On 27 December 2026, the Trump administration issued a memorandum targeting Microsoft (NasdaqGS:MSFT) and other major federal contractors over white-collar job offshoring. The White House ordered an economic review of offshoring practices tied to federal contracts, focusing on roles that could otherwise be based in the U.S. Agencies have been instructed to assess how reliance on overseas white-collar labor may affect eligibility for future federal contract awards. Microsoft's exposure to...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/could-trump-offshoring-memo-mean-001736951.html?.tsrc=rss",
-   "time": "2026-12-28T00:17:36+00:00",
+   "ticker": "BRK.B",
+   "title": "Warren Buffett's Successor Greg Abel Is Holding Coca-Cola and Kraft Heinz. Here's a Consumer Stock That Could Be an Even Better Buy in 2027.",
+   "summary": "Abel has made changes to Berkshire Hathaway's portfolio, but stuck with two big consumer staples stocks; Hershey could be a better choice for you.",
+   "link": "https://www.fool.com/investing/2026/12/27/warren-buffetts-successor-greg-abel-is-holding-coca-cola-and-kraft-heinz-heres-a-consumer-stock-that-could-be-an-even-better-buy-in-2027/?.tsrc=rss",
+   "time": "2026-12-28T00:20:02+00:00",
    "touches": [
-    "MSFT"
+    "BRK.B"
    ],
    "tags": [],
    "new": true
@@ -1744,7 +1870,8 @@
    "link": "https://www.fool.com/investing/2026/12/27/3-stocks-i-d-be-comfortable-holding-forever-starting-with-berkshire-hathaway/?.tsrc=rss",
    "time": "2026-12-27T20:43:02+00:00",
    "touches": [
-    "AAPL"
+    "AAPL",
+    "BRK.B"
    ],
    "tags": [],
    "new": true
@@ -1765,17 +1892,16 @@
    "new": true
   },
   {
-   "id": "rss:6d0c7f78-49b6-3d20-8d84-a2bc8b500ded",
+   "id": "rss:15488d39-129b-368d-a437-354d918806c1",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
-   "title": "JPMorgan Maps a $595 Billion Hole in Big Tech’s Cash Flow. Bond Buyers Will Have to Help Fill It",
-   "summary": "Key TakeawaysJPMorgan projects a $595 billion funding gap for five hyperscalers across 2027 and 2028. Amazon (AMZN) faces two years of projected negative free cash flow, while Meta Platforms (META) spent $69.",
-   "link": "https://www.tikr.com/blog/jpmorgan-maps-a-595-billion-hole-in-big-techs-cash-flow-bond-buyers-will-have-to-help-fill-it?ref=yahoofinance&tlnk=yf-261227-hj95jprc&.tsrc=rss",
-   "time": "2026-12-27T19:48:31+00:00",
+   "ticker": "BRK.B",
+   "title": "Billionaire Warren Buffett’s Berkshire Sold 4 Million Shares of One Retail Giant While Buying More of Another",
+   "summary": "Berkshire trimmed one grocery giant and added to a struggling department store in the same quarter. One stock pays more and costs less, yet the long-term record points somewhere surprising for income investors.",
+   "link": "https://247wallst.com/investing/2026/12/27/billionaire-warren-buffetts-berkshire-sold-4-million-shares-of-one-retail-giant-while-buying-more-of-another/?.tsrc=rss",
+   "time": "2026-12-27T19:47:56+00:00",
    "touches": [
-    "AMZN",
-    "META"
+    "BRK.B"
    ],
    "tags": [],
    "new": true
@@ -1794,6 +1920,38 @@
    ],
    "tags": [
     "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:8fb5f567-1aba-3565-9d08-f857241366fb",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "Greg Abel Bought About $14 Billion of Berkshire Near $500 a Share. Under $500 Is “a Completely Different Conversation”",
+   "summary": "Key TakeawaysBerkshire Hathaway bought back about $14. 4 billion of its own stock in the first nine months of 2026, at an average of about $497 per Class B share.",
+   "link": "https://www.tikr.com/blog/greg-abel-bought-about-14-billion-of-berkshire-near-500-a-share-under-500-is-a-completely-different-conversation?ref=yahoofinance&tlnk=yf-261227-jx2mhm7j&.tsrc=rss",
+   "time": "2026-12-27T19:01:58+00:00",
+   "touches": [
+    "BRK.B"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:8103ff3d-9e47-35fe-bdb1-e26e380ba9ad",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "Warren Buffett’s Berkshire Can’t Stop Buying Delta. Why DAL Stock Is Worth a Look Before It Reports in January.",
+   "summary": "Berkshire now owns over 10% of Delta, betting the airline has changed since Buffett sold in 2020, but fuel costs and debt remain risks ahead of January earnings.",
+   "link": "https://www.barchart.com/story/news/9447629/warren-buffetts-berkshire-cant-stop-buying-delta-why-dal-stock-is-worth-a-look-before-it-reports-in-january?.tsrc=rss",
+   "time": "2026-12-27T18:30:03+00:00",
+   "touches": [
+    "BRK.B"
+   ],
+   "tags": [
+    "earnings"
    ],
    "new": true
   },
@@ -1849,13 +2007,29 @@
    "id": "rss:e2e14009-5bc5-3407-ba1a-0aab0d0f212b",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "SPY",
+   "ticker": "BRK.B",
    "title": "Greg Abel’s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
    "summary": "Greg Abel inherited a legend's empire, then lost the legend himself. Buybacks returned, cash got deployed, and a $10 billion Alphabet bet landed, but one warning sign in insurance could still test whether Berkshire's cheap valuation holds up.",
    "link": "https://247wallst.com/investing/2026/12/27/greg-abels-first-year-running-berkshire-hathaway-has-turned-1000-into-more-than-1100-well-ahead-of-the-sp-500/?.tsrc=rss",
    "time": "2026-12-27T17:34:58+00:00",
    "touches": [
+    "BRK.B",
     "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:4f09875f-9bbf-3526-9e7f-4e1380294db6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "Timing Is Everything When It Comes to Portfolio Risk",
+   "summary": "Have you done the math for your time horizon?",
+   "link": "https://www.kiplinger.com/investing/timing-is-everything-when-it-comes-to-portfolio-risk?.tsrc=rss",
+   "time": "2026-12-27T17:30:00+00:00",
+   "touches": [
+    "BRK.B"
    ],
    "tags": [],
    "new": true
@@ -2038,16 +2212,16 @@
    "new": true
   },
   {
-   "id": "rss:5dc431d9-b51a-3eb9-932c-cd217a2c28f6",
+   "id": "rss:a89ec236-bc8a-3b8c-bea8-8a70409054dd",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Microsoft, Nvidia And 4 Giants Earn $470 Billion More",
-   "summary": "Today's big story: The AI Build-Out.",
-   "link": "https://www.trefis.com/stock/msft/articles/638683/microsoft-nvidia-and-4-giants-earn-470-billion-more/2026-12-27?.tsrc=rss",
-   "time": "2026-12-27T16:00:05+00:00",
+   "ticker": "BRK.B",
+   "title": "Warren Buffett Sold Airline Stocks in 2020. Berkshire Now Owns More Than 10% of One of Them, and It Could Keep Buying in 2027.",
+   "summary": "Warren Buffett hated airline stocks, but this one might fly above the rest.",
+   "link": "https://www.fool.com/investing/2026/12/27/warren-buffett-sold-airline-stocks-in-2020-berkshire-now-owns-more-than-10-of-one-of-them-and-it-could-keep-buying-in-2027/?.tsrc=rss",
+   "time": "2026-12-27T15:35:02+00:00",
    "touches": [
-    "AVGO"
+    "BRK.B"
    ],
    "tags": [],
    "new": true
@@ -2085,6 +2259,23 @@
    "new": true
   },
   {
+   "id": "rss:83ad23f1-97d8-371a-98be-b09b70ea37a3",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CMCSA",
+   "title": "Michael Burry Warns Netflix Could Make a “Big Dumb Deal.” Its Easy Subscriber Growth Is Over, He Says",
+   "summary": "Key TakeawaysMichael Burry says Netflix’s easy subscriber growth is over and warns it could make a “big dumb deal,” possibly for Comcast’s NBCUniversal. Revenue still grows at double digits, but U.",
+   "link": "https://www.tikr.com/blog/michael-burry-warns-netflix-could-make-a-big-dumb-deal-its-easy-subscriber-growth-is-over-he-says?ref=yahoofinance&tlnk=yf-261227-hcmp6whx&.tsrc=rss",
+   "time": "2026-12-27T13:25:37+00:00",
+   "touches": [
+    "CMCSA"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:0f328f87-0328-3851-992c-a7c37850f5a9",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2115,6 +2306,38 @@
    "new": true
   },
   {
+   "id": "rss:6a036925-3ef0-3bf7-840b-7d6feb284ae3",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "The Ultimate Dividend Growth Stock for Investors in Their 30s",
+   "summary": "Investing in high-quality Dividend Kings like McDonald's can turn a trickle into a passive income stream decades down the road.",
+   "link": "https://www.fool.com/investing/2026/12/27/the-ultimate-dividend-growth-stock-for-investors-in-their-30s/?.tsrc=rss",
+   "time": "2026-12-27T08:57:02+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:20be3da0-920e-30df-a921-d555176da1a8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "Warren Buffett Wrote, \"If You Wait for the Robins, Spring Will Be Over.\" History Says When the Stock Market Usually Bottoms in a Recession.",
+   "summary": "Investors who wait for the economy to improve before buying stocks could miss out on some substantial gains.",
+   "link": "https://www.fool.com/investing/2026/12/27/warren-buffett-wrote-if-you-wait-for-the-robins-spring-will-be-over-history-says-when-the-stock-market-usually-bottoms-in-a-recession/?.tsrc=rss",
+   "time": "2026-12-27T06:03:01+00:00",
+   "touches": [
+    "BRK.B"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:73f2e6de-b701-3aa4-8c60-46c66a85f4d9",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2125,6 +2348,21 @@
    "time": "2026-12-26T21:35:12+00:00",
    "touches": [
     "QQQ"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e67e9550-324f-3ca3-9588-232b5cae85f2",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "Warren Buffett Said Elon Musk Was Dedicated to ‘Solving the Impossible’ but Never Bought Tesla Stock and Wound Up with a Sliver of SpaceX Anyway",
+   "summary": "Quick Read Warren Buffett once praised Elon Musk as someone dedicated to solving seemingly impossible problems, but Berkshire Hathaway never bought Tesla stock despite Musk’s ambitions. Buffett later ended up with a small indirect stake in SpaceX through an investment,...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-said-elon-musk-213005706.html?.tsrc=rss",
+   "time": "2026-12-26T21:30:05+00:00",
+   "touches": [
+    "BRK.B"
    ],
    "tags": [],
    "new": true
@@ -2170,6 +2408,51 @@
    "time": "2026-12-26T17:43:36+00:00",
    "touches": [
     "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:dd22eb5d-56fd-3e5f-a53b-48825e763924",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "Does Greg Abel Know Something Wall Street Doesn’t? Berkshire Hathaway’s Buying a Stock Just 13% of Analysts Rate a Buy.",
+   "summary": "Berkshire sees long-term potential in the struggling homebuilder industry.",
+   "link": "https://www.fool.com/investing/2026/12/26/does-greg-abel-know-something-wall-street-doesnt-berkshire-hathaways-buying-a-stock-just-13-of-analysts-rate-a-buy/?.tsrc=rss",
+   "time": "2026-12-26T17:20:02+00:00",
+   "touches": [
+    "BRK.B"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6074ac74-ad6f-3b9c-b775-d332b33d59ec",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "Alphabet vs. Apple: Which Warren Buffett Stock Is the Better Buy for 2027?",
+   "summary": "Both stocks are major holdings in Berkshire's portfolio, but the price tags tell very different stories.",
+   "link": "https://www.fool.com/investing/2026/12/26/alphabet-vs-apple-which-warren-buffett-stock-is-the-better-buy-for-2027/?.tsrc=rss",
+   "time": "2026-12-26T17:20:02+00:00",
+   "touches": [
+    "BRK.B"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:3c698d8a-cbd3-3387-a2f6-0e56e7f57216",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)",
+   "summary": "Berkshire's massive stock portfolio, worth roughly $347 billion, is incredibly diverse.",
+   "link": "https://www.fool.com/investing/2026/12/26/berkshire-hathaway-owns-35-stocks-only-1-is-a-big-bet-on-artificial-intelligence-ai/?.tsrc=rss",
+   "time": "2026-12-26T15:35:02+00:00",
+   "touches": [
+    "BRK.B"
    ],
    "tags": [],
    "new": true
@@ -2235,6 +2518,21 @@
    "new": true
   },
   {
+   "id": "rss:383a70ba-197d-4eea-9141-292a81b3aa8b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day",
+   "summary": "Apple and Berkshire rose on most of 2026's worst days for chip stocks.",
+   "link": "https://finance.yahoo.com/markets/article/apple-and-warren-buffetts-berkshire-hathaway-were-the-ai-trades-best-hedges-in-2026-chart-of-the-day-140000019.html?.tsrc=rss",
+   "time": "2026-12-26T14:00:00+00:00",
+   "touches": [
+    "BRK.B"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:87f62824-11b6-35ac-8095-0b00027f3768",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2250,6 +2548,38 @@
    "new": true
   },
   {
+   "id": "rss:7c99a8fd-fce7-3fa8-96da-636cbb80efcc",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CMCSA",
+   "title": "Charter Stock Is Up 23% Since Its CEO Waved Off Starlink",
+   "summary": "Charter's CEO downplayed Starlink, then added a warning about its limitless capital. Since then, the stock has surged on two news-heavy days, but the numbers underneath tell a messier story that investors may be overlooking.",
+   "link": "https://247wallst.com/investing/2026/12/26/charter-stock-is-up-23-since-its-ceo-waved-off-starlink/?.tsrc=rss",
+   "time": "2026-12-26T13:07:30+00:00",
+   "touches": [
+    "CMCSA"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:1592a8b5-ceac-3727-8e03-cbd89b3fc92a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "Should You Sell Apple Stock Like Warren Buffett Did?",
+   "summary": "The famed investor had two good reasons to sell much of Berkshire's stake in the iPhone maker, but neither likely applies to most shareholders.",
+   "link": "https://www.fool.com/investing/2026/12/26/should-you-sell-apple-stock-like-warren-buffett-did/?.tsrc=rss",
+   "time": "2026-12-26T11:47:02+00:00",
+   "touches": [
+    "BRK.B"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:e0a16791-c57d-3ff9-be6a-743d229b987f",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2260,6 +2590,21 @@
    "time": "2026-12-26T10:25:02+00:00",
    "touches": [
     "WMT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6c371963-53df-326e-a82c-a0fae2d4bf0c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "Warren Buffett Left His Wife $100 Million in Trust. Nebraska Law Could Let Her Claim Up to Half His Estate",
+   "summary": "A viral theory says Astrid Buffett must have approved her modest trust. Nebraska law says spouses approve nothing, and one missing document, plus a ticking clock, could decide whether that trust is her final word.",
+   "link": "https://247wallst.com/personal-finance/2026/12/26/warren-buffett-left-his-wife-100-million-in-trust-nebraska-law-could-let-her-claim-up-to-half-his-estate/?.tsrc=rss",
+   "time": "2026-12-26T09:40:58+00:00",
+   "touches": [
+    "BRK.B"
    ],
    "tags": [],
    "new": true
@@ -2297,6 +2642,23 @@
    "new": true
   },
   {
+   "id": "rss:532068fd-5c79-3386-a02c-a3666bbcef0a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "McDonald’s (MCD) Stock Could Be 29% Overvalued Despite Upgrade Pushback",
+   "summary": "McDonald's has posted a 5 year gain of 20.9%, yet the recent share price drift and fresh headlines around its ecosystem raise a simple question for investors. Is the current US$287.03 price tag aligned with the cash flows the business is producing and expected to generate over time. Over 5 years, McDonald's has returned 20.9%, which puts real pressure on the cash flow story to justify how much value has already been pulled forward. Franchisees pushing back against costly restaurant upgrades...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonald-mcd-stock-could-29-210714418.html?.tsrc=rss",
+   "time": "2026-12-25T21:07:14+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [
+    "analyst"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:e861dbda-abd0-364b-b58b-cdaab5fc4e30",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2327,6 +2689,23 @@
    "new": true
   },
   {
+   "id": "rss:91e07aad-848c-3599-b5b7-ae61176366a3",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "Starbucks Is About to Beat McDonald’s Stock for the First Time Since 2020",
+   "summary": "Five straight years of trailing the Golden Arches have left Starbucks far behind, yet 2026 has flipped the script. Before you call it a comeback, check what each chain's guidance and valuation say about whether the lead can last.",
+   "link": "https://247wallst.com/investing/2026/12/25/starbucks-is-about-to-beat-mcdonalds-stock-for-the-first-time-since-2020/?.tsrc=rss",
+   "time": "2026-12-25T19:32:38+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:53974aba-b6ce-367f-bb14-da1f7ecb7be3",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2341,21 +2720,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:a8805861-ec09-3a2b-b889-20fc282d7401",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "They Quit Work at 38 in 1991 With $500,000. Thirty Years of Retirement Later, They Still Had About $1 Million",
-   "summary": "Billy and Akaisha Kaderli walked away from their jobs with a modest nest egg and a simple formula. Their habits mattered, but one piece of luck may have mattered more, and it is one you cannot copy.",
-   "link": "https://247wallst.com/personal-finance/2026/12/25/they-quit-work-at-38-in-1991-with-500000-thirty-years-of-retirement-later-they-still-had-about-1-million/?.tsrc=rss",
-   "time": "2026-12-25T16:48:04+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2404,6 +2768,23 @@
    "new": true
   },
   {
+   "id": "rss:7deb396a-55eb-326b-81cf-7a331807c90e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "Chipotle Bought Back $2.1 Billion of Stock in 2026. Now It Wants $1.3 Billion More",
+   "summary": "Key TakeawaysChipotle’s board added $1. 3 billion to its buyback on Dec.",
+   "link": "https://www.tikr.com/blog/chipotle-bought-back-2-1-billion-of-stock-in-2026-now-it-wants-1-3-billion-more?ref=yahoofinance&tlnk=yf-261225-77f86457&.tsrc=rss",
+   "time": "2026-12-25T11:19:40+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:df2ab990-7c4a-3a54-99ad-7b4a8efe18e9",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2416,6 +2797,23 @@
     "QQQ"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:a64c67fc-2f20-34f4-9e9b-d54b7e4ea27e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "Here's How Much McDonald's Stock You Would Need to Collect $1,200 in Dividends in 2027",
+   "summary": "The stock’s been a subpar performer so far this year, but its ability to dish out reliable dividend payments hasn’t changed.",
+   "link": "https://www.fool.com/investing/2026/12/25/here-s-how-much-mcdonald-s-stock-you-would-need-to-collect-usd1-200-in-dividends-in-2027/?.tsrc=rss",
+   "time": "2026-12-25T10:29:02+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [
+    "capital"
+   ],
    "new": true
   },
   {
@@ -2466,6 +2864,21 @@
    "new": true
   },
   {
+   "id": "rss:c0cd034a-75a4-3f25-95e1-87118412007d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CMCSA",
+   "title": "Is It Too Late To Buy Verizon Stock?",
+   "summary": "Verizon Communications has had a very good year, and owners may wonder whether it is too late to buy more. The stock closed at $50.86, just under its highest close of the past year. Nobody knows where the price goes next, so the more useful question is when you will need the money.",
+   "link": "https://www.trefis.com/stock/vz/articles/638396/is-it-too-late-to-buy-verizon-stock/2026-12-24?.tsrc=rss",
+   "time": "2026-12-24T20:05:05+00:00",
+   "touches": [
+    "CMCSA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:c4f94090-e186-3798-85a3-1c289767f95f",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2478,6 +2891,23 @@
     "QQQ"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:025067ba-382b-381a-bf8c-69fdbc4215d5",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CMCSA",
+   "title": "Does Invesco's SPHD ETF Really Protect A Stock Portfolio?",
+   "summary": "This week the Invesco S&P 500 High Dividend Low Volatility ETF (SPHD) went its own way again. Over the past five trading days it rose about 3%, while the S&P 500 fund, which holds the 500 largest US companies, gained almost 6%. If it is the calm part of your stocks, the question is whether it really softens a fall, and at what cost. It held up better in big falls except the worst one, and it has given up a lot of growth.",
+   "link": "https://www.trefis.com/stock/sphd/articles/638349/does-invesco-s-sphd-etf-really-protect-a-stock-portfolio/2026-12-24?.tsrc=rss",
+   "time": "2026-12-24T16:55:24+00:00",
+   "touches": [
+    "CMCSA"
+   ],
+   "tags": [
+    "capital"
+   ],
    "new": true
   },
   {
@@ -2564,6 +2994,70 @@
    "new": true
   },
   {
+   "id": "rss:fc2bfc49-d081-3531-9132-f693c99ea524",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CMCSA",
+   "title": "Disney Just Raised Its Dividend 33% but Comcast Still Offers Retirees a Bigger Yield",
+   "summary": "One media giant is boosting its payout at a blistering pace while the other prepares to split itself in two. For income-hungry investors, the better dividend depends on whether you need the cash now or a decade from now.",
+   "link": "https://247wallst.com/investing/2026/12/24/disney-just-raised-its-dividend-33-but-comcast-still-offers-retirees-a-bigger-yield/?.tsrc=rss",
+   "time": "2026-12-24T13:18:00+00:00",
+   "touches": [
+    "CMCSA"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:b0467c97-8026-3284-92ad-45f2850d00ab",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CMCSA",
+   "title": "Could You Have Seen Charter Stock's Run Coming?",
+   "summary": "Charter Communications stock rose about 52% between September 24 and December 23, 2026, while the S&P 500 lost about 4% over the same dates and none of Comcast, Verizon or AT&T kept pace. During those months, the cable company's news was mostly about cash, as it laid out plans to spend less on its network, cut costs and pay down debt. Part of that picture was public before the shares rose, and part of it is still unsettled today.",
+   "link": "https://www.trefis.com/stock/chtr/articles/638269/could-you-have-seen-charter-stock-s-run-coming/2026-12-24?.tsrc=rss",
+   "time": "2026-12-24T13:00:10+00:00",
+   "touches": [
+    "CMCSA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e5322d12-f3bd-3cf7-90fc-5c5d382f0e0b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CMCSA",
+   "title": "Comcast Corporation (CMCSA) Is a Trending Stock: Facts to Know Before Betting on It",
+   "summary": "Zacks.com users have recently been watching Comcast (CMCSA) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/comcast-corporation-cmcsa-trending-stock-130005155.html?.tsrc=rss",
+   "time": "2026-12-24T13:00:05+00:00",
+   "touches": [
+    "CMCSA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:50ebc4da-9c66-3900-87aa-47a1d4324d8b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CMCSA",
+   "title": "Disney Is Up 20% in a Year. Needham Sees Another 19%",
+   "summary": "Key TakeawaysNeedham kept its Buy rating on Disney (DIS:NYSE) and raised its target to $160 from $135, 19% above the last close, after the stock gained 20% in a year. Needham argues that AI can’t replicate Disney’s assets, and it expects earnings estimates to rise in the first half of 2027.",
+   "link": "https://www.tikr.com/blog/disney-stock-needham-price-target-160?ref=yahoofinance&tlnk=yf-261224-675r54hc&.tsrc=rss",
+   "time": "2026-12-24T12:37:02+00:00",
+   "touches": [
+    "CMCSA"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:c2cedcb4-1906-31f2-bad3-3f7f71a1a72a",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2574,6 +3068,66 @@
    "time": "2026-12-24T10:05:01+00:00",
    "touches": [
     "QQQ"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d9b41c4d-4ab8-3596-972c-11d3aa002a0e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "McDonald's answers major question for Christmas 2026",
+   "summary": "Customers may be wondering whether it will be business as usual at McDonald’s on Christmas Eve and Christmas Day 2026.",
+   "link": "https://www.thestreet.com/restaurants/mcdonalds-christmas-2026-open-home-alone-meal?.tsrc=rss",
+   "time": "2026-12-24T09:00:00+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:a5ff64f8-fae5-3f71-9578-ebf7e203f26e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "Is Chipotle Stock Overvalued?",
+   "summary": "Chipotle Mexican Grill stock closed at about $37 on Tuesday, about 34 times its profit over the past year. That is a high price for one year of profit, but the price looks different once you set it against the profit expected next year. So are you overpaying, or does the growth ahead cover it.",
+   "link": "https://www.trefis.com/stock/cmg/articles/637985/is-chipotle-stock-overvalued/2026-12-23?.tsrc=rss",
+   "time": "2026-12-23T23:04:44+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:b0bcdf84-6002-3b78-8bf1-10ab927146f3",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CMCSA",
+   "title": "Netflix Stock Gets a Fresh Revenue Play Beyond Streaming",
+   "summary": "Netflix Borrows Disney Frozen Magic to Keep KPop Fans Hooked",
+   "link": "https://finance.yahoo.com/media-advertising/articles/netflix-stock-gets-fresh-revenue-201700555.html?.tsrc=rss",
+   "time": "2026-12-23T20:17:00+00:00",
+   "touches": [
+    "CMCSA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:7a38e109-a982-463b-9141-db35e798db81",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CMCSA",
+   "title": "Has Netflix outgrown its winning formula?",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi and his panel take a look at Netflix (NFLX) and the media landscape. Today's Market Hang panel includes StockBrokers.com Director of Investor Research Jessica Inskip, The Technology Letter Editor Tiernan Ray, Barron's Reporter Jacob Sonenshine, and Ritholtz Wealth Management Research Associate; Exhibit A Co-Founder Matt Cerminaro.",
+   "link": "https://finance.yahoo.com/video/has-netflix-outgrown-its-winning-formula-192923233.html?.tsrc=rss",
+   "time": "2026-12-23T19:29:23+00:00",
+   "touches": [
+    "CMCSA"
    ],
    "tags": [],
    "new": true
@@ -2611,6 +3165,39 @@
    "new": true
   },
   {
+   "id": "rss:28745100-b7c4-3039-ab9f-0423b78a3ec5",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "Elon Musk has a new take on McDonald's burgers",
+   "summary": "The world’s richest man says a McDonald’s burger is “basically a salad,” and in the same interview he told Bitcoin holders to stop panicking.",
+   "link": "https://www.thestreet.com/crypto/markets/elon-musk-has-a-new-take-on-mcdonalds-burgers?.tsrc=rss",
+   "time": "2026-12-23T17:00:00+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f065231b-709f-3dfe-8b86-f18bd30db422",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "Fast Food Market Forecast to Grow from $1.78 Trillion (2026) to $2.73 Trillion by 2032, Profiling McDonald's, Yum! Brands, Restaurant Brands International & 16 Other Key Players",
+   "summary": "Burgers and sandwiches lead with 38.75% of 2026 sales and Asia-Pacific holds 44.27%, while pizza, Asian cuisine and the Middle East and Africa are forecast to grow fastest.Dublin, Dec. 23, 2026 (GLOBE NEWSWIRE) -- \"Fast Food - Market Share Analysis, Industry Trends & Statistics, Growth Forecasts (2027-2032)\" has been added to ResearchAndMarkets.com's offering. The global fast food market size is expected to increase from $1.78 trillion in 2026 to $1.92 trillion in 2027 before reaching $2.73 tril",
+   "link": "https://finance.yahoo.com/small-business/articles/fast-food-market-forecast-grow-161900570.html?.tsrc=rss",
+   "time": "2026-12-23T16:19:00+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [
+    "earnings",
+    "capital"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:311d5789-ca97-3447-9622-c7649791f328",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2643,37 +3230,246 @@
    "new": true
   },
   {
-   "id": "rss:1d58c5e0-17ec-384c-8acc-e4dcec081be9",
+   "id": "rss:2f04d5b2-4763-382a-ac1f-ee1051019584",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "QQQ",
-   "title": "Big Morning for Economic Data, Pre-Markets Mixed",
-   "summary": "GDP growth remained strong, Jobless Claims reached new multi-year lows and PCE inflation proves sticky.",
-   "link": "https://finance.yahoo.com/economy/articles/big-morning-economic-data-pre-144300633.html?.tsrc=rss",
-   "time": "2026-12-23T14:43:00+00:00",
+   "ticker": "MCD",
+   "title": "Can Dutch Bros' Matcha Reset Strengthen Same-Shop Sales in 2027?",
+   "summary": "BROS is betting on a revamped matcha offering to turn strong initial customer interest into repeat purchases and drive sales growth in 2027.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/dutch-bros-matcha-reset-strengthen-143600980.html?.tsrc=rss",
+   "time": "2026-12-23T14:36:00+00:00",
    "touches": [
-    "QQQ"
+    "MCD"
    ],
    "tags": [
-    "macro"
+    "capital"
    ],
    "new": true
   },
   {
-   "id": "rss:6edd3868-1c54-3979-b2ae-9f3c4bd96d90",
+   "id": "rss:5ef61de1-3e90-3ed8-aa8b-89c282bff7af",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "QQQ",
-   "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release",
-   "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.2% and the actively trad",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140653432.html?.tsrc=rss",
-   "time": "2026-12-23T14:06:53+00:00",
+   "ticker": "MCD",
+   "title": "Can McDonald's Quarter Pounder Innovation Drive More Sales in 2027?",
+   "summary": "MCD eyes Quarter Pounder innovation across more markets in 2027, building on Australia's strong product performance to unlock additional sales.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-quarter-pounder-innovation-drive-143200751.html?.tsrc=rss",
+   "time": "2026-12-23T14:32:00+00:00",
    "touches": [
-    "QQQ",
-    "SPY"
+    "MCD"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9183a329-b835-3524-a40a-a645e6eeb500",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CMCSA",
+   "title": "Is DZ Bank Wrong to Give Up on Verizon? Wall Street Still Sees $50",
+   "summary": "Key TakeawaysDZ Bank downgraded Verizon to Sell with a $43 price target, 14% below the stock’s last close. It’s the third bearish call on Verizon this month.",
+   "link": "https://www.tikr.com/blog/is-dz-bank-wrong-to-give-up-on-verizon-wall-street-still-sees-50?ref=yahoofinance&tlnk=yf-261223-5ppw8r9f&.tsrc=rss",
+   "time": "2026-12-23T13:40:51+00:00",
+   "touches": [
+    "CMCSA"
    ],
    "tags": [
-    "macro"
+    "analyst"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:a4fc947e-fbfe-3095-ada7-266e45b1b19b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "Which Dates Could Move Starbucks Stock Most?",
+   "summary": "Starbucks shares returned about 21% with dividends over the past year, against about 8% for the S&P 500. At about 47 times the past year's earnings, what the shares really cost is a bet that management keeps its word. In October it said it expects a wider profit margin in fiscal 2027 even as revenue slips. Below are the events most likely to move the stock.",
+   "link": "https://www.trefis.com/stock/sbux/articles/637927/which-dates-could-move-starbucks-stock-most/2026-12-23?.tsrc=rss",
+   "time": "2026-12-23T13:40:04+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:3635d579-9c46-3a84-bab0-97134c38b291",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "McDonald’s Looks Set to Join the Dogs of the Dow. What That Means for Income Investors.",
+   "summary": "A falling share price and a 50-year streak of dividend raises have pushed a fast-food giant toward a contrarian yield list it missed last year. Before income investors pile in, they should check what the label actually measures.",
+   "link": "https://247wallst.com/investing/2026/12/23/mcdonalds-looks-set-to-join-the-dogs-of-the-dow-what-that-means-for-income-investors/?.tsrc=rss",
+   "time": "2026-12-23T12:38:16+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:fc405c62-c6fc-342c-9ce8-97cff5e219cc",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "McDonald's (MCD), What Is Drawing Fresh Attention Now?",
+   "summary": "McDonald's (MCD) is back in the political spotlight after Senator Bernie Sanders contrasted Danish McDonald's workers earning $22 per hour plus benefits with US staff making as little as $9 with limited support. Recent trading shows momentum building again in McDonald's, with a 90-day share price return of 19.13% and a 30-day gain of 3.91% from a last close of $283.91, even though the year-to-date share price return is still down 6.38% and the 1-year total shareholder return has slipped...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-mcd-drawing-fresh-attention-080748748.html?.tsrc=rss",
+   "time": "2026-12-23T08:07:48+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6613714a-e706-3165-8a02-d6783a0bed9a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CMCSA",
+   "title": "Comcast (CMCSA) Opens Epic Universe As Theme Park Growth Draws Fresh Focus",
+   "summary": "Comcast (NasdaqGS:CMCSA) has opened its new Epic Universe theme park in Orlando, expanding the Universal Parks & Resorts portfolio. The launch comes as a recent industry report highlights strong projected growth for global theme parks supported by new projects and higher guest spending. Epic Universe positions Comcast as a leading competitor to Disney in large scale destination parks targeting international and domestic tourists. Epic Universe may grab headlines, but Comcast’s wider business...",
+   "link": "https://finance.yahoo.com/media-advertising/articles/comcast-cmcsa-opens-epic-universe-221016874.html?.tsrc=rss",
+   "time": "2026-12-22T22:10:16+00:00",
+   "touches": [
+    "CMCSA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:22bb9056-645b-33e9-bf11-ecec1f62719e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CMCSA",
+   "title": "Comcast (CMCSA) Ascends While Market Falls: Some Facts to Note",
+   "summary": "In the closing of the recent trading day, Comcast (CMCSA) stood at $26.93, denoting a +2.67% move from the preceding trading day.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/comcast-cmcsa-ascends-while-market-215004606.html?.tsrc=rss",
+   "time": "2026-12-22T21:50:04+00:00",
+   "touches": [
+    "CMCSA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e1553571-4bf1-4622-9af0-ab0cd808dc77",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CMCSA",
+   "title": "Disney classified as an 'AI-safe' stock by Morgan Stanley",
+   "summary": "Disney (DIS) was labeled an AI-safe stock by Morgan Stanley analysts on Tuesday, who also anticipate a strong first half of 2027 for the media giant. Yahoo Finance's Brooke DiPalma and Julie Hyman discuss Disney's recent box-office performances.",
+   "link": "https://finance.yahoo.com/video/disney-classified-as-an-ai-safe-stock-by-morgan-stanley-213555071.html?.tsrc=rss",
+   "time": "2026-12-22T21:35:55+00:00",
+   "touches": [
+    "CMCSA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:bcdf93d0-5a92-48e1-8c9e-b81d3d78e444",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CMCSA",
+   "title": "Comcast chairman to sell his Versant stake to Len Blavatnik",
+   "summary": "Comcast (CMCSA) chairman and co-CEO Brian Roberts will be selling his stake in Versant Media Group (VSNT) to Len Blavatnik's AI Media Investments. Yahoo Finance's Brooke DiPalma and Julie Hyman report on this news further.",
+   "link": "https://finance.yahoo.com/video/comcast-chairman-to-sell-his-versant-stake-to-len-blavatnik-212033372.html?.tsrc=rss",
+   "time": "2026-12-22T21:20:33+00:00",
+   "touches": [
+    "CMCSA"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:08b88502-ead1-3d4e-bf80-ebe80664c9bb",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CMCSA",
+   "title": "Versant Media rises after Len Blavatnik agrees to buy one-third voting stake",
+   "summary": "Investing.com -- Versant Media Group Inc (NASDAQ:VSNT) shares rose 3.5% in Tuesday trading after an affiliate of billionaire Len Blavatnik’s Access Industries agreed to acquire a one-third voting stake in the company. Under a definitive agreement, AI Media Investments will purchase all Class B common stock held by BRCC, an entity controlled by Comcast Corp (NASDAQ:CMCSA) Chairman and co-Chief Executive Officer Brian Roberts.",
+   "link": "https://finance.yahoo.com/media-advertising/articles/versant-media-rises-len-blavatnik-161952779.html?.tsrc=rss",
+   "time": "2026-12-22T16:19:52+00:00",
+   "touches": [
+    "CMCSA"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:b59cee83-bbda-3a01-b5c6-2785fbaa04ca",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "The Dogs of the Dow Buys the Dow’s 10 Highest Yielders Once a Year and Ignores Everything Else. Would That Pay a Retiree Enough on $300,000?",
+   "summary": "One pencil, one list, one move per year: a $300,000 nest egg gets split across the Dow's fattest dividend payers. But one of those high yields hides a warning sign, and the monthly check may not look like what a retiree expects.",
+   "link": "https://247wallst.com/personal-finance/2026/12/22/the-dogs-of-the-dow-buys-the-dows-10-highest-yielders-once-a-year-and-ignores-everything-else-would-that-pay-a-retiree-enough-on-300000/?.tsrc=rss",
+   "time": "2026-12-22T14:05:10+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:8642149c-cdc2-3e23-8c4e-0340f40ab175",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "French fry heiress sues family, claiming they won’t let her cash out $1.2B stake in McDonald’s supplier",
+   "summary": "A 57-year-old French fry heiress has demanded to cash out her massive stake in her family’s business empire — claiming relatives have iced her out of the company, according to an explosive suit.",
+   "link": "https://nypost.com/2026/12/22/business/french-fry-heiress-eleanor-mccain-sues-family-over-1-2b-stake-in-mcdonalds-supplier/?.tsrc=rss",
+   "time": "2026-12-22T13:47:54+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:88e6ef4d-0dfe-3592-91d4-5e21552f0a69",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "Will a Beef Recovery Be Enough to Fuel Tyson Foods’ Turnaround?",
+   "summary": "Tyson Foods shares rallied nearly 20% as beef losses narrow and chicken profits slow, with new CEO Jeff Schomburger aiming to grow Prepared Foods for more stable FY2027 earnings.",
+   "link": "https://www.marketbeat.com/articles/will-a-beef-recovery-be-enough-to-fuel-tyson-foods-turnaround/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "time": "2026-12-22T13:45:00+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [
+    "earnings",
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:0930fd11-45b1-32a5-aab8-b11ad98fd536",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "Best Blue-Chip Dividend Stocks to Buy for 2027 and Beyond",
+   "summary": "Wall Street's top-rated blue-chip dividend stocks are well positioned to generate income and deliver outperformance.",
+   "link": "https://www.kiplinger.com/investing/best-blue-chip-dividend-stocks-to-buy?.tsrc=rss",
+   "time": "2026-12-21T19:58:42+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [
+    "capital"
    ],
    "new": true
   }

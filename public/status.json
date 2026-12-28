@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T14:48:58Z",
+ "generated_at": "2026-12-28T14:54:09Z",
  "phase": "open",
  "ran": [
   {
@@ -8,17 +8,12 @@
   },
   {
    "job": "orb",
-   "seconds": 0.1
+   "seconds": 183.9
   },
   {
    "job": "news",
-   "seconds": 7.6
+   "seconds": 19.3
   }
  ],
- "errors": [
-  {
-   "job": "scan",
-   "message": "scan.py: It is 9:48 AM ET: the 15-minute opening range runs 9:30 to 9:45 AM and the first bar after it closes at 9:50 AM. Run orb again after 9:50 AM."
-  }
- ]
+ "errors": []
 }
