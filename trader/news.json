@@ -1,14 +1,76 @@
 {
- "checked": "2026-12-28T18:06:05.378437+00:00",
+ "checked": "2026-12-28T18:21:10.979837+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:ff6839eb-7932-3984-ab4a-3ec790feda34",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "QQQ",
+   "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
+   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I",
+   "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181017020.html?.tsrc=rss",
+   "time": "2026-12-28T18:10:17+00:00",
+   "touches": [
+    "QQQ"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:72b07caf-77f5-3d21-80ab-627e27e3b317",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "What Does The Cuba Strike Mean For Stocks In 7 Days? In 5 Years?",
+   "summary": "The U.S. bombed a shipyard in the Port of Havana on Monday. You probably want to know what stocks will do this week. There is a better question. What will your savings look like in five years.",
+   "link": "https://www.trefis.com/stock/spy/articles/639233/what-does-the-cuba-strike-mean-for-stocks-in-7-days-in-5-years/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T18:00:05+00:00",
+   "touches": [
+    "NVDA",
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:b1e04d22-df21-36ce-8e1b-6a7a7c93165e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Retired With $1 Million? What The Cuba Strike Could Do To Your Savings",
+   "summary": "You live on your savings, and the U.S. just bombed a military site in the Port of Havana. Should you worry? The strike alone is not much of a reason. We checked what $1 million in stocks and bonds did after the last seven major U.S. strikes on a foreign government. A month later, it was worth more in six of those seven cases.",
+   "link": "https://www.trefis.com/stock/spy/articles/639222/retired-with-1-million-what-the-cuba-strike-could-do-to-your-savings/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T17:55:25+00:00",
+   "touches": [
+    "AVGO",
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2e516e15-9075-3d43-9d77-d36fc9a86a5e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "US Attacks Cuba: 5 Things Investors Must Know",
+   "summary": "The United States bombed a military site in Havana early on Monday. Here are five things to know if you own stocks, or live on your savings. The short version is to stay calm and watch oil.",
+   "link": "https://www.trefis.com/stock/rcl/articles/638817/us-attacks-cuba-5-things-investors-must-know/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T17:55:24+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:9ad5a86e-12f4-345e-bcdf-f572116b596a",
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "AVGO",
    "title": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide",
-   "summary": "A large insider sale and a policy-driven chip selloff have cooled a standout year for Advanced Micro Devices (NASDAQ:AMD). Chair and CEO Lisa Su sold 40,000 AMD shares on December 15, worth approximately $16.4 million, at prices between $410.05 and $411.08, according to insider trading filings. Forrest Norrod, an executive vice president, also sold AMD […]",
+   "summary": "AMD's CEO cashed out just before a Washington-driven chip selloff hit, yet the real story may be how far the stock has outrun its rivals and what the bears see hiding beneath the headline gains.",
    "link": "https://247wallst.com/investing/2026/12/28/amd-ceo-lisa-su-sold-16-million-of-stock-earlier-this-month-shares-are-still-up-120-this-year-despite-a-7-weekly-slide/?.tsrc=rss",
    "time": "2026-12-28T17:53:37+00:00",
    "touches": [
@@ -26,7 +88,7 @@
    "kind": "headline",
    "ticker": "AVGO",
    "title": "Cathie Wood’s Flagship ARK Fund Boosted Its Taiwan Semiconductor Stake 29% in Two Weeks. The Stock Is Up 15% This Year",
-   "summary": "Cathie Wood's flagship fund spent the second half of December buying more of the company that makes the most advanced chips behind the artificial intelligence (AI) boom. The ARK Innovation ETF (NYSEARCA:ARKK), run by ARK Invest, the firm Wood founded, raised its Taiwan Semiconductor Manufacturing (NYSE:TSM) position from 151,881 American Depositary Shares (ADS) on December […]",
+   "summary": "While ARK quietly trimmed its NVIDIA position, Cathie Wood's flagship fund piled into a different link in the AI chain, and company insiders did the same. Export curbs and a looming trade truce deadline could decide who profits.",
    "link": "https://247wallst.com/investing/2026/12/28/cathie-woods-flagship-ark-fund-boosted-its-taiwan-semiconductor-stake-29-in-two-weeks-the-stock-is-up-15-this-year/?.tsrc=rss",
    "time": "2026-12-28T17:52:21+00:00",
    "touches": [
@@ -42,14 +104,16 @@
    "kind": "headline",
    "ticker": "NVDA",
    "title": "‘Starship Will Enable Radical Breakthroughs in Understanding the Universe,’ Says Elon Musk. SpaceX Stock Has Surged 22% in a Month",
-   "summary": "Fresh Starship claims from its founder are capping a strong month for SpaceX (NASDAQ:SPCX), which is closing out its first year as a public company. On X on December 28, SpaceX founder Elon Musk wrote, \"Starship will enable radical breakthroughs in understanding the universe. The instruments that we can build on Earth are tiny and […]",
+   "summary": "Elon Musk just predicted Starship will soon outlift the rest of Earth combined, and Wall Street is listening. Behind the rally sit chips, fuel cells, and a forecast that could make or break the next leg up.",
    "link": "https://247wallst.com/investing/2026/12/28/starship-will-enable-radical-breakthroughs-in-understanding-the-universe-says-elon-musk-spacex-stock-has-surged-22-in-a-month/?.tsrc=rss",
    "time": "2026-12-28T17:51:34+00:00",
    "touches": [
     "NVDA",
     "SPCX"
    ],
-   "tags": [],
+   "tags": [
+    "earnings"
+   ],
    "new": true
   },
   {
@@ -68,6 +132,37 @@
    "tags": [
     "earnings"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:10a637f4-d6ce-3645-b3e5-61522c40dbdf",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "The US Struck Cuba. Stocks Rose In The Week After 11 Of 16 Past Strikes",
+   "summary": "The United States bombed a military site in the Port of Havana early on Monday. If you own stocks, your first thought may be to sell. The record gives you no reason to rush. Stocks were higher a week later after 11 of 16 major U.S. strikes since 1983, not much more than you would see in any 16 weeks. None of them was on Cuba, so we also rank which ones are worth your attention.",
+   "link": "https://www.trefis.com/stock/spy/articles/639210/the-us-struck-cuba-stocks-rose-in-the-week-after-11-of-16-past-strikes/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T17:50:05+00:00",
+   "touches": [
+    "BRK.B",
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d9578c0f-c5d5-362a-ac80-4e815a2b83b3",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CVX",
+   "title": "Will The Cuba Strike Raise Gas Prices From $3.32 A Gallon?",
+   "summary": "The U.S. struck Cuba early on Monday, and you may be bracing for higher gas prices. On gas, you can relax a little. Cuba sells the world very little oil, and the price hardly moved. A barrel of Brent, the world oil price, was about $90 by midday Monday, little changed from $90.80 before the strike. At the pump, $1 on a barrel is about 2 cents a gallon.",
+   "link": "https://www.trefis.com/stock/xom/articles/639213/will-the-cuba-strike-raise-gas-prices-from-3-32-a-gallon/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T17:50:05+00:00",
+   "touches": [
+    "CVX"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -234,6 +329,24 @@
    "new": true
   },
   {
+   "id": "rss:adaae88c-923c-3069-9898-1c2c450bb49e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "“I Would Short Nvidia,” Says SaaStr’s Jason Lemkin, and Buy Apple, Amazon and Meta. Who’s Right?",
+   "summary": "Key TakeawaysOn 20VC’s 2027 predictions episode, SaaStr’s Jason Lemkin said he’d buy Apple, Amazon and Meta and short Nvidia. He says the call is pure momentum: he’s buying 2026’s winners again and shorting the worst Magnificent 7 stock of the year.",
+   "link": "https://www.tikr.com/blog/i-would-short-nvidia-says-saastrs-jason-lemkin-and-buy-apple-amazon-and-meta-whos-right?ref=yahoofinance&tlnk=yf-261228-3gr7g8ww&.tsrc=rss",
+   "time": "2026-12-28T17:06:04+00:00",
+   "touches": [
+    "AAPL",
+    "AMZN",
+    "META",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:fe9a1c70-19c3-383b-b623-a877f5f2fae7",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -294,6 +407,21 @@
    "new": true
   },
   {
+   "id": "rss:8f88ae27-f9e8-36df-9595-b9b07020a536",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Can AI-Driven Modernization Demand Reaccelerate Kyndryl's Growth?",
+   "summary": "KD targets AI-driven modernization demand as alliances and stronger signings support its outlook. Can project execution reaccelerate overall growth?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ai-driven-modernization-demand-reaccelerate-165600542.html?.tsrc=rss",
+   "time": "2026-12-28T16:56:00+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:627a0b29-9590-34c0-b55e-ddfdf9c534e6",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -320,21 +448,6 @@
    "touches": [
     "NVDA",
     "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:9eb7b031-9ea2-329f-8420-6988f1d636c7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Warren Buffett's Playbook for Stock Market Crashes: How to Apply It to AI Stocks",
-   "summary": "Buffett's investment mistakes may be just as valuable as his successes for investors navigating an AI stock sell-off.",
-   "link": "https://www.fool.com/investing/2026/12/28/warren-buffetts-playbook-for-stock-market-crashes-how-to-apply-it-to-ai-stocks/?.tsrc=rss",
-   "time": "2026-12-28T16:50:01+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -1568,21 +1681,6 @@
    "new": true
   },
   {
-   "id": "rss:1d905852-ec51-3ce6-a14f-f65099604470",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Is Broadcom Stock Still A Buy Right Now?",
-   "summary": "If you're thinking about buying Broadcom stock after its jump of about a third over the past month, the hard part is the price. At the December 24 close, the stock cost about 42 times Broadcom's profit over the past year, roughly double the S&P 500's 22 times. So the real question is what you get for that price, and how solid it is.",
-   "link": "https://www.trefis.com/stock/avgo/articles/638948/is-broadcom-stock-still-a-buy-right-now/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T13:40:06+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:2468241a-5d0a-39ff-9812-1427e2491007",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1593,21 +1691,6 @@
    "time": "2026-12-28T13:36:57+00:00",
    "touches": [
     "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:2b66c211-52ec-3196-b361-bd11b19a9044",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "SK hynix’s HBM4E Could Mean “50% More Stacks” From the Same Wafers. That’s Good News for Nvidia",
-   "summary": "Key TakeawaysSK hynix began mass-producing its 8-layer, 32GB HBM4E ahead of its original 2027 schedule, with over 20% better power efficiency than HBM4. Getting the same bandwidth from a third fewer layers could, in theory, let SK hynix build 50% more stacks from the same wafers.",
-   "link": "https://www.tikr.com/blog/sk-hynixs-hbm4e-could-mean-50-more-stacks-from-the-same-wafers-thats-good-news-for-nvidia?ref=yahoofinance&tlnk=yf-261228-5wf3wwc4&.tsrc=rss",
-   "time": "2026-12-28T13:36:37+00:00",
-   "touches": [
-    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -1746,13 +1829,12 @@
    "id": "rss:1ed2428c-3791-3d5a-b29b-0b564dc6ea74",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "SPY",
    "title": "If Stocks Gain $1 Trillion, Poorer Homes Get $66",
    "summary": "When stocks rise, who gets the money? Say the market gains $1 trillion. Each home in America's bottom half gets about $66. Each of the richest 136,000 homes gets about $1.6 million. Your share depends on how much you already own.",
    "link": "https://www.trefis.com/stock/spy/articles/638198/if-stocks-gain-1-trillion-half-of-america-gets-66-a-home/2026-12-28?.tsrc=rss",
    "time": "2026-12-28T13:01:49+00:00",
    "touches": [
-    "AMZN",
     "SPY"
    ],
    "tags": [],
@@ -1783,8 +1865,7 @@
    "link": "https://finance.yahoo.com/markets/commodities/articles/4-commodity-etfs-thumped-p-130000701.html?.tsrc=rss",
    "time": "2026-12-28T13:00:00+00:00",
    "touches": [
-    "QQQ",
-    "SPY"
+    "QQQ"
    ],
    "tags": [],
    "new": true
@@ -1799,8 +1880,7 @@
    "link": "https://www.trefis.com/stock/googl/articles/638033/google-stock-should-you-pay-1-4-more-for-a-vote/2026-12-28?.tsrc=rss",
    "time": "2026-12-28T12:52:13+00:00",
    "touches": [
-    "BRK.B",
-    "SPY"
+    "BRK.B"
    ],
    "tags": [
     "capital"
@@ -1837,23 +1917,6 @@
    "tags": [
     "capital",
     "macro"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:29f3919f-c1d9-3e64-a30d-7fc32bef0d0f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "S&P 500 Earnings Calls: About 1,200 Records, Few Regrets",
-   "summary": "The word \"record,\" in the sense of a best or highest, came up about 1,200 times on this fall's earnings calls of S&P 500 companies. Plain admissions of a mistake were rare. The companies whose calls used \"record\" most had already gained more in 2026 by the day of the call than those where it never came up, and since then gains and losses in every group have roughly canceled out.",
-   "link": "https://www.trefis.com/stock/spy/articles/638208/490-earnings-calls-1-516-records-and-1-we-have-been-wrong/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T12:46:41+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [
-    "earnings"
    ],
    "new": true
   },
@@ -2074,8 +2137,7 @@
    "link": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-etf-diverge-evgo-gm-albertsons-rally-elf-has-sig-stocks-drag/cNdMiHGRa9S?.tsrc=rss",
    "time": "2026-12-28T09:12:20+00:00",
    "touches": [
-    "QQQ",
-    "SPY"
+    "QQQ"
    ],
    "tags": [],
    "new": true
@@ -2143,21 +2205,6 @@
    "tags": [
     "people"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:91fd4095-adcb-36f6-8917-d8d4329037ff",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Apple Beats Nvidia In AI’s Biggest Year — Dan Niles Says AI Stocks Could Hit A ‘Rough’ Patch In Q1 2027 Before The Rebound",
-   "summary": "Dan Niles expects AI stocks to struggle in early 2027 amid regulatory and funding pressures but hopes for a recovery after.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/apple-beats-nvidia-2026-dan-niles-ai-stocks-hit-rough-patch-in-q1-2027-before-the-rebound/cNdMhe0Ra9g?.tsrc=rss",
-   "time": "2026-12-28T08:11:42+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2580,38 +2627,6 @@
    "new": true
   },
   {
-   "id": "rss:e67e9550-324f-3ca3-9588-232b5cae85f2",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "BRK.B",
-   "title": "Warren Buffett Said Elon Musk Was Dedicated to ‘Solving the Impossible’ but Never Bought Tesla Stock and Wound Up with a Sliver of SpaceX Anyway",
-   "summary": "Quick Read Warren Buffett once praised Elon Musk as someone dedicated to solving seemingly impossible problems, but Berkshire Hathaway never bought Tesla stock despite Musk’s ambitions. Buffett later ended up with a small indirect stake in SpaceX through an investment,...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-said-elon-musk-213005706.html?.tsrc=rss",
-   "time": "2026-12-26T21:30:05+00:00",
-   "touches": [
-    "BRK.B"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:568a6e5c-7296-339e-ad97-d27196af8a71",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CVX",
-   "title": "Chevron vs. Enbridge: Which Energy Stock Is a Better Buy for 2027?",
-   "summary": "Chevron's Hess deal and Enbridge's regulated pipelines pull in opposite directions, and the valuation gap may settle which one fits your plans.",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/26/chevron-vs-enbridge-which-energy-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-   "time": "2026-12-26T19:20:02+00:00",
-   "touches": [
-    "CVX"
-   ],
-   "tags": [
-    "deal"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:c41010a8-e949-31d6-9c9c-aa2582fade5f",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2733,23 +2748,6 @@
     "WMT"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:532068fd-5c79-3386-a02c-a3666bbcef0a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MCD",
-   "title": "McDonald’s (MCD) Stock Could Be 29% Overvalued Despite Upgrade Pushback",
-   "summary": "McDonald's has posted a 5 year gain of 20.9%, yet the recent share price drift and fresh headlines around its ecosystem raise a simple question for investors. Is the current US$287.03 price tag aligned with the cash flows the business is producing and expected to generate over time. Over 5 years, McDonald's has returned 20.9%, which puts real pressure on the cash flow story to justify how much value has already been pulled forward. Franchisees pushing back against costly restaurant upgrades...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonald-mcd-stock-could-29-210714418.html?.tsrc=rss",
-   "time": "2026-12-25T21:07:14+00:00",
-   "touches": [
-    "MCD"
-   ],
-   "tags": [
-    "analyst"
-   ],
    "new": true
   },
   {
@@ -3130,23 +3128,6 @@
     "CMCSA"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:bb58ba35-50f2-3f2a-b225-764c78964b6a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off",
-   "summary": "Anthropic's Nasdaq-100 inclusion and a possible $17 billion NVIDIA chip financing deal offer tailwinds, even as its $900.9 billion in spending commitments stoke financial concerns.",
-   "link": "https://www.marketbeat.com/articles/2-new-tailwinds-could-help-anthropic-stock-after-its-nasdaq-100-sell-off/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-   "time": "2026-12-23T18:25:00+00:00",
-   "touches": [
-    "QQQ"
-   ],
-   "tags": [
-    "deal"
-   ],
    "new": true
   },
   {
