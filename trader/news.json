@@ -1,7 +1,68 @@
 {
- "checked": "2026-12-28T13:59:01.438887+00:00",
+ "checked": "2026-12-28T14:14:55.657903+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:ef3d110f-66fb-45f2-9f3c-d6a5662db294",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Trump won't sign chip export bill, but it will still become law",
+   "summary": "Henrietta Treyz, Veda Partners Managing Partner and Director of Economic Policy, joins \"The 8:30\" host Jake Conley to discuss President Trump saying he won't sign the Export Controls Modernization Act, which would impose sweeping export controls on US chips, but also won't veto it, and how the move is a signal to Chinese President Xi Jinping.",
+   "link": "https://finance.yahoo.com/video/trump-wont-sign-chip-export-bill-but-it-will-still-become-law-140915772.html?.tsrc=rss",
+   "time": "2026-12-28T14:09:15+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9ab108a0-cee5-3e0b-871b-dbf143a23966",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Zettabyte Launches Self-Service AI Cloud for LLM Training and Inference",
+   "summary": "Zettabyte, an AI computing company, today launched self-service access to the GPU-as-a-Service platform in its zSUITE product portfolio. Previously available to organizations under direct contracts, the platform now lets individual developers and companies sign up and rent GPU capacity directly by the hour, from a single GPU up to full nodes. Customers use the capacity to train, fine-tune, and serve large language models (LLMs). Zettabyte designs and operates both the GPU clusters and the orches",
+   "link": "https://finance.yahoo.com/technology/ai/articles/zettabyte-launches-self-ai-cloud-140000702.html?.tsrc=rss",
+   "time": "2026-12-28T14:00:00+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:c4f4c872-b75e-4c8f-902c-ae15b136bb9c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Cuba strikes and a China chip export ban are threatening to crush the year-end rally",
+   "summary": "Time to think more about geopolitical risks to the stock, after not thinking about it for a little bit.",
+   "link": "https://finance.yahoo.com/markets/article/cuba-strikes-and-a-china-chip-export-ban-are-threatening-to-crush-the-year-end-rally-135937692.html?.tsrc=rss",
+   "time": "2026-12-28T13:59:37+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:fa4d3a70-4a79-300e-843d-d9b6b25929f9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Selling Old Apple Can Cost More Than It Protects",
+   "summary": "When you die, your stocks pass to your heirs, and that can look like simple paperwork. What matters is the tax. Under IRS rules, an heir's cost for inherited shares resets to their value on the day of death, so the tax on everything the stock gained in your lifetime is never paid. For an older owner sitting on a big, old gain in Apple, that changes the year-end question. Selling before December 31 to spread the risk means paying a tax that holding would wipe out, and on Apple's record since 2000",
+   "link": "https://www.trefis.com/stock/aapl/articles/639037/selling-old-apple-can-cost-more-than-it-protects/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T13:50:05+00:00",
+   "touches": [
+    "AAPL",
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:9fa82ae3-c0e0-3c7b-bb2e-e48bc449f439",
    "source": "Yahoo Finance",
@@ -11,6 +72,36 @@
    "summary": "The S&P 500 recently experienced one of its most severe weekly sell-offs in 76 years.",
    "link": "https://www.fool.com/investing/2026/12/28/the-s-and-p-500-just-flashed-a-warning-sign-seen-only-8-times-since-1950-here-s-where-history-says-the-s-and-p-500-is-headed-next/?.tsrc=rss",
    "time": "2026-12-28T13:50:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:8c33aef1-d12f-3ca0-ba93-3545b1f9fc43",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Why Ciena Stock's Fall Hasn't Made It Safer",
+   "summary": "If you own Ciena or are deciding whether to stay away from it even after its fall, it's natural to think most of the risk has already come out of the stock. Ciena has lost about 44% over the past six months while the S&P 500 rose about 2%. That slide was not a market-wide sell-off, so one would come on top of it. And in those sell-offs, Ciena has usually fallen much further than the market and has sometimes needed years to get back.",
+   "link": "https://www.trefis.com/stock/cien/articles/638916/why-ciena-stock-s-fall-hasn-t-made-it-safer/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T13:49:57+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:0abf1745-9d8a-3638-b892-bcd4dd7e042c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Own Nvidia? Watch Export Probes, Not The Chip Law",
+   "summary": "If you own NVIDIA or have been waiting to buy it, the China chip law probably sounds like one more blow to a stock that has already struggled. President Trump said on Sunday, Dec 27, that he would not sign the bill but would let it go forward. A bill the president neither signs nor vetoes within 10 days, not counting Sundays, becomes law on its own if Congress is in session. But the part of Nvidia's business the law is aimed at is small, and Nvidia had already stopped counting on it. The law is",
+   "link": "https://www.trefis.com/stock/nvda/articles/638954/own-nvidia-watch-export-probes-not-the-chip-law/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T13:45:07+00:00",
    "touches": [
     "NVDA"
    ],
@@ -76,6 +167,21 @@
    "time": "2026-12-28T13:36:57+00:00",
    "touches": [
     "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:74e38dfc-1310-39ed-b3a5-28b1a0f1d637",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "TSLA",
+   "title": "Michael Burry Puts Uber in His “Fat Pitches” Zone. AI Robotaxis Don’t Scare Him",
+   "summary": "Key TakeawaysMichael Burry’s updated rankings put Uber in his “Fat Pitches” zone, rate its moat a “Castle” with low threat from AI, and rank it 21st of 70 stocks with a 12. 8% implied annual return.",
+   "link": "https://www.tikr.com/blog/michael-burry-puts-uber-in-his-fat-pitches-zone-ai-robotaxis-dont-scare-him?ref=yahoofinance&tlnk=yf-261228-cmg8v4c4&.tsrc=rss",
+   "time": "2026-12-28T13:36:32+00:00",
+   "touches": [
+    "TSLA"
    ],
    "tags": [],
    "new": true
@@ -398,6 +504,52 @@
    "new": true
   },
   {
+   "id": "rss:2ef8bdde-fa02-3b78-8bd7-79cbe3a97864",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Here is What to Know Beyond Why NVIDIA Corporation (NVDA) is a Trending Stock",
+   "summary": "Recently, Zacks.com users have been paying close attention to Nvidia (NVDA). This makes it worthwhile to examine what the stock has in store.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-nvidia-corporation-130010820.html?.tsrc=rss",
+   "time": "2026-12-28T13:00:10+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:18952fcc-8139-3625-ad0f-6f2b9df79a99",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "IREN Builds on Managed AI Services: Can It Scale Further?",
+   "summary": "IREN expands its managed AI services through integrated GPU infrastructure and automated operations, aiming to simplify deployments and support future growth.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/iren-builds-managed-ai-services-130000569.html?.tsrc=rss",
+   "time": "2026-12-28T13:00:00+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:410e2fc1-dfd5-3da9-825e-e3e037967fbd",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "QQQ",
+   "title": "4 Commodity ETFs that Thumped the S&P 500 in 2026",
+   "summary": "Commodity ETFs delivered mixed performances in 2026, with some emerging as standout winners despite broader market uncertainties.",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/4-commodity-etfs-thumped-p-130000701.html?.tsrc=rss",
+   "time": "2026-12-28T13:00:00+00:00",
+   "touches": [
+    "QQQ",
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:538b6d21-32d6-374a-ab28-ff4c535bd947",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -465,21 +617,6 @@
    "new": true
   },
   {
-   "id": "rss:67ad0f17-219f-324a-bdb5-5ff304ba8fad",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Marvell and Wingstop have been highlighted as Zacks Bull and Bear of the Day",
-   "summary": "Marvell and Wingstop have been highlighted as Zacks Bull and Bear of the Day",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/marvell-wingstop-highlighted-zacks-bull-125000749.html?.tsrc=rss",
-   "time": "2026-12-28T12:50:00+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:3d06e161-110d-3ddd-9cc6-b679db2a954d",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -522,8 +659,7 @@
    "link": "https://247wallst.com/investing/2026/12/28/marvell-is-up-89-in-2026-and-has-38-buy-ratings-with-no-sells-is-there-still-room-to-run/?.tsrc=rss",
    "time": "2026-12-28T12:47:38+00:00",
    "touches": [
-    "AVGO",
-    "NVDA"
+    "AVGO"
    ],
    "tags": [
     "deal"
@@ -612,21 +748,6 @@
    "new": true
   },
   {
-   "id": "rss:37f77b3f-f10f-32d9-97f5-a016adcb971c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Micron Stock's Drop Hasn't Used Up Its Market Risk",
-   "summary": "When a stock has lost about a third of its value while its business keeps setting records, it is easy to think the risk has already been paid for. Micron Technology is in that spot, but its drop since late June came while the S&P 500 edged up about 2%. None of it came from a market-wide sell-off. If one comes, it would hit on top of the drop so far, and Micron has usually fallen far harder than the market in those.",
-   "link": "https://www.trefis.com/stock/mu/articles/638921/micron-stock-s-drop-hasn-t-used-up-its-market-risk/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T12:41:48+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:382363c0-ce74-3576-a4ab-974235e1c625",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -640,23 +761,6 @@
    ],
    "tags": [
     "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:18861633-cd8c-38c8-aa26-9098d48fd2aa",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Berkshire Hathaway Is Closing Out the Year Near an All-Time High. Here’s What Could Power the Stock in 2027.",
-   "summary": "Berkshire Hathaway handily beat the S&P 500 in Greg Abel’s first year as CEO, and several catalysts could help it do so again in 2027.",
-   "link": "https://www.fool.com/investing/2026/12/28/berkshire-hathaway-is-closing-out-the-year-near-an-all-time-high-here-s-what-could-power-the-stock-in-2027/?.tsrc=rss",
-   "time": "2026-12-28T12:35:01+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "people"
    ],
    "new": true
   },
@@ -687,21 +791,6 @@
    "touches": [
     "AAPL",
     "AVGO",
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:b47740b1-3961-332b-9f7d-987ec711355f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Stocks hit after strikes on Cuba, US chip export ban",
-   "summary": "Stocks fell in Asia and wavered in Europe after US President Donald Trump ordered airstrikes against Cuba, hours after saying he would allow an American ban on chip exports that could further ratchet up tensions with China.Trump warned that the ban would damage China-US relations but said Sunday that he would not veto it.",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html?.tsrc=rss",
-   "time": "2026-12-28T12:21:22+00:00",
-   "touches": [
     "NVDA"
    ],
    "tags": [],
@@ -1153,6 +1242,36 @@
    "new": true
   },
   {
+   "id": "rss:41ccfe07-353f-3607-b722-f8645705ca70",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Super Micro Is the Real Loser as Nvidia Takes On Its Biggest Customer, SpaceX",
+   "summary": "Key TakeawaysJensen Huang says Nvidia will become “a frontier AI model company. ” That makes it a rival to SpaceX’s xAI, even though SpaceX is reportedly Nvidia’s biggest customer.",
+   "link": "https://www.tikr.com/blog/super-micro-is-the-real-loser-as-nvidia-takes-on-its-biggest-customer-spacex?ref=yahoofinance&tlnk=yf-261228-vp87ww73&.tsrc=rss",
+   "time": "2026-12-28T08:39:31+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:a53bc9f5-17bd-3385-b2fa-a36a8f0b141f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Jim Cramer: Nvidia’s “Multiple Is Saying Get Out.” Its Revenue Nearly Doubled Anyway. Who’s Right?",
+   "summary": "Key TakeawaysJim Cramer told Wilfred Frost’s podcast that Nvidia’s “multiple is saying get out,” then picked Nvidia and Micron the day after the episode came out. At a 9.",
+   "link": "https://www.tikr.com/blog/jim-cramer-nvidias-multiple-is-saying-get-out-its-revenue-nearly-doubled-anyway-whos-right?ref=yahoofinance&tlnk=yf-261228-p7w85969&.tsrc=rss",
+   "time": "2026-12-28T08:39:28+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:60f22510-8db4-38a4-977e-8eb1b67d9d9b",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1350,8 +1469,7 @@
    "time": "2026-12-28T02:13:45+00:00",
    "touches": [
     "AMZN",
-    "META",
-    "SPCX"
+    "META"
    ],
    "tags": [],
    "new": true
@@ -1643,21 +1761,6 @@
    "new": true
   },
   {
-   "id": "rss:2d1f2a42-d65a-3fd4-9c16-1ab34583d11a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Tesla Sold Its First Cybercab for $29,990. Now January 2 Deliveries Have to Clear 477,000",
-   "summary": "Key TakeawaysTesla delivered its first Cybercab to a private buyer in Austin on December 23, priced at $29,990 plus a $299 monthly autonomy subscription. The shares are down 10.",
-   "link": "https://www.tikr.com/blog/tesla-sold-its-first-cybercab-for-29990-now-january-2-deliveries-have-to-clear-477000?ref=yahoofinance&tlnk=yf-261227-386gqwwf&.tsrc=rss",
-   "time": "2026-12-27T17:20:31+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:d9eed03c-6c24-3029-bfae-db1f59d6d607",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1851,38 +1954,6 @@
    "new": true
   },
   {
-   "id": "rss:c2d23c68-4ab1-37fb-83a3-8be076a9c25e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Jim Cramer: “The Domestic Users of Semiconductors Are the Winners.” That’s Good News for Meta and Microsoft",
-   "summary": "Key TakeawaysPresident Trump said on Dec. 24 that he will sign a bill limiting China’s ability to buy advanced AI chips.",
-   "link": "https://www.tikr.com/blog/jim-cramer-the-domestic-users-of-semiconductors-are-the-winners-thats-good-news-for-meta-and-microsoft?ref=yahoofinance&tlnk=yf-261227-v5x2xhcg&.tsrc=rss",
-   "time": "2026-12-27T16:07:23+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:ce7b1a64-4869-383b-9589-c82a3dce2cc8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Will Smart Glasses Ban Change Meta Stock Narrative",
-   "summary": "Meta Platforms has been hit with fresh legal and regulatory action, including a Dutch court order halting AI smart glasses sales and a California lawsuit alleging the firm knowingly profited from scam ads targeting vulnerable users. These cases focus squarely on Meta’s core ad targeting and emerging AI hardware efforts, raising questions about compliance costs, product design, and how much “safety over revenue” the business model can realistically absorb. Next, the focus shifts to how Meta...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/smart-glasses-ban-change-meta-160701336.html?.tsrc=rss",
-   "time": "2026-12-27T16:07:01+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "legal"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:5dc431d9-b51a-3eb9-932c-cd217a2c28f6",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1912,36 +1983,6 @@
    "tags": [
     "macro"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:ffa74781-7c50-3642-8d74-e463928c4804",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Burry Just Bought Broadcom, Calling It a “Natural Winner.” Its $43 Billion Backstop Is the Catch",
-   "summary": "Key TakeawaysMichael Burry bought Broadcom shares and long-dated calls, and he called it a “natural winner as Nvidia’s reign fades. ”AI chip revenue jumped 245% to $22.",
-   "link": "https://www.tikr.com/blog/burry-just-bought-broadcom-calling-it-a-natural-winner-its-43-billion-backstop-is-the-catch?ref=yahoofinance&tlnk=yf-261227-q8hj5vvj&.tsrc=rss",
-   "time": "2026-12-27T15:06:48+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:c53a8df6-e38e-323c-9304-55c910b7545d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Alphabet Burned $9.1 Billion in Q3. February’s Report Has to Show What the 2027 Bill Buys",
-   "summary": "Key TakeawaysAlphabet stock is down 7. 1% in 2026, even though Google Cloud revenue jumped 103% last quarter.",
-   "link": "https://www.tikr.com/blog/alphabet-burned-9-1-billion-in-q3-februarys-report-has-to-show-what-the-2027-bill-buys?ref=yahoofinance&tlnk=yf-261227-j9h7wvc6&.tsrc=rss",
-   "time": "2026-12-27T14:50:09+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2079,21 +2120,6 @@
    "time": "2026-12-26T20:50:02+00:00",
    "touches": [
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:91c9786b-c5dd-3c68-bd96-5cfeb811bc9a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
-   "summary": "Taiwan Semiconductor might be the best AI stock you can buy.",
-   "link": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/?.tsrc=rss",
-   "time": "2026-12-26T20:35:02+00:00",
-   "touches": [
-    "AAPL"
    ],
    "tags": [],
    "new": true
@@ -2370,23 +2396,6 @@
     "WMT"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:7f884ef8-a820-37fc-9b4e-e21dab234108",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Buy the Dip? Lam Research Is 59% Off Its High at 15 Times Forward Earnings",
-   "summary": "Lam Research has tumbled from its June peak, yet the damage looks very different depending on where you start counting. A record quarter, a looming China tool list, and one unanswered question about service revenue complicate the bargain case.",
-   "link": "https://247wallst.com/investing/2026/12/25/buy-the-dip-lam-research-is-59-off-its-high-at-15-times-forward-earnings/?.tsrc=rss",
-   "time": "2026-12-25T13:36:04+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [
-    "earnings"
-   ],
    "new": true
   },
   {
@@ -2678,21 +2687,6 @@
    "tags": [
     "macro"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:302cfcbb-2551-3409-9baf-15ca7aa92ecd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026",
-   "summary": "AI spending growth may moderate in 2027 amid financing hurdles and uncertain returns. However, these five AI ETFs have outperformed QQQ in 2026.",
-   "link": "https://finance.yahoo.com/markets/options/articles/5-artificial-intelligence-etfs-surpassed-120000685.html?.tsrc=rss",
-   "time": "2026-12-23T12:00:00+00:00",
-   "touches": [
-    "QQQ"
-   ],
-   "tags": [],
    "new": true
   }
  ],
