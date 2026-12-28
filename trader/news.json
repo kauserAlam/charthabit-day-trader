@@ -1,7 +1,22 @@
 {
- "checked": "2026-12-28T13:48:23.358835+00:00",
+ "checked": "2026-12-28T13:59:01.438887+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:9fa82ae3-c0e0-3c7b-bb2e-e48bc449f439",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "The S&P 500 Just Flashed a Warning Sign Seen Only 8 Times Since 1950. Here's Where History Says the S&P 500 is Headed Next.",
+   "summary": "The S&P 500 recently experienced one of its most severe weekly sell-offs in 76 years.",
+   "link": "https://www.fool.com/investing/2026/12/28/the-s-and-p-500-just-flashed-a-warning-sign-seen-only-8-times-since-1950-here-s-where-history-says-the-s-and-p-500-is-headed-next/?.tsrc=rss",
+   "time": "2026-12-28T13:50:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:1582baf2-94f3-47f7-a2db-f300b4861319",
    "source": "Yahoo Finance",
@@ -18,6 +33,103 @@
     "NVDA"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:1d905852-ec51-3ce6-a14f-f65099604470",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Is Broadcom Stock Still A Buy Right Now?",
+   "summary": "If you're thinking about buying Broadcom stock after its jump of about a third over the past month, the hard part is the price. At the December 24 close, the stock cost about 42 times Broadcom's profit over the past year, roughly double the S&P 500's 22 times. So the real question is what you get for that price, and how solid it is.",
+   "link": "https://www.trefis.com/stock/avgo/articles/638948/is-broadcom-stock-still-a-buy-right-now/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T13:40:06+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:95a78139-f8e5-33f0-9e79-53020b4793f4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "Oracle Stock Shows Where An AI Bubble Would Burst",
+   "summary": "If you're asking whether AI is a bubble, the natural question is whether all the money going into AI data centers will ever pay off. A sharper test is who is paying for it, because a company that builds with its own cash can slow down and wait if demand cools, while one that builds with borrowed money still owes its lenders. By that test, the strain sits at Oracle. If the AI build turns out to be a bubble, we think Oracle is where it would show first.",
+   "link": "https://www.trefis.com/stock/orcl/articles/638945/oracle-stock-shows-where-an-ai-bubble-would-burst/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T13:40:06+00:00",
+   "touches": [
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2468241a-5d0a-39ff-9812-1427e2491007",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "META near-term technical setup: bullish trend, crowded oscillators",
+   "summary": "Investing.com -- Meta Platforms Inc (META) has a constructive near-term setup, but momentum is becoming crowded.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/meta-near-term-technical-setup-133657943.html?.tsrc=rss",
+   "time": "2026-12-28T13:36:57+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:59efc6b7-fab6-39aa-bcef-03d20ecce81a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who’s Actually Paying for AI",
+   "summary": "Both cloud giants posted blistering growth in the same quarter, yet their cash positions moved in opposite directions. One is winning the AI race on borrowed patience, the other on its own funds, and the market may be rewarding the wrong one.",
+   "link": "https://247wallst.com/investing/2026/12/28/burn-33-5b-in-cash-or-bank-18-6b-amazon-vs-microsoft-just-exposed-whos-actually-paying-for-ai/?.tsrc=rss",
+   "time": "2026-12-28T13:35:56+00:00",
+   "touches": [
+    "AMZN",
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:a663f636-72a0-3cd0-8e06-c1a477fb5af5",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Why CVS Health Stock Costs Less Than Slower-Growing Peers",
+   "summary": "You probably know CVS Health as a drugstore chain that has had a rough few years, and the stock is priced like one. At about $80 at Thursday's close on December 24, CVS costs less against its earnings than any other company in its peer group, yet it grew sales faster than most of them. We think the low price is about how much investors trust CVS's profit, and much less about its growth.",
+   "link": "https://www.trefis.com/stock/cvs/articles/638936/why-cvs-health-stock-costs-less-than-slower-growing-peers/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T13:35:22+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:bf591015-a108-3f31-bf54-5d169a3e5a14",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Micron Also Traded at 4 Times Forward Earnings in 2018, and Here’s What Happened",
+   "summary": "Micron trades at a multiple that once signaled disaster, and the stock has already dropped 37% from its peak. This time, customers are backing sold-out chips with billions in cash deposits, but the biggest buyers are burning through cash.",
+   "link": "https://247wallst.com/investing/2026/12/28/micron-also-traded-at-4-times-forward-earnings-in-2018-and-heres-what-happened/?.tsrc=rss",
+   "time": "2026-12-28T13:33:24+00:00",
+   "touches": [
+    "AMZN",
+    "META",
+    "MSFT"
+   ],
+   "tags": [
+    "earnings"
+   ],
    "new": true
   },
   {
@@ -87,6 +199,21 @@
    "tags": [
     "people"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:22bdde71-b362-317f-997b-f1c8ea79e91e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Rocket Lab Closes 2026 at “100% Mission Success” With a Record 26 Electron Launches. Now Neutron Has to Deliver",
+   "summary": "Key TakeawaysRocket Lab finished 2026 with a record 26 Electron launches and no failures. The clean year shows Rocket Lab can execute.",
+   "link": "https://www.tikr.com/blog/rocket-lab-closes-2026-at-100-mission-success-with-a-record-26-electron-launches-now-neutron-has-to-deliver?ref=yahoofinance&tlnk=yf-261228-6r64pvq8&.tsrc=rss",
+   "time": "2026-12-28T13:20:33+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -303,6 +430,24 @@
    "new": true
   },
   {
+   "id": "rss:4ecaf62d-adc1-31f1-825b-2ad5299db4e0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "NVDA vs. AVGO: One AI Stock Could Outperform in 2027",
+   "summary": "NVDA and AVGO are poised to benefit from the AI boom, but which semiconductor giant offers stronger growth, profitability and valuation for 2027?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvda-vs-avgo-one-ai-125300920.html?.tsrc=rss",
+   "time": "2026-12-28T12:53:00+00:00",
+   "touches": [
+    "AVGO",
+    "NVDA"
+   ],
+   "tags": [
+    "analyst"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:815a7a5d-f725-3465-8a80-d367e58353a9",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -317,6 +462,21 @@
    "tags": [
     "capital"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:67ad0f17-219f-324a-bdb5-5ff304ba8fad",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Marvell and Wingstop have been highlighted as Zacks Bull and Bear of the Day",
+   "summary": "Marvell and Wingstop have been highlighted as Zacks Bull and Bear of the Day",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/marvell-wingstop-highlighted-zacks-bull-125000749.html?.tsrc=rss",
+   "time": "2026-12-28T12:50:00+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -558,7 +718,6 @@
    "time": "2026-12-28T12:20:31+00:00",
    "touches": [
     "AMZN",
-    "NVDA",
     "SPCX"
    ],
    "tags": [],
@@ -590,27 +749,11 @@
    "link": "https://www.fool.com/investing/2026/12/28/prediction-vistras-amazon-deal-could-start-changing-the-story-in-2027/?.tsrc=rss",
    "time": "2026-12-28T12:20:02+00:00",
    "touches": [
-    "AMZN",
-    "NVDA"
+    "AMZN"
    ],
    "tags": [
     "deal"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:4901b6c1-737b-3c6f-a2ed-cffb517ad0c3",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Is Sandisk Too Late to Buy After Its 195% Run in 2026?",
-   "summary": "Sandisk is undervalued if the memory chip market stays strong.",
-   "link": "https://www.fool.com/investing/2026/12/28/is-sandisk-too-late-to-buy-after-its-195-run-in-2026/?.tsrc=rss",
-   "time": "2026-12-28T12:20:02+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1217,13 +1360,12 @@
    "id": "rss:f59200fd-59e2-317f-9fa7-c5a0d1da30f5",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "SPCX",
+   "ticker": "TSLA",
    "title": "Cathie Wood trims top bet after $1.1 billion Musk surge",
    "summary": "One huge concentration milestone forced a quiet trim.",
    "link": "https://www.thestreet.com/investing/stocks/cathie-wood-trims-top-bet-musk-surge-arkk?.tsrc=rss",
    "time": "2026-12-28T01:03:00+00:00",
    "touches": [
-    "SPCX",
     "TSLA"
    ],
    "tags": [],
@@ -1295,21 +1437,6 @@
    "new": true
   },
   {
-   "id": "rss:8ce37f41-3ccc-33db-ac39-0d2221ec53be",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "Everyone Still Uses Zoom, but $1,000 Invested at Its 2020 Peak Is Worth Less Than $200",
-   "summary": "Zoom still runs a huge share of the workday, yet its stock tells a different story. Pandemic hype, Microsoft and Google bundling, and a surprising cash machine all collide in this look at who actually won.",
-   "link": "https://247wallst.com/investing/2026/12/27/everyone-still-uses-zoom-but-1000-invested-at-its-2020-peak-is-worth-less-than-200/?.tsrc=rss",
-   "time": "2026-12-27T22:14:57+00:00",
-   "touches": [
-    "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:fdef8396-56a4-3738-b459-a2aa0c672f63",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1335,8 +1462,7 @@
    "time": "2026-12-27T22:00:00+00:00",
    "touches": [
     "AMZN",
-    "META",
-    "MSFT"
+    "META"
    ],
    "tags": [
     "legal"
@@ -1398,8 +1524,7 @@
    "link": "https://www.tikr.com/blog/microsoft-is-down-1-3-in-2026-despite-48-azure-growth-januarys-report-must-show-capex-pays?ref=yahoofinance&tlnk=yf-261227-phcghv3f&.tsrc=rss",
    "time": "2026-12-27T20:20:33+00:00",
    "touches": [
-    "AMZN",
-    "MSFT"
+    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -1582,13 +1707,12 @@
    "id": "rss:0109fdf6-0b9d-3da5-a432-5463e1883a87",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "AVGO",
    "title": "AI debt insurance surges to record level",
    "summary": "The cost of credit default swaps that protect investors against debt defaults by the hyperscalers driving the AI boom has soared to record levels...",
    "link": "https://finance.yahoo.com/markets/options/articles/ai-debt-insurance-surges-record-170000759.html?.tsrc=rss",
    "time": "2026-12-27T17:00:00+00:00",
    "touches": [
-    "AMZN",
     "AVGO",
     "META"
    ],
@@ -1625,36 +1749,6 @@
    "time": "2026-12-27T16:51:08+00:00",
    "touches": [
     "AAPL"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:982f0858-8bfc-32ed-9e39-1dcfb860865a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Will Anthropic Stock Be Worth More Than Amazon?",
-   "summary": "Today's big story: The AI Build-Out.",
-   "link": "https://www.trefis.com/stock/amzn/articles/638681/will-anthropic-stock-be-worth-more-than-amazon/2026-12-27?.tsrc=rss",
-   "time": "2026-12-27T16:50:03+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:cf86672e-1d0f-3efd-95c9-d6d08b662cf3",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.",
-   "summary": "These three companies could be big winners from the AI boom, but I'm waiting for more attractive entry prices.",
-   "link": "https://www.fool.com/investing/2026/12/27/beyond-nvidia-and-amazon-3-ai-stocks-i-d-love-to-buy-in-2027/?.tsrc=rss",
-   "time": "2026-12-27T16:38:01+00:00",
-   "touches": [
-    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -1798,23 +1892,7 @@
    "link": "https://www.trefis.com/stock/msft/articles/638683/microsoft-nvidia-and-4-giants-earn-470-billion-more/2026-12-27?.tsrc=rss",
    "time": "2026-12-27T16:00:05+00:00",
    "touches": [
-    "AVGO",
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:317379e4-7043-3518-8e6c-608b866c373c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "AWS Is Growing 39% and Amazon Is Up 21.1% in 2026. Free Cash Flow Is Going the Other Way",
-   "summary": "Key TakeawaysAmazon stock is up 21. 1% in 2026, well ahead of Microsoft’s 1.",
-   "link": "https://www.tikr.com/blog/aws-is-growing-39-and-amazon-is-up-21-1-in-2026-free-cash-flow-is-going-the-other-way?ref=yahoofinance&tlnk=yf-261227-wfwjx6cm&.tsrc=rss",
-   "time": "2026-12-27T15:36:50+00:00",
-   "touches": [
-    "META"
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -1956,36 +2034,6 @@
    "time": "2026-12-27T12:29:07+00:00",
    "touches": [
     "WMT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:f85cccb7-c937-3e1f-92bc-9c131c29ef7a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Barclays Sees Anthropic’s Growth Slowing. That’s Bad News for Broadcom, Which Backstops Its Racks",
-   "summary": "Key TakeawaysBarclays estimates that Anthropic’s quarter-over-quarter revenue growth slowed to about 14% in the fourth quarter of 2026, down from about 47% in the third, and says the fourth quarter is the low point. That’s bad news for Broadcom because Anthropic is on track to be its largest custom-chip customer in 2027, and analysts’ $30.",
-   "link": "https://www.tikr.com/blog/barclays-sees-anthropics-growth-slowing-thats-bad-news-for-broadcom-which-backstops-its-racks?ref=yahoofinance&tlnk=yf-261227-jrwrpx4h&.tsrc=rss",
-   "time": "2026-12-27T12:20:19+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:b567a777-b4d6-3c65-93bf-0f1c3a8e901d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy?",
-   "summary": "Key TakeawaysBarclays estimates Anthropic’s quarter-over-quarter revenue growth is slowing from about 47% in the third quarter to about 14% in the fourth, and it calls the fourth quarter the trough. Analysts’ 2027 estimates already count on that rebound.",
-   "link": "https://www.tikr.com/blog/barclays-sees-anthropics-quarterly-growth-slowing-to-about-14-we-see-4q-as-the-trough-time-to-buy?ref=yahoofinance&tlnk=yf-261227-f3mp242x&.tsrc=rss",
-   "time": "2026-12-27T11:12:04+00:00",
-   "touches": [
-    "AVGO"
    ],
    "tags": [],
    "new": true
