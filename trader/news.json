@@ -1,7 +1,23 @@
 {
- "checked": "2026-12-28T19:42:08.488809+00:00",
+ "checked": "2026-12-28T19:54:11.685277+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:425cd9f1-4bbf-317b-9f78-b5f2a6b1d22f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Warren Buffett Wanted a Moat. This $12 Billion ETF Owns Only Companies Morningstar Says Have One, and Has Averaged About 13.8% a Year Since 2012",
+   "summary": "A fund built on Buffett's favorite idea has drawn billions from investors, yet it has never beaten the plain S&P 500 index fund over any period we checked. So why would a retiree still consider it, and what does it cost to try?",
+   "link": "https://247wallst.com/investing/etf/2026/12/28/warren-buffett-wanted-a-moat-this-12-billion-etf-owns-only-companies-morningstar-says-have-one-and-has-averaged-about-13-8-a-year-since-2012/?.tsrc=rss",
+   "time": "2026-12-28T19:33:26+00:00",
+   "touches": [
+    "AAPL",
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:521161ef-29a9-31e9-9e9e-6b7b44457136",
    "source": "Yahoo Finance",
@@ -17,6 +33,37 @@
    "tags": [
     "earnings"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:c79be206-27a9-3b82-bb5c-d006ca20e412",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Amazon-Backed Anthropic's Lock-Up Is A Calendar, Not A Cliff",
+   "summary": "If you're thinking about buying Anthropic, the usual rule of thumb for a new stock is easy to find. When the lock-up ends, the early holders sell, and the price falls. Anthropic's lock-up doesn't end on one day, though. It loosens in small slices, and on the day the first slice came free, Tuesday, Dec 15, the stock closed up about 5%. We think that makes the lock-up a calendar you can plan around rather than a cliff, and the longest lock-up on its early stockholders ends no later than Nov 18, 20",
+   "link": "https://www.trefis.com/stock/amzn/articles/638961/amazon-backed-anthropic-s-lock-up-is-a-calendar-not-a-cliff/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T19:30:03+00:00",
+   "touches": [
+    "AMZN",
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:67a03443-eaf7-3a3b-a838-8e83515fc6a4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Roblox Stock's Run Was Hiding In Plain Sight",
+   "summary": "When a stock jumps the way Roblox has, most people assume something sudden set it off. The shares rose about 63% from June 26 to Thursday's close, against about 2% for the S&P 500, taking them from about $48 to about $78. Yet its own filings had shown for months that it was losing less on each dollar of sales while the stock fell. We think the run was readable before June, even if its timing was not.",
+   "link": "https://www.trefis.com/stock/rblx/articles/639135/roblox-stock-s-run-was-hiding-in-plain-sight/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T19:22:09+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -192,6 +239,23 @@
     "BRK.B"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:fee70bf8-08ef-40c3-9ef5-9de6e0bbfd92",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "AI narratives for 2027, 10-year yields and gold ignoring Cuba strikes",
+   "summary": "StockBrokers.com Director of Investor Research Jessica Inskip,  Futurum Chief Market Strategist Shay Boloor, WOLF Financial CEO  Gav Blaxberg, join Yahoo Finance's Jake Conley to explain why Wall Street is largely shrugging off the US strikes in Cuba as a ' nothingburger,' pointing to muted moves in the Dow (DOW), falling 10-year Treasury yields, and a surprising dip in gold (GOLD) despite a 9% jump in the VIX (^VIX). Plus, which AI companies will matter in 2027, and why Anthropic (ANT) and OpenAI (OPAI.PVT) may not make the list.",
+   "link": "https://finance.yahoo.com/video/ai-narratives-for-2027-10-year-yields-and-gold-ignoring-cuba-strikes-183825210.html?.tsrc=rss",
+   "time": "2026-12-28T18:38:25+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "people"
+   ],
    "new": true
   },
   {
@@ -657,8 +721,7 @@
    "touches": [
     "AAPL",
     "AMZN",
-    "META",
-    "NVDA"
+    "META"
    ],
    "tags": [],
    "new": true
@@ -1298,13 +1361,12 @@
    "id": "rss:1aa336d0-f282-3819-b5ab-415427f81675",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "META",
    "title": "Meta Spends $104 Billion. Would Halving It Help?",
    "summary": "You own Meta stock, and you worry the AI boom could end. Here is the odd part. If Meta spent less on AI, it would keep more of its cash. Could that be good for you.",
    "link": "https://www.trefis.com/stock/meta/articles/638626/meta-spends-104-billion-a-year-on-buildings-and-machines-would-halving-that-lift-the-stock/2026-12-28?.tsrc=rss",
    "time": "2026-12-28T15:25:06+00:00",
    "touches": [
-    "AMZN",
     "META"
    ],
    "tags": [],
@@ -1383,8 +1445,7 @@
    "time": "2026-12-28T15:13:28+00:00",
    "touches": [
     "AAPL",
-    "CVX",
-    "META"
+    "CVX"
    ],
    "tags": [],
    "new": true
@@ -1429,8 +1490,7 @@
    "link": "https://finance.yahoo.com/technology/ai/articles/digital-infrastructure-world-open-compute-151000325.html?.tsrc=rss",
    "time": "2026-12-28T15:10:00+00:00",
    "touches": [
-    "AVGO",
-    "META"
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -1464,21 +1524,6 @@
    "time": "2026-12-28T15:07:09+00:00",
    "touches": [
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:d724b606-b9c6-35b4-9d51-95bc9c3c98a2",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Should You Sell Texas Instruments Stock Now?",
-   "summary": "If you've owned Texas Instruments for years and plan to retire soon, it has been a good year. $100,000 in the stock a year ago is worth about $169,000 today, counting dividends. Most owners would say you don't sell a winner. For someone about to live on this money, it depends on when you'll spend it, because a good stock can still be wrong for money you need soon.",
-   "link": "https://www.trefis.com/stock/txn/articles/639077/should-you-sell-texas-instruments-stock-now/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T15:05:03+00:00",
-   "touches": [
-    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -2052,24 +2097,6 @@
     "AAPL"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:c95e8f79-e79c-4faf-90ee-67981cd8ca06",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Lamborghini sells 10,000+ cars a year: Why its CEO says no to EVs",
-   "summary": "Lamborghini is on pace to top 10,000 cars for another year, but the business behind the bull is changing fast. Chairman and CEO Stephan Winkelmann sits down with Yahoo Finance Executive Editor Brian Sozzi to explain why tariffs are squeezing Lamborghini's margins, why his customers told him flat-out they don't want an electric Lamborghini, and how long the V12 can survive.",
-   "link": "https://finance.yahoo.com/video/lamborghini-sells-10-000-cars-110000294.html?.tsrc=rss",
-   "time": "2026-12-28T11:00:00+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [
-    "people",
-    "macro"
-   ],
    "new": true
   },
   {
@@ -2710,23 +2737,6 @@
     "WMT"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:532068fd-5c79-3386-a02c-a3666bbcef0a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MCD",
-   "title": "McDonald’s (MCD) Stock Could Be 29% Overvalued Despite Upgrade Pushback",
-   "summary": "McDonald's has posted a 5 year gain of 20.9%, yet the recent share price drift and fresh headlines around its ecosystem raise a simple question for investors. Is the current US$287.03 price tag aligned with the cash flows the business is producing and expected to generate over time. Over 5 years, McDonald's has returned 20.9%, which puts real pressure on the cash flow story to justify how much value has already been pulled forward. Franchisees pushing back against costly restaurant upgrades...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonald-mcd-stock-could-29-210714418.html?.tsrc=rss",
-   "time": "2026-12-25T21:07:14+00:00",
-   "touches": [
-    "MCD"
-   ],
-   "tags": [
-    "analyst"
-   ],
    "new": true
   },
   {
