@@ -1,7 +1,41 @@
 {
- "checked": "2026-12-28T19:23:26.323996+00:00",
+ "checked": "2026-12-28T19:42:08.488809+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:521161ef-29a9-31e9-9e9e-6b7b44457136",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally",
+   "summary": "Franklin Templeton, the investment management firm, released its Q3 2026 investor letter for “Franklin Growth Opportunities Fund”, an actively managed U.S. equity mutual fund. The letter can be downloaded here. U.S. equities rose in Q3, with a shift from large-cap growth to value shares, reversed in September. Strong corporate earnings boosted sentiment, despite narrower market […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-underweight-stance-detracts-193317022.html?.tsrc=rss",
+   "time": "2026-12-28T19:33:17+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:6173cd6c-b772-3349-b54b-b3497604aa27",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Micron Stock Looks Incredibly Cheap Heading Into 2027. Here's What Investors Might Be Missing.",
+   "summary": "Micron trades at a remarkably low multiple of its projected earnings, but those profits might not be sustainable.",
+   "link": "https://www.fool.com/investing/2026/12/28/micron-stock-looks-incredibly-cheap-heading-into-2027-here-s-what-investors-might-be-missing/?.tsrc=rss",
+   "time": "2026-12-28T19:22:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
   {
    "id": "rss:3a6375f8-2388-4773-a61b-281f7a9ce6fb",
    "source": "Yahoo Finance",
@@ -13,6 +47,21 @@
    "time": "2026-12-28T19:15:27+00:00",
    "touches": [
     "AMZN"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:aee180d0-7209-3dc5-9d7a-a02585f30932",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "What McDonald’s Late Night Test Means For Shareholders",
+   "summary": "McDonald's recently outlined plans to test extended late-night operating hours and a simplified overnight menu at select U.S. restaurants starting in early 2027, tying franchisee rent discounts to additional sales generated during these longer shifts. The trial links incremental late-night revenue directly to lower rent for participating operators, which could influence franchise economics, cost recovery on higher labor and utilities, and the appeal of adopting extended hours beyond the...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonald-night-test-means-shareholders-190836962.html?.tsrc=rss",
+   "time": "2026-12-28T19:08:36+00:00",
+   "touches": [
+    "MCD"
    ],
    "tags": [],
    "new": true
@@ -81,6 +130,22 @@
     "deal",
     "regulatory"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:d2ccca7a-a17d-3cd9-a962-410ebcce30df",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further",
+   "summary": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, more than a third of the revenue analysts expect from Nvidia that year. Elon Musk argues AI’s biggest gains will come from better algorithms, so each chip SpaceX buys should do more over time and earn a better return.",
+   "link": "https://www.tikr.com/blog/musk-ais-intelligence-density-potential-is-vastly-greater-that-makes-spacexs-reported-250-billion-nvidia-order-go-further?ref=yahoofinance&tlnk=yf-261228-79p8xjrp&.tsrc=rss",
+   "time": "2026-12-28T18:50:24+00:00",
+   "touches": [
+    "NVDA",
+    "SPCX"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -599,23 +664,6 @@
    "new": true
   },
   {
-   "id": "rss:8504d49b-cdc2-4468-adae-9cb172a06055",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
-   "summary": "As Anthropic (ANT) trades near record highs and Nvidia (NVDA) stages a comeback, fresh warnings over OpenAI (OPAI.PVT)'s stalled revenue growth, Geoffrey Hinton's Chornobyl-scale disaster caution, and Microsoft (MSFT) CEO Satya Nadella's questions about AI's real-world value highlight growing risks behind the market's renewed AI euphoria.",
-   "link": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html?.tsrc=rss",
-   "time": "2026-12-28T17:18:22+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:f1aac2f5-5f51-3873-a1fe-2c46b13acad3",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -628,40 +676,6 @@
     "MCD"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:b8ce2589-ff72-34b9-bff7-4bf8513f6536",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid",
-   "summary": "Four rejected offers and several billion pounds later, Altria and Japan Tobacco have finally found a price that Imperial Brands is willing to entertain.",
-   "link": "https://app.moby.co/home/news/news-imperial-brands-finally-warms-to-big-tobaccos-takeover-bid?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-   "time": "2026-12-28T17:10:33+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "deal"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:525841c4-b57d-4494-bf7e-74969ddc84ce",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Chip stocks are booming, but are they predictable?",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi recaps a wild year for chip stocks, pointing to movement from the Philadelphia Semiconductor Index (^SOX), Nvidia (NVDA) shares down, Intel (INTC) issuing a summer earnings warning, and Micron (MU) and SanDisk (SNDK) surging on AI memory demand.",
-   "link": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html?.tsrc=rss",
-   "time": "2026-12-28T17:08:20+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "earnings"
-   ],
    "new": true
   },
   {
@@ -1526,21 +1540,6 @@
    "touches": [
     "QQQ",
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:9fbf0eff-a147-3582-9246-a1f29141949c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Mizuho’s Jordan Klein Named Bloom Energy His Top Long Idea for 2027. The Stock Has Already Surged 142% This Year",
-   "summary": "Fuel cell rivals are sinking while one stock soars on AI power demand, and a Mizuho analyst wants more exposure for 2027. Pelosi's household bought in, insiders sold, and one year-end detail could decide whether the rally holds.",
-   "link": "https://247wallst.com/investing/2026/12/28/mizuhos-jordan-klein-named-bloom-energy-his-top-long-idea-for-2027-the-stock-has-already-surged-142-this-year/?.tsrc=rss",
-   "time": "2026-12-28T14:50:40+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -3346,23 +3345,6 @@
     "U"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:b59cee83-bbda-3a01-b5c6-2785fbaa04ca",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MCD",
-   "title": "The Dogs of the Dow Buys the Dow’s 10 Highest Yielders Once a Year and Ignores Everything Else. Would That Pay a Retiree Enough on $300,000?",
-   "summary": "One pencil, one list, one move per year: a $300,000 nest egg gets split across the Dow's fattest dividend payers. But one of those high yields hides a warning sign, and the monthly check may not look like what a retiree expects.",
-   "link": "https://247wallst.com/personal-finance/2026/12/22/the-dogs-of-the-dow-buys-the-dows-10-highest-yielders-once-a-year-and-ignores-everything-else-would-that-pay-a-retiree-enough-on-300000/?.tsrc=rss",
-   "time": "2026-12-22T14:05:10+00:00",
-   "touches": [
-    "MCD"
-   ],
-   "tags": [
-    "capital"
-   ],
    "new": true
   },
   {
