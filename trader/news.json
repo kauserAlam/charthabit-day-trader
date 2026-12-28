@@ -1,7 +1,39 @@
 {
- "checked": "2026-12-28T20:51:54.445737+00:00",
+ "checked": "2026-12-28T21:07:33.500721+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:c0186f64-5b4c-3601-a21c-ca8167385206",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027",
+   "summary": "After winning the most recent round of the fight for the anti-obesity drugs market, Eli Lilly is getting ready to win the next round in 2027.",
+   "link": "https://www.fool.com/investing/2026/12/28/the-obesity-drug-race-just-got-reset-heres-where-lilly-novo-viking-and-pfizer-stand-heading-into-2027/?.tsrc=rss",
+   "time": "2026-12-28T20:50:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d76fc6fb-8898-3271-a691-96a63cf3b886",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
+   "summary": "If you asked me whether Apple (AAPL) is a premium business worth a premium price, I would say yes without hesitation. However, if you asked me whether I would buy the stock at its Christmas Eve closing price of $345.67, I might need a little more time to think about it. I have always admired the iPhone maker’s ability to remain relevant in an industry where technological advancements can render even the most successful products obsolete. What I find even more impressive is how the company has ma",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html?.tsrc=rss",
+   "time": "2026-12-28T20:49:00+00:00",
+   "touches": [
+    "AAPL",
+    "AMZN",
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:1795a0e5-f351-4a1c-886b-e682677a2ff1",
    "source": "Yahoo Finance",
@@ -685,21 +717,6 @@
    "new": true
   },
   {
-   "id": "rss:25d3cd68-77d9-3c95-9718-b1077f692e02",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
-   "summary": "Nvidia's Blackwell Chips Face New China Ban as Trump Clears Path for Tougher Export Rules",
-   "link": "https://finance.yahoo.com/technology/articles/nvidia-amd-micron-stocks-leads-181511186.html?.tsrc=rss",
-   "time": "2026-12-28T18:15:11+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:64d9c6e5-1639-3d82-9a5e-ba6581f489f3",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1309,21 +1326,6 @@
    "time": "2026-12-28T16:05:09+00:00",
    "touches": [
     "AAPL"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:b2058184-726d-3cc8-9043-d2c8aac1e077",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Prediction: This Will Be the Top-Performing AI Semiconductor Stock in 2027",
-   "summary": "Cerebras Systems is my pick to be the top-performing semiconductor stock in 2027.",
-   "link": "https://www.fool.com/investing/2026/12/28/prediction-this-will-be-the-top-performing-ai-semiconductor-stock-in-2027/?.tsrc=rss",
-   "time": "2026-12-28T16:05:02+00:00",
-   "touches": [
-    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -2134,22 +2136,6 @@
    "tags": [
     "people"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:49a2a394-d3f7-39e9-a161-0233d7e8dc78",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Mizuho’s Klein shares his top tech stock picks and avoids for 2027",
-   "summary": "Investing.com -- Mizuho TMT sector specialist Jordan Klein named his top stock idea for 2027 in a new note to clients, while warning that Nvidia (NASDAQ: NVDA), Apple (NASDAQ: AAPL) and Micron (NASDAQ: MU) are likely to lag early in the year.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-jordan-klein-shares-top-122404632.html?.tsrc=rss",
-   "time": "2026-12-28T12:24:04+00:00",
-   "touches": [
-    "AAPL",
-    "NVDA"
-   ],
-   "tags": [],
    "new": true
   },
   {

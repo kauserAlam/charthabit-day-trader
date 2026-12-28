@@ -696,7 +696,14 @@
      }
     ]
    },
-   "posted_at": "2026-12-28T14:57:33Z"
+   "posted_at": "2026-12-28T14:57:33Z",
+   "result": {
+    "outcome": "stop",
+    "exit_price": 589.43,
+    "exit_time": "10:05 AM",
+    "R": -1.0
+   },
+   "late": false
   },
   {
    "symbol": "CMCSA",
@@ -1393,7 +1400,15 @@
      }
     ]
    },
-   "posted_at": "2026-12-28T14:57:33Z"
+   "posted_at": "2026-12-28T14:57:33Z",
+   "result": {
+    "outcome": "close",
+    "exit_price": 27.53,
+    "exit_time": "3:55 PM",
+    "R": -0.44,
+    "complete": true
+   },
+   "late": false
   },
   {
    "symbol": "MCD",
@@ -2090,7 +2105,15 @@
      }
     ]
    },
-   "posted_at": "2026-12-28T14:57:33Z"
+   "posted_at": "2026-12-28T14:57:33Z",
+   "result": {
+    "outcome": "close",
+    "exit_price": 288.15,
+    "exit_time": "3:55 PM",
+    "R": 0.03,
+    "complete": true
+   },
+   "late": false
   },
   {
    "symbol": "NVDA",
@@ -2766,7 +2789,14 @@
      }
     ]
    },
-   "posted_at": "2026-12-28T15:13:54Z"
+   "posted_at": "2026-12-28T15:13:54Z",
+   "result": {
+    "outcome": "target",
+    "exit_price": 142.13,
+    "exit_time": "3:15 PM",
+    "R": 2.0
+   },
+   "late": false
   },
   {
    "symbol": "U",
@@ -3442,7 +3472,15 @@
      }
     ]
    },
-   "posted_at": "2026-12-28T15:13:54Z"
+   "posted_at": "2026-12-28T15:13:54Z",
+   "result": {
+    "outcome": "close",
+    "exit_price": 53.83,
+    "exit_time": "3:55 PM",
+    "R": 0.57,
+    "complete": true
+   },
+   "late": false
   },
   {
    "symbol": "CVX",
@@ -4125,7 +4163,16 @@
      }
     ]
    },
-   "posted_at": "2026-12-28T15:13:54Z"
+   "posted_at": "2026-12-28T15:13:54Z",
+   "result": {
+    "outcome": "close",
+    "exit_price": 212.82,
+    "exit_time": "3:55 PM",
+    "R": 1.34,
+    "complete": true
+   },
+   "late": false
   }
- ]
+ ],
+ "score_tries": 1
 }
