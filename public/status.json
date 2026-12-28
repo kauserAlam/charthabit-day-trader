@@ -1,18 +1,26 @@
 {
- "generated_at": "2026-12-28T01:28:16Z",
- "phase": "closed",
+ "generated_at": "2026-12-28T09:29:01Z",
+ "phase": "premarket",
  "ran": [
   {
    "job": "clock",
    "seconds": 0.1
   },
   {
+   "job": "daily",
+   "seconds": 112.9
+  },
+  {
    "job": "news",
-   "seconds": 4.0
+   "seconds": 8.1
+  },
+  {
+   "job": "earnings",
+   "seconds": 12.9
   },
   {
    "job": "congress",
-   "seconds": 0.3
+   "seconds": 0.2
   }
  ],
  "errors": []
