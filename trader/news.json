@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T20:17:09.340885+00:00",
+ "checked": "2026-12-28T20:20:26.646616+00:00",
  "moves": [],
  "items": [
   {
@@ -13,6 +13,21 @@
    "time": "2026-12-28T20:13:00+00:00",
    "touches": [
     "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5a2a73d4-c3f0-33b2-adb7-eb1c07e876be",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "QQQ",
+   "title": "Moving $500,000 From an S&P 500 Fund Into JEPQ at the End of 2022 Would Have Paid About $282,000 in Checks. The Cost So Far Is About $36,000",
+   "summary": "A retiree swapped his S&P 500 fund for a high-yield covered-call ETF and has banked a small fortune in monthly checks. Four years later, the real scorecard tells a different story, and the tax bill could make it worse.",
+   "link": "https://247wallst.com/personal-finance/2026/12/28/moving-500000-from-an-sp-500-fund-into-jepq-at-the-end-of-2022-would-have-paid-about-282000-in-checks-the-cost-so-far-is-about-36000/?.tsrc=rss",
+   "time": "2026-12-28T20:06:22+00:00",
+   "touches": [
+    "QQQ"
    ],
    "tags": [],
    "new": true
@@ -656,13 +671,12 @@
    "id": "rss:f46a6c49-278b-3deb-b7b5-2815590c389e",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
+   "ticker": "SPCX",
    "title": "‘Starship Will Enable Radical Breakthroughs in Understanding the Universe,’ Says Elon Musk. SpaceX Stock Has Surged 22% in a Month",
    "summary": "Elon Musk just predicted Starship will soon outlift the rest of Earth combined, and Wall Street is listening. Behind the rally sit chips, fuel cells, and a forecast that could make or break the next leg up.",
    "link": "https://247wallst.com/investing/2026/12/28/starship-will-enable-radical-breakthroughs-in-understanding-the-universe-says-elon-musk-spacex-stock-has-surged-22-in-a-month/?.tsrc=rss",
    "time": "2026-12-28T17:51:34+00:00",
    "touches": [
-    "NVDA",
     "SPCX"
    ],
    "tags": [
@@ -3068,21 +3082,6 @@
    "time": "2026-12-24T12:06:03+00:00",
    "touches": [
     "U"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:c2cedcb4-1906-31f2-bad3-3f7f71a1a72a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
-   "summary": "Tech ETFs are off their highs and underperforming the market right now.",
-   "link": "https://www.fool.com/investing/2026/12/24/ai-selloff-shockwaves-tech-etf-history-investors-do-this-1-thing-come-out-ahead/?.tsrc=rss",
-   "time": "2026-12-24T10:05:01+00:00",
-   "touches": [
-    "QQQ"
    ],
    "tags": [],
    "new": true
