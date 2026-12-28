@@ -1,16 +1,65 @@
 {
- "checked": "2026-12-28T14:30:31.354079+00:00",
+ "checked": "2026-12-28T14:48:58.519162+00:00",
  "moves": [],
  "items": [
   {
-   "id": "rss:e1095962-9511-37b7-ad3b-e2b3bbd5bb35",
+   "id": "rss:847b1a2c-a221-3c9c-84b1-92240a24c52f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "Russell 2000 Today: What Small-Cap Investors Need to Know at the Opening Bell",
+   "summary": "Small caps held up better than their larger peers this morning, yet one pressure point keeps tightening around smaller companies as 2026 closes. Which number on your holdings' balance sheets could matter most in 2027?",
+   "link": "https://247wallst.com/investing/2026/12/28/russell-2000-today-what-small-cap-investors-need-to-know-at-the-opening-bell/?.tsrc=rss",
+   "time": "2026-12-28T14:35:46+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:bd30691d-1520-3d03-98a2-a033e49c11d6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Inflation Could Fall To Near 2%. Buy Long Bonds?",
+   "summary": "The inflation number could fall to about 2% by May 2027, or below. That alone is a weak reason to buy long bonds. Most of the drop would be gasoline. A gallon cost $4.48 in May 2026 and $3.32 on December 21. Without food and energy, prices are still rising near 3% a year. Your plan should follow that number.",
+   "link": "https://www.trefis.com/stock/tip/articles/638129/inflation-could-drop-below-2-by-may-2027-should-you-buy-long-bonds/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T14:35:06+00:00",
+   "touches": [
+    "AMZN",
+    "MSFT",
+    "NVDA"
+   ],
+   "tags": [
+    "macro"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:d054cad6-e762-37fb-b747-acde2844ba42",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "WMT",
+   "title": "Diesel Fell $1.74. Does Walmart Stock Gain?",
+   "summary": "Diesel just got a lot cheaper, and nearly everything in your grocery cart rode in a truck. In September a gallon hit a record $6.53. By December 21 it was $4.79. So will you pay less at the store? And should you buy Walmart stock.",
+   "link": "https://www.trefis.com/stock/wmt/articles/638497/diesel-fell-1-74-a-gallon-your-grocery-bill-may-level-off-don-t-buy-walmart-stock-for-it/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T14:35:06+00:00",
+   "touches": [
+    "WMT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2d027b01-4ed2-3e08-9aee-1a49f967fa76",
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "NVDA",
-   "title": "Here's What $10,000 Invested in Anthropic Could Be Worth by 2030",
-   "summary": "Anthropic's growth rate could make it rise to an impressive level.",
-   "link": "https://www.fool.com/investing/2026/12/28/here-s-what-usd10-000-invested-in-anthropic-could-be-worth-by-2030/?.tsrc=rss",
-   "time": "2026-12-28T14:20:02+00:00",
+   "title": "Wall Street Expects CoreWeave Stock to Jump 58% by the End of 2027. Can It Really Deliver?",
+   "summary": "CoreWeave could witness a stunning turnaround in its fortunes in the New Year.",
+   "link": "https://www.fool.com/investing/2026/12/28/wall-street-expects-coreweave-stock-to-jump-58-by-the-end-of-2027-can-it-really-deliver/?.tsrc=rss",
+   "time": "2026-12-28T14:32:01+00:00",
    "touches": [
     "NVDA"
    ],
@@ -21,10 +70,26 @@
    "id": "rss:6cad1620-ad86-3169-b05d-511b9e4f61a6",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
+   "ticker": "AVGO",
    "title": "Not Nvidia. Not Broadcom. This Is the AI Chip Stock I Would Buy and Hold for the Next 10 Years",
    "summary": "Amazon's custom chip business already has a $25 billion-plus run rate and is growing at triple-digit rates.",
    "link": "https://www.fool.com/investing/2026/12/28/not-nvidia-not-broadcom-this-is-the-ai-chip-stock-i-would-buy-and-hold-for-the-next-10-years/?.tsrc=rss",
+   "time": "2026-12-28T14:20:02+00:00",
+   "touches": [
+    "AVGO",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e1095962-9511-37b7-ad3b-e2b3bbd5bb35",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Here's What $10,000 Invested in Anthropic Could Be Worth by 2030",
+   "summary": "Anthropic's growth rate could make it rise to an impressive level.",
+   "link": "https://www.fool.com/investing/2026/12/28/here-s-what-usd10-000-invested-in-anthropic-could-be-worth-by-2030/?.tsrc=rss",
    "time": "2026-12-28T14:20:02+00:00",
    "touches": [
     "NVDA"
@@ -532,8 +597,7 @@
    "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-sees-broadcom-winning-131841413.html?.tsrc=rss",
    "time": "2026-12-28T13:18:41+00:00",
    "touches": [
-    "AVGO",
-    "NVDA"
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -551,25 +615,6 @@
     "MSFT"
    ],
    "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:d25133cb-cb94-3b55-870f-07af87a2897f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Jensen Huang Is Back, BofA Slashed 36%, and I’m Still Buying Nvidia",
-   "summary": "A CEO resignation, an open board investigation, and a Wall Street price target cut have not stopped one retirement-minded investor from adding shares. The numbers behind that stubborn conviction tell a story the headlines keep missing.",
-   "link": "https://247wallst.com/investing/2026/12/28/jensen-huang-is-back-bofa-slashed-36-and-im-still-buying-nvidia/?.tsrc=rss",
-   "time": "2026-12-28T13:15:40+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "analyst",
-    "legal",
     "people"
    ],
    "new": true
@@ -1610,23 +1655,6 @@
    "new": true
   },
   {
-   "id": "rss:6726b50f-589f-355e-94de-ad1e2af907ac",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
-   "summary": "Steve Ballmer paid a record $2 billion for the Clippers in 2014. The NBA just sold a Las Vegas team with no players for $10.5 billion. Here is what the same money did in Microsoft stock, and what a retiree can take from it.",
-   "link": "https://247wallst.com/investing/2026/12/27/steve-ballmer-paid-a-record-2-billion-for-the-clippers-in-2014-and-said-it-doesnt-look-like-the-craziest-thing-ive-ever-acquired-the-nba-just-sold-a-las-vegas-team-for-10-5-billion-the-sam/?.tsrc=rss",
-   "time": "2026-12-27T22:23:00+00:00",
-   "touches": [
-    "MSFT"
-   ],
-   "tags": [
-    "deal"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:be15aa34-3791-3701-ace6-8ecb06db1bcf",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1763,23 +1791,6 @@
    "time": "2026-12-27T19:21:00+00:00",
    "touches": [
     "AAPL"
-   ],
-   "tags": [
-    "capital"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:b5cdaca4-5df8-3906-b543-a4f4d2a56e9f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "5 Smartest Consumer Stocks to Buy as Tech Stocks Stumble",
-   "summary": "Technology stocks are facing mounting pressure from elevated valuations, profit-taking, and growing concerns about whether massive AI investments will generate sufficient returns. But as investors reconsider their exposure to high-growth technology companies, established consumer businesses offering attractive valuations and resilient fundamentals are gaining attention. Unlike technology companies, whose valuations often depend on future growth expectations, […]",
-   "link": "https://finance.yahoo.com/news/5-smartest-consumer-stocks-buy-191609991.html?.tsrc=rss",
-   "time": "2026-12-27T19:16:09+00:00",
-   "touches": [
-    "AMZN"
    ],
    "tags": [
     "capital"
@@ -2039,23 +2050,6 @@
     "AVGO"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:35588686-ee4e-3a85-b02c-22ab7e52bc76",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Broadcom Stock and 2 AI Chip Picks Riding The Next Hardware Buildout",
-   "summary": "AI hardware has moved from buzzword to real capital spending, just as global trade rules are being rewritten by courts, tariffs and fragile truces. That mix of stronger merchandise trade forecasts and shifting protectionism is creating winners and complicating life for others. This article walks through three large, financially solid stocks from an AI Hardware and Semiconductor Beneficiaries screener that appear exposed to these cross currents, and explains how the same headlines can shape...",
-   "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-stock-2-ai-chip-150837510.html?.tsrc=rss",
-   "time": "2026-12-27T15:08:37+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "macro"
-   ],
    "new": true
   },
   {
@@ -2365,21 +2359,6 @@
    "new": true
   },
   {
-   "id": "rss:e920e85b-9342-3f16-9c0f-8586aaedcfa6",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "5 Stocks That Historically Rally After Christmas",
-   "summary": "We analyzed 15 years of data across 434 S&P 500 stocks to identify five that often rally after Christmas and assess their chances heading into 2027.",
-   "link": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "time": "2026-12-25T16:32:57+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:c285d21f-fc3c-37c0-8b3d-2c968c7d2af3",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2484,23 +2463,6 @@
     "WMT"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:a9c5ea24-3745-307d-971e-fce1147d0e08",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "WMT",
-   "title": "Beloved toy retailer's comeback draws cheers from billionaire twins",
-   "summary": "Winklevoss twins cheer on as a once-bankrupt toy retailer stages comeback.",
-   "link": "https://www.thestreet.com/crypto/retail/beloved-toy-retailers-comeback-draws-cheers-from-billionaire-twins?.tsrc=rss",
-   "time": "2026-12-24T20:00:00+00:00",
-   "touches": [
-    "WMT"
-   ],
-   "tags": [
-    "risk"
-   ],
    "new": true
   },
   {
