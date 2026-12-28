@@ -1,7 +1,38 @@
 {
- "checked": "2026-12-28T19:07:49.188347+00:00",
+ "checked": "2026-12-28T19:23:26.323996+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:3a6375f8-2388-4773-a61b-281f7a9ce6fb",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Disney's healthcare cuts expose a growing nightmare for American workers",
+   "summary": "Disney and other big companies could be running a big risk on cutting back healthcare.",
+   "link": "https://finance.yahoo.com/markets/article/disneys-healthcare-cuts-expose-a-growing-nightmare-for-american-workers-191527667.html?.tsrc=rss",
+   "time": "2026-12-28T19:15:27+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:37cec7ab-4aac-3a53-8bd4-633a06ae327c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Amazon Has 285 Ways to Get to Orbit",
+   "summary": "Amazon has launched 18 rockets to orbit carrying Leo satellites. 18 down, 285 to go.",
+   "link": "https://www.fool.com/investing/2026/12/28/amazon-has-285-ways-to-get-to-orbit/?.tsrc=rss",
+   "time": "2026-12-28T19:05:01+00:00",
+   "touches": [
+    "AMZN",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:3b0c127c-2128-3f85-a6fb-d7d08d187bdb",
    "source": "Yahoo Finance",
@@ -40,7 +71,7 @@
    "kind": "headline",
    "ticker": "SPCX",
    "title": "Rocket Lab Is Down 23% This Year Even After Winning FCC Approval for Its $8 Billion Iridium Deal. Can RKLB Hit $100 by 2029?",
-   "summary": "A year of record growth hasn't translated into gains for Rocket Lab (NASDAQ:RKLB) shareholders. Rocket Lab stock trades at $53.79 this afternoon, down 23% year to date (YTD). The shares are off 4.7% from the prior close as tech and space stocks fall after the U.S. strike on Cuba. That slump came even as the […]",
+   "summary": "Regulators cleared the biggest deal in Rocket Lab's history, yet investors still headed for the exits. A delayed rocket, a cash-hungry build-out, and a split Wall Street now decide whether the stock can climb back to triple digits.",
    "link": "https://247wallst.com/investing/2026/12/28/rocket-lab-is-down-23-this-year-even-after-winning-fcc-approval-for-its-8-billion-iridium-deal-can-rklb-hit-100-by-2029/?.tsrc=rss",
    "time": "2026-12-28T18:53:39+00:00",
    "touches": [
@@ -1313,21 +1344,6 @@
    "new": true
   },
   {
-   "id": "rss:83243902-9a8f-349e-be47-a9c0510a7c42",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Generac Stock At $240: Is The Storm A Reason?",
-   "summary": "Generac makes the generator that keeps your lights on when the power fails. On Thursday, December 24, a storm knocked out power across wide parts of the country. Generac stock rose 6.4% to $239.55.",
-   "link": "https://www.trefis.com/stock/gnrc/articles/638576/should-you-buy-generac-stock-at-240-after-the-storm/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T15:15:05+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:96c13d37-410f-310e-b035-1acb506aa887",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1353,7 +1369,6 @@
    "time": "2026-12-28T15:13:28+00:00",
    "touches": [
     "AAPL",
-    "AMZN",
     "CVX",
     "META"
    ],
@@ -1541,21 +1556,6 @@
    "time": "2026-12-28T14:50:05+00:00",
    "touches": [
     "BRK.B"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:42650957-75a4-32aa-98fe-0136b389cd1f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Your Child May Own $310 Of SpaceX. Buy More?",
-   "summary": "Your child may now own two SpaceX shares, worth $310. SpaceX and Elon Musk gave them, free, to over nine million children. They sit in Trump Accounts, investment accounts the government opens for kids. Most families still haven't claimed theirs.",
-   "link": "https://www.trefis.com/stock/spcx/articles/637836/your-child-may-own-310-of-spacex-buy-more/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T14:50:05+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
