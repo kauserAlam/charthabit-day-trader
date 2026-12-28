@@ -1,7 +1,42 @@
 {
- "checked": "2026-12-28T13:32:53.561478+00:00",
+ "checked": "2026-12-28T13:48:23.358835+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:1582baf2-94f3-47f7-a2db-f300b4861319",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "In 2027, we'll become bot bosses",
+   "summary": "AI agents will become more ubiquitous in 2027.",
+   "link": "https://finance.yahoo.com/technology/article/in-2027-well-become-bot-bosses-134035945.html?.tsrc=rss",
+   "time": "2026-12-28T13:40:35+00:00",
+   "touches": [
+    "AAPL",
+    "META",
+    "MSFT",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:ee09ed00-5ea4-36c2-a71e-2e3c121e1a98",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Quantum X Labs Announces a U.S. Patent Allowance for Its Exclusively Licensed Core AI-Powered Quantum Error Correction Decoder, Following Benchmark Results on Data from Multiple Quantum Hardware Platforms",
+   "summary": "The exclusively licensed patent was granted a U.S. patent allowance strengthening Quantum X Labs’ intellectual property position following its decoder’s achievement of the lowest observed logical error rates among the decoders evaluated in the Company’s comparative benchmark using NVIDIA CUDA-Q and experimental data from Google quantum hardware. TEL AVIV, Israel, Dec. 28, 2026 (GLOBE NEWSWIRE) -- Quantum X Labs Inc. (NASDAQ: QXL) (“Quantum X Labs” or the “Company”), a leading quantum technology",
+   "link": "https://finance.yahoo.com/technology/ai/articles/quantum-x-labs-announces-u-133200184.html?.tsrc=rss",
+   "time": "2026-12-28T13:32:00+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
   {
    "id": "rss:8dfe277b-59f6-3bb0-9e4c-16bcfa3b4c08",
    "source": "Yahoo Finance",
@@ -26,7 +61,7 @@
    "kind": "headline",
    "ticker": "SPY",
    "title": "4 S&P 500 Financial Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
-   "summary": "The S&P 500, tracked by the SPDR S&P 500 ETF Trust (NYSEARCA:SPY), gained 7.95% in 2026 through late December. Four of the largest dividend-paying financial stocks in the index finished well behind it, and all four were down for the year. Wells Fargo (NYSE:WFC) fell 13.31%, Bank of America (NYSE:BAC) lost 11.92%, Goldman Sachs (NYSE:GS) […]",
+   "summary": "While the S&P 500 climbed, four banking giants with growing dividends slid backward, each stumbling for a different reason. Each also holds a named 2027 catalyst, but only one looks like it can deliver the comeback.",
    "link": "https://247wallst.com/investing/2026/12/28/4-sp-500-financial-dividend-stocks-that-struggled-in-2026-and-can-rebound-in-2027/?.tsrc=rss",
    "time": "2026-12-28T13:23:01+00:00",
    "touches": [
@@ -402,6 +437,21 @@
    "new": true
   },
   {
+   "id": "rss:68d514be-4917-334a-8202-28867302ea6b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "TSLA",
+   "title": "Europe's EV Market Heating Up: 4 Automakers to Watch in 2027",
+   "summary": "Europe's EV race heats up as Tesla, BYD, Stellantis and Volkswagen vie for buyers. See what's driving growth heading into 2027.",
+   "link": "https://finance.yahoo.com/energy/articles/europes-ev-market-heating-4-124300347.html?.tsrc=rss",
+   "time": "2026-12-28T12:43:00+00:00",
+   "touches": [
+    "TSLA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:37f77b3f-f10f-32d9-97f5-a016adcb971c",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -564,6 +614,21 @@
    "new": true
   },
   {
+   "id": "rss:63735efe-af4e-374d-a26b-ba0bf2590aa9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "WMT",
+   "title": "Can Walmart Sustain Double-Digit Digital Incremental Margins in 2027?",
+   "summary": "Walmart's digital incremental margins top 12% in Q3 FY27. Can advertising growth and fulfillment efficiencies sustain double-digit profitability?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-sustain-double-digit-digital-121800273.html?.tsrc=rss",
+   "time": "2026-12-28T12:18:00+00:00",
+   "touches": [
+    "WMT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:903084e6-2e0d-343c-ae02-e563ed1a25c7",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -576,38 +641,6 @@
     "TSLA"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:4012c0cd-0265-3b59-9d84-10e595b3a113",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Nvidia Stock Falls as Singapore Charges Former Customer in $162 Million Chip Case",
-   "summary": "Singapore's $162 Million Nvidia Chip Case Puts Megaspeed Under Criminal Charges",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-falls-singapore-charges-121553427.html?.tsrc=rss",
-   "time": "2026-12-28T12:15:53+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:c6ea35c1-d9bd-320e-ba85-d63770f0c82c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Nvidia Chip Probe Widens Over $162 Million Server Transfers",
-   "summary": "Singapore authorities have charged a seventh company in an ongoing investigation.",
-   "link": "https://finance.yahoo.com/technology/articles/nvidia-chip-probe-widens-over-121153812.html?.tsrc=rss",
-   "time": "2026-12-28T12:11:53+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "legal"
-   ],
    "new": true
   },
   {
@@ -1582,23 +1615,6 @@
    "new": true
   },
   {
-   "id": "rss:9660d3fb-d80b-3c4d-9274-fe0abfe1b31a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "Vodafone cyber attack: What to do if your personal data is stolen by hackers",
-   "summary": "Cyber attacks are becoming a regular occurrence – here’s some expert advice on what to do if your data is affected",
-   "link": "https://www.independent.co.uk/tech/vodafone-cyber-attack-data-breach-email-b3108844.html?.tsrc=rss",
-   "time": "2026-12-27T16:54:19+00:00",
-   "touches": [
-    "MSFT"
-   ],
-   "tags": [
-    "risk"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:cf4ea0d5-40e0-38ae-bc8e-f788347457e5",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1804,23 +1820,6 @@
    "new": true
   },
   {
-   "id": "rss:ac3bc5e6-1446-3833-bc95-3064e9e8ddba",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "AMD Fell 6.2% in a Week on New Chip Curbs. Its $17 Billion Forecast Is the Real Test",
-   "summary": "Key TakeawaysAMD stock fell 6. 2% last week after Congress passed tougher chip export curbs, yet it’s still up 115.",
-   "link": "https://www.tikr.com/blog/amd-fell-6-2-in-a-week-on-new-chip-curbs-its-17-billion-forecast-is-the-real-test?ref=yahoofinance&tlnk=yf-261227-2426fcv4&.tsrc=rss",
-   "time": "2026-12-27T15:20:09+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:35588686-ee4e-3a85-b02c-22ab7e52bc76",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1915,21 +1914,6 @@
    "new": true
   },
   {
-   "id": "rss:57958a01-3032-3305-83a9-5b5196a194b0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Wall Street Billionaire Sees 25x Upside for SpaceX Stock",
-   "summary": "Billionaire Ron Baron sees SpaceX stock rising 25x in 10 years. His own firm has $21.9 billion riding on the company.",
-   "link": "https://beincrypto.com/ron-baron-spacex-stock-25x-upside/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "time": "2026-12-27T13:46:52+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:0f328f87-0328-3851-992c-a7c37850f5a9",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1940,21 +1924,6 @@
    "time": "2026-12-27T13:20:17+00:00",
    "touches": [
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:b70c33e3-9c8a-3e59-ac3c-f90df6b4b4e7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Trump’s Energy Department Moves to Block Risky Foreign Grid Batteries and Inverters. That’s Good News for Tesla and GE Vernova",
-   "summary": "Key TakeawaysOn Dec. 23, the Energy Department proposed a rule that would let it block purchases of foreign-made inverters, batteries, transformers and grid software that it considers a security risk.",
-   "link": "https://www.tikr.com/blog/trumps-energy-department-moves-to-block-risky-foreign-grid-batteries-and-inverters-thats-good-news-for-tesla-and-ge-vernova?ref=yahoofinance&tlnk=yf-261227-hwh8w9h8&.tsrc=rss",
-   "time": "2026-12-27T13:10:10+00:00",
-   "touches": [
-    "TSLA"
    ],
    "tags": [],
    "new": true
@@ -2109,23 +2078,6 @@
     "SPY"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e38fcf20-eae1-3ead-a4c0-7a2e00400761",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "SCHD Doesn’t Own Apple or Nvidia. Fidelity’s High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
-   "summary": "Retirees love SCHD for its steady payers, yet one lesser-known dividend fund quietly holds the market's biggest tech names and paid off over five years. Before switching, weigh the fee, the swings, and one surprising twist in the long-term record.",
-   "link": "https://247wallst.com/investing/etf/2026/12/26/schd-doesnt-own-apple-or-nvidia-fidelitys-high-dividend-etf-owns-both-yields-about-3-and-has-averaged-nearly-13-a-year-since-2016/?.tsrc=rss",
-   "time": "2026-12-26T17:33:15+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [
-    "capital"
-   ],
    "new": true
   },
   {
@@ -2563,23 +2515,6 @@
    ],
    "tags": [
     "macro"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:3ec99817-4b6f-3c86-a726-664f4613d0bb",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "WMT",
-   "title": "Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime “Dark Patterns”",
-   "summary": "An anonymous investor wants Delaware's Court of Chancery to open Amazon's internal files, and the target is Bezos's stock sales. The records demand revisits a $2.5 billion Prime settlement and asks what executives knew while the shares kept selling.",
-   "link": "https://247wallst.com/investing/2026/12/24/shareholder-lawsuit-alleges-jeff-bezos-sold-nearly-37-billion-of-amazon-stock-at-prices-inflated-by-prime-dark-patterns/?.tsrc=rss",
-   "time": "2026-12-24T12:37:08+00:00",
-   "touches": [
-    "WMT"
-   ],
-   "tags": [
-    "legal"
    ],
    "new": true
   },
