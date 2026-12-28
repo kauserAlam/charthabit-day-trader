@@ -1,7 +1,41 @@
 {
- "checked": "2026-12-28T17:39:21.434372+00:00",
+ "checked": "2026-12-28T17:50:03.870995+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:9bb69fd9-9ae8-3254-a914-16d184ad0889",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "2 \"Magnificent Seven\" Stocks to Buy Hand Over Fist in 2027",
+   "summary": "The seven megacaps have not been so magnificent lately, but these two should outperform in 2027.",
+   "link": "https://www.fool.com/investing/2026/12/28/2-magnificent-seven-stocks-to-buy-hand-over-fist-in-2027/?.tsrc=rss",
+   "time": "2026-12-28T17:35:01+00:00",
+   "touches": [
+    "AMZN",
+    "META",
+    "NVDA"
+   ],
+   "tags": [
+    "analyst"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:f40378a1-67eb-3c2b-bba4-01da9e3417d0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Michael Burry sees 2 red flags behind your Netflix bill",
+   "summary": "Price increases have become a bigger part of the plan, and he worries about what the streaming company tries next.",
+   "link": "https://www.thestreet.com/investing/michael-burry-netflix-red-flags?.tsrc=rss",
+   "time": "2026-12-28T17:33:00+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:f27e6807-1841-3df0-b6f6-758f10c6db44",
    "source": "Yahoo Finance",
@@ -253,6 +287,39 @@
    "new": true
   },
   {
+   "id": "rss:05508b21-7eb7-3584-bbde-a6237e25d7f6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Cisco's Networking Growth Accelerates: Can it Beat ANET & NVDA?",
+   "summary": "CSCO's AI networking momentum accelerates on hyperscaler demand, Silicon One adoption and enterprise upgrades.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ciscos-networking-growth-accelerates-beat-164000510.html?.tsrc=rss",
+   "time": "2026-12-28T16:40:00+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "analyst"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:6c5e3c3c-2617-3816-8055-0e51d5bd10cd",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "META's Advertising Growth Accelerates: Can GOOGL and AMZN Slow it?",
+   "summary": "Meta's AI-powered advertising tools, rising user engagement and creator-led campaigns are fueling growth, but can it sustain momentum against Alphabet and Amazon?",
+   "link": "https://finance.yahoo.com/media-advertising/articles/metas-advertising-growth-accelerates-googl-163900077.html?.tsrc=rss",
+   "time": "2026-12-28T16:39:00+00:00",
+   "touches": [
+    "AMZN",
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:9b80b237-484c-3367-b68d-3f02dfb7ddff",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -319,39 +386,6 @@
    "new": true
   },
   {
-   "id": "rss:c24a2966-9dda-39ca-96c0-15d4856a180c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Nvidia Stock Is Down 24%. Sell By Dec 31?",
-   "summary": "Say you put $100,000 into Nvidia stock at the end of last year. By December 24 it was worth about $76,050. Sell by Thursday, December 31, and that loss can cut the tax on your other gains for 2026.",
-   "link": "https://www.trefis.com/stock/nvda/articles/638053/nvidia-stock-is-down-24-sell-by-dec-31/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T16:20:06+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:3c2e9a44-7dc7-3cb0-ac5a-fc3304681a32",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "3 Things To Watch This Week: A $5,600 Nvidia Tax Break, Taiwan And The Fed",
-   "summary": "This week brings a Taiwan scare on Monday, the Fed's meeting notes on Wednesday and the year's last tax deadline on Thursday. Past Taiwan scares passed and Fed notes rarely moved stocks much, so the tax date is the one you can act on. On $100,000 put into Nvidia as 2026 began, selling by Thursday could put off about $5,600 of tax on your other gains.",
-   "link": "https://www.trefis.com/stock/spy/articles/638899/3-things-to-watch-this-week-a-5-600-nvidia-tax-break-taiwan-and-the-fed/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T16:20:06+00:00",
-   "touches": [
-    "NVDA",
-    "SPY"
-   ],
-   "tags": [
-    "macro"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:38f9dd10-c1a9-3e02-9c1a-e38fe0ca26c0",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -364,6 +398,23 @@
     "SPY"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:3c2e9a44-7dc7-3cb0-ac5a-fc3304681a32",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "3 Things To Watch This Week: A $5,600 Nvidia Tax Break, Taiwan And The Fed",
+   "summary": "This week brings a Taiwan scare on Monday, the Fed's meeting notes on Wednesday and the year's last tax deadline on Thursday. Past Taiwan scares passed and Fed notes rarely moved stocks much, so the tax date is the one you can act on. On $100,000 put into Nvidia as 2026 began, selling by Thursday could put off about $5,600 of tax on your other gains.",
+   "link": "https://www.trefis.com/stock/spy/articles/638899/3-things-to-watch-this-week-a-5-600-nvidia-tax-break-taiwan-and-the-fed/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T16:20:06+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [
+    "macro"
+   ],
    "new": true
   },
   {
@@ -1776,23 +1827,6 @@
    "new": true
   },
   {
-   "id": "rss:499535e4-8277-33af-89fe-f1eaa407d3d2",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Marvell Is Up 89% in 2026 and Has 38 Buy Ratings With No Sells. Is There Still Room to Run?",
-   "summary": "Marvell has rebounded sharply from its autumn slide, and analysts are nearly unanimous, yet the stock still sits far below its peak. One pending deal and shrinking margins could decide whether the AI chipmaker's rally keeps going or stalls.",
-   "link": "https://247wallst.com/investing/2026/12/28/marvell-is-up-89-in-2026-and-has-38-buy-ratings-with-no-sells-is-there-still-room-to-run/?.tsrc=rss",
-   "time": "2026-12-28T12:47:38+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "deal"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:29f3919f-c1d9-3e64-a30d-7fc32bef0d0f",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1895,33 +1929,15 @@
    "id": "rss:bacb8e0b-b0dd-3637-8d33-ad5f2ac6cd8f",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "SPCX",
    "title": "Musk: Grok’s Training Speed Is Up “~50X Since June,” “Albeit From a Weak Base.” Can Anthropic Stay Ahead?",
    "summary": "Key TakeawaysElon Musk said on X that the calendar time SpaceX needs to train a Grok model has improved about 50x since June, “albeit from a weak base. ”Faster training lets SpaceX try new Grok models far more often, which is how a late entrant can close the gap with Anthropic.",
    "link": "https://www.tikr.com/blog/musk-groks-training-speed-is-up-50x-since-june-albeit-from-a-weak-base-can-anthropic-stay-ahead?ref=yahoofinance&tlnk=yf-261228-r8x4jgxf&.tsrc=rss",
    "time": "2026-12-28T12:20:31+00:00",
    "touches": [
-    "AMZN",
     "SPCX"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:aa3b8981-0fd3-381a-bba7-36af95bf1d24",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Prediction: Vistra's Amazon Deal Could Start Changing the Story in 2027.",
-   "summary": "A long-term customer that helps finance new reactors could change how Wall Street values this power producer's nuclear assets.",
-   "link": "https://www.fool.com/investing/2026/12/28/prediction-vistras-amazon-deal-could-start-changing-the-story-in-2027/?.tsrc=rss",
-   "time": "2026-12-28T12:20:02+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [
-    "deal"
-   ],
    "new": true
   },
   {
@@ -2010,21 +2026,6 @@
    "time": "2026-12-28T11:20:02+00:00",
    "touches": [
     "AAPL",
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:dd6700c2-ca89-3af9-a3ba-315126dda48e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Bad News for Anthropic: The Top 20 Models Are Interchangeable for Companies, per Kai-Fu Lee",
-   "summary": "Key Takeaways01. ai founder Kai-Fu Lee said the top 20 AI models are interchangeable for companies and told them to keep their data away from Anthropic’s and OpenAI’s apps.",
-   "link": "https://www.tikr.com/blog/bad-news-for-anthropic-the-top-20-models-are-interchangeable-for-companies-per-kai-fu-lee?ref=yahoofinance&tlnk=yf-261228-9ggp8r8r&.tsrc=rss",
-   "time": "2026-12-28T11:06:52+00:00",
-   "touches": [
     "META"
    ],
    "tags": [],
@@ -2187,21 +2188,6 @@
    "time": "2026-12-28T06:10:00+00:00",
    "touches": [
     "CVX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5557fee0-bdcb-3c51-9494-2377ee3f0667",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Could SpaceX Stock Repeat Facebook's IPO Success? Here's What a $10,000 Investment Could Be Worth by 2031.",
-   "summary": "Based on Meta's stock price performance after its IPO, a $10,000 investment in SpaceX may be worth the risk, but it could take a few years to see a return.",
-   "link": "https://www.fool.com/investing/2026/12/27/could-spacex-stock-repeat-facebook-s-ipo-success-here-s-what-a-usd10-000-investment-could-be-worth-by-2031/?.tsrc=rss",
-   "time": "2026-12-28T02:50:02+00:00",
-   "touches": [
-    "META"
    ],
    "tags": [],
    "new": true
