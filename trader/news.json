@@ -1,7 +1,22 @@
 {
- "checked": "2026-12-28T20:20:26.646616+00:00",
+ "checked": "2026-12-28T20:35:55.184745+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:2064824a-0107-360d-8fef-64164b47efa0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Why Dell Stock Took a Hit on Monday",
+   "summary": "Pending legislation weighed on the computer and AI specialist.",
+   "link": "https://www.fool.com/investing/2026/12/28/why-dell-stock-took-a-hit-on-monday/?.tsrc=rss",
+   "time": "2026-12-28T20:16:25+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:66002cad-3386-3b51-bbab-bd34d4678cea",
    "source": "Yahoo Finance",
@@ -15,6 +30,40 @@
     "NVDA"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e379cf94-d20e-3a8b-87fc-67de635bf03d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "What Does Broadcom (AVGO) Joining AI Infrastructure Talks Mean As Debt Risk Rises?",
+   "summary": "Broadcom (NasdaqGS:AVGO) joined Digital Infrastructure World and the Open Compute Project Foundation on a new collaboration focused on megawatt scale AI infrastructure deployments. The partnership involves Broadcom contributing networking and connectivity expertise to help define reference designs for large scale AI data center builds. Credit default swap contracts tied to debt issued by AI focused hyperscalers including Broadcom linked borrowers recorded a record surge in recent...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/does-broadcom-avgo-joining-ai-200740597.html?.tsrc=rss",
+   "time": "2026-12-28T20:07:40+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [
+    "risk"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:94bfc8e3-1ac8-3f09-b24a-41712af84f98",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "How Data Center Power Deals Will Impact Bloom Energy Stock",
+   "summary": "Bloom Energy has been highlighted by several research firms as a key equipment supplier for on-site data center power, including potential fuel cell deployments tied to SpaceX’s planned multi-gigawatt computing campuses and broader AI infrastructure buildouts. The combination of stronger recent earnings, raised operating guidance, and a large funding backstop from Brookfield positions Bloom Energy to pursue sizable data center power projects that could test how effectively it scales...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/data-center-power-deals-impact-200702520.html?.tsrc=rss",
+   "time": "2026-12-28T20:07:02+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "earnings"
+   ],
    "new": true
   },
   {
@@ -661,8 +710,7 @@
    "link": "https://247wallst.com/investing/2026/12/28/cathie-woods-flagship-ark-fund-boosted-its-taiwan-semiconductor-stake-29-in-two-weeks-the-stock-is-up-15-this-year/?.tsrc=rss",
    "time": "2026-12-28T17:52:21+00:00",
    "touches": [
-    "AVGO",
-    "NVDA"
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -1436,8 +1484,7 @@
    "link": "https://www.tikr.com/blog/musk-grok-3-6t-just-a-few-days-in-will-clearly-be-much-better-than-1-8t-can-alphabet-stay-ahead?ref=yahoofinance&tlnk=yf-261228-6hc4hwfg&.tsrc=rss",
    "time": "2026-12-28T15:26:59+00:00",
    "touches": [
-    "AVGO",
-    "SPCX"
+    "AVGO"
    ],
    "tags": [
     "people"
@@ -1580,24 +1627,6 @@
     "AVGO"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:6a1da98d-9106-3f74-8fbc-2505c412451e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance",
-   "summary": "Broadcom recently expanded its TrueSource Data Services with continuous security capabilities for Postgres, DocumentDB, MySQL, Valkey, and RabbitMQ, including automated CVE scanning, frontier AI vulnerability testing, PQC enabled containers, and bulk patching across hybrid Kubernetes environments. The upgraded TrueSource platform links Broadcom’s long-standing involvement in core open source projects with enterprise-grade AI driven security workflows, tightening the link between its software...",
-   "link": "https://finance.yahoo.com/technology/ai/articles/investors-may-respond-broadcom-avgo-150925446.html?.tsrc=rss",
-   "time": "2026-12-28T15:09:25+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "earnings",
-    "analyst"
-   ],
    "new": true
   },
   {
@@ -2778,6 +2807,23 @@
    ],
    "tags": [
     "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:532068fd-5c79-3386-a02c-a3666bbcef0a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "McDonald’s (MCD) Stock Could Be 29% Overvalued Despite Upgrade Pushback",
+   "summary": "McDonald's has posted a 5 year gain of 20.9%, yet the recent share price drift and fresh headlines around its ecosystem raise a simple question for investors. Is the current US$287.03 price tag aligned with the cash flows the business is producing and expected to generate over time. Over 5 years, McDonald's has returned 20.9%, which puts real pressure on the cash flow story to justify how much value has already been pulled forward. Franchisees pushing back against costly restaurant upgrades...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonald-mcd-stock-could-29-210714418.html?.tsrc=rss",
+   "time": "2026-12-25T21:07:14+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [
+    "analyst"
    ],
    "new": true
   },
