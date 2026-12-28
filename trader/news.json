@@ -1,7 +1,72 @@
 {
- "checked": "2026-12-28T18:51:55.270588+00:00",
+ "checked": "2026-12-28T19:07:49.188347+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:3b0c127c-2128-3f85-a6fb-d7d08d187bdb",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia ‘Counted Every One’ of Its GPUs",
+   "summary": "Singapore charged Megaspeed International on Monday with conspiring to illegally transfer nearly $162 million worth of servers containing Nvidia (NASDAQ:NVDA) chips between two local companies. Two months ago, Nvidia CEO Jensen Huang said his company had counted every GPU Megaspeed...",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64462382/nvidia-megaspeed-singapore-server-charges?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "time": "2026-12-28T19:00:12+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:7d4d2a5b-ddf8-3984-a553-dcf945282119",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Odds of Elon Musk Launching Grok 4.8 Tuesday Surge From 5% to 81% After ‘Leak’ on X",
+   "summary": "An anonymous X account that correctly called three AI launches on the day they happened says Elon Musk’s next Grok model will arrive Tuesday. \"the new grok model releasing tomorrow is going to be a pleasant year end surprise. AA...",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64462248/grok-48-launch-odds-leak?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "time": "2026-12-28T18:57:38+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9ef0348f-4739-39b1-b357-b926781c85b4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Rocket Lab Is Down 23% This Year Even After Winning FCC Approval for Its $8 Billion Iridium Deal. Can RKLB Hit $100 by 2029?",
+   "summary": "A year of record growth hasn't translated into gains for Rocket Lab (NASDAQ:RKLB) shareholders. Rocket Lab stock trades at $53.79 this afternoon, down 23% year to date (YTD). The shares are off 4.7% from the prior close as tech and space stocks fall after the U.S. strike on Cuba. That slump came even as the […]",
+   "link": "https://247wallst.com/investing/2026/12/28/rocket-lab-is-down-23-this-year-even-after-winning-fcc-approval-for-its-8-billion-iridium-deal-can-rklb-hit-100-by-2029/?.tsrc=rss",
+   "time": "2026-12-28T18:53:39+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "deal",
+    "regulatory"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:f951b218-8024-3d28-86f2-15b2058bc156",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Prediction: A $10,000 Investment in Broadcom Stock Will Be Worth This Much by Year-End 2027",
+   "summary": "Broadcom has big upside potential heading into 2027.",
+   "link": "https://www.fool.com/investing/2026/12/28/prediction-a-usd10-000-investment-in-broadcom-stock-will-be-worth-this-much-by-year-end-2027/?.tsrc=rss",
+   "time": "2026-12-28T18:50:02+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:32ebce95-bb36-4a3d-8926-58c9b4cb6e8d",
    "source": "Yahoo Finance",
@@ -14,6 +79,21 @@
    "touches": [
     "META",
     "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:474e21f3-c2ca-3b6c-a8d8-1fde6043fca7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "Warren Buffett’s kids now steer a $160 billion Berkshire stake",
+   "summary": "A new SEC filing shows who controls Berkshire’s votes now, and how quickly that could change.",
+   "link": "https://www.thestreet.com/investing/warren-buffetts-kids-now-steer-a-160-billion-berkshire-stake?.tsrc=rss",
+   "time": "2026-12-28T18:47:00+00:00",
+   "touches": [
+    "BRK.B"
    ],
    "tags": [],
    "new": true
@@ -582,8 +662,7 @@
    "touches": [
     "AAPL",
     "AMZN",
-    "META",
-    "NVDA"
+    "META"
    ],
    "tags": [],
    "new": true
@@ -1482,21 +1561,6 @@
    "new": true
   },
   {
-   "id": "rss:3a2dce36-f731-320a-b839-20fd6fc233f7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "‘A Weaker NVIDIA Is Good for Broadcom, and Makes Near-Term Hypergrowth More Likely,’ Says Michael Burry. Broadcom Has Soared 32% in a Month",
-   "summary": "The investor who bet against the housing market now sees opportunity in a rival's stumble. Michael Burry's new Broadcom thesis hinges on custom chips, but vendor financing and insider selling give the bears real ammunition.",
-   "link": "https://247wallst.com/investing/2026/12/28/a-weaker-nvidia-is-good-for-broadcom-and-makes-near-term-hypergrowth-more-likely-says-michael-burry-broadcom-has-soared-32-in-a-month/?.tsrc=rss",
-   "time": "2026-12-28T14:48:51+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:846acf0d-4837-3f48-ae8e-fcfe65c71719",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1816,36 +1880,6 @@
    "tags": [
     "capital"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:22bdde71-b362-317f-997b-f1c8ea79e91e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Rocket Lab Closes 2026 at “100% Mission Success” With a Record 26 Electron Launches. Now Neutron Has to Deliver",
-   "summary": "Key TakeawaysRocket Lab finished 2026 with a record 26 Electron launches and no failures. The clean year shows Rocket Lab can execute.",
-   "link": "https://www.tikr.com/blog/rocket-lab-closes-2026-at-100-mission-success-with-a-record-26-electron-launches-now-neutron-has-to-deliver?ref=yahoofinance&tlnk=yf-261228-6r64pvq8&.tsrc=rss",
-   "time": "2026-12-28T13:20:33+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:11586b00-cd40-3ea6-a50f-8f29df22f085",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Elon Musk Expands SpaceX's $2.8 Billion Stock Giveaway to Millions More American Children",
-   "summary": "Elon Musk Says SpaceX Will Give Two More Shares to Millions of Kids in Trump Accounts",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-expands-spacexs-2-131517453.html?.tsrc=rss",
-   "time": "2026-12-28T13:15:17+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2526,21 +2560,6 @@
    "new": true
   },
   {
-   "id": "rss:20be3da0-920e-30df-a921-d555176da1a8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "BRK.B",
-   "title": "Warren Buffett Wrote, \"If You Wait for the Robins, Spring Will Be Over.\" History Says When the Stock Market Usually Bottoms in a Recession.",
-   "summary": "Investors who wait for the economy to improve before buying stocks could miss out on some substantial gains.",
-   "link": "https://www.fool.com/investing/2026/12/27/warren-buffett-wrote-if-you-wait-for-the-robins-spring-will-be-over-history-says-when-the-stock-market-usually-bottoms-in-a-recession/?.tsrc=rss",
-   "time": "2026-12-27T06:03:01+00:00",
-   "touches": [
-    "BRK.B"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:108c10c1-bc53-3c8b-9a61-c3d2f32f17ee",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2692,6 +2711,23 @@
     "WMT"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:532068fd-5c79-3386-a02c-a3666bbcef0a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "McDonald’s (MCD) Stock Could Be 29% Overvalued Despite Upgrade Pushback",
+   "summary": "McDonald's has posted a 5 year gain of 20.9%, yet the recent share price drift and fresh headlines around its ecosystem raise a simple question for investors. Is the current US$287.03 price tag aligned with the cash flows the business is producing and expected to generate over time. Over 5 years, McDonald's has returned 20.9%, which puts real pressure on the cash flow story to justify how much value has already been pulled forward. Franchisees pushing back against costly restaurant upgrades...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonald-mcd-stock-could-29-210714418.html?.tsrc=rss",
+   "time": "2026-12-25T21:07:14+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [
+    "analyst"
+   ],
    "new": true
   },
   {
