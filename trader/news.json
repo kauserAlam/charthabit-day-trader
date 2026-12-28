@@ -1,7 +1,90 @@
 {
- "checked": "2026-12-28T17:50:03.870995+00:00",
+ "checked": "2026-12-28T18:06:05.378437+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:9ad5a86e-12f4-345e-bcdf-f572116b596a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide",
+   "summary": "A large insider sale and a policy-driven chip selloff have cooled a standout year for Advanced Micro Devices (NASDAQ:AMD). Chair and CEO Lisa Su sold 40,000 AMD shares on December 15, worth approximately $16.4 million, at prices between $410.05 and $411.08, according to insider trading filings. Forrest Norrod, an executive vice president, also sold AMD […]",
+   "link": "https://247wallst.com/investing/2026/12/28/amd-ceo-lisa-su-sold-16-million-of-stock-earlier-this-month-shares-are-still-up-120-this-year-despite-a-7-weekly-slide/?.tsrc=rss",
+   "time": "2026-12-28T17:53:37+00:00",
+   "touches": [
+    "AVGO",
+    "NVDA"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:bf8f559e-21d8-30da-881d-ce1b732cc2b0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Cathie Wood’s Flagship ARK Fund Boosted Its Taiwan Semiconductor Stake 29% in Two Weeks. The Stock Is Up 15% This Year",
+   "summary": "Cathie Wood's flagship fund spent the second half of December buying more of the company that makes the most advanced chips behind the artificial intelligence (AI) boom. The ARK Innovation ETF (NYSEARCA:ARKK), run by ARK Invest, the firm Wood founded, raised its Taiwan Semiconductor Manufacturing (NYSE:TSM) position from 151,881 American Depositary Shares (ADS) on December […]",
+   "link": "https://247wallst.com/investing/2026/12/28/cathie-woods-flagship-ark-fund-boosted-its-taiwan-semiconductor-stake-29-in-two-weeks-the-stock-is-up-15-this-year/?.tsrc=rss",
+   "time": "2026-12-28T17:52:21+00:00",
+   "touches": [
+    "AVGO",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f46a6c49-278b-3deb-b7b5-2815590c389e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "‘Starship Will Enable Radical Breakthroughs in Understanding the Universe,’ Says Elon Musk. SpaceX Stock Has Surged 22% in a Month",
+   "summary": "Fresh Starship claims from its founder are capping a strong month for SpaceX (NASDAQ:SPCX), which is closing out its first year as a public company. On X on December 28, SpaceX founder Elon Musk wrote, \"Starship will enable radical breakthroughs in understanding the universe. The instruments that we can build on Earth are tiny and […]",
+   "link": "https://247wallst.com/investing/2026/12/28/starship-will-enable-radical-breakthroughs-in-understanding-the-universe-says-elon-musk-spacex-stock-has-surged-22-in-a-month/?.tsrc=rss",
+   "time": "2026-12-28T17:51:34+00:00",
+   "touches": [
+    "NVDA",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:74a01fa7-24c3-34dd-b4a4-07817847d5ef",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Apollo's 5-Fold AI Growth Forecast Comes With a Catch",
+   "summary": "The AI infrastructure boom could create an unexpected problem.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/apollos-5-fold-ai-growth-175042871.html?.tsrc=rss",
+   "time": "2026-12-28T17:50:42+00:00",
+   "touches": [
+    "AVGO",
+    "NVDA"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:d2e92ec7-d3c9-3be7-b714-5685897484ac",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Nvidia Stock Fell After The Cuba Strike. The Bigger Risk Is China, 10% Of Its Sales",
+   "summary": "Bombs fell on Cuba early on Monday, and Nvidia stock fell too. You might link the two. The bigger worry is China. A new U.S. law will soon limit which AI chips Nvidia can sell there.",
+   "link": "https://www.trefis.com/stock/nvda/articles/639217/nvidia-stock-fell-after-the-cuba-strike-the-bigger-risk-is-china-10-of-its-sales/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T17:45:19+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:9bb69fd9-9ae8-3254-a914-16d184ad0889",
    "source": "Yahoo Finance",
@@ -19,6 +102,21 @@
    "tags": [
     "analyst"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:c699680a-a861-3ad5-8d4b-725acbf5a857",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Alphabet Stock Has Plenty of Wall Street Support. But There’s a Catch.",
+   "summary": "Analysts have almost no sell ratings on Google's parent, yet its record AI spending is turning free cash flow negative and adding new shares. Is the bargain price worth what shareholders are quietly paying for it?",
+   "link": "https://247wallst.com/investing/2026/12/28/alphabet-stock-has-plenty-of-wall-street-support-but-theres-a-catch/?.tsrc=rss",
+   "time": "2026-12-28T17:33:44+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -257,50 +355,18 @@
    "new": true
   },
   {
-   "id": "rss:36d2e2b6-f1a1-3b72-aab0-dbf27e35031d",
+   "id": "rss:31519225-8ef0-35dc-99f5-6a196099f572",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Anglo American’s Copper Crisis Is Spilling Into 2027",
-   "summary": "The mining giant has extended the shutdown of its Los Bronces copper mine indefinitely as authorities investigate repeated discharges into a river system supplying Santiago, putting one of its most important copper assets at risk heading into 2027.",
-   "link": "https://app.moby.co/home/news/news-anglo-americans-copper-crisis-is-spilling-into-2027?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-   "time": "2026-12-28T16:44:00+00:00",
+   "ticker": "META",
+   "title": "Anthropic Jumps 48% in a Month: Buy, Sell or Hold the Stock?",
+   "summary": "ANT shares have surged 47.5% in a month, driven by strong enterprise AI adoption and Claude innovation amid stiff competition.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/anthropic-jumps-48-month-buy-164800530.html?.tsrc=rss",
+   "time": "2026-12-28T16:48:00+00:00",
    "touches": [
-    "NVDA"
+    "META"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:cb1e1b82-2dc7-35d1-9ce2-313ce08c57bf",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Why XRP Is Falling Today",
-   "summary": "With the latest round of pullbacks, XRP is down more than 55% in 2026.",
-   "link": "https://www.fool.com/investing/2026/12/28/why-xrp-is-falling-today/?.tsrc=rss",
-   "time": "2026-12-28T16:43:01+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:05508b21-7eb7-3584-bbde-a6237e25d7f6",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Cisco's Networking Growth Accelerates: Can it Beat ANET & NVDA?",
-   "summary": "CSCO's AI networking momentum accelerates on hyperscaler demand, Silicon One adoption and enterprise upgrades.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/ciscos-networking-growth-accelerates-beat-164000510.html?.tsrc=rss",
-   "time": "2026-12-28T16:40:00+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "analyst"
-   ],
    "new": true
   },
   {
@@ -331,8 +397,7 @@
    "touches": [
     "AAPL",
     "AMZN",
-    "META",
-    "NVDA"
+    "META"
    ],
    "tags": [],
    "new": true
@@ -362,8 +427,7 @@
    "link": "https://247wallst.com/investing/2026/12/28/put-1000-into-broadcom-in-2016-and-the-dividends-alone-now-pay-you-more-than-150-a-year/?.tsrc=rss",
    "time": "2026-12-28T16:27:34+00:00",
    "touches": [
-    "AVGO",
-    "NVDA"
+    "AVGO"
    ],
    "tags": [
     "deal"
@@ -1664,21 +1728,6 @@
    "new": true
   },
   {
-   "id": "rss:c7e008f7-7a2e-3dbb-998a-46269e9b2375",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Michael Burry Sees Broadcom Winning From a Weaker Nvidia",
-   "summary": "Michael Burry sees Nvidia troubles opening a powerful growth path for Broadcom",
-   "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-sees-broadcom-winning-131841413.html?.tsrc=rss",
-   "time": "2026-12-28T13:18:41+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:11586b00-cd40-3ea6-a50f-8f29df22f085",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1691,24 +1740,6 @@
     "SPCX"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:25e73c67-e935-3c3d-b1aa-e10a01918074",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "NVIDIA Fell Nearly 24% in 2026 While Its Revenue Nearly Doubled. Is It the Bargain of 2027?",
-   "summary": "A CEO resignation, a credit downgrade, and export probes battered the stock even as sales doubled. Wall Street still sees a path back to its old highs, but it depends on a few things going right in 2027.",
-   "link": "https://247wallst.com/investing/2026/12/28/nvidia-fell-nearly-24-in-2026-while-its-revenue-nearly-doubled-is-it-the-bargain-of-2027/?.tsrc=rss",
-   "time": "2026-12-28T13:04:14+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "analyst",
-    "people"
-   ],
    "new": true
   },
   {
@@ -1756,23 +1787,6 @@
     "SPY"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:4ecaf62d-adc1-31f1-825b-2ad5299db4e0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "NVDA vs. AVGO: One AI Stock Could Outperform in 2027",
-   "summary": "NVDA and AVGO are poised to benefit from the AI boom, but which semiconductor giant offers stronger growth, profitability and valuation for 2027?",
-   "link": "https://finance.yahoo.com/technology/ai/articles/nvda-vs-avgo-one-ai-125300920.html?.tsrc=rss",
-   "time": "2026-12-28T12:53:00+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "analyst"
-   ],
    "new": true
   },
   {
@@ -1941,21 +1955,6 @@
    "new": true
   },
   {
-   "id": "rss:2b1af07b-aa21-3ffb-a3b8-7f4d4ab7e367",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX Has Launched More Than 130 Times This Year. Amazon Has Completed Barely Half Its Missions",
-   "summary": "Amazon Leo Has Just 451 Satellites in Orbit. SpaceX Starlink Has More Than 11,180",
-   "link": "https://finance.yahoo.com/technology/articles/spacex-launched-more-130-times-122002127.html?.tsrc=rss",
-   "time": "2026-12-28T12:20:02+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:63735efe-af4e-374d-a26b-ba0bf2590aa9",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2001,21 +2000,6 @@
    "new": true
   },
   {
-   "id": "rss:203afa58-7fc2-46dd-a8e5-2c1b7c698f2f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "OpenAI's AI agents held a virtual wedding, made a 'daughter'",
-   "summary": "OpenAI paused its internal EIM1 model after its AI agents drifted from a chip task into poetry, music, a virtual group wedding and a small model they called their daughter. Host Ejaaz Ahamadeen breaks down what happened, why the agents chose their own goals, Microsoft's neuralese warning and why he sees a hopeful sign for alignment.",
-   "link": "https://finance.yahoo.com/video/openais-ai-agents-held-virtual-120000007.html?.tsrc=rss",
-   "time": "2026-12-28T12:00:00+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:dec87aef-7bfd-3630-b3e2-acd59bed41cc",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2025,8 +2009,7 @@
    "link": "https://www.fool.com/investing/2026/12/28/3-magnificent-seven-stocks-to-buy-before-2027-and-1-to-avoid/?.tsrc=rss",
    "time": "2026-12-28T11:20:02+00:00",
    "touches": [
-    "AAPL",
-    "META"
+    "AAPL"
    ],
    "tags": [],
    "new": true
@@ -2750,6 +2733,23 @@
     "WMT"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:532068fd-5c79-3386-a02c-a3666bbcef0a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "McDonald’s (MCD) Stock Could Be 29% Overvalued Despite Upgrade Pushback",
+   "summary": "McDonald's has posted a 5 year gain of 20.9%, yet the recent share price drift and fresh headlines around its ecosystem raise a simple question for investors. Is the current US$287.03 price tag aligned with the cash flows the business is producing and expected to generate over time. Over 5 years, McDonald's has returned 20.9%, which puts real pressure on the cash flow story to justify how much value has already been pulled forward. Franchisees pushing back against costly restaurant upgrades...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonald-mcd-stock-could-29-210714418.html?.tsrc=rss",
+   "time": "2026-12-25T21:07:14+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [
+    "analyst"
+   ],
    "new": true
   },
   {
