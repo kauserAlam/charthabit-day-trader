@@ -1,7 +1,55 @@
 {
- "checked": "2026-12-28T16:37:26.196329+00:00",
+ "checked": "2026-12-28T16:53:03.412316+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:cb1e1b82-2dc7-35d1-9ce2-313ce08c57bf",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Why XRP Is Falling Today",
+   "summary": "With the latest round of pullbacks, XRP is down more than 55% in 2026.",
+   "link": "https://www.fool.com/investing/2026/12/28/why-xrp-is-falling-today/?.tsrc=rss",
+   "time": "2026-12-28T16:43:01+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9b80b237-484c-3367-b68d-3f02dfb7ddff",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Ranking the Best Magnificent Seven Stocks for 2027",
+   "summary": "The majority of stocks in this group are buys for 2027.",
+   "link": "https://www.fool.com/investing/2026/12/28/ranking-the-best-magnificent-seven-stocks-for-2027/?.tsrc=rss",
+   "time": "2026-12-28T16:35:01+00:00",
+   "touches": [
+    "AAPL",
+    "AMZN",
+    "META",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:28b4e777-6643-3137-824d-3d9a1a67d087",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "This Strategy Beat the Market by Almost 2-to-1 in 2026. Here’s Why You Shouldn’t Use It.",
+   "summary": "Own the S&P 500 only while Wall Street sleeps, and a hypothetical portfolio left the index in the dust last year. Then taxes, trading costs, and a rule about wash sales enter the picture, and the math gets ugly fast.",
+   "link": "https://247wallst.com/investing/etf/2026/12/28/this-strategy-beat-the-market-by-almost-2-to-1-in-2026-heres-why-you-shouldnt-use-it/?.tsrc=rss",
+   "time": "2026-12-28T16:30:38+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:bcf31605-02ef-354e-ab0d-30c6cc043435",
    "source": "Yahoo Finance",
@@ -12,11 +60,60 @@
    "link": "https://247wallst.com/investing/2026/12/28/put-1000-into-broadcom-in-2016-and-the-dividends-alone-now-pay-you-more-than-150-a-year/?.tsrc=rss",
    "time": "2026-12-28T16:27:34+00:00",
    "touches": [
-    "AVGO"
+    "AVGO",
+    "NVDA"
    ],
    "tags": [
     "deal"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:c24a2966-9dda-39ca-96c0-15d4856a180c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Nvidia Stock Is Down 24%. Sell By Dec 31?",
+   "summary": "Nvidia stock is down 24% this year, so $100,000 put in just before the year began was worth about $76,350 on December 24. Selling by Thursday, December 31, could put off about $5,600 of tax on your other gains, while big past losers beat the market the next year only about half the time. Here are the choices, and what to check for each.",
+   "link": "https://www.trefis.com/stock/nvda/articles/638053/nvidia-stock-is-down-24-sell-by-dec-31/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T16:20:06+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:3c2e9a44-7dc7-3cb0-ac5a-fc3304681a32",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "3 Things To Watch This Week: A $5,600 Nvidia Tax Break, Taiwan And The Fed",
+   "summary": "This week brings a Taiwan scare on Monday, the Fed's meeting notes on Wednesday and the year's last tax deadline on Thursday. Past Taiwan scares passed and Fed notes rarely moved stocks much, so the tax date is the one you can act on. On $100,000 put into Nvidia as 2026 began, selling by Thursday could put off about $5,600 of tax on your other gains.",
+   "link": "https://www.trefis.com/stock/spy/articles/638899/3-things-to-watch-this-week-a-5-600-nvidia-tax-break-taiwan-and-the-fed/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T16:20:06+00:00",
+   "touches": [
+    "NVDA",
+    "SPY"
+   ],
+   "tags": [
+    "macro"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:38f9dd10-c1a9-3e02-9c1a-e38fe0ca26c0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "Gold, Silver Or Copper For $100,000 In 2027?",
+   "summary": "Silver has lost almost two-thirds of its price since its January 2026 high. If you like a bargain, you may be asking which metal bounces first in 2027: silver, gold or copper.",
+   "link": "https://www.trefis.com/stock/gld/articles/638359/gold-silver-or-copper-for-100-000-in-2027/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T16:20:06+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -384,6 +481,38 @@
    "new": true
   },
   {
+   "id": "rss:08edc278-d325-3bee-bc96-c22ed25342fd",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "SNOW Rides on Strong Agentic AI Solutions: Can It Beat AVGO and ORCL?",
+   "summary": "Snowflake is gaining traction in agentic AI as customers adopt CoCo and CoWork, while a deeper Microsoft partnership extends its reach.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/snow-rides-strong-agentic-ai-153300309.html?.tsrc=rss",
+   "time": "2026-12-28T15:33:00+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6b2c67dd-dc6c-3cc7-b468-28dfe9b60219",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "WMT",
+   "title": "Can Costco's AI-Powered Digital Push Unlock Its Next Growth Phase?",
+   "summary": "Costco's AI-powered shopping tools are driving digital engagement and sales, but can this momentum overcome premium valuation and earnings estimate cuts?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/costcos-ai-powered-digital-push-153300601.html?.tsrc=rss",
+   "time": "2026-12-28T15:33:00+00:00",
+   "touches": [
+    "WMT"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:07bf925f-87ab-3cfa-8d24-7a45636b8b0e",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -483,23 +612,6 @@
    "new": true
   },
   {
-   "id": "rss:1a4d8f1a-e1a2-4083-b015-591e6ff6b04e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Disney cuts health coverage for some employee spouses starting in 2027",
-   "summary": "Former Medtronic (MDT) CEO Bill George joins Yahoo Finance Executive Editor Brian Sozzi to discuss rising healthcare costs and Disney's (DIS) plan to drop coverage for some spouses and partners, showing how serious the problem has become.",
-   "link": "https://finance.yahoo.com/video/disney-cuts-health-coverage-for-some-employee-spouses-starting-in-2027-152459166.html?.tsrc=rss",
-   "time": "2026-12-28T15:24:59+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:2b5e2fa4-ab3a-465c-9847-81c587d4c270",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -509,23 +621,7 @@
    "link": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html?.tsrc=rss",
    "time": "2026-12-28T15:21:01+00:00",
    "touches": [
-    "AVGO",
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:9eb96622-6401-3f7c-8cc1-5c51f0709eb2",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "History Says the Market Could Face Turmoil in 2027. 2 Strategies Can Turn Adversity Into Opportunity.",
-   "summary": "Not all is lost if the AI boom is interrupted.",
-   "link": "https://www.fool.com/investing/2026/12/28/history-says-the-market-could-face-turmoil-in-2027-2-strategies-that-can-turn-adversity-into-opportunity/?.tsrc=rss",
-   "time": "2026-12-28T15:20:02+00:00",
-   "touches": [
-    "NVDA"
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -581,13 +677,12 @@
    "id": "rss:96c13d37-410f-310e-b035-1acb506aa887",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
+   "ticker": "SPY",
    "title": "How Much Nvidia Stock Is Too Much?",
    "summary": "Say you have $1 million saved. You hold 20% of it in Nvidia stock. After its 2021 peak, Nvidia fell 66%. A repeat would cost you $133,000. With 5% in Nvidia, it would cost about $33,000.",
    "link": "https://www.trefis.com/stock/nvda/articles/638194/how-much-nvidia-stock-is-too-much-the-133-000-risk/2026-12-28?.tsrc=rss",
    "time": "2026-12-28T15:15:05+00:00",
    "touches": [
-    "NVDA",
     "SPY"
    ],
    "tags": [],
@@ -606,27 +701,9 @@
     "AAPL",
     "AMZN",
     "CVX",
-    "META",
-    "NVDA"
+    "META"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:402f9ca9-48e0-3102-92ba-9bb357be92c1",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "These 2 ETFs Offer Very Different Ways to Play Nvidia in 2027",
-   "summary": "One fund doubles Nvidia's daily swings. The other pays weekly cash but caps the upside. For anyone near retirement, one of these paths hides a trapdoor, and last year's results showed which one hit harder than the math suggests.",
-   "link": "https://247wallst.com/investing/etf/2026/12/28/these-2-etfs-offer-very-different-ways-to-play-nvidia-in-2027/?.tsrc=rss",
-   "time": "2026-12-28T15:13:13+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "earnings"
-   ],
    "new": true
   },
   {
@@ -1730,23 +1807,6 @@
    "new": true
   },
   {
-   "id": "rss:5355f31c-707a-3cb8-9b8f-49db9accc76a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "“Over 20% Improved Power Efficiency,” Says SK Hynix of Its HBM4E. Micron’s Low-Power Pitch Now Has Company",
-   "summary": "Key TakeawaysSK hynix began early mass production of its 8-layer HBM4E and says the chip delivers over 20% better power efficiency than its own HBM4. That puts SK hynix on the measure Micron has been selling, after Micron’s CEO said its HBM3E used 30% lower power than competitors.",
-   "link": "https://www.tikr.com/blog/over-20-improved-power-efficiency-says-sk-hynix-of-its-hbm4e-microns-low-power-pitch-now-has-company?ref=yahoofinance&tlnk=yf-261228-chgjwcc5&.tsrc=rss",
-   "time": "2026-12-28T12:06:25+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:86664223-532e-37a6-a234-2350cf24639a",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1774,38 +1834,6 @@
     "META"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:dbd1951e-b42b-3415-8185-bc86d890ffdf",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Claude AI Predicts 55% Chance of 10,000 Amazon Job Cuts",
-   "summary": "An AI forecasting experiment offers some surprising predictions for 2027.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/claude-ai-predicts-55-chance-115337335.html?.tsrc=rss",
-   "time": "2026-12-28T11:53:37+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:d47804ea-e97c-305d-b709-372b89e23492",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Anterix Grows Its Spectrum Deal Pipeline to 16",
-   "summary": "Anterix says it holds the last nearly nationwide licensed low-band spectrum as SpaceX, Amazon, and AT&T pour money into spectrum.",
-   "link": "https://www.fool.com/earnings/takeaways/2026/12/28/anterix-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-   "time": "2026-12-28T11:41:27+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [
-    "deal"
-   ],
    "new": true
   },
   {
@@ -2093,23 +2121,6 @@
    "new": true
   },
   {
-   "id": "rss:be15aa34-3791-3701-ace6-8ecb06db1bcf",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "OpenAI “Can’t Really Compete With Meta and Google” in Agents or Ads, per Bradley Tusk. That’s Great News for Meta",
-   "summary": "Key TakeawaysTusk Ventures CEO Bradley Tusk said OpenAI can’t really compete with Meta and Alphabet’s Google in consumer agents or ads, and may have to accept a $700 billion valuation instead of $1. 25 trillion.",
-   "link": "https://www.tikr.com/blog/openai-cant-really-compete-with-meta-and-google-in-agents-or-ads-per-bradley-tusk-thats-great-news-for-meta?ref=yahoofinance&tlnk=yf-261227-4j88527x&.tsrc=rss",
-   "time": "2026-12-27T22:20:41+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:786725d8-2ddb-3d6c-896a-7946211620bf",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2122,23 +2133,6 @@
     "U"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:7aab1953-5c91-399b-bf19-812e9652f73c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech",
-   "summary": "One year of AI chip life could cost Big Tech $36 billion in profit. See why the Cerebras lawsuit puts it in question.",
-   "link": "https://beincrypto.com/cerebras-lawsuit-ai-accounting-risk/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "time": "2026-12-27T22:00:00+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "legal"
-   ],
    "new": true
   },
   {
@@ -2160,13 +2154,12 @@
    "id": "rss:ecbd006f-6d5f-35d2-aeba-5e40dafb1a65",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AAPL",
+   "ticker": "BRK.B",
    "title": "3 Stocks I'd Be Comfortable Holding Forever, Starting With Berkshire Hathaway",
    "summary": "I'd be happy to hold all three stocks for decades, but only two look worth buying at today's prices.",
    "link": "https://www.fool.com/investing/2026/12/27/3-stocks-i-d-be-comfortable-holding-forever-starting-with-berkshire-hathaway/?.tsrc=rss",
    "time": "2026-12-27T20:43:02+00:00",
    "touches": [
-    "AAPL",
     "BRK.B"
    ],
    "tags": [],
@@ -2244,8 +2237,7 @@
    "link": "https://247wallst.com/investing/2026/12/27/greg-abels-first-year-running-berkshire-hathaway-has-turned-1000-into-more-than-1100-well-ahead-of-the-sp-500/?.tsrc=rss",
    "time": "2026-12-27T17:34:58+00:00",
    "touches": [
-    "BRK.B",
-    "SPY"
+    "BRK.B"
    ],
    "tags": [],
    "new": true
@@ -2261,21 +2253,6 @@
    "time": "2026-12-27T17:30:00+00:00",
    "touches": [
     "BRK.B"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:32cec687-b739-31f1-8440-6f4405426af8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Jim Cramer Says Reinvesting Dividends Is Where ‘Some Big Money Can Be Made’",
-   "summary": "Jim Cramer says his charitable trust lags because it can't reinvest dividends. But retirees face a catch he skipped: at some point, those payouts have to become the paycheck. Knowing when to flip the switch could decide how long your money lasts.",
-   "link": "https://247wallst.com/investing/2026/12/27/jim-cramer-says-reinvesting-dividends-is-where-some-big-money-can-be-made/?.tsrc=rss",
-   "time": "2026-12-27T17:07:09+00:00",
-   "touches": [
-    "SPY"
    ],
    "tags": [],
    "new": true
@@ -2404,21 +2381,6 @@
    "tags": [
     "deal"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:0f328f87-0328-3851-992c-a7c37850f5a9",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "He Lets an AI Chatbot Talk Him Into Moving His $900,000 401(k) to Cash. Two Years Later He’s $130,000 Behind and Still Waiting for the Market Crash",
-   "summary": "A five-minute chat convinced a 61-year-old to dump his entire 401(k) into cash, and the market has not blinked since. The real trap is not the lost growth, but the exit he is waiting for and the tax bill that punishes the wrong escape.",
-   "link": "https://247wallst.com/personal-finance/2026/12/27/he-lets-an-ai-chatbot-talk-him-into-moving-his-900000-401k-to-cash-two-years-later-hes-130000-behind-and-still-waiting-for-the-market-crash/?.tsrc=rss",
-   "time": "2026-12-27T13:20:17+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2698,38 +2660,6 @@
    ],
    "tags": [
     "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:6eecb7fb-c8e1-34fd-b284-af4fa7f1e29b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "WMT",
-   "title": "Walmart’s pricing controversy is now under federal scrutiny",
-   "summary": "Two shoppers, same aisle, different totals at checkout.",
-   "link": "https://www.thestreet.com/retail/walmart-ftc-personalized-pricing-inquiry?.tsrc=rss",
-   "time": "2026-12-25T23:17:00+00:00",
-   "touches": [
-    "WMT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:532068fd-5c79-3386-a02c-a3666bbcef0a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MCD",
-   "title": "McDonald’s (MCD) Stock Could Be 29% Overvalued Despite Upgrade Pushback",
-   "summary": "McDonald's has posted a 5 year gain of 20.9%, yet the recent share price drift and fresh headlines around its ecosystem raise a simple question for investors. Is the current US$287.03 price tag aligned with the cash flows the business is producing and expected to generate over time. Over 5 years, McDonald's has returned 20.9%, which puts real pressure on the cash flow story to justify how much value has already been pulled forward. Franchisees pushing back against costly restaurant upgrades...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonald-mcd-stock-could-29-210714418.html?.tsrc=rss",
-   "time": "2026-12-25T21:07:14+00:00",
-   "touches": [
-    "MCD"
-   ],
-   "tags": [
-    "analyst"
    ],
    "new": true
   },
