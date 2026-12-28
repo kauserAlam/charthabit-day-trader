@@ -1,7 +1,24 @@
 {
- "checked": "2026-12-28T16:25:49.926162+00:00",
+ "checked": "2026-12-28T16:37:26.196329+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:bcf31605-02ef-354e-ab0d-30c6cc043435",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Put $1,000 Into Broadcom in 2016 and the Dividends Alone Now Pay You More Than $150 a Year",
+   "summary": "A chip merger in 2016 set up one of the strangest income stories in tech. Acquisitions and an AI boom reshaped Broadcom, yet today's buyers face a very different deal than the early holders who stuck around.",
+   "link": "https://247wallst.com/investing/2026/12/28/put-1000-into-broadcom-in-2016-and-the-dividends-alone-now-pay-you-more-than-150-a-year/?.tsrc=rss",
+   "time": "2026-12-28T16:27:34+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
   {
    "id": "rss:e43616b4-f0c5-4ceb-8754-5835781aa1dc",
    "source": "Yahoo Finance",
@@ -13,6 +30,37 @@
    "time": "2026-12-28T16:15:29+00:00",
    "touches": [
     "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:dd7bd418-bb53-3865-8ed1-eecf3155e1ae",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years",
+   "summary": "A contractor that installs cooling pipes and wiring for data centers just left the AI darlings behind, yet its shares sit far below their peak. Backlog keeps swelling while margins slip, and that tension shapes the case now.",
+   "link": "https://247wallst.com/investing/2026/12/28/forget-palantir-and-nvidia-comfort-systems-beat-every-sp-500-stock-over-5-years/?.tsrc=rss",
+   "time": "2026-12-28T16:12:02+00:00",
+   "touches": [
+    "NVDA",
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9a2ce96e-a1d4-3a77-9364-1274e7b2ba4d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "Wall Street Hates Berkshire Hathaway. Is the Warren Buffett Premium Completely Gone?",
+   "summary": "Analysts have turned sharply on Berkshire Hathaway just as Greg Abel takes the helm, yet the stock has quietly defied them all year. So who is right, and what price would make the shares a smarter buy?",
+   "link": "https://247wallst.com/investing/2026/12/28/wall-street-hates-berkshire-hathaway-is-the-warren-buffett-premium-completely-gone/?.tsrc=rss",
+   "time": "2026-12-28T16:07:39+00:00",
+   "touches": [
+    "BRK.B"
    ],
    "tags": [],
    "new": true
@@ -483,6 +531,23 @@
    "new": true
   },
   {
+   "id": "rss:42194261-d171-3ca5-82aa-728c563e1cdb",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "BRK.B Stock Trades Near 52-Week High: More Upside Potential Left?",
+   "summary": "BRK.B trades near its 52-week high as diversified earnings and rising estimates support optimism. Does its premium valuation leave room for more upside?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/brk-b-stock-trades-near-152000355.html?.tsrc=rss",
+   "time": "2026-12-28T15:20:00+00:00",
+   "touches": [
+    "BRK.B"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:2a86a001-19a3-3bca-b6e4-3d11e2107f94",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -565,21 +630,6 @@
    "new": true
   },
   {
-   "id": "rss:ec3f4ea9-782c-3009-92fb-396dd4828ded",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "US Stocks Fall In Morning Trade –  NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike",
-   "summary": "Semiconductor stocks came under pressure on Monday after President Donald Trump said he would allow the chip export control bill to become a law, while rare earth stocks extended gains amid concerns over Chinese retaliation.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/us-stocks-fall-in-morning-trade-nvda-intc-usar-crml-shares-in-focus-amid-chip-export-control-cuba-strike/cNdMYLERaa2?.tsrc=rss",
-   "time": "2026-12-28T15:11:22+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:dd2a1064-25c2-30b1-bc7e-30ebaef315d2",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -656,23 +706,6 @@
     "SPY"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:d39b86ff-4643-4507-b7e4-888b4f88eb62",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "2027 expectations in markets, AI, and healthcare",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi discusses Goldman Sachs's expectation that AI investment will rise another $500 billion in 2027, to an annualized $1.4 trillion by year-end, despite growing political backlash against data centers. Medtronic Former CEO & Harvard University Executive Education Fellow Bill George joins the show to talk about healthcare and leadership issues that are on the horizon in 2027.",
-   "link": "https://finance.yahoo.com/video/2027-expectations-in-markets-ai-and-healthcare-150636042.html?.tsrc=rss",
-   "time": "2026-12-28T15:06:36+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "people"
-   ],
    "new": true
   },
   {
@@ -1744,21 +1777,6 @@
    "new": true
   },
   {
-   "id": "rss:a2cb5517-ad1e-3892-bac9-65707d83b1a2",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Chip shares fall as strict new U.S. chip export curbs loom",
-   "summary": "Investing.com -- U.S. chip stocks are trading lower in premarket trading Monday after President Donald Trump said he would allow a bill restricting China’s access to advanced artificial intelligence chips to become law without his signature.",
-   "link": "https://finance.yahoo.com/technology/articles/chip-shares-fall-strict-u-115939938.html?.tsrc=rss",
-   "time": "2026-12-28T11:59:39+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:dbd1951e-b42b-3415-8185-bc86d890ffdf",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2170,23 +2188,6 @@
    "new": true
   },
   {
-   "id": "rss:4ca942d1-d386-3e06-86bc-ebcd17114529",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Nike Doesn’t Expect Sales to Grow Again Until 2029. What It Means If You’re Holding NKE Stock for a Comeback.",
-   "summary": "Nike's sales keep shrinking and won't grow again until fiscal 2029. Holders will need patience, though the dividend helps while they wait.",
-   "link": "https://www.barchart.com/story/news/9447727/nike-doesnt-expect-sales-to-grow-again-until-2029-what-it-means-if-youre-holding-nke-stock-for-a-comeback?.tsrc=rss",
-   "time": "2026-12-27T19:21:00+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [
-    "capital"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:8fb5f567-1aba-3565-9d08-f857241366fb",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2543,21 +2544,6 @@
    "new": true
   },
   {
-   "id": "rss:a6f36cae-c1ba-3930-a3f7-f748d1946275",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "If a Recession Is Coming, History Says This Is the Single Best Investing Move to Make Right Now",
-   "summary": "Recessions usually come with bear markets, and the best thing to do is to prepare for both in advance.",
-   "link": "https://www.fool.com/investing/2026/12/26/if-a-recession-is-coming-history-says-this-is-the-single-best-investing-move-to-make-right-now/?.tsrc=rss",
-   "time": "2026-12-26T20:50:02+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:568a6e5c-7296-339e-ad97-d27196af8a71",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2619,36 +2605,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:dd22eb5d-56fd-3e5f-a53b-48825e763924",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "BRK.B",
-   "title": "Does Greg Abel Know Something Wall Street Doesn’t? Berkshire Hathaway’s Buying a Stock Just 13% of Analysts Rate a Buy.",
-   "summary": "Berkshire sees long-term potential in the struggling homebuilder industry.",
-   "link": "https://www.fool.com/investing/2026/12/26/does-greg-abel-know-something-wall-street-doesnt-berkshire-hathaways-buying-a-stock-just-13-of-analysts-rate-a-buy/?.tsrc=rss",
-   "time": "2026-12-26T17:20:02+00:00",
-   "touches": [
-    "BRK.B"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:6074ac74-ad6f-3b9c-b775-d332b33d59ec",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "BRK.B",
-   "title": "Alphabet vs. Apple: Which Warren Buffett Stock Is the Better Buy for 2027?",
-   "summary": "Both stocks are major holdings in Berkshire's portfolio, but the price tags tell very different stories.",
-   "link": "https://www.fool.com/investing/2026/12/26/alphabet-vs-apple-which-warren-buffett-stock-is-the-better-buy-for-2027/?.tsrc=rss",
-   "time": "2026-12-26T17:20:02+00:00",
-   "touches": [
-    "BRK.B"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2758,6 +2714,23 @@
     "WMT"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:532068fd-5c79-3386-a02c-a3666bbcef0a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "McDonald’s (MCD) Stock Could Be 29% Overvalued Despite Upgrade Pushback",
+   "summary": "McDonald's has posted a 5 year gain of 20.9%, yet the recent share price drift and fresh headlines around its ecosystem raise a simple question for investors. Is the current US$287.03 price tag aligned with the cash flows the business is producing and expected to generate over time. Over 5 years, McDonald's has returned 20.9%, which puts real pressure on the cash flow story to justify how much value has already been pulled forward. Franchisees pushing back against costly restaurant upgrades...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonald-mcd-stock-could-29-210714418.html?.tsrc=rss",
+   "time": "2026-12-25T21:07:14+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [
+    "analyst"
+   ],
    "new": true
   },
   {
