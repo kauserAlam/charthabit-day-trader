@@ -1,7 +1,116 @@
 {
- "checked": "2026-12-28T20:35:55.184745+00:00",
+ "checked": "2026-12-28T20:51:54.445737+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:1795a0e5-f351-4a1c-886b-e682677a2ff1",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Semiconductor stocks just had their wildest year since the dot-com bust",
+   "summary": "Volatility has been the name of the game for chips stocks this year.",
+   "link": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html?.tsrc=rss",
+   "time": "2026-12-28T20:45:55+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:fc058367-8068-3758-88e5-066fea20aec1",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It.",
+   "summary": "The social media giant's next earnings report could give investors a good idea of how much of next year's revenue growth will translate to profit growth.",
+   "link": "https://www.fool.com/investing/2026/12/28/meta-stock-has-gained-31-since-nov-20-here-s-the-1-number-that-could-change-my-mind-about-it/?.tsrc=rss",
+   "time": "2026-12-28T20:39:02+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:98c2b5f7-b4c7-3415-b801-0b8d84756301",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Billionaire Paul Singer Had $886 Million Riding on 2 Stocks That Help Americans Find and Buy the Perfect Gift",
+   "summary": "Elliott left both gift-shopping stakes untouched while their value slipped by tens of millions. One platform keeps adding users but struggles to price its ads, while the other grows steadily despite AI rivals circling. Which one has the stronger case?",
+   "link": "https://247wallst.com/investing/2026/12/28/billionaire-paul-singer-had-886-million-riding-on-2-stocks-that-help-americans-find-and-buy-the-perfect-gift/?.tsrc=rss",
+   "time": "2026-12-28T20:34:28+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:51a5c031-a958-3880-8e4e-7fb7b3195380",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "How One Firm Is Using AI to Help Retailers Source Shoe Inventory",
+   "summary": "A proprietary AI platform was built to change the thinking behind wholesale volumes.",
+   "link": "https://wwd.com/footwear-news/shoe-industry-news/ai-platform-diva-wholesale-volume-inventory-brett-rose-1239466613/?.tsrc=rss",
+   "time": "2026-12-28T20:34:12+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:bf3e06cf-f3e9-3ccb-96a3-9bc3346ea81a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Target Stock Is Beating Nvidia by 86% in 2026",
+   "summary": "Nvidia's sales doubled while its stock was cut in half, and a discount retailer pulled off a historic run. One boost behind Target's surge will not come around again, and it changes how the rally looks.",
+   "link": "https://247wallst.com/investing/2026/12/28/target-stock-is-beating-nvidia-by-86-in-2026/?.tsrc=rss",
+   "time": "2026-12-28T20:32:43+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:b149616d-8356-3789-b123-fadbd8921722",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Amazon Trails Musk's Starlink as Satellite Launch Delays Mount",
+   "summary": "Rocket shortages are slowing Amazon's satellite internet expansion.",
+   "link": "https://finance.yahoo.com/technology/articles/amazon-trails-musks-starlink-satellite-203122570.html?.tsrc=rss",
+   "time": "2026-12-28T20:31:22+00:00",
+   "touches": [
+    "AMZN",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:dbbcb34f-7d2d-37ec-89a9-89a5a1c75c9d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "You can ask an outside AI bot to shop on Amazon now, but it still can’t hit “buy”",
+   "summary": "Within weeks of letting the first AI, Amazon is already in talks with Meta and OpenAI to help users commit shopping with their own terms.",
+   "link": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/?.tsrc=rss",
+   "time": "2026-12-28T20:26:19+00:00",
+   "touches": [
+    "AMZN",
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:2064824a-0107-360d-8fef-64164b47efa0",
    "source": "Yahoo Finance",
@@ -639,13 +748,12 @@
    "id": "rss:72b07caf-77f5-3d21-80ab-627e27e3b317",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
+   "ticker": "SPY",
    "title": "What Does The Cuba Strike Mean For Stocks In 7 Days? In 5 Years?",
    "summary": "The U.S. bombed a shipyard in the Port of Havana on Monday. You probably want to know what stocks will do this week. There is a better question. What will your savings look like in five years.",
    "link": "https://www.trefis.com/stock/spy/articles/639233/what-does-the-cuba-strike-mean-for-stocks-in-7-days-in-5-years/2026-12-28?.tsrc=rss",
    "time": "2026-12-28T18:00:05+00:00",
    "touches": [
-    "NVDA",
     "SPY"
    ],
    "tags": [],
@@ -692,8 +800,7 @@
    "link": "https://247wallst.com/investing/2026/12/28/amd-ceo-lisa-su-sold-16-million-of-stock-earlier-this-month-shares-are-still-up-120-this-year-despite-a-7-weekly-slide/?.tsrc=rss",
    "time": "2026-12-28T17:53:37+00:00",
    "touches": [
-    "AVGO",
-    "NVDA"
+    "AVGO"
    ],
    "tags": [
     "people"
@@ -1222,23 +1329,6 @@
    "new": true
   },
   {
-   "id": "rss:e579d7b4-ca16-3edf-a1ec-b7ae48480630",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Anthropic's Claude 2027 Forecast Puts Wall Street on Notice",
-   "summary": "The viral AI forecast raises uncomfortable questions for Big Tech.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/anthropics-claude-2027-forecast-puts-160452896.html?.tsrc=rss",
-   "time": "2026-12-28T16:04:52+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:15ec883f-bf8e-3b64-9cc3-a383824e71ab",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1249,36 +1339,6 @@
    "time": "2026-12-28T16:03:19+00:00",
    "touches": [
     "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5b519324-e1b1-4ddc-8ac1-01c8c450c0c5",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Amazon AI health assistant flaw could have exposed patient data, FT reports",
-   "summary": "Cybersecurity researchers tricked Amazon's (AMZN) AI healthcare assistant into identifying a potential flaw in its own code that it said could have exposed patient information, including identification numbers, the Financial Times reported Monday.",
-   "link": "https://finance.yahoo.com/technology/article/amazon-ai-health-assistant-flaw-could-have-exposed-patient-data-ft-reports-160309821.html?.tsrc=rss",
-   "time": "2026-12-28T16:03:09+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:09a64ff1-4faa-3ddd-bda4-b8465a26285d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Would You Welcome an AI Data Center Next Door for $2,000 a Year? One Town Is Balking at $10,000",
-   "summary": "A developer has offered every household in one Pennsylvania town $10,000 to win support for an AI data center campus, and some residents are balking. Yet two-thirds of Americans say they’d back a data center within 10 miles of home...",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64454175/ai-data-center-household-dividends?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-   "time": "2026-12-28T15:58:36+00:00",
-   "touches": [
-    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -1378,21 +1438,6 @@
    "new": true
   },
   {
-   "id": "rss:535b6b1e-c4b7-3d0b-8aba-4113e970ab7a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "AMD’s 10-Year Return Is Extraordinary. Can AI Fuel Another Run?",
-   "summary": "AMD's record quarter still sent the stock tumbling, and the AI orders keep stacking up. One chip rollout, a cash flow slide, and a swelling inventory pile will decide whether the next leg higher arrives or stalls.",
-   "link": "https://247wallst.com/investing/2026/12/28/amds-10-year-return-is-extraordinary-can-ai-fuel-another-run/?.tsrc=rss",
-   "time": "2026-12-28T15:33:02+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:08edc278-d325-3bee-bc96-c22ed25342fd",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1457,24 +1502,6 @@
    "new": true
   },
   {
-   "id": "rss:7f828968-162a-3d97-b833-e23062833c07",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Musk: Grok 1.8T Is “Meeting or Exceeding” Every Public AI Model at Chip Design. That’s a Threat to Anthropic’s Lead",
-   "summary": "Key TakeawaysSpaceX CEO Elon Musk says Grok 1. 8T is “meeting or exceeding” every frontier model the public can use at real-world chip design.",
-   "link": "https://www.tikr.com/blog/musk-grok-1-8t-is-meeting-or-exceeding-every-public-ai-model-at-chip-design-thats-a-threat-to-anthropics-lead?ref=yahoofinance&tlnk=yf-261228-8jf3r244&.tsrc=rss",
-   "time": "2026-12-28T15:27:39+00:00",
-   "touches": [
-    "AMZN",
-    "SPCX"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:4cc1c513-e780-3108-acdd-27d4ee20d169",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1489,21 +1516,6 @@
    "tags": [
     "people"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:1aa336d0-f282-3819-b5ab-415427f81675",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Meta Spends $104 Billion. Would Halving It Help?",
-   "summary": "You own Meta stock, and you worry the AI boom could end. Here is the odd part. If Meta spent less on AI, it would keep more of its cash. Could that be good for you.",
-   "link": "https://www.trefis.com/stock/meta/articles/638626/meta-spends-104-billion-a-year-on-buildings-and-machines-would-halving-that-lift-the-stock/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T15:25:06+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2181,21 +2193,6 @@
    "time": "2026-12-28T12:02:02+00:00",
    "touches": [
     "BRK.B"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:dec87aef-7bfd-3630-b3e2-acd59bed41cc",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)",
-   "summary": "The AI trade will come back into style in 2027.",
-   "link": "https://www.fool.com/investing/2026/12/28/3-magnificent-seven-stocks-to-buy-before-2027-and-1-to-avoid/?.tsrc=rss",
-   "time": "2026-12-28T11:20:02+00:00",
-   "touches": [
-    "AAPL"
    ],
    "tags": [],
    "new": true
