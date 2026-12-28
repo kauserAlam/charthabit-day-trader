@@ -1,7 +1,39 @@
 {
- "checked": "2026-12-28T18:40:32.762875+00:00",
+ "checked": "2026-12-28T18:51:55.270588+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:32ebce95-bb36-4a3d-8926-58c9b4cb6e8d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "The gigawatt club: How Big Tech hyperscalers win either way on AI in 2027",
+   "summary": "Looking ahead to AI in 2027, Shay Boloor, Futurum Chief Market Strategist, argues that 'gigawatt club' hyperscalers like Alphabet (GOOG), Meta (META), and Microsoft (MSFT) are the obvious winners over heavily leveraged players like SpaceX thanks to their dominance in data, distribution, data centers, and dollars.",
+   "link": "https://finance.yahoo.com/video/the-gigawatt-club-how-big-tech-hyperscalers-win-either-way-on-ai-in-2027-184707709.html?.tsrc=rss",
+   "time": "2026-12-28T18:47:07+00:00",
+   "touches": [
+    "META",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:557b198e-91d3-3883-83f4-e15dc748f861",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Sector Update: Tech Stocks Fall Monday Afternoon",
+   "summary": "Tech stocks declined Monday afternoon, with the State Street Technology Select Sector SPDR ETF (XLK)",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-monday-183542777.html?.tsrc=rss",
+   "time": "2026-12-28T18:35:42+00:00",
+   "touches": [
+    "NVDA",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:5b7525f0-9951-348c-a3a6-387531f3d821",
    "source": "Yahoo Finance",
@@ -13,6 +45,21 @@
    "time": "2026-12-28T18:35:02+00:00",
    "touches": [
     "AMZN"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:01fa4745-e693-3bb5-b830-a1c8191adab0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Is Broadcom Stock a Buy Right Now?",
+   "summary": "The chipmaking and software giant still has a bright future.",
+   "link": "https://www.fool.com/investing/2026/12/28/is-broadcom-stock-a-buy-right-now/?.tsrc=rss",
+   "time": "2026-12-28T18:35:02+00:00",
+   "touches": [
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -44,6 +91,22 @@
    "touches": [
     "AMZN",
     "META",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:16031dfc-33ce-3c7b-9d6c-75e3237c2c6b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Nvidia Out-Earned Micron and Broadcom Combined in Free Cash Flow. Memory’s Boom Still Trails Nvidia’s",
+   "summary": "Key TakeawaysNvidia (NVDA) generated $148. 7 billion in trailing free cash flow, compared with $136.",
+   "link": "https://www.tikr.com/blog/nvidia-out-earned-micron-and-broadcom-combined-in-free-cash-flow-memorys-boom-still-trails-nvidias?ref=yahoofinance&tlnk=yf-261228-xwx6jgqh&.tsrc=rss",
+   "time": "2026-12-28T18:26:18+00:00",
+   "touches": [
+    "AVGO",
     "NVDA"
    ],
    "tags": [],
@@ -346,6 +409,22 @@
    "new": true
   },
   {
+   "id": "rss:e168172c-41d3-335f-9fbc-2d80fc97ba78",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Is SpaceX (SPCX) Following Meta's 2013 Breakout Script?",
+   "summary": "With its Superintelligence division fueling, explosive top-line growth, full orbital re-usability solved, and most post-IPO lockup selling now in the rearview mirror, SpaceX enters 2027 with rare fundamental momentum.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-following-metas-2013-173500592.html?.tsrc=rss",
+   "time": "2026-12-28T17:35:00+00:00",
+   "touches": [
+    "META",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:c699680a-a861-3ad5-8d4b-725acbf5a857",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -504,21 +583,6 @@
     "AAPL",
     "AMZN",
     "META",
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:fe9a1c70-19c3-383b-b623-a877f5f2fae7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "If the U.S. Enters a Recession in 2027, This Is My Top ETF Recommendation",
-   "summary": "Preparing for a recession without overhauling your portfolio.",
-   "link": "https://www.fool.com/investing/2026/12/28/if-the-us-enters-a-recession-in-2027-this-is-my-top-etf-recommendation/?.tsrc=rss",
-   "time": "2026-12-28T17:05:01+00:00",
-   "touches": [
     "NVDA"
    ],
    "tags": [],
@@ -1547,23 +1611,6 @@
    "new": true
   },
   {
-   "id": "rss:bd30691d-1520-3d03-98a2-a033e49c11d6",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Inflation Could Fall To Near 2%. Buy Long Bonds?",
-   "summary": "The inflation number could fall to about 2% by May 2027, or below. That alone is a weak reason to buy long bonds. Most of the drop would be gasoline. A gallon cost $4.48 in May 2026 and $3.32 on December 21. Without food and energy, prices are still rising near 3% a year. Your plan should follow that number.",
-   "link": "https://www.trefis.com/stock/tip/articles/638129/inflation-could-drop-below-2-by-may-2027-should-you-buy-long-bonds/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T14:35:06+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [
-    "macro"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:d054cad6-e762-37fb-b747-acde2844ba42",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1610,21 +1657,6 @@
     "capital",
     "people"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:6cad1620-ad86-3169-b05d-511b9e4f61a6",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Not Nvidia. Not Broadcom. This Is the AI Chip Stock I Would Buy and Hold for the Next 10 Years",
-   "summary": "Amazon's custom chip business already has a $25 billion-plus run rate and is growing at triple-digit rates.",
-   "link": "https://www.fool.com/investing/2026/12/28/not-nvidia-not-broadcom-this-is-the-ai-chip-stock-i-would-buy-and-hold-for-the-next-10-years/?.tsrc=rss",
-   "time": "2026-12-28T14:20:02+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1716,23 +1748,7 @@
    "link": "https://www.trefis.com/stock/aapl/articles/639037/selling-old-apple-can-cost-more-than-it-protects/2026-12-28?.tsrc=rss",
    "time": "2026-12-28T13:50:05+00:00",
    "touches": [
-    "AAPL",
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:8c33aef1-d12f-3ca0-ba93-3545b1f9fc43",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Why Ciena Stock's Fall Hasn't Made It Safer",
-   "summary": "If you own Ciena or are deciding whether to stay away from it even after its fall, it's natural to think most of the risk has already come out of the stock. Ciena has lost about 44% over the past six months while the S&P 500 rose about 2%. That slide was not a market-wide sell-off, so one would come on top of it. And in those sell-offs, Ciena has usually fallen much further than the market and has sometimes needed years to get back.",
-   "link": "https://www.trefis.com/stock/cien/articles/638916/why-ciena-stock-s-fall-hasn-t-made-it-safer/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T13:49:57+00:00",
-   "touches": [
-    "AVGO"
+    "AAPL"
    ],
    "tags": [],
    "new": true
@@ -1747,8 +1763,7 @@
    "link": "https://finance.yahoo.com/technology/article/in-2027-well-become-bot-bosses-134035945.html?.tsrc=rss",
    "time": "2026-12-28T13:40:35+00:00",
    "touches": [
-    "AAPL",
-    "META"
+    "AAPL"
    ],
    "tags": [],
    "new": true
@@ -1896,21 +1911,6 @@
    "new": true
   },
   {
-   "id": "rss:3d06e161-110d-3ddd-9cc6-b679db2a954d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
-   "summary": "Investing.com -- Jefferies has named the company that it believes matters most to its power and industrials coverage going into 2027, citing the scale of its planned data center expansion.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/jefferies-says-company-backbone-2027-124933725.html?.tsrc=rss",
-   "time": "2026-12-28T12:49:33+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:a613a288-1919-34ff-afca-7e69fd9cf28b",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1925,40 +1925,6 @@
    "tags": [
     "capital",
     "macro"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:02092720-3938-37cc-859e-c57b3f6bf3bb",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Ericsson CEO Reportedly Calls For Telecom Consolidation In Europe To Take On SpaceX’s Starlink – ‘European Players Do Not Have Enough Scale’",
-   "summary": "Per Narvinger said EU’s fragmented market could leave companies vulnerable to competition from bigger players like Elon Musk’s SpaceX.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/ericsson-ceo-reportedly-calls-for-telecom-consolidation-in-europe-to-take-on-space-x-s-starlink-european-players-do-not-have-enough-scale/cNdMZ1tRa9v?.tsrc=rss",
-   "time": "2026-12-28T12:45:01+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:6c0640d1-8482-3fdd-a217-f0f474711183",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Citi Says Anthropic Pays SpaceX Nearly 3 Times the Going Rate for Compute",
-   "summary": "SpaceX is booking billions from a single AI customer, and a Citi note questions how long that premium can last. Before the next earnings report, one number from SpaceX's last quarter will show whether the demand is real.",
-   "link": "https://247wallst.com/investing/2026/12/28/citi-says-anthropic-pays-spacex-nearly-3-times-the-going-rate-for-compute/?.tsrc=rss",
-   "time": "2026-12-28T12:43:10+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "earnings"
    ],
    "new": true
   },
