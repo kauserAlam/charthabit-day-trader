@@ -1,18 +1,14 @@
 {
- "generated_at": "2026-12-28T21:07:33Z",
+ "generated_at": "2026-12-28T22:07:43Z",
  "phase": "after_close",
  "ran": [
   {
    "job": "clock",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "job": "news",
-   "seconds": 18.6
-  },
-  {
-   "job": "results",
-   "seconds": 4.3
+   "seconds": 23.9
   }
  ],
  "errors": []
