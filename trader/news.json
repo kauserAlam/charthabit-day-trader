@@ -1,7 +1,23 @@
 {
- "checked": "2026-12-28T15:13:22.236383+00:00",
+ "checked": "2026-12-28T15:20:24.248184+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:ead74b93-9c3a-39eb-8909-3440147cc235",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Digital Infrastructure World and Open Compute Project Foundation Unite Industry Leaders to Advance Megawatt-Scale AI Infrastructure",
+   "summary": "Collaborative Programming to Feature Opening Convergence Keynote Panel, Open Systems for AI Mainstage Keynotes, and Dedicated Rack Track Focused on Designing the 1 MW AI RackSAN JOSE, CA / ACCESS Newswire / December 28, 2026 / As AI workloads drive rack power densities toward one megawatt and beyond, the industry is facing a fundamental shift in how computing infrastructure is designed, powered, cooled, and operated. (DIW), the convergence event for AI data centers, today announced an extensive",
+   "link": "https://finance.yahoo.com/technology/ai/articles/digital-infrastructure-world-open-compute-151000325.html?.tsrc=rss",
+   "time": "2026-12-28T15:10:00+00:00",
+   "touches": [
+    "AVGO",
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:5c417590-9081-4129-9fd5-722cdd2b93a1",
    "source": "Yahoo Finance",
@@ -493,21 +509,6 @@
    "new": true
   },
   {
-   "id": "rss:32a90b9f-2f1f-3642-9ba7-e749af0f3616",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "A 64-Year-Old Who Bought 1,000 Super Micro Shares at $4 Just Watched a Dilution Plan Send It Down 6%. Here’s What’s Left of His $23,000 Gain",
-   "summary": "Super Micro wants permission to print hundreds of millions of new shares, and a February vote will decide how much of the AI windfall longtime holders keep. The filing hints at why the company needs the cash, and one rival escapes the sting.",
-   "link": "https://247wallst.com/investing/2026/12/28/a-64-year-old-who-bought-1000-super-micro-shares-at-4-just-watched-a-dilution-plan-send-it-down-6-heres-whats-left-of-his-23000-gain/?.tsrc=rss",
-   "time": "2026-12-28T14:08:13+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:31f97f78-10de-3ce0-89bd-f429084245dc",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -565,6 +566,23 @@
     "AAPL"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d7d2af9f-58df-3053-943c-6377d3587413",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "6 Biotech ETFs That Crushed S&P 500 in 2026: What's in Store for 2027?",
+   "summary": "Biotech ETFs crushed the S&P 500 in 2026. Can M&A, AI-driven drug discovery and a friendlier FDA sustain the rally in 2027?",
+   "link": "https://finance.yahoo.com/healthcare/articles/6-biotech-etfs-crushed-p-140000331.html?.tsrc=rss",
+   "time": "2026-12-28T14:00:00+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [
+    "regulatory"
+   ],
    "new": true
   },
   {
@@ -1968,13 +1986,12 @@
    "id": "rss:0109fdf6-0b9d-3da5-a432-5463e1883a87",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AVGO",
+   "ticker": "META",
    "title": "AI debt insurance surges to record level",
    "summary": "The cost of credit default swaps that protect investors against debt defaults by the hyperscalers driving the AI boom has soared to record levels...",
    "link": "https://finance.yahoo.com/markets/options/articles/ai-debt-insurance-surges-record-170000759.html?.tsrc=rss",
    "time": "2026-12-27T17:00:00+00:00",
    "touches": [
-    "AVGO",
     "META"
    ],
    "tags": [
@@ -2058,21 +2075,6 @@
    "touches": [
     "META",
     "WMT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:71f37989-5a62-3220-a187-a8b7529ac474",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Shopify Is Up 14.5% in 2026 as AI Agents Start Shopping: Take Profits, or Buy More?",
-   "summary": "Key TakeawaysShopify stock is up 14. 5% in 2026 and trades within 3% of its 52-week high.",
-   "link": "https://www.tikr.com/blog/shopify-is-up-14-5-in-2026-as-ai-agents-start-shopping-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261227-58w7j78p&.tsrc=rss",
-   "time": "2026-12-27T16:09:38+00:00",
-   "touches": [
-    "META"
    ],
    "tags": [],
    "new": true
@@ -2582,21 +2584,6 @@
    "time": "2026-12-25T23:17:00+00:00",
    "touches": [
     "WMT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e861dbda-abd0-364b-b58b-cdaab5fc4e30",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Harry Markowitz Would Win a Nobel Prize for the Math of Investing. For His Own Retirement Account, He Skipped the Math and Split It 50/50",
-   "summary": "He had the formulas that won him a Nobel Prize, yet when his own retirement money was on the line, he reached for something far simpler. His reason had nothing to do with math, and it may explain why your portfolio looks different than you planned.",
-   "link": "https://247wallst.com/personal-finance/2026/12/25/harry-markowitz-would-win-a-nobel-prize-for-the-math-of-investing-for-his-own-retirement-account-he-skipped-the-math-and-split-it-50-50/?.tsrc=rss",
-   "time": "2026-12-25T20:59:03+00:00",
-   "touches": [
-    "SPY"
    ],
    "tags": [],
    "new": true
