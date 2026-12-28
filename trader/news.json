@@ -1,7 +1,98 @@
 {
- "checked": "2026-12-28T16:53:03.412316+00:00",
+ "checked": "2026-12-28T17:08:26.578575+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:643b6afc-d4c9-420b-b4fe-76f4f8f8b8c4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
+   "summary": "With tougher U.S. chip export restrictions to China set to take effect January 1, shares of Nvidia (NVDA), Intel (INTC), Strategy (MSTR), Coinbase (COIN), Robinhood (HOOD), Carnival (CCL), Royal Caribbean (RCL), and United Airlines (UAL) are sliding while MP Materials (MP) surges on rare earth fears — putting the year-end Santa Claus rally at risk.",
+   "link": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html?.tsrc=rss",
+   "time": "2026-12-28T16:58:21+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:c7e8a59f-1eb5-3c79-97d9-85883ba3e6de",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Nasdaq and S&P 500 Falls as Cuba Strike Sends Shockwaves Through Global Markets",
+   "summary": "Nasdaq Leads Market Decline as Nvidia and AMD Lose Ground Amid Fresh Trade Tensions",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-p-500-falls-cuba-165709158.html?.tsrc=rss",
+   "time": "2026-12-28T16:57:09+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:b47740b1-3961-332b-9f7d-987ec711355f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Stocks under pressure from strikes on Cuba, US chip export ban",
+   "summary": "Stocks mostly retreated Monday after US President Donald Trump ordered airstrikes against Cuba, stoking geopolitical uncertainty hours after he said he would allow sweeping US limits on chip exports that could ratchet up tensions with China. - Chip export limits loom - The selling on the markets dented hopes for a \"Santa rally\" to close out the year after weeks of turbulence sparked by worries about massive AI spending and doubts about its prospective payoffs.",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html?.tsrc=rss",
+   "time": "2026-12-28T16:56:13+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:abfa8427-b01b-332a-90f2-5270469a1ead",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "SpaceX Chip Buildout to Drive Nvidia's 2027 Upside, Wedbush Says",
+   "summary": "SpaceX (SPCX) could deliver substantial 2027 upside for Nvidia (NVDA) with the rocket and satellite",
+   "link": "https://finance.yahoo.com/technology/articles/spacex-chip-buildout-drive-nvidia-165324525.html?.tsrc=rss",
+   "time": "2026-12-28T16:53:24+00:00",
+   "touches": [
+    "NVDA",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9eb7b031-9ea2-329f-8420-6988f1d636c7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Warren Buffett's Playbook for Stock Market Crashes: How to Apply It to AI Stocks",
+   "summary": "Buffett's investment mistakes may be just as valuable as his successes for investors navigating an AI stock sell-off.",
+   "link": "https://www.fool.com/investing/2026/12/28/warren-buffetts-playbook-for-stock-market-crashes-how-to-apply-it-to-ai-stocks/?.tsrc=rss",
+   "time": "2026-12-28T16:50:01+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:96ed33e8-6b4a-3f6c-b99f-84282d903b8e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "‘Right, It Would Be a Short, and It Is Getting Close,’ Says Michael Burry About Anthropic. The Stock Has Soared 89% in a Month",
+   "summary": "The investor who bet against the housing bubble just told a subscriber where he stands on Anthropic. His answer hints at a line he is approaching, yet one detail about the company's backers complicates the bearish story.",
+   "link": "https://247wallst.com/investing/2026/12/28/right-it-would-be-a-short-and-it-is-getting-close-says-michael-burry-about-anthropic-the-stock-has-soared-89-in-a-month/?.tsrc=rss",
+   "time": "2026-12-28T16:48:31+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:cb1e1b82-2dc7-35d1-9ce2-313ce08c57bf",
    "source": "Yahoo Finance",
@@ -74,7 +165,7 @@
    "kind": "headline",
    "ticker": "NVDA",
    "title": "Nvidia Stock Is Down 24%. Sell By Dec 31?",
-   "summary": "Nvidia stock is down 24% this year, so $100,000 put in just before the year began was worth about $76,350 on December 24. Selling by Thursday, December 31, could put off about $5,600 of tax on your other gains, while big past losers beat the market the next year only about half the time. Here are the choices, and what to check for each.",
+   "summary": "Say you put $100,000 into Nvidia stock at the end of last year. By December 24 it was worth about $76,050. Sell by Thursday, December 31, and that loss can cut the tax on your other gains for 2026.",
    "link": "https://www.trefis.com/stock/nvda/articles/638053/nvidia-stock-is-down-24-sell-by-dec-31/2026-12-28?.tsrc=rss",
    "time": "2026-12-28T16:20:06+00:00",
    "touches": [
@@ -415,23 +506,6 @@
    "new": true
   },
   {
-   "id": "rss:9cf21ca4-53c4-3a21-988e-ed7640a20407",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "After Its CEO Reversal, Could NVIDIA Stock Swing Big?",
-   "summary": "NVIDIA's board said on November 17 that it did not intend to bring back its chief executive, who had resigned on November 12. On November 23, the company reinstated him. A reversal like that at the top makes the next year harder to call for NVIDIA stock, because its price now has to reflect who runs the company as well as how fast it grows. So how far could the stock move on you over the coming year, and is that more than you have already sat through.",
-   "link": "https://www.trefis.com/stock/nvda/articles/639071/after-its-ceo-reversal-could-nvidia-stock-swing-big/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T15:40:05+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:d90831c2-ae84-39e7-b731-268928830030",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -458,8 +532,7 @@
    "time": "2026-12-28T15:33:57+00:00",
    "touches": [
     "AVGO",
-    "CMCSA",
-    "NVDA"
+    "CMCSA"
    ],
    "tags": [],
    "new": true
@@ -474,8 +547,7 @@
    "link": "https://247wallst.com/investing/2026/12/28/amds-10-year-return-is-extraordinary-can-ai-fuel-another-run/?.tsrc=rss",
    "time": "2026-12-28T15:33:02+00:00",
    "touches": [
-    "META",
-    "NVDA"
+    "META"
    ],
    "tags": [],
    "new": true
@@ -523,21 +595,6 @@
    "time": "2026-12-28T15:30:51+00:00",
    "touches": [
     "WMT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:b0b504e4-f508-3c87-b319-5780ac73db8b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "BC-Most Active Stocks",
-   "summary": "NEW YORK (AP) — prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  HUACHEN AI PKG MGMT TECHN.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153026811.html?.tsrc=rss",
-   "time": "2026-12-28T15:30:26+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -1706,7 +1763,6 @@
    "time": "2026-12-28T12:24:04+00:00",
    "touches": [
     "AAPL",
-    "AVGO",
     "NVDA"
    ],
    "tags": [],
@@ -1772,21 +1828,6 @@
    "time": "2026-12-28T12:18:00+00:00",
    "touches": [
     "WMT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:6646d969-5d17-367d-89fe-667e75e62bcf",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Market Chatter: Jim Chanos Short on SpaceX, Says Musk's Company is Worth Less Than $1 Trillion",
-   "summary": "SpaceX (SPCX) is worth less than $1 trillion, short seller Jim Chanos said last week, revealing that",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-jim-chanos-short-120914135.html?.tsrc=rss",
-   "time": "2026-12-28T12:09:14+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
