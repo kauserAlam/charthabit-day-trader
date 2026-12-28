@@ -1,7 +1,52 @@
 {
- "checked": "2026-12-28T20:05:09.554565+00:00",
+ "checked": "2026-12-28T20:17:09.340885+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:66002cad-3386-3b51-bbab-bd34d4678cea",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Nvidia’s Jensen Huang backup plan has a $273 million problem",
+   "summary": "Jensen Huang told staff he is “all in.” One of the outside CEOs Nvidia looked at to replace him is now being paid to stay put until 2033.",
+   "link": "https://www.thestreet.com/investing/nvidias-jensen-huang-backup-plan-has-a-273-million-problem?.tsrc=rss",
+   "time": "2026-12-28T20:13:00+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e38b14bb-b74c-35c8-8fdc-f0faf99683a7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Nvidia's CUDA Moat Ended for AI Inference in 2026, SemiAnalysis Says",
+   "summary": "Nvidia (NASDAQ:NVDA) spent two decades building CUDA, software that made it expensive for AI companies to switch to rival chips. Research firm SemiAnalysis says that advantage has disappeared for AI inference, the process of running a trained model to answer...",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64464613/nvidia-cuda-moat-ai-inference?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "time": "2026-12-28T20:00:06+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:09c391e3-66fb-3cbe-a16b-cfe0363ae5f6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why",
+   "summary": "Semiconductor stocks fell in Monday’s premarket trading on December 28. At the time of writing, SanDisk (SNDK) dropped over 4%, Micron (MU) lost over 3%, while Nvidia (NVDA) and Advanced Micro Devices (AMD) both declined over 2%. The pullback came as investors weighed new U.S.-China trade risks. Concerns about AI spending also added pressure on chip stocks. In addition, the U.S. strike on Cuba weighed on broader market sentiment. What Is Weighing on Chip Stocks Today? 1. Trump’s Chip Bill Revers",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-sandisk-micron-nvidia-195605630.html?.tsrc=rss",
+   "time": "2026-12-28T19:56:05+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:359d6dfa-8a6e-3384-8b99-c6a34beb8f54",
    "source": "Yahoo Finance",
@@ -28,6 +73,21 @@
    "time": "2026-12-28T19:46:40+00:00",
    "touches": [
     "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:4c503e3a-f18d-3037-97a2-754844f2de14",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CVX",
+   "title": "Could You Have Seen Venture Global Stock's Run Coming?",
+   "summary": "Venture Global stock returned about 66% between December 23, 2025, and December 24, 2026, far ahead of the 8.8% the S&P 500 returned over the same dates. The company produces and sells liquefied natural gas, or LNG, and the rise followed a year in which a newer export plant, Plaquemines, became its biggest business. The question is whether that change was visible before the shares moved, and whether it still is.",
+   "link": "https://www.trefis.com/stock/vg/articles/639132/could-you-have-seen-venture-global-stock-s-run-coming/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T19:44:27+00:00",
+   "touches": [
+    "CVX"
    ],
    "tags": [],
    "new": true
@@ -174,6 +234,21 @@
    "tags": [
     "people"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:e03b6639-0a91-3b8a-a8cd-9466a93f6b2f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Elon Musk Says Starlink Capturing 51% of Global Internet Is ‘Quite Likely,’ Sees Rest of Industry Growing Much Slower",
+   "summary": "Quick Read Elon Musk says Starlink could eventually capture 51% of the global internet market, arguing that its satellite network has room to scale much faster than traditional internet providers. The projection underscores SpaceX’s ambitions to expand beyond rocket launches...",
+   "link": "https://finance.yahoo.com/technology/articles/elon-musk-says-starlink-capturing-190006103.html?.tsrc=rss",
+   "time": "2026-12-28T19:00:06+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -605,8 +680,7 @@
    "link": "https://finance.yahoo.com/technology/ai/articles/apollos-5-fold-ai-growth-175042871.html?.tsrc=rss",
    "time": "2026-12-28T17:50:42+00:00",
    "touches": [
-    "AVGO",
-    "NVDA"
+    "AVGO"
    ],
    "tags": [
     "earnings"
@@ -645,21 +719,6 @@
    "new": true
   },
   {
-   "id": "rss:d2e92ec7-d3c9-3be7-b714-5685897484ac",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Nvidia Stock Fell After The Cuba Strike. The Bigger Risk Is China, 10% Of Its Sales",
-   "summary": "Bombs fell on Cuba early on Monday, and Nvidia stock fell too. You might link the two. The bigger worry is China. A new U.S. law will soon limit which AI chips Nvidia can sell there.",
-   "link": "https://www.trefis.com/stock/nvda/articles/639217/nvidia-stock-fell-after-the-cuba-strike-the-bigger-risk-is-china-10-of-its-sales/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T17:45:19+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:9bb69fd9-9ae8-3254-a914-16d184ad0889",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -670,8 +729,7 @@
    "time": "2026-12-28T17:35:01+00:00",
    "touches": [
     "AMZN",
-    "META",
-    "NVDA"
+    "META"
    ],
    "tags": [
     "analyst"
@@ -1539,21 +1597,6 @@
    "time": "2026-12-28T15:07:09+00:00",
    "touches": [
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5c417590-9081-4129-9fd5-722cdd2b93a1",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Elon Musk is getting the Nvidia treatment that most companies can only dream of",
-   "summary": "SpaceX could be building another important competitive advantage.",
-   "link": "https://finance.yahoo.com/technology/article/elon-musk-is-getting-the-nvidia-treatment-that-most-companies-can-only-dream-of-150348369.html?.tsrc=rss",
-   "time": "2026-12-28T15:03:48+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -2598,21 +2641,6 @@
    "tags": [
     "capital"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:108c10c1-bc53-3c8b-9a61-c3d2f32f17ee",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CVX",
-   "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
-   "summary": "ExxonMobil’s involvement in Iraq’s critical seawater injection project could help unlock production capacity of 10–12 million bpd.",
-   "link": "https://finance.yahoo.com/energy/articles/inside-u-oil-play-unlocking-000000342.html?.tsrc=rss",
-   "time": "2026-12-27T00:00:00+00:00",
-   "touches": [
-    "CVX"
-   ],
-   "tags": [],
    "new": true
   },
   {
