@@ -1,7 +1,37 @@
 {
- "checked": "2026-12-28T19:54:11.685277+00:00",
+ "checked": "2026-12-28T20:05:09.554565+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:359d6dfa-8a6e-3384-8b99-c6a34beb8f54",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "WMT",
+   "title": "Kraft Heinz vs. Monster Beverage: Which Consumer Stock Is a Better Buy for 2027?",
+   "summary": "Kraft Heinz reported about $24.8 billion in revenue over the 12 months ended Sept. 26, while Monster Beverage reported about $9.6 billion over the 12 months ended Sept. 30, 2026.",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/28/kraft-heinz-vs-monster-beverage-which-consumer-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "time": "2026-12-28T19:50:02+00:00",
+   "touches": [
+    "WMT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9124c59b-c3a4-3530-8945-2d18745e270c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Barclays Sees Anthropic’s Revenue Growth Slowing to 14%",
+   "summary": "The bank’s weekend note was an unwelcome gift to ANT investors.",
+   "link": "https://app.moby.co/home/news/news-barclays-sees-anthropics-revenue-growth-slowing-to-14?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "time": "2026-12-28T19:46:40+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:425cd9f1-4bbf-317b-9f78-b5f2a6b1d22f",
    "source": "Yahoo Finance",
@@ -690,21 +720,6 @@
    "time": "2026-12-28T17:33:00+00:00",
    "touches": [
     "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:f27e6807-1841-3df0-b6f6-758f10c6db44",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "If I Had $500 a Month to Invest in 2027, Here's Exactly Where I'd Put It.",
-   "summary": "A simple monthly investment strategy can help you build a diversified portfolio and substantial wealth over time.",
-   "link": "https://www.fool.com/investing/2026/12/28/if-i-had-usd500-a-month-to-invest-in-2027-here-s-exactly-where-i-d-put-it/?.tsrc=rss",
-   "time": "2026-12-28T17:31:01+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -2722,21 +2737,6 @@
    "tags": [
     "people"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:e0a16791-c57d-3ff9-be6a-743d229b987f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "WMT",
-   "title": "Walmart Is a Top-10 Holding in Vanguard's Value ETF. Is the Stock Still a Value?",
-   "summary": "The fact that the fund holds Walmart does not make the retail stock a value play.",
-   "link": "https://www.fool.com/investing/2026/12/26/walmart-is-a-top-10-holding-in-vanguards-value-etf-is-the-stock-still-a-value/?.tsrc=rss",
-   "time": "2026-12-26T10:25:02+00:00",
-   "touches": [
-    "WMT"
-   ],
-   "tags": [],
    "new": true
   },
   {
