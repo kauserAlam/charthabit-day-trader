@@ -1,7 +1,22 @@
 {
- "checked": "2026-12-28T17:27:11.735716+00:00",
+ "checked": "2026-12-28T17:39:21.434372+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:f27e6807-1841-3df0-b6f6-758f10c6db44",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "If I Had $500 a Month to Invest in 2027, Here's Exactly Where I'd Put It.",
+   "summary": "A simple monthly investment strategy can help you build a diversified portfolio and substantial wealth over time.",
+   "link": "https://www.fool.com/investing/2026/12/28/if-i-had-usd500-a-month-to-invest-in-2027-here-s-exactly-where-i-d-put-it/?.tsrc=rss",
+   "time": "2026-12-28T17:31:01+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:49bf5ba1-2aea-3f6b-8970-ceb24c545c50",
    "source": "Yahoo Finance",
@@ -14,7 +29,8 @@
    "touches": [
     "AAPL",
     "AMZN",
-    "META"
+    "META",
+    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -33,6 +49,38 @@
    ],
    "tags": [
     "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:f1aac2f5-5f51-3873-a1fe-2c46b13acad3",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "These 3 Restaurant Stocks Raised Their Dividends in 2026 and One Gave Investors a 15% Raise",
+   "summary": "You can skip McDonald's and still get paid every time someone orders a latte, a Whopper or a pizza. Three franchise-heavy chains offer different strengths, but each hides a weak spot that could squeeze the check, and one comes with a Canadian tax catch.",
+   "link": "https://247wallst.com/investing/2026/12/28/these-3-restaurant-stocks-raised-their-dividends-in-2026-and-one-gave-investors-a-15-raise/?.tsrc=rss",
+   "time": "2026-12-28T17:17:34+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:b8ce2589-ff72-34b9-bff7-4bf8513f6536",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid",
+   "summary": "Four rejected offers and several billion pounds later, Altria and Japan Tobacco have finally found a price that Imperial Brands is willing to entertain.",
+   "link": "https://app.moby.co/home/news/news-imperial-brands-finally-warms-to-big-tobaccos-takeover-bid?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "time": "2026-12-28T17:10:33+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "deal"
    ],
    "new": true
   },
@@ -256,6 +304,21 @@
    "new": true
   },
   {
+   "id": "rss:e000f877-877d-3ee4-a7c2-b6dd856f9fd2",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MCD",
+   "title": "Can Dave's Way Turn Better Execution Into Sales Growth for Wendy's?",
+   "summary": "WEN is targeting underperforming restaurants under Dave's Way to improve service, rebuild customer traffic and revive sales growth.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/daves-way-turn-better-execution-162400498.html?.tsrc=rss",
+   "time": "2026-12-28T16:24:00+00:00",
+   "touches": [
+    "MCD"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:c24a2966-9dda-39ca-96c0-15d4856a180c",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -304,21 +367,6 @@
    "new": true
   },
   {
-   "id": "rss:e43616b4-f0c5-4ceb-8754-5835781aa1dc",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Why 2028 GOP hopefuls are 'going after Nvidia' over China chip sales",
-   "summary": "As bipartisan Senate scrutiny of Nvidia (NVDA) intensifies in the first 30 days of the 120th Congress, Henrietta Treyz, co-founder, managing partner, and director of economic policy at Veda Partners notes that 2028 Republican presidential hopefuls aiming to stand out as China hawks and free-market champions are likely to target the company over chip sales reaching China.",
-   "link": "https://finance.yahoo.com/video/why-2028-gop-hopefuls-are-going-after-nvidia-over-china-chip-sales-161529844.html?.tsrc=rss",
-   "time": "2026-12-28T16:15:29+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:3cce5364-ea1e-3fda-acae-822dc49669f6",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -337,13 +385,12 @@
    "id": "rss:dd7bd418-bb53-3865-8ed1-eecf3155e1ae",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
+   "ticker": "SPY",
    "title": "Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years",
    "summary": "A contractor that installs cooling pipes and wiring for data centers just left the AI darlings behind, yet its shares sit far below their peak. Backlog keeps swelling while margins slip, and that tension shapes the case now.",
    "link": "https://247wallst.com/investing/2026/12/28/forget-palantir-and-nvidia-comfort-systems-beat-every-sp-500-stock-over-5-years/?.tsrc=rss",
    "time": "2026-12-28T16:12:02+00:00",
    "touches": [
-    "NVDA",
     "SPY"
    ],
    "tags": [],
@@ -2160,21 +2207,6 @@
    "new": true
   },
   {
-   "id": "rss:aad0ee4d-e2bd-34ca-b598-e610854bc6fc",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Is the AI Race Getting More Dangerous? Why Google’s Good Models Make It ‘Worse’",
-   "summary": "Infinex founder Kain Warwick argues that more competition between AI labs makes things worse, because the incentives reward rushing and protecting a lead over safety. From Unchained, the no-hype resource for all things crypto.",
-   "link": "https://unchainedcrypto.com/is-the-ai-race-getting-more-dangerous-why-googles-good-models-make-it-worse/?.tsrc=rss",
-   "time": "2026-12-28T02:15:00+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:885a65ea-f0d6-37d3-b5b8-1a2b21cb1b51",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2732,23 +2764,6 @@
     "WMT"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:532068fd-5c79-3386-a02c-a3666bbcef0a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MCD",
-   "title": "McDonald’s (MCD) Stock Could Be 29% Overvalued Despite Upgrade Pushback",
-   "summary": "McDonald's has posted a 5 year gain of 20.9%, yet the recent share price drift and fresh headlines around its ecosystem raise a simple question for investors. Is the current US$287.03 price tag aligned with the cash flows the business is producing and expected to generate over time. Over 5 years, McDonald's has returned 20.9%, which puts real pressure on the cash flow story to justify how much value has already been pulled forward. Franchisees pushing back against costly restaurant upgrades...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonald-mcd-stock-could-29-210714418.html?.tsrc=rss",
-   "time": "2026-12-25T21:07:14+00:00",
-   "touches": [
-    "MCD"
-   ],
-   "tags": [
-    "analyst"
-   ],
    "new": true
   },
   {
@@ -3419,24 +3434,6 @@
    "new": true
   },
   {
-   "id": "rss:88e6ef4d-0dfe-3592-91d4-5e21552f0a69",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MCD",
-   "title": "Will a Beef Recovery Be Enough to Fuel Tyson Foods’ Turnaround?",
-   "summary": "Tyson Foods shares rallied nearly 20% as beef losses narrow and chicken profits slow, with new CEO Jeff Schomburger aiming to grow Prepared Foods for more stable FY2027 earnings.",
-   "link": "https://www.marketbeat.com/articles/will-a-beef-recovery-be-enough-to-fuel-tyson-foods-turnaround/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-   "time": "2026-12-22T13:45:00+00:00",
-   "touches": [
-    "MCD"
-   ],
-   "tags": [
-    "earnings",
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:b7745db1-44cb-3180-b442-9fc9d7871258",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3464,23 +3461,6 @@
     "U"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:0930fd11-45b1-32a5-aab8-b11ad98fd536",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MCD",
-   "title": "Best Blue-Chip Dividend Stocks to Buy for 2027 and Beyond",
-   "summary": "Wall Street's top-rated blue-chip dividend stocks are well positioned to generate income and deliver outperformance.",
-   "link": "https://www.kiplinger.com/investing/best-blue-chip-dividend-stocks-to-buy?.tsrc=rss",
-   "time": "2026-12-21T19:58:42+00:00",
-   "touches": [
-    "MCD"
-   ],
-   "tags": [
-    "capital"
-   ],
    "new": true
   }
  ],
