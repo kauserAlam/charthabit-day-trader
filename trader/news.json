@@ -1,7 +1,212 @@
 {
- "checked": "2026-12-28T15:20:24.248184+00:00",
+ "checked": "2026-12-28T15:38:59.879520+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:8085405a-b157-3abc-a749-bdde6288048b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Michael Burry Sends Stark Warning on Netflix Stock",
+   "summary": "Michael Burry Backs Broadcom While Casting Sharp Doubts on Netflix",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-sends-stark-warning-153357963.html?.tsrc=rss",
+   "time": "2026-12-28T15:33:57+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:07bf925f-87ab-3cfa-8d24-7a45636b8b0e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "WMT",
+   "title": "Kimberly-Clark vs. Monster Beverage: Which Consumer Stock Is a Better Buy for 2027?",
+   "summary": "Kimberly-Clark's steady household staples go head to head with Monster Beverage's high-energy growth, but the choice rests on whether you prize income or expansion.",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/28/kimberly-clark-vs-monster-beverage-which-consumer-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "time": "2026-12-28T15:30:51+00:00",
+   "touches": [
+    "WMT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:1a4d8f1a-e1a2-4083-b015-591e6ff6b04e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Disney cuts health coverage for some employee spouses starting in 2027",
+   "summary": "Former Medtronic (MDT) CEO Bill George joins Yahoo Finance Executive Editor Brian Sozzi to discuss rising healthcare costs and Disney's (DIS) plan to drop coverage for some spouses and partners, showing how serious the problem has become.",
+   "link": "https://finance.yahoo.com/video/disney-cuts-health-coverage-for-some-employee-spouses-starting-in-2027-152459166.html?.tsrc=rss",
+   "time": "2026-12-28T15:24:59+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:2b5e2fa4-ab3a-465c-9847-81c587d4c270",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Chip stocks fall as Trump lets AI chip export limits on China become law",
+   "summary": "Chip stocks are falling Monday morning after the Export Controls bill is likely to take effect.",
+   "link": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html?.tsrc=rss",
+   "time": "2026-12-28T15:21:01+00:00",
+   "touches": [
+    "AVGO",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9eb96622-6401-3f7c-8cc1-5c51f0709eb2",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "History Says the Market Could Face Turmoil in 2027. 2 Strategies Can Turn Adversity Into Opportunity.",
+   "summary": "Not all is lost if the AI boom is interrupted.",
+   "link": "https://www.fool.com/investing/2026/12/28/history-says-the-market-could-face-turmoil-in-2027-2-strategies-that-can-turn-adversity-into-opportunity/?.tsrc=rss",
+   "time": "2026-12-28T15:20:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2a86a001-19a3-3bca-b6e4-3d11e2107f94",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "Chipotle Made Long-Term Investors a Fortune but the Last 5 Years Tell a Different Story",
+   "summary": "A $1,000 bet on Chipotle at its IPO grew into a life-changing sum, even after a food safety crisis cut the stock by 40%. So why has the last half-decade left newer buyers watching the S&P 500 pull away?",
+   "link": "https://247wallst.com/investing/2026/12/28/chipotle-made-long-term-investors-a-fortune-but-the-last-5-years-tell-a-different-story/?.tsrc=rss",
+   "time": "2026-12-28T15:17:38+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:83243902-9a8f-349e-be47-a9c0510a7c42",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Generac Stock At $240: Is The Storm A Reason?",
+   "summary": "Generac makes the generator that keeps your lights on when the power fails. On Thursday, December 24, a storm knocked out power across wide parts of the country. Generac stock rose 6.4% to $239.55.",
+   "link": "https://www.trefis.com/stock/gnrc/articles/638576/should-you-buy-generac-stock-at-240-after-the-storm/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T15:15:05+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:96c13d37-410f-310e-b035-1acb506aa887",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "How Much Nvidia Stock Is Too Much?",
+   "summary": "Say you have $1 million saved. You hold 20% of it in Nvidia stock. After its 2021 peak, Nvidia fell 66%. A repeat would cost you $133,000. With 5% in Nvidia, it would cost about $33,000.",
+   "link": "https://www.trefis.com/stock/nvda/articles/638194/how-much-nvidia-stock-is-too-much-the-133-000-risk/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T15:15:05+00:00",
+   "touches": [
+    "NVDA",
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:bec8dcaf-0256-3d5a-bfb4-37fd61377164",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Stock Of The Year: Apple",
+   "summary": "At the start of the year, the stocks to watch were Amazon (NASDAQ: AMZN), Alphabet, Microsoft, and even (for a brief period) Oracle. In the last quarter, most took a beating that started earlier in the year. At about the same time, Nvidia became the greatest stock in the history of the stock market as […]",
+   "link": "https://247wallst.com/investing/2026/12/28/stock-of-the-year-apple/?.tsrc=rss",
+   "time": "2026-12-28T15:13:28+00:00",
+   "touches": [
+    "AAPL",
+    "AMZN",
+    "CVX",
+    "META",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:402f9ca9-48e0-3102-92ba-9bb357be92c1",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "These 2 ETFs Offer Very Different Ways to Play Nvidia in 2027",
+   "summary": "One fund doubles Nvidia's daily swings. The other pays weekly cash but caps the upside. For anyone near retirement, one of these paths hides a trapdoor, and last year's results showed which one hit harder than the math suggests.",
+   "link": "https://247wallst.com/investing/etf/2026/12/28/these-2-etfs-offer-very-different-ways-to-play-nvidia-in-2027/?.tsrc=rss",
+   "time": "2026-12-28T15:13:13+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:ec3f4ea9-782c-3009-92fb-396dd4828ded",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "US Stocks Fall In Morning Trade –  NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike",
+   "summary": "Semiconductor stocks came under pressure on Monday after President Donald Trump said he would allow the chip export control bill to become a law, while rare earth stocks extended gains amid concerns over Chinese retaliation.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/us-stocks-fall-in-morning-trade-nvda-intc-usar-crml-shares-in-focus-amid-chip-export-control-cuba-strike/cNdMYLERaa2?.tsrc=rss",
+   "time": "2026-12-28T15:11:22+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:dd2a1064-25c2-30b1-bc7e-30ebaef315d2",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CVX",
+   "title": "Is ExxonMobil Stock A Good Long-Term Investment?",
+   "summary": "Many ExxonMobil owners close to living on their savings see it as a stock you never have to sell. It has had a strong year, and $100,000 put in it a year ago is now about $138,000, counting dividends. Over longer stretches it grew owners' money, but it trailed an S&P 500 fund, which holds the biggest US companies, and once made owners wait most of a decade to get back to even. So it can be a good stock and still be wrong for money you will need soon.",
+   "link": "https://www.trefis.com/stock/xom/articles/639098/is-exxonmobil-stock-a-good-long-term-investment/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T15:10:04+00:00",
+   "touches": [
+    "CVX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:3f84e4ba-0720-3111-b194-326ae53c1587",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "WMT",
+   "title": "Food Stamp Cut: What It Could Cost Kroger Stock",
+   "summary": "Your grocery store may soon see less food stamp money. A proposed federal rule would end benefits for some families. The Agriculture Department estimates it would save nearly $45 billion over five years. If you own Kroger stock, should you worry.",
+   "link": "https://www.trefis.com/stock/kr/articles/638594/a-45-billion-food-stamp-cut-could-cost-kroger-3-to-4-of-a-year-s-profit/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T15:10:04+00:00",
+   "touches": [
+    "WMT"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:ead74b93-9c3a-39eb-8909-3440147cc235",
    "source": "Yahoo Finance",
@@ -14,6 +219,71 @@
    "touches": [
     "AVGO",
     "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6a1da98d-9106-3f74-8fbc-2505c412451e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance",
+   "summary": "Broadcom recently expanded its TrueSource Data Services with continuous security capabilities for Postgres, DocumentDB, MySQL, Valkey, and RabbitMQ, including automated CVE scanning, frontier AI vulnerability testing, PQC enabled containers, and bulk patching across hybrid Kubernetes environments. The upgraded TrueSource platform links Broadcom’s long-standing involvement in core open source projects with enterprise-grade AI driven security workflows, tightening the link between its software...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/investors-may-respond-broadcom-avgo-150925446.html?.tsrc=rss",
+   "time": "2026-12-28T15:09:25+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [
+    "earnings",
+    "analyst"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:8ae8249c-faf8-3ae3-be80-fab985f51e56",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "If the AI Bubble Pops, These 2 Defensive Sector ETFs Are What I’d Invest In",
+   "summary": "Utilities look like the obvious safe haven if AI stocks crater, but the numbers tell a messier story. Two other defensive sectors may offer sturdier cover, though each carries a valuation catch that could sting.",
+   "link": "https://247wallst.com/investing/etf/2026/12/28/if-the-ai-bubble-pops-these-2-defensive-sector-etfs-are-what-id-invest-in/?.tsrc=rss",
+   "time": "2026-12-28T15:07:09+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d39b86ff-4643-4507-b7e4-888b4f88eb62",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "2027 expectations in markets, AI, and healthcare",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi discusses Goldman Sachs's expectation that AI investment will rise another $500 billion in 2027, to an annualized $1.4 trillion by year-end, despite growing political backlash against data centers. Medtronic Former CEO & Harvard University Executive Education Fellow Bill George joins the show to talk about healthcare and leadership issues that are on the horizon in 2027.",
+   "link": "https://finance.yahoo.com/video/2027-expectations-in-markets-ai-and-healthcare-150636042.html?.tsrc=rss",
+   "time": "2026-12-28T15:06:36+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:d724b606-b9c6-35b4-9d51-95bc9c3c98a2",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Should You Sell Texas Instruments Stock Now?",
+   "summary": "If you've owned Texas Instruments for years and plan to retire soon, it has been a good year. $100,000 in the stock a year ago is worth about $169,000 today, counting dividends. Most owners would say you don't sell a winner. For someone about to live on this money, it depends on when you'll spend it, because a good stock can still be wrong for money you need soon.",
+   "link": "https://www.trefis.com/stock/txn/articles/639077/should-you-sell-texas-instruments-stock-now/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T15:05:03+00:00",
+   "touches": [
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -371,21 +641,6 @@
    "new": true
   },
   {
-   "id": "rss:2d027b01-4ed2-3e08-9aee-1a49f967fa76",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Wall Street Expects CoreWeave Stock to Jump 58% by the End of 2027. Can It Really Deliver?",
-   "summary": "CoreWeave could witness a stunning turnaround in its fortunes in the New Year.",
-   "link": "https://www.fool.com/investing/2026/12/28/wall-street-expects-coreweave-stock-to-jump-58-by-the-end-of-2027-can-it-really-deliver/?.tsrc=rss",
-   "time": "2026-12-28T14:32:01+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:6cad1620-ad86-3169-b05d-511b9e4f61a6",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -395,23 +650,7 @@
    "link": "https://www.fool.com/investing/2026/12/28/not-nvidia-not-broadcom-this-is-the-ai-chip-stock-i-would-buy-and-hold-for-the-next-10-years/?.tsrc=rss",
    "time": "2026-12-28T14:20:02+00:00",
    "touches": [
-    "AVGO",
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e1095962-9511-37b7-ad3b-e2b3bbd5bb35",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Here's What $10,000 Invested in Anthropic Could Be Worth by 2030",
-   "summary": "Anthropic's growth rate could make it rise to an impressive level.",
-   "link": "https://www.fool.com/investing/2026/12/28/here-s-what-usd10-000-invested-in-anthropic-could-be-worth-by-2030/?.tsrc=rss",
-   "time": "2026-12-28T14:20:02+00:00",
-   "touches": [
-    "NVDA"
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -431,81 +670,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:55799013-b3bd-4808-959b-fcdf90dc4fd3",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Nvidia stock price in 2030: What a $1,000 investment could be worth",
-   "summary": "What could $1,000 in Nvidia be worth in 2030? One analyst's scenarios range from about $280 to $3,200. See the assumptions behind the range and five swing factors to watch.",
-   "link": "https://finance.yahoo.com/personal-finance/investing/article/nvidia-stock-price-in-2030-what-a-1000-investment-could-be-worth-141703755.html?.tsrc=rss",
-   "time": "2026-12-28T14:17:03+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:c414f3d7-5598-34f2-9f9a-29ca938d830d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "MP Materials Climbs 4% and USA Rare Earth Jumps 8% After Trump Says He’ll Let the China Chip Export Bill Become Law Without His Signature",
-   "summary": "Washington just tightened the screws on AI chip sales to China, and Beijing holds a powerful card in return. Rare earth stocks are surging, but one smaller name is outrunning the leader, and the risks underneath may surprise you.",
-   "link": "https://247wallst.com/investing/2026/12/28/mp-materials-climbs-5-and-usa-rare-earth-jumps-10-after-trump-says-hell-let-the-china-chip-export-bill-become-law-without-his-signature/?.tsrc=rss",
-   "time": "2026-12-28T14:13:13+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:a14e59bb-83dd-335a-8468-827a228fa771",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Nebius and CoreWeave Fall 4% as OpenAI Reportedly Misses Its Internal Fourth-Quarter Target and Burns Billions in Cash",
-   "summary": "When the biggest customer in AI suddenly pivots from growth to efficiency, the companies renting it computing power feel the shock first. One neocloud still holds a gain this year, but can it keep it?",
-   "link": "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/?.tsrc=rss",
-   "time": "2026-12-28T14:12:09+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:402d587a-cf21-3a24-9b5d-7e6ca9708553",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Update: Shares of US Chipmakers Fall, Rare Earth Stocks Rise Premarket as Trump to Allow Export Controls Modernization Act to Become Law",
-   "summary": "(Updates with additional context in the second paragraph and details about rare earth stocks in the",
-   "link": "https://finance.yahoo.com/technology/articles/shares-us-chipmakers-fall-rare-141203027.html?.tsrc=rss",
-   "time": "2026-12-28T14:12:03+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:ef3d110f-66fb-45f2-9f3c-d6a5662db294",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Trump won't sign chip export bill, but it will still become law",
-   "summary": "Henrietta Treyz, Veda Partners Managing Partner and Director of Economic Policy, joins \"The 8:30\" host Jake Conley to discuss President Trump saying he won't sign the Export Controls Modernization Act, which would impose sweeping export controls on US chips, but also won't veto it, and how the move is a signal to Chinese President Xi Jinping.",
-   "link": "https://finance.yahoo.com/video/trump-wont-sign-chip-export-bill-but-it-will-still-become-law-140915772.html?.tsrc=rss",
-   "time": "2026-12-28T14:09:15+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1468,6 +1632,24 @@
    "new": true
   },
   {
+   "id": "rss:9c877c4a-1003-3c1f-918d-c29c2d79fd33",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "WMT",
+   "title": "Costco’s EPS Jumped 25.8%. Take Out Tariff Refunds and Tax Breaks, and It’s 13.6%",
+   "summary": "Key TakeawaysCostco’s fiscal first quarter EPS rose 25. 8% to $5.",
+   "link": "https://www.tikr.com/blog/costcos-eps-jumped-25-8-take-out-tariff-refunds-and-tax-breaks-and-its-13-6?ref=yahoofinance&tlnk=yf-261228-h7xp8f9q&.tsrc=rss",
+   "time": "2026-12-28T08:55:42+00:00",
+   "touches": [
+    "WMT"
+   ],
+   "tags": [
+    "earnings",
+    "macro"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:a24d8bf8-e1b8-3a5e-8daf-d0b09a9f678e",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1513,21 +1695,6 @@
    "new": true
   },
   {
-   "id": "rss:a53bc9f5-17bd-3385-b2fa-a36a8f0b141f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Jim Cramer: Nvidia’s “Multiple Is Saying Get Out.” Its Revenue Nearly Doubled Anyway. Who’s Right?",
-   "summary": "Key TakeawaysJim Cramer told Wilfred Frost’s podcast that Nvidia’s “multiple is saying get out,” then picked Nvidia and Micron the day after the episode came out. At a 9.",
-   "link": "https://www.tikr.com/blog/jim-cramer-nvidias-multiple-is-saying-get-out-its-revenue-nearly-doubled-anyway-whos-right?ref=yahoofinance&tlnk=yf-261228-p7w85969&.tsrc=rss",
-   "time": "2026-12-28T08:39:28+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:91fd4095-adcb-36f6-8917-d8d4329037ff",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1538,21 +1705,6 @@
    "time": "2026-12-28T08:11:42+00:00",
    "touches": [
     "AAPL"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:64614efd-5dcb-3bc3-91b6-6438bf08e1bd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Stock Market News for Dec 28, 2026",
-   "summary": "Wall Street ended higher on Thursday, as investors weighed President Donald Trump's plan to sign the AI chip export restrictions bill against China's warning of retaliatory measures, keeping U.S.-China trade tensions in focus.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-28-065500909.html?.tsrc=rss",
-   "time": "2026-12-28T06:55:00+00:00",
-   "touches": [
-    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -1583,21 +1735,6 @@
    "time": "2026-12-28T06:09:00+00:00",
    "touches": [
     "AAPL"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:6dc0f522-3e50-37ed-9653-392f8c8fb2fe",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
-   "summary": "Rare earth stocks rallied as Trump let China chip export restrictions advance without his signature.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/usar-mp-uuuu-stocks-nvidia-micron-sandisk-broadcom-retail-trump-china-export-bill/cNdM9EuRaB6?.tsrc=rss",
-   "time": "2026-12-28T05:02:27+00:00",
-   "touches": [
-    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -1717,13 +1854,12 @@
    "id": "rss:7aab1953-5c91-399b-bf19-812e9652f73c",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "META",
    "title": "Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech",
    "summary": "One year of AI chip life could cost Big Tech $36 billion in profit. See why the Cerebras lawsuit puts it in question.",
    "link": "https://beincrypto.com/cerebras-lawsuit-ai-accounting-risk/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
    "time": "2026-12-27T22:00:00+00:00",
    "touches": [
-    "AMZN",
     "META"
    ],
    "tags": [
@@ -1758,21 +1894,6 @@
    "touches": [
     "AAPL",
     "BRK.B"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:0065960f-db96-373a-ba33-07bf0549faaa",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January’s Report Must Show Capex Pays",
-   "summary": "Key TakeawaysMicrosoft is down 1. 3% in 2026, while Amazon has gained 21.",
-   "link": "https://www.tikr.com/blog/microsoft-is-down-1-3-in-2026-despite-48-azure-growth-januarys-report-must-show-capex-pays?ref=yahoofinance&tlnk=yf-261227-phcghv3f&.tsrc=rss",
-   "time": "2026-12-27T20:20:33+00:00",
-   "touches": [
-    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -2047,33 +2168,15 @@
    "new": true
   },
   {
-   "id": "rss:19a6f891-f654-3eda-824f-6f8574d2451c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "“It’s Time to Move On” From the Magnificent 7, per Steve Sosnick. So Where Does That Leave Nvidia?",
-   "summary": "Key TakeawaysSteve Sosnick says the Magnificent 7 idea has run its course, with only three of the seven up this year. Nvidia is the group’s worst performer, yet analysts expect 72% earnings growth next fiscal year.",
-   "link": "https://www.tikr.com/blog/its-time-to-move-on-from-the-magnificent-7-per-steve-sosnick-so-where-does-that-leave-nvidia?ref=yahoofinance&tlnk=yf-261227-2hhx4j86&.tsrc=rss",
-   "time": "2026-12-27T16:36:44+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:f46f1914-4d73-3aa3-8983-5af3a6f644ce",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "META",
+   "ticker": "WMT",
    "title": "Amazon Reportedly Wants a “Fair Fee” From Meta’s and OpenAI’s Shopping Agents. That Turns a Threat Into a Toll",
    "summary": "Key TakeawaysAmazon is in talks to let Meta’s and OpenAI’s AI shopping agents into its store for a “fair fee,” the Financial Times reported on Dec. 25.",
    "link": "https://www.tikr.com/blog/amazon-reportedly-wants-a-fair-fee-from-metas-and-openais-shopping-agents-that-turns-a-threat-into-a-toll?ref=yahoofinance&tlnk=yf-261227-gxq9g9p9&.tsrc=rss",
    "time": "2026-12-27T16:09:50+00:00",
    "touches": [
-    "META",
     "WMT"
    ],
    "tags": [],
@@ -2450,21 +2553,6 @@
    "new": true
   },
   {
-   "id": "rss:a6ec8855-27b9-3e0a-8268-cefaba1971d3",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
-   "summary": "A fund holding nothing but three-month government bills quietly embarrassed a huge slice of the market this year, including some of the most celebrated AI and software names. Which famous stocks lost to cash, and can the index still win by Dec. 31?",
-   "link": "https://247wallst.com/investing/2026/12/26/41-of-sp-500-stocks-couldnt-beat-treasury-bills-this-year/?.tsrc=rss",
-   "time": "2026-12-26T15:08:29+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:6fc3b1e6-3cdc-37db-8258-ba087571ccf8",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2490,36 +2578,6 @@
    "time": "2026-12-26T14:51:11+00:00",
    "touches": [
     "WMT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:f3e28426-4c65-38ec-85c6-5695b5067680",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies.",
-   "summary": "Disney is back in Wall Street's good graces after a record Avengers opening, but the last time a blockbuster powered a rally like this, the stock gave it all back. One detail in the numbers explains why this run may be different.",
-   "link": "https://247wallst.com/investing/2026/12/26/wall-street-loves-disney-again-history-shows-what-happens-after-blockbuster-rallies/?.tsrc=rss",
-   "time": "2026-12-26T14:03:02+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:87f62824-11b6-35ac-8095-0b00027f3768",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning",
-   "summary": "The market's biggest stock has dragged the index for months while the average company quietly pulled ahead. Equal weighting looks like the smarter bet this year, but a stubborn track record in selloffs complicates the case.",
-   "link": "https://247wallst.com/investing/2026/12/26/nvidia-is-down-24-and-the-rest-of-the-sp-500-is-finally-winning/?.tsrc=rss",
-   "time": "2026-12-26T13:18:28+00:00",
-   "touches": [
-    "SPY"
    ],
    "tags": [],
    "new": true
@@ -2653,21 +2711,6 @@
    "new": true
   },
   {
-   "id": "rss:a92b9403-02be-3fce-9574-3e692b782bfd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "WMT",
-   "title": "Most major retailers are closed on Christmas, but not these",
-   "summary": "Shopping options are limited on Christmas Day, but drugstores, convenience stores, and a few grocery stores can help with last-minute needs.",
-   "link": "https://www.thestreet.com/retail/stores-open-closed-christmas-2026?.tsrc=rss",
-   "time": "2026-12-25T14:00:00+00:00",
-   "touches": [
-    "WMT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:7deb396a-55eb-326b-81cf-7a331807c90e",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2732,55 +2775,6 @@
    "new": true
   },
   {
-   "id": "rss:03be7bb1-9ca0-37d3-9764-512858d46924",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "WMT",
-   "title": "Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem",
-   "summary": "Key TakeawaysMichael Burry has disclosed short positions in Costco, Apple and Coca-Cola, three of the widely owned stocks he calls the market’s “Generals. ”Costco trades at 46x forward earnings, about 22% above its 10-year average, while analysts expect revenue growth of about 9% in fiscal 2027.",
-   "link": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97&.tsrc=rss",
-   "time": "2026-12-25T10:02:50+00:00",
-   "touches": [
-    "WMT"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:e98dcebd-ebdf-38fe-a0d7-62778d5dd21f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "WMT",
-   "title": "Procter & Gamble (PG) Stock Trades At A Discount To Cash Flow",
-   "summary": "Procter & Gamble has delivered a strong share price run in recent years, which puts a sharper spotlight on whether the cash it can generate justifies today’s valuation. With the stock recently closing at US$176.49, the question for investors is how that market price lines up with what the company’s cash flows suggest the business is worth. Over the past 3 years, Procter & Gamble has returned 31.1%, which raises the stakes on whether the recent performance is supported by the cash the...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-stock-trades-001232559.html?.tsrc=rss",
-   "time": "2026-12-25T00:12:32+00:00",
-   "touches": [
-    "WMT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:9cbb1e1a-70b2-366e-98c9-b38673cc30b7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CVX",
-   "title": "Chevron (CVX) Could Be 50% Undervalued On Kazakhstan Gas Deal News",
-   "summary": "Chevron (CVX) is back in focus after agreeing to join Shell, Sinopec, CNOOC and KazMunayGas in a new gas exploration consortium in Kazakhstan’s Caspian Sea basin, expanding its upstream footprint. Recent momentum has been strong, with Chevron’s share price delivering a 6.6% gain over the past week and a 34.5% share price return year to date, while total shareholder return over five years has reached 117.5% and signals investors rewarding both price gains and income. The Kazakhstan consortium...",
-   "link": "https://finance.yahoo.com/energy/articles/chevron-cvx-could-50-undervalued-001144319.html?.tsrc=rss",
-   "time": "2026-12-25T00:11:44+00:00",
-   "touches": [
-    "CVX"
-   ],
-   "tags": [
-    "deal"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:c0cd034a-75a4-3f25-95e1-87118412007d",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2793,23 +2787,6 @@
     "CMCSA"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e5bb80ed-e01a-3b29-b87e-caa21ad28160",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CVX",
-   "title": "Newell Brands or Chevron: The One Dividend Stock I’d Hold for the Next 20 Years",
-   "summary": "Key TakeawaysNewell Brands yields 5. 2% and Chevron 3.",
-   "link": "https://www.tikr.com/blog/newell-brands-or-chevron-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261224-24jph2wv&.tsrc=rss",
-   "time": "2026-12-24T18:07:09+00:00",
-   "touches": [
-    "CVX"
-   ],
-   "tags": [
-    "capital"
-   ],
    "new": true
   },
   {
