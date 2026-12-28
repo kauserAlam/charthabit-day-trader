@@ -1,7 +1,85 @@
 {
- "checked": "2026-12-28T16:10:14.172200+00:00",
+ "checked": "2026-12-28T16:25:49.926162+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:e43616b4-f0c5-4ceb-8754-5835781aa1dc",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Why 2028 GOP hopefuls are 'going after Nvidia' over China chip sales",
+   "summary": "As bipartisan Senate scrutiny of Nvidia (NVDA) intensifies in the first 30 days of the 120th Congress, Henrietta Treyz, co-founder, managing partner, and director of economic policy at Veda Partners notes that 2028 Republican presidential hopefuls aiming to stand out as China hawks and free-market champions are likely to target the company over chip sales reaching China.",
+   "link": "https://finance.yahoo.com/video/why-2028-gop-hopefuls-are-going-after-nvidia-over-china-chip-sales-161529844.html?.tsrc=rss",
+   "time": "2026-12-28T16:15:29+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:22a68149-ab21-389d-9fa2-0adb62217a98",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Musk: SpaceX Is Tuning the “Realism of Sims and Games.” He Agrees That Could Train Tesla’s Optimus",
+   "summary": "Key TakeawaysElon Musk said SpaceX’s AI team is focused on making its sims and games more realistic. He also agreed with a poster who said those games could train Tesla’s Optimus robot.",
+   "link": "https://www.tikr.com/blog/musk-spacex-is-tuning-the-realism-of-sims-and-games-he-agrees-that-could-train-teslas-optimus?ref=yahoofinance&tlnk=yf-261228-7crhx6cw&.tsrc=rss",
+   "time": "2026-12-28T16:06:46+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6af9892b-4f9c-371a-b077-1d9570bc012b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "WMT",
+   "title": "Walmart (WMT) Received FTC Information Orders Over Personalized Pricing",
+   "summary": "Walmart (NasdaqGS:WMT) received formal information orders from the FTC on 27 December 2026 regarding its personalized pricing tools. The regulator is seeking details on how Walmart collects and uses shopper data when tailoring product prices across channels. Walmart has publicly defended its pricing practices and said it will cooperate with the FTC inquiry into its data use. The FTC probe into Walmart's personalized pricing technology highlights only one angle of the wider story on the...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-received-ftc-information-160607443.html?.tsrc=rss",
+   "time": "2026-12-28T16:06:07+00:00",
+   "touches": [
+    "WMT"
+   ],
+   "tags": [
+    "legal",
+    "regulatory"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:def94703-8075-36bd-92bd-8c3f29d8a70f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Musk: “Starship Will Be Absurdly Off-Scale” in Tonnage to Orbit. So Where Does That Leave Rocket Lab?",
+   "summary": "Key TakeawaysSpaceX recovered a whole Starship, booster and ship, for the first time on Dec. 22, and Elon Musk says Starship “will be absurdly off-scale” next to Falcon’s record tonnage.",
+   "link": "https://www.tikr.com/blog/musk-starship-will-be-absurdly-off-scale-in-tonnage-to-orbit-so-where-does-that-leave-rocket-lab?ref=yahoofinance&tlnk=yf-261228-9qwfwrj5&.tsrc=rss",
+   "time": "2026-12-28T16:06:01+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:81f9610b-c605-3299-a980-c3b0187d3463",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CVX",
+   "title": "3 Funds With Oil And Gas Exposure After Iraqs 12 Million Bpd Reset",
+   "summary": "Oil and gas funds can look identical on your screen. Pick one on ticker alone and you might end up with a very different bet than you meant, from heavy ExxonMobil and Chevron exposure to a mix that leans more toward metals and agriculture. Fresh deals in Iraq, where ExxonMobil and Chevron have signed on to expand giant fields that could lift long term output if the projects run as planned, give you a reason to check what you really own. XLE, VDE and GNR all touch this story in different ways,...",
+   "link": "https://finance.yahoo.com/energy/articles/3-funds-oil-gas-exposure-160525635.html?.tsrc=rss",
+   "time": "2026-12-28T16:05:25+00:00",
+   "touches": [
+    "CVX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:2da8f92a-5393-45e8-9cdc-d0bc030e1015",
    "source": "Yahoo Finance",
@@ -13,6 +91,56 @@
    "time": "2026-12-28T16:05:09+00:00",
    "touches": [
     "AAPL"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:b2058184-726d-3cc8-9043-d2c8aac1e077",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Prediction: This Will Be the Top-Performing AI Semiconductor Stock in 2027",
+   "summary": "Cerebras Systems is my pick to be the top-performing semiconductor stock in 2027.",
+   "link": "https://www.fool.com/investing/2026/12/28/prediction-this-will-be-the-top-performing-ai-semiconductor-stock-in-2027/?.tsrc=rss",
+   "time": "2026-12-28T16:05:02+00:00",
+   "touches": [
+    "AMZN",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e579d7b4-ca16-3edf-a1ec-b7ae48480630",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Anthropic's Claude 2027 Forecast Puts Wall Street on Notice",
+   "summary": "The viral AI forecast raises uncomfortable questions for Big Tech.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/anthropics-claude-2027-forecast-puts-160452896.html?.tsrc=rss",
+   "time": "2026-12-28T16:04:52+00:00",
+   "touches": [
+    "AMZN",
+    "NVDA"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:15ec883f-bf8e-3b64-9cc3-a383824e71ab",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Cathie Wood’s Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount",
+   "summary": "Cathie Wood's team trimmed one of AI's biggest names while quietly buying its key manufacturer. With a new export law landing and rivals soaring, the real question is what ARK sees coming for NVIDIA's China business.",
+   "link": "https://247wallst.com/investing/2026/12/28/cathie-woods-flagship-ark-fund-sold-about-half-its-nvidia-stake-in-two-weeks-the-stock-is-down-25-this-year-as-chip-export-fears-mount/?.tsrc=rss",
+   "time": "2026-12-28T16:03:19+00:00",
+   "touches": [
+    "AVGO",
+    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -566,13 +694,12 @@
    "id": "rss:5c417590-9081-4129-9fd5-722cdd2b93a1",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
+   "ticker": "SPCX",
    "title": "Elon Musk is getting the Nvidia treatment that most companies can only dream of",
    "summary": "SpaceX could be building another important competitive advantage.",
    "link": "https://finance.yahoo.com/technology/article/elon-musk-is-getting-the-nvidia-treatment-that-most-companies-can-only-dream-of-150348369.html?.tsrc=rss",
    "time": "2026-12-28T15:03:48+00:00",
    "touches": [
-    "NVDA",
     "SPCX"
    ],
    "tags": [],
@@ -588,23 +715,7 @@
    "link": "https://247wallst.com/investing/2026/12/28/apple-led-the-magnificent-seven-in-2026-but-it-has-6-sell-ratings-heading-into-2027-heres-why/?.tsrc=rss",
    "time": "2026-12-28T15:03:44+00:00",
    "touches": [
-    "AAPL",
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:b47740b1-3961-332b-9f7d-987ec711355f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Stocks under pressure from strikes on Cuba, US chip export ban",
-   "summary": "Stocks largely retreated Monday after US President Donald Trump ordered airstrikes against Cuba, stoking geopolitical uncertainty hours after he said he would allow sweeping US restrictions on exports that could ratchet up tensions with China.Its potentially far-reaching impact could crimp chip sales and equipment exports to China from countries worldwide.",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html?.tsrc=rss",
-   "time": "2026-12-28T15:02:22+00:00",
-   "touches": [
-    "NVDA"
+    "AAPL"
    ],
    "tags": [],
    "new": true
@@ -628,13 +739,12 @@
    "id": "rss:821282a4-b422-389c-baf2-2ef27c94e4e4",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
+   "ticker": "QQQ",
    "title": "Do You Already Own $42,000 Of Nvidia And Anthropic?",
    "summary": "Your neighbor bought Anthropic stock, and brings it up every time you meet. You retire in a few months. Now you want some too.",
    "link": "https://www.trefis.com/stock/ant/articles/638670/you-may-already-own-42-000-of-nvidia-and-anthropic-add-more/2026-12-28?.tsrc=rss",
    "time": "2026-12-28T14:55:05+00:00",
    "touches": [
-    "NVDA",
     "QQQ",
     "SPY"
    ],
@@ -1658,8 +1768,7 @@
    "link": "https://finance.yahoo.com/markets/stocks/articles/claude-ai-predicts-55-chance-115337335.html?.tsrc=rss",
    "time": "2026-12-28T11:53:37+00:00",
    "touches": [
-    "AMZN",
-    "SPCX"
+    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -1674,42 +1783,11 @@
    "link": "https://www.fool.com/earnings/takeaways/2026/12/28/anterix-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
    "time": "2026-12-28T11:41:27+00:00",
    "touches": [
-    "AMZN",
-    "SPCX"
+    "AMZN"
    ],
    "tags": [
     "deal"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:7787ff8d-ea83-3a46-9525-566511e43c40",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "AI Chips Update - Omantel and Dyna.Ai Propel Oman's AI Transformation",
-   "summary": "Omantel has announced a strategic partnership with Singapore-based Dyna.Ai to advance the adoption of enterprise AI solutions in Oman, marking a significant development in the realm of AI chips and artificial intelligence as a service (AIaaS). This collaboration aims to enhance organizational performance and drive business growth by integrating AI capabilities into existing systems, leveraging a sovereign National Cloud to maintain data governance within Oman. The partnership supports Oman's...",
-   "link": "https://finance.yahoo.com/technology/ai/articles/ai-chips-omantel-dyna-ai-113716280.html?.tsrc=rss",
-   "time": "2026-12-28T11:37:16+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:c8135438-17af-369b-a23a-cfc27e0f6811",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "AI Is “Cheaper to Catch Up and More Expensive to Stay Ahead,” per SemiAnalysis. That’s Anthropic’s Problem",
-   "summary": "Key TakeawaysAnthropic’s compute and infrastructure spending more than quadrupled to $18. 8 billion in the first nine months of 2026, while SemiAnalysis says rivals are catching up faster and more cheaply.",
-   "link": "https://www.tikr.com/blog/ai-is-cheaper-to-catch-up-and-more-expensive-to-stay-ahead-per-semianalysis-thats-anthropics-problem?ref=yahoofinance&tlnk=yf-261228-4gqv42w2&.tsrc=rss",
-   "time": "2026-12-28T11:20:19+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1723,7 +1801,6 @@
    "time": "2026-12-28T11:20:02+00:00",
    "touches": [
     "AAPL",
-    "AMZN",
     "META"
    ],
    "tags": [],
@@ -1856,6 +1933,23 @@
     "CVX"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:102c8510-293b-3457-9e83-1baf8a9cca0d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BRK.B",
+   "title": "Berkshire Is Up 18.3% in Abel’s First Year as CEO: Take Profits, or Buy More?",
+   "summary": "Key TakeawaysBerkshire Hathaway’s Class B shares are up 18. 3% this year, Greg Abel’s first as CEO, while Markel Group has fallen 11.",
+   "link": "https://www.tikr.com/blog/berkshire-is-up-18-3-in-abels-first-year-as-ceo-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261228-w8xv8gjr&.tsrc=rss",
+   "time": "2026-12-28T08:38:19+00:00",
+   "touches": [
+    "BRK.B"
+   ],
+   "tags": [
+    "people"
+   ],
    "new": true
   },
   {
@@ -2573,21 +2667,6 @@
    "new": true
   },
   {
-   "id": "rss:3c698d8a-cbd3-3387-a2f6-0e56e7f57216",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "BRK.B",
-   "title": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)",
-   "summary": "Berkshire's massive stock portfolio, worth roughly $347 billion, is incredibly diverse.",
-   "link": "https://www.fool.com/investing/2026/12/26/berkshire-hathaway-owns-35-stocks-only-1-is-a-big-bet-on-artificial-intelligence-ai/?.tsrc=rss",
-   "time": "2026-12-26T15:35:02+00:00",
-   "touches": [
-    "BRK.B"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:6fc3b1e6-3cdc-37db-8258-ba087571ccf8",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2696,38 +2775,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:2628ebe9-1a77-388f-8d73-158c3c0158b0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CVX",
-   "title": "Chevron or Ingredion: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
-   "summary": "Key TakeawaysChevron yields 3. 4% and Ingredion 3.",
-   "link": "https://www.tikr.com/blog/chevron-or-ingredion-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261225-7j9256gx&.tsrc=rss",
-   "time": "2026-12-25T16:08:57+00:00",
-   "touches": [
-    "CVX"
-   ],
-   "tags": [
-    "capital"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:c285d21f-fc3c-37c0-8b3d-2c968c7d2af3",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "WMT",
-   "title": "MAKSY vs. WMT: Which Stock Is the Better Value Option?",
-   "summary": "MAKSY vs. WMT: Which Stock Is the Better Value Option?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/maksy-vs-wmt-stock-better-154003411.html?.tsrc=rss",
-   "time": "2026-12-25T15:40:03+00:00",
-   "touches": [
-    "WMT"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -3329,23 +3376,6 @@
     "CMCSA"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:bcdf93d0-5a92-48e1-8c9e-b81d3d78e444",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CMCSA",
-   "title": "Comcast chairman to sell his Versant stake to Len Blavatnik",
-   "summary": "Comcast (CMCSA) chairman and co-CEO Brian Roberts will be selling his stake in Versant Media Group (VSNT) to Len Blavatnik's AI Media Investments. Yahoo Finance's Brooke DiPalma and Julie Hyman report on this news further.",
-   "link": "https://finance.yahoo.com/video/comcast-chairman-to-sell-his-versant-stake-to-len-blavatnik-212033372.html?.tsrc=rss",
-   "time": "2026-12-22T21:20:33+00:00",
-   "touches": [
-    "CMCSA"
-   ],
-   "tags": [
-    "people"
-   ],
    "new": true
   },
   {
