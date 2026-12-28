@@ -1,7 +1,73 @@
 {
- "checked": "2026-12-28T17:08:26.578575+00:00",
+ "checked": "2026-12-28T17:27:11.735716+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:49bf5ba1-2aea-3f6b-8970-ceb24c545c50",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Are Magnificent Seven Stocks Cheap Right Now? (Hint: There's Only One)",
+   "summary": "Only one stock is priced at a lower point than the S&P 500.",
+   "link": "https://www.fool.com/investing/2026/12/28/are-magnificent-seven-stocks-cheap-right-now-hint-there-s-only-one/?.tsrc=rss",
+   "time": "2026-12-28T17:20:02+00:00",
+   "touches": [
+    "AAPL",
+    "AMZN",
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:8504d49b-cdc2-4468-adae-9cb172a06055",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
+   "summary": "As Anthropic (ANT) trades near record highs and Nvidia (NVDA) stages a comeback, fresh warnings over OpenAI (OPAI.PVT)'s stalled revenue growth, Geoffrey Hinton's Chornobyl-scale disaster caution, and Microsoft (MSFT) CEO Satya Nadella's questions about AI's real-world value highlight growing risks behind the market's renewed AI euphoria.",
+   "link": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html?.tsrc=rss",
+   "time": "2026-12-28T17:18:22+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:525841c4-b57d-4494-bf7e-74969ddc84ce",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Chip stocks are booming, but are they predictable?",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi recaps a wild year for chip stocks, pointing to movement from the Philadelphia Semiconductor Index (^SOX), Nvidia (NVDA) shares down, Intel (INTC) issuing a summer earnings warning, and Micron (MU) and SanDisk (SNDK) surging on AI memory demand.",
+   "link": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html?.tsrc=rss",
+   "time": "2026-12-28T17:08:20+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:fe9a1c70-19c3-383b-b623-a877f5f2fae7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "If the U.S. Enters a Recession in 2027, This Is My Top ETF Recommendation",
+   "summary": "Preparing for a recession without overhauling your portfolio.",
+   "link": "https://www.fool.com/investing/2026/12/28/if-the-us-enters-a-recession-in-2027-this-is-my-top-etf-recommendation/?.tsrc=rss",
+   "time": "2026-12-28T17:05:01+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:643b6afc-d4c9-420b-b4fe-76f4f8f8b8c4",
    "source": "Yahoo Finance",
@@ -41,6 +107,21 @@
    "summary": "Stocks mostly retreated Monday after US President Donald Trump ordered airstrikes against Cuba, stoking geopolitical uncertainty hours after he said he would allow sweeping US limits on chip exports that could ratchet up tensions with China. - Chip export limits loom - The selling on the markets dented hopes for a \"Santa rally\" to close out the year after weeks of turbulence sparked by worries about massive AI spending and doubts about its prospective payoffs.",
    "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html?.tsrc=rss",
    "time": "2026-12-28T16:56:13+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:627a0b29-9590-34c0-b55e-ddfdf9c534e6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Can Take-Two (TTWO) Stock Jump 30%?",
+   "summary": "Take-Two Interactive Software, the publisher of Grand Theft Auto, closed at about $211 on Thursday, December 24, about 12% below its highest close of the past month. Before you buy, it helps to know how big this fall is and how far the shares climbed after past ones.",
+   "link": "https://www.trefis.com/stock/ttwo/articles/638924/can-take-two-ttwo-stock-jump-30/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T16:55:47+00:00",
    "touches": [
     "NVDA"
    ],
@@ -89,6 +170,21 @@
    "time": "2026-12-28T16:48:31+00:00",
    "touches": [
     "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:36d2e2b6-f1a1-3b72-aab0-dbf27e35031d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Anglo American’s Copper Crisis Is Spilling Into 2027",
+   "summary": "The mining giant has extended the shutdown of its Los Bronces copper mine indefinitely as authorities investigate repeated discharges into a river system supplying Santiago, putting one of its most important copper assets at risk heading into 2027.",
+   "link": "https://app.moby.co/home/news/news-anglo-americans-copper-crisis-is-spilling-into-2027?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "time": "2026-12-28T16:44:00+00:00",
+   "touches": [
+    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -223,6 +319,21 @@
    "new": true
   },
   {
+   "id": "rss:3cce5364-ea1e-3fda-acae-822dc49669f6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "WMT",
+   "title": "Can Dollar General's AI Investments Unlock New Productivity Gains?",
+   "summary": "Dollar General expands AI across its operations to boost efficiency, improve inventory planning and cut costs. Can these investments deliver lasting gains?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/dollar-generals-ai-investments-unlock-161500982.html?.tsrc=rss",
+   "time": "2026-12-28T16:15:00+00:00",
+   "touches": [
+    "WMT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:dd7bd418-bb53-3865-8ed1-eecf3155e1ae",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -341,8 +452,7 @@
    "link": "https://www.fool.com/investing/2026/12/28/prediction-this-will-be-the-top-performing-ai-semiconductor-stock-in-2027/?.tsrc=rss",
    "time": "2026-12-28T16:05:02+00:00",
    "touches": [
-    "AMZN",
-    "NVDA"
+    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -357,8 +467,7 @@
    "link": "https://finance.yahoo.com/technology/ai/articles/anthropics-claude-2027-forecast-puts-160452896.html?.tsrc=rss",
    "time": "2026-12-28T16:04:52+00:00",
    "touches": [
-    "AMZN",
-    "NVDA"
+    "AMZN"
    ],
    "tags": [
     "earnings"
@@ -375,8 +484,7 @@
    "link": "https://247wallst.com/investing/2026/12/28/cathie-woods-flagship-ark-fund-sold-about-half-its-nvidia-stake-in-two-weeks-the-stock-is-down-25-this-year-as-chip-export-fears-mount/?.tsrc=rss",
    "time": "2026-12-28T16:03:19+00:00",
    "touches": [
-    "AVGO",
-    "NVDA"
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -394,23 +502,6 @@
     "AMZN"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5442829f-96ac-41fb-85fa-9d862009dc90",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Singapore charges Megaspeed over Nvidia chips: Why this probe 'will continue to unravel' in Congress",
-   "summary": "Following Singapore's criminal charges against Megaspeed International over the alleged unlawful transfer of Nvidia (NVDA) H800 chips, an analyst explains why Congress is poised to launch deeper investigations and push a stricter 50% affiliate rule in the first month of the 120th Congress.",
-   "link": "https://finance.yahoo.com/video/singapore-charges-megaspeed-over-nvidia-chips-why-this-probe-will-continue-to-unravel-in-congress-160157936.html?.tsrc=rss",
-   "time": "2026-12-28T16:01:57+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "legal"
-   ],
    "new": true
   },
   {
@@ -471,21 +562,6 @@
     "AAPL",
     "AVGO",
     "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:8f8e6f55-698a-3379-8b91-ddc6cdef01cf",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Trump Refused To Sign AI Chip Export Bill. But Nvidia's Blackwell Chip Sales To China Still Face a Ban From Jan. 1.",
-   "summary": "The legislation passed Congress unanimously despite Trump's warnings that tighter semiconductor export restrictions could trigger a trade war with China.",
-   "link": "https://www.ibtimes.com/trump-semiconductor-export-controls-nvidia-chips-china-3811334?.tsrc=rss",
-   "time": "2026-12-28T15:46:35+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -1785,22 +1861,6 @@
    "new": true
   },
   {
-   "id": "rss:2b1af07b-aa21-3ffb-a3b8-7f4d4ab7e367",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "SpaceX Has Launched More Than 130 Times This Year. Amazon Has Completed Barely Half Its Missions",
-   "summary": "Amazon Leo Has Just 451 Satellites in Orbit. SpaceX Starlink Has More Than 11,180",
-   "link": "https://finance.yahoo.com/technology/articles/spacex-launched-more-130-times-122002127.html?.tsrc=rss",
-   "time": "2026-12-28T12:20:02+00:00",
-   "touches": [
-    "AMZN",
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:aa3b8981-0fd3-381a-bba7-36af95bf1d24",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1815,6 +1875,21 @@
    "tags": [
     "deal"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:2b1af07b-aa21-3ffb-a3b8-7f4d4ab7e367",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX Has Launched More Than 130 Times This Year. Amazon Has Completed Barely Half Its Missions",
+   "summary": "Amazon Leo Has Just 451 Satellites in Orbit. SpaceX Starlink Has More Than 11,180",
+   "link": "https://finance.yahoo.com/technology/articles/spacex-launched-more-130-times-122002127.html?.tsrc=rss",
+   "time": "2026-12-28T12:20:02+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -2070,21 +2145,6 @@
    "new": true
   },
   {
-   "id": "rss:9c476b65-1ef8-3a7e-ae81-c9206616d772",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Zacks Investment Ideas feature highlights: MP Materials, Delek US, General Motors and Apple",
-   "summary": "MP Materials, Delek US, General Motors and Apple have been highlighted in this Investment Ideas article.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-060900546.html?.tsrc=rss",
-   "time": "2026-12-28T06:09:00+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:5557fee0-bdcb-3c51-9494-2377ee3f0667",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2108,21 +2168,6 @@
    "summary": "Infinex founder Kain Warwick argues that more competition between AI labs makes things worse, because the incentives reward rushing and protecting a lead over safety. From Unchained, the no-hype resource for all things crypto.",
    "link": "https://unchainedcrypto.com/is-the-ai-race-getting-more-dangerous-why-googles-good-models-make-it-worse/?.tsrc=rss",
    "time": "2026-12-28T02:15:00+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:a8a20599-df76-3540-87ee-7682bfaf8159",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "SPCX, GOOGL, AMZN, META, INTC— Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
-   "summary": "Orbital history, agentic commerce turf wars, smart-glasses privacy rulings, and China chip diplomacy dominated last week.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/spcx-googl-amzn-meta-intc-why-retail-traders-couldnt-take-their-eyes-off-these-stocks-last-week/cNdM3F6RaBH?.tsrc=rss",
-   "time": "2026-12-28T02:13:45+00:00",
    "touches": [
     "META"
    ],
@@ -2172,21 +2217,6 @@
    "time": "2026-12-27T22:04:01+00:00",
    "touches": [
     "U"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:a2e7e8a1-693e-3f3c-9663-5cc53f7129d2",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm",
-   "summary": "A White House text calls a Chinese attack on Taiwan inevitable. Here is what is at stake for Nvidia, Apple and US stocks.",
-   "link": "https://beincrypto.com/chinese-attack-taiwan-us-stocks/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "time": "2026-12-27T21:45:00+00:00",
-   "touches": [
-    "AAPL"
    ],
    "tags": [],
    "new": true
@@ -2327,6 +2357,23 @@
    ],
    "tags": [
     "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:5a52ee8e-c244-34ad-8b37-802ad0379847",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "QQQ",
+   "title": "2 Lesser-Known Cybersecurity Stocks Are Outpacing Tech Heading Into 2027",
+   "summary": "SailPoint and Tenable shares have surged this quarter on AI-driven cybersecurity demand, with earnings showing strong growth, though profitability and revenue acceleration concerns remain for each company.",
+   "link": "https://www.marketbeat.com/articles/2-lesser-known-cybersecurity-stocks-are-outpacing-tech-heading-into-2027/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "time": "2026-12-27T17:00:00+00:00",
+   "touches": [
+    "QQQ"
+   ],
+   "tags": [
+    "earnings"
    ],
    "new": true
   },
@@ -2688,19 +2735,19 @@
    "new": true
   },
   {
-   "id": "rss:1b8c7d22-d6c7-3ceb-889b-da5080c3125f",
+   "id": "rss:532068fd-5c79-3386-a02c-a3666bbcef0a",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "WMT",
-   "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
-   "summary": "The retail giant could grow its earnings at a healthy clip for years and still deliver disappointing returns for investors.",
-   "link": "https://www.fool.com/investing/2026/12/26/walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-every-dollar-of-profit-here-s-what-i-think-it-s-worth/?.tsrc=rss",
-   "time": "2026-12-26T05:24:02+00:00",
+   "ticker": "MCD",
+   "title": "McDonald’s (MCD) Stock Could Be 29% Overvalued Despite Upgrade Pushback",
+   "summary": "McDonald's has posted a 5 year gain of 20.9%, yet the recent share price drift and fresh headlines around its ecosystem raise a simple question for investors. Is the current US$287.03 price tag aligned with the cash flows the business is producing and expected to generate over time. Over 5 years, McDonald's has returned 20.9%, which puts real pressure on the cash flow story to justify how much value has already been pulled forward. Franchisees pushing back against costly restaurant upgrades...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonald-mcd-stock-could-29-210714418.html?.tsrc=rss",
+   "time": "2026-12-25T21:07:14+00:00",
    "touches": [
-    "WMT"
+    "MCD"
    ],
    "tags": [
-    "earnings"
+    "analyst"
    ],
    "new": true
   },
@@ -3099,21 +3146,6 @@
    "tags": [
     "deal"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:f7fa560c-dee5-33bd-8e2f-50c58f68e4f8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "Exchange-Traded Funds Higher as US Equities Rise After Midday",
-   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181130720.html?.tsrc=rss",
-   "time": "2026-12-23T18:11:30+00:00",
-   "touches": [
-    "QQQ"
-   ],
-   "tags": [],
    "new": true
   },
   {
