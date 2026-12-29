@@ -1,7 +1,37 @@
 {
- "checked": "2026-12-29T20:36:27.746559+00:00",
+ "checked": "2026-12-29T20:51:57.326648+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:69c0eab9-d703-3716-84ef-4050ade9eec3",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Musk: Grok 4.8 Is “Just Beta Testing Within SpaceX, Tesla and Trusted Partners.” Anthropic Gets a Little More Time",
+   "summary": "Key TakeawaysElon Musk said SpaceX’s Grok 4. 8 is being tested only inside SpaceX and Tesla and with trusted partners, days after promising at least a beta version shortly after Christmas.",
+   "link": "https://www.tikr.com/blog/musk-grok-4-8-is-just-beta-testing-within-spacex-tesla-and-trusted-partners-anthropic-gets-a-little-more-time?ref=yahoofinance&tlnk=yf-261229-wghg6v27&.tsrc=rss",
+   "time": "2026-12-29T20:33:38+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9185f4f8-a665-3f14-958b-69fcbb84b76b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DIS",
+   "title": "Walt Disney Stock Is Priced Ahead Of Its Profits",
+   "summary": "When a stock gains about 42% in six months while the S&P 500 ends roughly flat, owners tend to assume the business behind it took off. Walt Disney's business did get better over the fiscal year that ended in early October. But since then the shares have kept climbing on the same twelve months of profit. Today's price is paying in advance for growth that management has promised and not yet reported.",
+   "link": "https://www.trefis.com/stock/dis/articles/639726/walt-disney-stock-is-priced-ahead-of-its-profits/2026-12-29?.tsrc=rss",
+   "time": "2026-12-29T20:30:05+00:00",
+   "touches": [
+    "DIS"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:d63a8be1-9f70-31cf-9811-97b6f61ee1cd",
    "source": "Yahoo Finance",
@@ -848,21 +878,6 @@
    "new": true
   },
   {
-   "id": "rss:2dd26aef-d1c5-3799-a420-eb288752bb66",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Here’s What Strengthens Space Exploration Technologies Corp.’s (SPCX) Competitive Position",
-   "summary": "Nightview Capital, an investment management company, released its Q3 2026 investor letter for the Nightview Fund. The letter can be downloaded here. The firm compared the current artificial intelligence boom to Britain’s railway speculation in the 1840s, highlighting how correctly identifying transformative technologies does not necessarily translate into successful investments, particularly when valuations become excessive. […]",
-   "link": "https://finance.yahoo.com/technology/articles/strengthens-space-exploration-technologies-corp-163351766.html?.tsrc=rss",
-   "time": "2026-12-29T16:33:51+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:e907edf9-7994-3e5d-b7c7-9896e8e9d038",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1203,6 +1218,21 @@
    "time": "2026-12-29T14:28:57+00:00",
    "touches": [
     "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:22a0c903-904b-3066-9e79-44c4d0442333",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Why Michael Burry Is Betting Against Palantir Stock Again",
+   "summary": "Burry's return to a bearish position has put Palantir's AI-driven rally under pressure amid mounting concerns about its expensive valuation.",
+   "link": "https://www.barchart.com/story/news/9465675/why-michael-burry-is-betting-against-palantir-stock-again?.tsrc=rss",
+   "time": "2026-12-29T14:28:30+00:00",
+   "touches": [
+    "PLTR"
    ],
    "tags": [],
    "new": true
@@ -2918,21 +2948,6 @@
    "new": true
   },
   {
-   "id": "rss:dd7bd418-bb53-3865-8ed1-eecf3155e1ae",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years",
-   "summary": "A contractor that installs cooling pipes and wiring for data centers just left the AI darlings behind, yet its shares sit far below their peak. Backlog keeps swelling while margins slip, and that tension shapes the case now.",
-   "link": "https://247wallst.com/investing/2026/12/28/forget-palantir-and-nvidia-comfort-systems-beat-every-sp-500-stock-over-5-years/?.tsrc=rss",
-   "time": "2026-12-28T16:12:02+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:139253bd-3202-3888-b277-b6b4b2c5b431",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3084,21 +3099,6 @@
    "time": "2026-12-28T15:10:04+00:00",
    "touches": [
     "CVX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:19c2ae5b-67a4-39b8-aa36-aa36496c91ad",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "DIS",
-   "title": "Disney World’s $499 perk is now sold out into 2027",
-   "summary": "The priciest way to skip the lines at Disney World is gone for New Year’s Eve at every park, and the sellouts have spilled into January.",
-   "link": "https://www.thestreet.com/entertainment/disney-worlds-499-perk-is-now-sold-out-into-2027?.tsrc=rss",
-   "time": "2026-12-28T15:07:00+00:00",
-   "touches": [
-    "DIS"
    ],
    "tags": [],
    "new": true
