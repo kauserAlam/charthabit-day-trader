@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:07:25Z",
+ "generated_at": "2026-12-29T22:07:31Z",
  "phase": "after_close",
  "ran": [
   {
@@ -8,12 +8,13 @@
   },
   {
    "job": "news",
-   "seconds": 16.7
-  },
-  {
-   "job": "results",
-   "seconds": 4.3
+   "seconds": 72.8
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "job": "news",
+   "message": "TimeoutError: The read operation timed out"
+  }
+ ]
 }
