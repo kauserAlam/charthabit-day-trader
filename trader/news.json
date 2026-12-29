@@ -1,7 +1,165 @@
 {
- "checked": "2026-12-29T14:17:34.016575+00:00",
+ "checked": "2026-12-29T14:33:04.324975+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:12b33d10-e9e8-4ee1-9e9e-b8ba9921d058",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "AI isn't triggering mass layoffs. It's quietly freezing out new grads.",
+   "summary": "Drew Pettit, Roundhill Investments Chief Investment Strategist, joins Yahoo Finance's Brooke DiPalma and Jake Conley to discuss research from MIT and Microsoft (MSFT) suggesting AI is hurting the job market most for early-career workers, mainly through reduced hiring and stagnant or falling wages rather than sweeping layoffs.",
+   "link": "https://finance.yahoo.com/video/ai-isnt-triggering-mass-layoffs-its-quietly-freezing-out-new-grads-142455120.html?.tsrc=rss",
+   "time": "2026-12-29T14:24:55+00:00",
+   "touches": [
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:ca7225b9-7582-3a4e-ac3c-35335e2e7419",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Is AMD Stock a Buy for 2027?",
+   "summary": "AMD had a great 2026, and it's primed for a strong 2027.",
+   "link": "https://www.fool.com/investing/2026/12/29/is-amd-stock-a-buy-for-2027/?.tsrc=rss",
+   "time": "2026-12-29T14:20:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:dcc4d07b-35b2-3487-89ee-29be0918edf7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Everli Is Building Autonomous Grocery Shopping for the Age of AI Agents",
+   "summary": "Company is developing an agent-ready platform so that personal AI agents, such as Anthropic’s Claude, OpenAI’s ChatGPT, Google’s Gemini and Meta’s Muse, can plan, fill and complete the weekly grocery shop, with Everli’s shoppers picking and delivering the order NEW YORK, Dec. 29, 2026 (GLOBE NEWSWIRE) -- Everli Global Holdings, Inc. (Nasdaq: EVRL, EVRLW) (“Everli” or the “Company”), a leading e-grocery technology and fulfillment platform in Italy, today announced that it is developing autonomous",
+   "link": "https://finance.yahoo.com/technology/ai/articles/everli-building-autonomous-grocery-shopping-142000983.html?.tsrc=rss",
+   "time": "2026-12-29T14:20:00+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:3d997d5d-d80c-3b3d-b3fc-0b287970b4cb",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "‘At Least Four Neocloud Acquisitions Next Year,’ Says SemiAnalysis’ Abhilash Jain. IREN Has Plunged 63% This Year. Is It a Target or a Buyer?",
+   "summary": "\"I think we see at least four neocloud acquisitions next year,\" Abhilash Jain, head of consulting at SemiAnalysis, said on the year-end episode of the SemiAnalysis Weekly podcast, released over the weekend. Jain stated each deal would need to clear $500 million. He'd also count a liquidation, where a cloud provider sells its entire graphics […]",
+   "link": "https://247wallst.com/investing/2026/12/29/at-least-four-neocloud-acquisitions-next-year-says-semianalysis-abhilash-jain-iren-has-plunged-63-this-year-is-it-a-target-or-a-buyer/?.tsrc=rss",
+   "time": "2026-12-29T14:12:38+00:00",
+   "touches": [
+    "META",
+    "MSFT",
+    "NVDA"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:deeeb218-6ebb-3549-8db5-edc261356e47",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Tesla, SpaceX Will Likely ‘Come Back To The Table’ Within 3 To 6 Months, Says ARK’s Chief Futurist",
+   "summary": "Winton said SpaceX’s financial metrics look materially better than Tesla’s, but highlighted the EV company’s Cybercab as a cash flow machine.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/tesla-spacex-will-likely-come-back-to-the-table-within-3-to-6-months-says-ark-s-chief-futurist/cNdwH6NRaOA?.tsrc=rss",
+   "time": "2026-12-29T14:12:27+00:00",
+   "touches": [
+    "SPCX",
+    "TSLA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:fec7d174-023e-3389-aabc-738343fdf709",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "‘A Qualified Fourth Supplier Gives Buyers Real Leverage,’ Says Counterpoint’s Neil Shah. Micron Has Tumbled 8% in a Week. Here’s What It Means for a 65-Year-Old With $200,000 in MU",
+   "summary": "Counterpoint co-founder Neil Shah summed up the newest worry for Micron Technology (NASDAQ:MU) in a post on X: \"A qualified fourth supplier gives buyers real leverage with Samsung, SK hynix and Micron.\" Shah added a caveat in the same post: \"Good timing for Apple and others. But it's not as simple as it looks.\" Micron […]",
+   "link": "https://247wallst.com/investing/2026/12/29/a-qualified-fourth-supplier-gives-buyers-real-leverage-says-counterpoints-neil-shah-micron-has-tumbled-8-in-a-week-heres-what-it-means-for-a-65-year-old-with-200000-in-mu/?.tsrc=rss",
+   "time": "2026-12-29T14:11:34+00:00",
+   "touches": [
+    "AAPL"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:10eeec2d-698e-3281-858b-57bcd3d26edb",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Meta’s 2026 Legal Bill Could Reach $45.8 Billion",
+   "summary": "Meta set aside billions for lawsuits, yet one new tally shows the real exposure dwarfs that cushion. Investors shrugged, and the reasons involve a shaky violation count, a decade-long payment plan, and a condition that may never trigger.",
+   "link": "https://247wallst.com/investing/2026/12/29/metas-2026-legal-bill-could-reach-45-8-billion/?.tsrc=rss",
+   "time": "2026-12-29T14:07:36+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:231d0a2b-59f3-3483-aa02-cc52c9a6ce6a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "TSLA",
+   "title": "Sector Update: Consumer Stocks Decline Pre-Bell Tuesday",
+   "summary": "Consumer stocks were lower premarket Tuesday, with the State Street Consumer Staples Select Sector S",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-pre-140618434.html?.tsrc=rss",
+   "time": "2026-12-29T14:06:18+00:00",
+   "touches": [
+    "TSLA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:65234a1a-0f4e-3bf8-b8c9-0f50e2625e51",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Meta Platforms (META) Has A $36 Billion AI Chip Accounting Risk",
+   "summary": "Meta Platforms (NasdaqGS:META) is facing higher credit default swap pricing, signalling costlier protection on its debt-linked risk. Traders have pushed Meta CDS spreads sharply wider in recent sessions as debt funded AI build outs draw closer scrutiny. A Cerebras Systems lawsuit has flagged a US$36b AI chip lifespan accounting issue that could affect how hyperscalers book data center hardware. The jump in Meta CDS costs and the US$36b AI chip lifespan dispute only captures part of the risk...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-36-billion-140610745.html?.tsrc=rss",
+   "time": "2026-12-29T14:06:10+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [
+    "legal",
+    "risk"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:33da28ae-821c-32e1-935f-96e6afcd2c8b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "TSLA",
+   "title": "The Dates That Matter Most For Tesla Stock",
+   "summary": "Tesla stock closed at about $386 on Monday, about 20% lower than a year ago. Management has said its costs will keep rising until new products such as the Optimus robot and the Semi truck go on sale. So the next six months show whether those newer businesses start to pay their way. Below are the events most likely to move Tesla stock over that time.",
+   "link": "https://www.trefis.com/stock/tsla/articles/639831/the-dates-that-matter-most-for-tesla-stock/2026-12-29?.tsrc=rss",
+   "time": "2026-12-29T14:00:40+00:00",
+   "touches": [
+    "TSLA"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:4ba15bd0-71e1-4070-bbd9-7c1f4800a412",
    "source": "Yahoo Finance",
@@ -98,6 +256,88 @@
    "new": true
   },
   {
+   "id": "rss:4557159d-9845-371b-822b-00162a18f682",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Claude Ultra’s Usage Is Worth “115x the $200 Price” Through Jan. 3, per SemiAnalysis. Anthropic’s Gross Margin Has to Absorb It",
+   "summary": "Key TakeawaysSemiAnalysis measured Claude Ultra’s usage limit at $22,926 a month of Opus 5. 6 at API prices through Jan.",
+   "link": "https://www.tikr.com/blog/claude-ultra-usage-limits-anthropic-stock-margin?ref=yahoofinance&tlnk=yf-261229-wpqcjx29&.tsrc=rss",
+   "time": "2026-12-29T13:51:32+00:00",
+   "touches": [
+    "AMZN",
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:cfe26d1d-8218-318f-b024-fde226a745a2",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Jefferies: SpaceX Adding 37% of New US Data Center Capacity. “Where the AI Trade Goes Next Year Hinges on SpaceX”",
+   "summary": "Key TakeawaysJefferies estimates SpaceX could add 10 gigawatts of data center capacity in 2027, about 37% of the 27 gigawatts expected across the US. For now, the evidence suggests SpaceX can keep renting at a premium, which matters for Nvidia, Anthropic, CoreWeave and IREN too.",
+   "link": "https://www.tikr.com/blog/jefferies-spacex-adding-37-of-new-us-data-center-capacity-where-the-ai-trade-goes-next-year-hinges-on-spacex?ref=yahoofinance&tlnk=yf-261229-3gp282x9&.tsrc=rss",
+   "time": "2026-12-29T13:51:18+00:00",
+   "touches": [
+    "NVDA",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f80991db-dba4-374e-b2d5-06a724e97a16",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
+   "summary": "Key TakeawaysMicron Technology (MU:NASDAQ) fell 2% today after the Pentagon moved to drop China’s CXMT from its list of Chinese military companies, and SK hynix (SKHY:NASDAQ) slid too. The move makes it easier for Apple (AAPL:NASDAQ) and PC makers like HP (HPQ:NYSE) to buy CXMT’s phone and PC memory.",
+   "link": "https://www.tikr.com/blog/cxmt-pentagon-blacklist-micron-hbm-stock?ref=yahoofinance&tlnk=yf-261229-f3xwff88&.tsrc=rss",
+   "time": "2026-12-29T13:51:14+00:00",
+   "touches": [
+    "AAPL"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:147aaad9-460b-3d84-a962-e7e9408ea94e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Opinion: AI Stocks Have “a Slow Leak Out of the Balloon.” Nvidia’s Strong Earnings Won’t Patch It",
+   "summary": "Key TakeawaysNvidia trades at 9. 8x forward earnings as of Dec.",
+   "link": "https://www.tikr.com/blog/opinion-ai-stocks-have-a-slow-leak-out-of-the-balloon-nvidias-strong-earnings-wont-patch-it?ref=yahoofinance&tlnk=yf-261229-v6v2x9cv&.tsrc=rss",
+   "time": "2026-12-29T13:50:56+00:00",
+   "touches": [
+    "META",
+    "MSFT",
+    "NVDA"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:7327542c-e857-3e5e-b236-1b72f26f60fd",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "If Meta Wins Enterprise Agents, It’s “Bigger Than SAP, Salesforce, ServiceNow” Combined, per Jason Lemkin. Salesforce Holders Should Worry",
+   "summary": "Key TakeawaysOn 20VC, SaaStr’s Jason Lemkin said that if Meta wins horizontal agents in the enterprise, the business would be bigger than SAP, Salesforce and ServiceNow combined. Those three bring in close to $100 billion a year, so Lemkin’s prize would be about half the size of Meta’s entire 2025 revenue.",
+   "link": "https://www.tikr.com/blog/if-meta-wins-enterprise-agents-its-bigger-than-sap-salesforce-servicenow-combined-per-jason-lemkin-salesforce-holders-should-worry?ref=yahoofinance&tlnk=yf-261229-hmx4653w&.tsrc=rss",
+   "time": "2026-12-29T13:50:45+00:00",
+   "touches": [
+    "META",
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:9432163a-b607-35aa-9faf-e84a0d809493",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -109,6 +349,22 @@
    "touches": [
     "INTC",
     "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f676d756-8a1e-3ce6-8cd7-a0f7c1608989",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Google Cloud Is “Set to Overtake Azure” Next Quarter. Microsoft Holders Should Worry",
+   "summary": "Key TakeawaysAlphabet’s Google Cloud revenue more than doubled to $30. 7 billion last quarter, $2.",
+   "link": "https://www.tikr.com/blog/google-cloud-is-set-to-overtake-azure-next-quarter-microsoft-holders-should-worry?ref=yahoofinance&tlnk=yf-261229-cvv2f3gv&.tsrc=rss",
+   "time": "2026-12-29T13:50:42+00:00",
+   "touches": [
+    "AMZN",
+    "MSFT"
    ],
    "tags": [],
    "new": true
@@ -253,6 +509,21 @@
    "time": "2026-12-29T13:25:24+00:00",
    "touches": [
     "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:35851d5a-4476-374c-be27-99eeb3143413",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Zacks Investment Ideas feature highlights: SpaceX, Anthropic and Meta Platforms",
+   "summary": "SPCX eyes a potential breakout in 2027, fueled by explosive AI revenue growth, rocket reusability breakthroughs and a chart pattern resembling META's.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-132500987.html?.tsrc=rss",
+   "time": "2026-12-29T13:25:00+00:00",
+   "touches": [
+    "META"
    ],
    "tags": [],
    "new": true
@@ -712,21 +983,6 @@
    "new": true
   },
   {
-   "id": "rss:26b3eecc-7a54-3901-82b8-759319073e1b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Breakfast News: Nvidia’s Road Ahead",
-   "summary": "What Nvidia has to get right in 2027 to win back investors, and more…",
-   "link": "https://www.fool.com/investing/breakfast-news/2026/12/29/breakfast-news/?.tsrc=rss",
-   "time": "2026-12-29T12:35:01+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:33497614-34f9-3e18-861d-cc5e4d90887a",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -737,36 +993,6 @@
    "time": "2026-12-29T12:34:21+00:00",
    "touches": [
     "PLTR"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:f8158d57-3246-3810-ace7-30b18399d510",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "NVIDIA Needs Renewed Data Center Growth Or Faster Chips",
-   "summary": "Equity Armor Investments CIO Brian Stutland sees an opportunity in AI software, though rising Treasury yields could threaten his outlook.",
-   "link": "https://finance.yahoo.com/video/nvidia-needs-renewed-data-center-123419320.html?.tsrc=rss",
-   "time": "2026-12-29T12:34:19+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:622a81da-fcfc-3cc1-8bd1-7610e973c827",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Digi Power X receives $21.4m deposit on five-year AI computing contract",
-   "summary": "Digi Power X Inc (NASDAQ:DGXX, NEO:DGX), the data centre operator, has received a $21.4 million customer deposit under a five-year artificial intelligence (AI) computing contract worth $171.6 million. The payment arrived on 23 December, six days after the contract was signed. It is the...",
-   "link": "https://www.proactiveinvestors.com/companies/news/1104120/digi-power-x-receives-21-4m-deposit-on-five-year-ai-computing-contract-1104120.html?.tsrc=rss",
-   "time": "2026-12-29T12:34:00+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -1390,39 +1616,22 @@
    "time": "2026-12-29T10:50:24+00:00",
    "touches": [
     "AMZN",
-    "MSFT",
     "SPCX"
    ],
    "tags": [],
    "new": true
   },
   {
-   "id": "rss:0581aa0a-7faa-3ed8-b7ea-6136f2a5d129",
+   "id": "rss:1855ae7b-39e5-3751-86e8-6c0de7337fb7",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
-   "title": "“Anthropic Has Lost the Plot” Over a Hidden Claude Desktop Test, per Gary Marcus. Enterprise Buyers Will Notice",
-   "summary": "Key TakeawaysAnthropic says a hidden scanner found in Claude Desktop was a test to catch account farms and resellers. It’s switched off, and the latest update removes the code.",
-   "link": "https://www.tikr.com/blog/anthropic-has-lost-the-plot-over-a-hidden-claude-desktop-test-per-gary-marcus-enterprise-buyers-will-notice?ref=yahoofinance&tlnk=yf-261229-hfrrgj5h&.tsrc=rss",
-   "time": "2026-12-29T10:50:19+00:00",
+   "ticker": "AAPL",
+   "title": "Firefox, the little browser that could, now drives an $800 million business: ‘When you are given the option to remove the Big Tech monopoly, suddenly things shift’",
+   "summary": "Caring about what users actually want—and giving them choices over it—has turned out to be a decent business for Mozilla.",
+   "link": "https://finance.yahoo.com/technology/articles/firefox-little-browser-could-now-103000967.html?.tsrc=rss",
+   "time": "2026-12-29T10:30:00+00:00",
    "touches": [
-    "AMZN",
-    "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:3b614c9f-f572-3ad2-b086-10da31236b0d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now",
-   "summary": "Alphabet and Microsoft are leading the AI race, and the winner comes down to whether you value growth or cash flow.",
-   "link": "https://www.fool.com/investing/2026/12/29/alphabet-vs-microsoft-heres-the-better-artificial-intelligence-ai-stock-to-buy-with-10000-right-now/?.tsrc=rss",
-   "time": "2026-12-29T10:43:02+00:00",
-   "touches": [
-    "MSFT"
+    "AAPL"
    ],
    "tags": [],
    "new": true
@@ -1527,21 +1736,6 @@
    "new": true
   },
   {
-   "id": "rss:a04c3d9c-f841-3274-b6a4-4a2f620cbbd2",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Amazon Crushed the S&P 500 in 2026. Here's How It Can Repeat in 2027",
-   "summary": "Amazon Web Services is the key to Amazon's success.",
-   "link": "https://www.fool.com/investing/2026/12/29/amazon-crushed-the-s-and-p-500-in-2026-here-s-how-it-can-repeat-in-2027/?.tsrc=rss",
-   "time": "2026-12-29T09:16:02+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:ed4cc0ef-210f-3911-962d-1d4ce17516dd",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1585,52 +1779,6 @@
    "time": "2026-12-29T08:10:59+00:00",
    "touches": [
     "INTC"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:36304d6d-d793-358d-8ee0-7a070894ac2c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Opinion: A Capex Slowdown “Actually Ironically Benefits the Spenders.” Microsoft and Meta Holders Could Come Out Ahead",
-   "summary": "Key TakeawaysMicrosoft (MSFT) could benefit from slower AI spending as analysts project $33. 7 billion in fiscal 2027 free cash flow, while Meta Platforms (META) faces negative free cash flow of $49.",
-   "link": "https://www.tikr.com/blog/opinion-a-capex-slowdown-actually-ironically-benefits-the-spenders-microsoft-and-meta-holders-could-come-out-ahead?ref=yahoofinance&tlnk=yf-261229-6528qqmx&.tsrc=rss",
-   "time": "2026-12-29T07:36:57+00:00",
-   "touches": [
-    "META",
-    "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:9a4ff704-0dc3-3f0e-b20b-b39dcf15de31",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "PostPeer Announces Agent Skills 1.2.0 to Help AI Agents Publish and Manage Social Media",
-   "summary": "HAIFA, IL / ACCESS Newswire / December 29, 2026 / has announced the release of Agent Skills 1.0, advancing its efforts to simplify how AI agents publish, schedule and manage social media content across multiple platforms.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/postpeer-announces-agent-skills-1-073000153.html?.tsrc=rss",
-   "time": "2026-12-29T07:30:00+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:8b9b85f5-ea1f-336a-8905-8ddbdb9cfd74",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "The First “Million-Dollar Journeyman Electrician” Could Arrive by 2029, per SemiAnalysis. That’s Why Meta and Amazon Are Building Modular",
-   "summary": "Key TakeawaysSemiAnalysis’s model puts the first million-dollar journeyman electrician as early as 2029, if the AI buildout keeps accelerating and builders only raise pay. Meta and Amazon are moving data center work into factories.",
-   "link": "https://www.tikr.com/blog/the-first-million-dollar-journeyman-electrician-could-arrive-by-2029-per-semianalysis-thats-why-meta-and-amazon-are-building-modular?ref=yahoofinance&tlnk=yf-261229-24cppxm7&.tsrc=rss",
-   "time": "2026-12-29T06:50:31+00:00",
-   "touches": [
-    "META"
    ],
    "tags": [],
    "new": true
@@ -1712,8 +1860,7 @@
    "link": "https://www.tikr.com/blog/nvidia-will-reportedly-spend-its-full-227-billion-buyback-in-5-quarters-about-1-6x-apples-record-pace-time-to-buy?ref=yahoofinance&tlnk=yf-261229-r2fg7w2g&.tsrc=rss",
    "time": "2026-12-29T05:13:57+00:00",
    "touches": [
-    "AAPL",
-    "MSFT"
+    "AAPL"
    ],
    "tags": [
     "capital"
@@ -1911,51 +2058,6 @@
    "new": true
   },
   {
-   "id": "rss:b1cdd897-30b4-3096-bab8-b4d7f4a959f7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
-   "summary": "Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can generate revenue.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-companion-app-barred-012623439.html?.tsrc=rss",
-   "time": "2026-12-29T01:26:23+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:8e823e65-c210-34e5-be89-87c000bd74a4",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Musk: Superintelligence “Will Exceed Almost All (Maybe All) Humans” in 2027. SpaceX’s Chip Bill Depends on It",
-   "summary": "Key TakeawaysElon Musk wrote on Christmas Day that digital superintelligence will beat almost all humans at everything in 2027. SpaceX is reportedly set to buy about $250 billion of Nvidia chips in 2027, and that bill only pays off if AI demand keeps up with Musk’s timeline.",
-   "link": "https://www.tikr.com/blog/musk-superintelligence-will-exceed-almost-all-maybe-all-humans-in-2027-spacexs-chip-bill-depends-on-it?ref=yahoofinance&tlnk=yf-261228-hjpx87wq&.tsrc=rss",
-   "time": "2026-12-29T00:50:15+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5dadad05-1fca-369c-a67d-34ae3f33abd8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Musk: Looped Grok Models Let SpaceX “Set Effort Levels Easily.” That Makes Their Higher Serving Cost Easier to Charge For",
-   "summary": "Key TakeawaysElon Musk admitted that looped Grok models cost more to run, but said they let SpaceX set effort levels easily by choosing how many loops a model runs. SpaceX picked a looped 1.",
-   "link": "https://www.tikr.com/blog/musk-looped-grok-models-let-spacex-set-effort-levels-easily-that-makes-their-higher-serving-cost-easier-to-charge-for?ref=yahoofinance&tlnk=yf-261228-652rc9m8&.tsrc=rss",
-   "time": "2026-12-29T00:39:08+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:d4412062-12f0-3bad-8953-baf259b150e5",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1974,13 +2076,12 @@
    "id": "rss:54354c46-89d6-3854-a426-a9513b407099",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AAPL",
+   "ticker": "QQQ",
    "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus",
    "summary": "President Donald Trump on Monday directed targeted military strikes against Cuba",
    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS?.tsrc=rss",
    "time": "2026-12-29T00:19:50+00:00",
    "touches": [
-    "AAPL",
     "QQQ",
     "SPY"
    ],
@@ -1993,30 +2094,13 @@
    "id": "rss:20ad3196-6c11-3c04-870c-a6e50f423223",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AAPL",
+   "ticker": "QQQ",
    "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
    "summary": "The internet really did change the world, and plenty of investors still got crushed. Steve Eisman sees the same trap in AI, and it may already be hiding inside the index funds sitting in your retirement accounts.",
    "link": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/?.tsrc=rss",
    "time": "2026-12-29T00:07:17+00:00",
    "touches": [
-    "AAPL",
     "QQQ"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:288ac485-3777-358a-bf0b-4c4f973ffbdd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace?",
-   "summary": "Amazon.com (NasdaqGS:AMZN) is in talks with Meta and OpenAI to connect AI shopping agents to its marketplace. The discussions focus on a \"fair fee\" model that could apply when external AI agents drive purchases on Amazon. Negotiators are weighing how AI-driven product recommendations might affect Amazon's sponsored listings and related advertising income. Amazon is also debating data access and revenue sharing terms with Meta and OpenAI that could shape future AI retail partnerships. These...",
-   "link": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html?.tsrc=rss",
-   "time": "2026-12-28T23:11:47+00:00",
-   "touches": [
-    "AMZN",
-    "META"
    ],
    "tags": [],
    "new": true
@@ -2030,21 +2114,6 @@
    "summary": "Key TakeawaysTesla’s Robotaxi account said on Dec. 23 that the Cybercab’s manual controls were developed with first responders in Austin, the same day the first Cybercab reached an outside customer.",
    "link": "https://www.tikr.com/blog/tesla-built-the-cybercabs-manual-controls-in-collaboration-with-first-responders-that-eases-one-robotaxi-risk?ref=yahoofinance&tlnk=yf-261228-23q9ccf8&.tsrc=rss",
    "time": "2026-12-28T23:10:51+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:33daac76-3898-3869-8036-7329cf2b93f3",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Shopify jumps 22 places higher on the Roundtable 100",
-   "summary": "Shopify scores high on all factors except safety.",
-   "link": "https://www.thestreet.com/crypto/markets/shopify-jumps-22-places-higher-on-the-roundtable-100?.tsrc=rss",
-   "time": "2026-12-28T23:00:00+00:00",
    "touches": [
     "TSLA"
    ],
@@ -2067,36 +2136,6 @@
    "new": true
   },
   {
-   "id": "rss:5f3b2ef4-16ad-3ca8-ac73-eb1ae1a5e848",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Is Trade Desk's Cash Worth Buying While Sales Stall?",
-   "summary": "Trade Desk stock closed on Thursday, December 24, about 62% below its highest close of the past year, yet the business still produces a lot of cash for that price. Its free cash flow over the past year came to about 12% of its market value, against about 4% for the median S&P 500 company. A yield that high marks either a good business on sale or one heading for smaller sales. So why does the price pay so little for Trade Desk's cash, and which kind of business is it.",
-   "link": "https://www.trefis.com/stock/ttd/articles/638955/is-trade-desk-s-cash-worth-buying-while-sales-stall/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T22:46:28+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:12b00251-a9a8-358d-b944-6e9f2d1f4f1b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
-   "summary": "Rare earth producers rose as traders weighed possible Chinese retaliation to the new U.S. chip export law, today, Dec. 28, 2026.",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/?.tsrc=rss",
-   "time": "2026-12-28T22:16:55+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:fbbc7a72-ef21-30e7-939b-81d8f96a89db",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2110,54 +2149,6 @@
    ],
    "tags": [
     "people"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:85e01721-59fb-3c04-9460-9f6a8c276908",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Musk: “China Is Making a Lot of Smart Moves” on Solar. Tesla’s 100GW Factory Has to Catch Up",
-   "summary": "Key TakeawaysElon Musk posted that most of China’s energy growth in 2026 came from solar and coal fell below half of its power, adding that China “is making a lot of smart moves. ”Tesla’s answer, a $10 billion Texas plant built for 100GW of solar a year, isn’t expected to start commercial operations until early 2029.",
-   "link": "https://www.tikr.com/blog/musk-china-is-making-a-lot-of-smart-moves-on-solar-teslas-100gw-factory-has-to-catch-up?ref=yahoofinance&tlnk=yf-261228-xvx9gx3m&.tsrc=rss",
-   "time": "2026-12-28T21:26:23+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:39e9a49c-3fe9-32e2-b408-9ed66b4af973",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Is Booking Stock About To Rebound Again?",
-   "summary": "Booking Holdings shares have lost about 29% over the past year, counting dividends, and if you own them or are thinking about buying, the worry is how much further they can slide. The stock closed at about $153 on Thursday, December 24, back at a price where it has turned up before. Can it bounce from here again, and what would that be worth on your money.",
-   "link": "https://www.trefis.com/stock/bkng/articles/638942/is-booking-stock-about-to-rebound-again/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T21:17:24+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:9a2fa408-9764-3b20-ac39-fe3bd4eca26e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "“They Need the Money”: OpenAI’s Reported Q4 Miss Tests AMD’s Up-to-6-Gigawatt Deal",
-   "summary": "Key TakeawaysOpenAI’s fourth-quarter results reportedly fell short of its own internal targets, and Oracle, CoreWeave and Nebius fell before the open. AMD slipped with other chip stocks, a move tied mainly to a China export bill, but its deal for OpenAI to deploy up to 6 gigawatts of its GPUs makes OpenAI a key part of its 2027 growth.",
-   "link": "https://www.tikr.com/blog/they-need-the-money-openais-reported-q4-miss-tests-amds-up-to-6-gigawatt-deal?ref=yahoofinance&tlnk=yf-261228-2jvqqq87&.tsrc=rss",
-   "time": "2026-12-28T20:50:20+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "earnings",
-    "deal"
    ],
    "new": true
   },
