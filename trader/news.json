@@ -1,7 +1,22 @@
 {
- "checked": "2026-12-29T20:09:30.297837+00:00",
+ "checked": "2026-12-29T20:20:20.601626+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:ec029fb4-fbfd-3ef5-bbea-05d12e7a09b2",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Jim Cramer drops stunning verdict on SpaceX, Anthropic stocks",
+   "summary": "Two massive rookies just joined his Charitable Trust.",
+   "link": "https://www.thestreet.com/investing/stocks/jim-cramer-stunning-verdict-spacex-anthropic-stocks?.tsrc=rss",
+   "time": "2026-12-29T20:13:00+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:837de34b-baee-3fdd-a668-d932b02b1dc8",
    "source": "Yahoo Finance",
@@ -11,6 +26,21 @@
    "summary": "Shares edge 0.19% lower as a count of 2026 penalties and settlements exceeds the money Meta has set aside.",
    "link": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-faces-45-8-200616056.html?.tsrc=rss",
    "time": "2026-12-29T20:06:16+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:15aa4e75-56fb-3b3e-b6b4-5294093b9a4e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Starcom’s Jacques Du Preez: In the AI Age, Media Buyers Become Orchestrators",
+   "summary": "LONDON — AI’s first big effect on programmatic buying came in the chores around a campaign. Jacques Du Preez, head of programmatic at Starcom, says that is only the opening step. “The most immediate change we’re seeing is more operational function. So taxonomy, booking things into finance systems, trafficking, tagging, those kinds of elements,” Du Preez told Beet.TV’s Robert Andrews at Beet.TV’s Media 2027 event. “We’ve already transformed those completely, which has really made a significant shift in the speed",
+   "link": "https://www.beet.tv/2026/12/starcoms-jacques-du-preez-in-the-ai-age-media-buyers-become-orchestrators.html?.tsrc=rss",
+   "time": "2026-12-29T20:03:19+00:00",
    "touches": [
     "META"
    ],
@@ -44,6 +74,21 @@
    "touches": [
     "AVGO",
     "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:ac73f80e-a5fc-37a1-9def-e8c1c9e4b213",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Why Is The Market Ignoring Snap Stock's Cash Yield?",
+   "summary": "Snap stock has lost about 36% from its highest close of the past year. At Monday's close, the free cash the Snapchat owner produced over the past twelve months came to about 8% of its market value, against about 4% for the median S&P 500 company. Counting what Snap owes, it is still about 7%. A yield that high marks either a business on sale or one the market expects to shrink, so why does the price give this cash so little credit.",
+   "link": "https://www.trefis.com/stock/snap/articles/639734/why-is-the-market-ignoring-snap-stock-s-cash-yield/2026-12-29?.tsrc=rss",
+   "time": "2026-12-29T19:49:24+00:00",
+   "touches": [
+    "META"
    ],
    "tags": [],
    "new": true
@@ -94,6 +139,21 @@
    "tags": [
     "deal"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:55e266e7-bbab-37ad-8851-e9d1c5bbd92d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+   "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+   "link": "https://finance.yahoo.com/small-business/articles/spacex-made-future-ventures-investors-194430805.html?.tsrc=rss",
+   "time": "2026-12-29T19:44:30+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -811,23 +871,7 @@
    "link": "https://finance.yahoo.com/markets/article/5-of-the-most-prominent-ai-ceos-are-set-to-testify-before-congress-162518843.html?.tsrc=rss",
    "time": "2026-12-29T16:25:18+00:00",
    "touches": [
-    "META",
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:1a69048c-4e3e-3769-a71b-9b476f220c85",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Elon Musk Expands SpaceX Stock Giveaway After $2.8 Billion Gift",
-   "summary": "Millions more American children could become SpaceX shareholders.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-expands-spacex-stock-162018125.html?.tsrc=rss",
-   "time": "2026-12-29T16:20:18+00:00",
-   "touches": [
-    "SPCX"
+    "META"
    ],
    "tags": [],
    "new": true
@@ -945,21 +989,6 @@
     "analyst",
     "people"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:944be3e9-72b2-3708-82ca-4a2cd56d9899",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Is Alphabet A Safe Stock To Own?",
-   "summary": "Most people who own Alphabet, the parent company of Google, think of it as one of the safest big stocks there is. Yet the stock closed on Monday about 28% below its May high, and it has now fallen by a quarter or more six times since 2004. Alphabet is a strong company, but its stock is not a safe place for money you will need in the next few years.",
-   "link": "https://www.trefis.com/stock/googl/articles/639924/is-alphabet-a-safe-stock-to-own/2026-12-29?.tsrc=rss",
-   "time": "2026-12-29T15:25:19+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1113,23 +1142,6 @@
     "CAT"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:a49c7ada-c1c8-38a0-9de2-95e309504d76",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "1 Stock That Could Deliver Monster Returns in 2027",
-   "summary": "Google Cloud revenue more than doubled last quarter, yet Alphabet shares are still down for the year. Between a rare earnings miss and a spending spree that drains cash, one gap in the story could define 2027.",
-   "link": "https://247wallst.com/investing/2026/12/29/1-stock-that-could-deliver-monster-returns-in-2027/?.tsrc=rss",
-   "time": "2026-12-29T14:37:10+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "earnings"
-   ],
    "new": true
   },
   {
