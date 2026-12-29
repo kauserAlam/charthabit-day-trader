@@ -1,7 +1,24 @@
 {
- "checked": "2026-12-29T20:20:20.601626+00:00",
+ "checked": "2026-12-29T20:36:27.746559+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:d63a8be1-9f70-31cf-9811-97b6f61ee1cd",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX Seeks FCC Approval for 605 Satellite \"Lunarlink\" Network Around the Moon",
+   "summary": "SpaceX (NASDAQ: $SPCX) has asked the Federal Communications Commission for permission to launch 605 satellites for ...",
+   "link": "https://www.cryptoprowl.com/releases/spacex-seeks-fcc-approval-for-605-satellite-lunarlink-network-around-the-moon-8563?.tsrc=rss",
+   "time": "2026-12-29T20:17:00+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "regulatory"
+   ],
+   "new": true
+  },
   {
    "id": "rss:ec029fb4-fbfd-3ef5-bbea-05d12e7a09b2",
    "source": "Yahoo Finance",
@@ -13,6 +30,21 @@
    "time": "2026-12-29T20:13:00+00:00",
    "touches": [
     "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:3d2b39bf-fdef-3f6e-a84f-8e4cb20a4a13",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CSCO",
+   "title": "Cisco Stock Hits a Record as AI Sales Head Toward $9 Billion",
+   "summary": "Shares gain 1.70% while the hardware driving Cisco's growth leaves it with thinner margins on its products.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-ai-201026723.html?.tsrc=rss",
+   "time": "2026-12-29T20:10:26+00:00",
+   "touches": [
+    "CSCO"
    ],
    "tags": [],
    "new": true
@@ -68,7 +100,7 @@
    "kind": "headline",
    "ticker": "AVGO",
    "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year",
-   "summary": "One of the largest buyers of AI hardware just vouched for the pricing discipline at NVIDIA (NASDAQ:NVDA). SpaceX (NASDAQ:SPCX) founder Elon Musk replied on X early on December 29 to a Yahoo Finance post. In it, Yahoo Finance's Brian Sozzi discussed NVIDIA \"rolling out the red carpet for SpaceX.\" Elon Musk wrote: \"As far as […]",
+   "summary": "A rumored red carpet for SpaceX drew a blunt reply from Elon Musk, but NVIDIA shares keep sliding anyway. Leadership questions, China, and a fund quietly halving its stake may matter more than any pricing debate.",
    "link": "https://247wallst.com/investing/2026/12/29/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-pushing-back-on-talk-of-a-spacex-discount-nvda-stock-has-lost-25-this-year/?.tsrc=rss",
    "time": "2026-12-29T19:55:44+00:00",
    "touches": [
@@ -824,21 +856,6 @@
    "summary": "Nightview Capital, an investment management company, released its Q3 2026 investor letter for the Nightview Fund. The letter can be downloaded here. The firm compared the current artificial intelligence boom to Britain’s railway speculation in the 1840s, highlighting how correctly identifying transformative technologies does not necessarily translate into successful investments, particularly when valuations become excessive. […]",
    "link": "https://finance.yahoo.com/technology/articles/strengthens-space-exploration-technologies-corp-163351766.html?.tsrc=rss",
    "time": "2026-12-29T16:33:51+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:07938dc0-c10a-341b-9566-dd49ec2d85d6",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Bloom Energy, GE Vernova Could Be Big AI Winners In 2027 As Data Centers Race To Secure Their Own Power, Says Baird’s Ross Mayfield",
-   "summary": "Speaking to CNBC on Tuesday, Mayfield said semiconductor export controls and potential restrictions on data center development could be headwinds for the broader AI trade.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/bloom-energy-ge-vernova-could-be-big-ai-winners-in-2027-as-data-centers-race-to-secure-their-own-power-says-baird-s-ross-mayfield/cNdwyViRaOy?.tsrc=rss",
-   "time": "2026-12-29T16:28:55+00:00",
    "touches": [
     "SPCX"
    ],
@@ -3522,21 +3539,6 @@
    "time": "2026-12-26T05:32:16+00:00",
    "touches": [
     "CAT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:a98a2452-9685-3ac6-a8b9-ab59355eaaa9",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CSCO",
-   "title": "Warning for Palo Alto: Cyber’s 74% Margins Mean a Fight “Into the Stone Age,” per Josh Brown",
-   "summary": "Key TakeawaysPalo Alto Networks closed above $500 for the first time on Dec. 24, which puts it up 172% in 2026.",
-   "link": "https://www.tikr.com/blog/warning-for-palo-alto-cybers-74-margins-mean-a-fight-into-the-stone-age-per-josh-brown?ref=yahoofinance&tlnk=yf-261225-mfc32g2m&.tsrc=rss",
-   "time": "2026-12-25T19:50:19+00:00",
-   "touches": [
-    "CSCO"
    ],
    "tags": [],
    "new": true
