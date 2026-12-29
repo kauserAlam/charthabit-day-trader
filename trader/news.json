@@ -1,7 +1,129 @@
 {
- "checked": "2026-12-29T15:20:16.576954+00:00",
+ "checked": "2026-12-29T15:39:23.350054+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:cd82e944-99af-32fe-bb37-04cebc1b8593",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Investor names Palantir his top AI stock, but issues a warning",
+   "summary": "Equity Armor Investments CIO Brian Stutland favors AI software over semiconductor stocks, although one economic indicator has him concerned.",
+   "link": "https://www.thestreet.com/investing/investor-names-palantir-his-top-ai-stock-but-issues-a-warning?.tsrc=rss",
+   "time": "2026-12-29T15:34:16+00:00",
+   "touches": [
+    "PLTR"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:c104d2f7-cfa6-3f03-8fb2-e88e2808812e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Musk's Tesla and SpaceX see $1.2B paper loss on Bitcoin in 2026",
+   "summary": "Bitcoin’s crash has cut nearly $1.2 billion from the value of Tesla and SpaceX’s combined 30,221 coins this year.",
+   "link": "https://www.thestreet.com/crypto/markets/musks-billion-dollar-bitcoin-hit-how-much-spacex-and-tesla-lost-in-2026?.tsrc=rss",
+   "time": "2026-12-29T15:30:00+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:944be3e9-72b2-3708-82ca-4a2cd56d9899",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Is Alphabet A Safe Stock To Own?",
+   "summary": "Most people who own Alphabet, the parent company of Google, think of it as one of the safest big stocks there is. Yet the stock closed on Monday about 28% below its May high, and it has now fallen by a quarter or more six times since 2004. Alphabet is a strong company, but its stock is not a safe place for money you will need in the next few years.",
+   "link": "https://www.trefis.com/stock/googl/articles/639924/is-alphabet-a-safe-stock-to-own/2026-12-29?.tsrc=rss",
+   "time": "2026-12-29T15:25:19+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:4afa0511-359d-3b23-9f98-b9592d1e30ad",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Palantir CEO has an answer for why ordinary Americans dislike AI",
+   "summary": "Alex Karp is challenging a popular assumption about how Americans view the future.",
+   "link": "https://www.thestreet.com/technology/palantir-ceo-has-an-answer-for-why-ordinary-americans-dislike-ai?.tsrc=rss",
+   "time": "2026-12-29T15:17:00+00:00",
+   "touches": [
+    "PLTR"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:bc9d360a-3ed9-33b0-962b-6f497805ae3d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "COP",
+   "title": "Too Late To Buy ConocoPhillips After A 55% Year?",
+   "summary": "If you own ConocoPhillips, the oil and gas producer, you may wonder whether it is too late to buy more. Most owners treat that as a question about the stock. If you will retire soon and live on this money, the bigger question is what it costs you to be wrong. A stock can be a good one and still be wrong for money you need soon.",
+   "link": "https://www.trefis.com/stock/cop/articles/639907/too-late-to-buy-conocophillips-after-a-55-year/2026-12-29?.tsrc=rss",
+   "time": "2026-12-29T15:15:32+00:00",
+   "touches": [
+    "COP"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f175b9bf-5182-3f27-80d3-3d1427da7d7e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "JPM",
+   "title": "Goldman Sachs Stock's Worst Fall Left $106,000 Of $500,000",
+   "summary": "Many people close to living on their savings hold a big part of it in Goldman Sachs, often stock bought years ago or earned at work. Many see Goldman as the bank that comes through anything. So its drop of about 29% since its July high can look like a dip to sit through. But in the 2008 financial crisis the stock lost about 79% of its value and took nine years to get back. Goldman can be a good stock and still be the wrong place for money you need in the next few years.",
+   "link": "https://www.trefis.com/stock/gs/articles/639937/goldman-sachs-stock-s-worst-fall-left-106-000-of-500-000/2026-12-29?.tsrc=rss",
+   "time": "2026-12-29T15:15:32+00:00",
+   "touches": [
+    "JPM"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:1ef4037d-cf5c-3b19-8b25-176b3979ceb6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Should You Forget SpaceX and Buy This Other IPO Stock Instead?",
+   "summary": "SpaceX is the IPO everyone talks about, but I think a far quieter one in late 2025 deserves a closer look from investors seeking growth without the hype.",
+   "link": "https://www.fool.com/investing/2026/12/29/should-you-forget-spacex-and-buy-this-other-ipo-stock-instead/?.tsrc=rss",
+   "time": "2026-12-29T15:11:02+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:3f30a06d-01ee-3494-a0b9-75a2e4e70c9c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
+   "summary": "OpenAI buys Nvidia's chips, takes its investment money, and now eyes its customers. One benchmark flips depending on a single response-time limit, and that twist shows how much of Nvidia's stock price rests on a threat that may never arrive.",
+   "link": "https://247wallst.com/investing/2026/12/29/openai-may-soon-compete-with-nvidia-as-it-wants-to-sell-its-jalapeno-chip/?.tsrc=rss",
+   "time": "2026-12-29T15:08:34+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:8f5575e6-d1fe-422f-b7d7-3c93c7d7eb09",
    "source": "Yahoo Finance",
@@ -144,6 +266,22 @@
    "new": true
   },
   {
+   "id": "rss:e7e5e22d-d3ae-33a2-bcb0-b39f8f866c99",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "QQQ",
+   "title": "Case-Shiller Moderates, and Notes on Export Controls Act",
+   "summary": "Headline on the Case-Shiller 20-city month-over-month report is +0.2%, a decent bounce-back from the -0.5% reported the previous week.",
+   "link": "https://finance.yahoo.com/real-estate/articles/case-shiller-moderates-notes-export-143300409.html?.tsrc=rss",
+   "time": "2026-12-29T14:33:00+00:00",
+   "touches": [
+    "QQQ",
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:3e28a956-6db1-4248-8202-6d73a19c4c07",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -247,6 +385,21 @@
    "touches": [
     "QQQ",
     "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:ed04e280-37d8-35a9-8908-9ca88e1050ec",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "INTC",
+   "title": "CBRS Cloud Business Fuels Revenue Growth: Can It Outpace INTC & NVDA?",
+   "summary": "Cerebras Systems posts record Q3 core cloud and other services revenue and is adding data center capacity to meet rising demand for AI inference.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/cbrs-cloud-business-fuels-revenue-141400836.html?.tsrc=rss",
+   "time": "2026-12-29T14:14:00+00:00",
+   "touches": [
+    "INTC"
    ],
    "tags": [],
    "new": true
@@ -1307,23 +1460,6 @@
    "new": true
   },
   {
-   "id": "rss:dfab07a2-deed-3590-8390-b11dc6561141",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Opinion: AI Guidance Gets “Reined In” When Earnings Season Starts, per Dan Niles. Nvidia Has the Most to Lose",
-   "summary": "Key TakeawaysDan Niles expects a tougher January for stocks because he thinks AI-related guidance will be reined in once earnings season starts. Nvidia has the most to lose, since hyperscalers bring in about half its sales and analysts expect 72% revenue growth in the year ending January 2028.",
-   "link": "https://www.tikr.com/blog/opinion-ai-guidance-gets-reined-in-when-earnings-season-starts-per-dan-niles-nvidia-has-the-most-to-lose?ref=yahoofinance&tlnk=yf-261229-573jmcg7&.tsrc=rss",
-   "time": "2026-12-29T11:50:28+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:9685131a-0db7-3ebd-98ce-0fa669746af5",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1403,21 +1539,6 @@
    "new": true
   },
   {
-   "id": "rss:2c12ab14-83af-3f5d-a69b-ffdc8ac3e8d4",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Hiltzik: Who profits the most from Musk's donation of SpaceX shares to Trump Accounts? Musk and SpaceX, that's who",
-   "summary": "Musk and SpaceX will potentially benefit more from his 'charitable' donations of stock to Trump account holders",
-   "link": "https://finance.yahoo.com/economy/policy/articles/hiltzik-profits-most-musks-donation-110000788.html?.tsrc=rss",
-   "time": "2026-12-29T11:00:00+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:93a9a08a-0d4a-360d-b5ba-b38f0d306018",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1428,21 +1549,6 @@
    "time": "2026-12-29T10:51:00+00:00",
    "touches": [
     "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:0e16c32b-1cff-3604-ab62-b88491b03e18",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Alphabet Has “Never Been This Cheap.” Its Cloud and TPU Growth Make That Hard to Justify",
-   "summary": "Key TakeawaysTrendSpider says Google has “NEVER been this cheap. ” Its chart uses trailing P/E, which paper gains on stakes like SpaceX have pushed down to 15x.",
-   "link": "https://www.tikr.com/blog/alphabet-has-never-been-this-cheap-its-cloud-and-tpu-growth-make-that-hard-to-justify?ref=yahoofinance&tlnk=yf-261229-x3jg9xvg&.tsrc=rss",
-   "time": "2026-12-29T10:50:24+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -1657,21 +1763,6 @@
    "tags": [
     "macro"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:af4bfe76-6642-3069-860e-2f9ec5903483",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Wall Street is off to a mixed start as travel stocks weigh on market",
-   "summary": "HONG KONG (AP) — Wall Street is off to a mixed start as the major indexes drift between small gains and losses in the final, holiday shortened week of trading in 2026. The Dow Jones Industrial Average rose 5 points, or less than 0.",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-despite-losses-041735155.html?.tsrc=rss",
-   "time": "2026-12-29T04:17:35+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2311,21 +2402,6 @@
    "new": true
   },
   {
-   "id": "rss:10a637f4-d6ce-3645-b3e5-61522c40dbdf",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "The US Struck Cuba. Stocks Rose In The Week After 11 Of 16 Past Strikes",
-   "summary": "The United States bombed a military site in the Port of Havana early on Monday. If you own stocks, your first thought may be to sell. The record gives you no reason to rush. Stocks were higher a week later after 11 of 16 major U.S. strikes since 1983, not much more than you would see in any 16 weeks. None of them was on Cuba, so we also rank which ones are worth your attention.",
-   "link": "https://www.trefis.com/stock/spy/articles/639210/the-us-struck-cuba-stocks-rose-in-the-week-after-11-of-16-past-strikes/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T17:50:05+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:6f37ec20-f911-327c-ba5a-be62368a5a3d",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2724,6 +2800,23 @@
    "new": true
   },
   {
+   "id": "rss:c76f7eec-e6be-3e6f-9eed-e1d49091e163",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CVX",
+   "title": "Chasing the Dogs of the Dow in 2027? You Could Be Barking Up the Wrong Tree",
+   "summary": "Among 2027's top-yielding Dow Dogs, Nike and Chevron carry risks, while Home Depot, McDonald's, and UnitedHealth offer stronger dividend and cash-flow support, analysts say.",
+   "link": "https://www.marketbeat.com/articles/chasing-the-dogs-of-the-dow-in-2027-you-could-be-barking-up-the-wrong-tree/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "time": "2026-12-28T15:30:00+00:00",
+   "touches": [
+    "CVX"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:6ea6d36b-9f2b-3c72-8aee-9806902ab62b",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2826,21 +2919,6 @@
    "time": "2026-12-28T15:10:04+00:00",
    "touches": [
     "CVX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:ead74b93-9c3a-39eb-8909-3440147cc235",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "INTC",
-   "title": "Digital Infrastructure World and Open Compute Project Foundation Unite Industry Leaders to Advance Megawatt-Scale AI Infrastructure",
-   "summary": "Collaborative Programming to Feature Opening Convergence Keynote Panel, Open Systems for AI Mainstage Keynotes, and Dedicated Rack Track Focused on Designing the 1 MW AI RackSAN JOSE, CA / ACCESS Newswire / December 28, 2026 / As AI workloads drive rack power densities toward one megawatt and beyond, the industry is facing a fundamental shift in how computing infrastructure is designed, powered, cooled, and operated. (DIW), the convergence event for AI data centers, today announced an extensive",
-   "link": "https://finance.yahoo.com/technology/ai/articles/digital-infrastructure-world-open-compute-151000325.html?.tsrc=rss",
-   "time": "2026-12-28T15:10:00+00:00",
-   "touches": [
-    "INTC"
    ],
    "tags": [],
    "new": true
@@ -3018,21 +3096,6 @@
     "capital",
     "people"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:58f3637e-38e1-3b70-9da8-6318cad816e0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "JPM",
-   "title": "LivaNova to Present at J.P. Morgan Healthcare Conference in January",
-   "summary": "GLOUCESTER, England, December 28, 2026--LivaNova PLC (Nasdaq: LIVN), a market-leading medical technology company, will present a general business update at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco on Monday, Jan. 11, 2027, at 7:30 a.m. Pacific Standard Time.",
-   "link": "https://finance.yahoo.com/healthcare/articles/livanova-present-j-p-morgan-140000080.html?.tsrc=rss",
-   "time": "2026-12-28T14:00:00+00:00",
-   "touches": [
-    "JPM"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -3251,21 +3314,6 @@
    "new": true
   },
   {
-   "id": "rss:2a637c35-ff1b-324d-975b-12886671bf9b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "HubSpot's Price Expects A Cash Drop That Hasn't Come",
-   "summary": "When a stock loses more than half its value in a year, most people assume the business behind it is in trouble. HubSpot stock closed on December 24 about 60% below its highest close of the past year. Yet the free cash the business produces, the money left after running it and paying for its equipment, has risen at every quarterly count for three years. The price appears to assume that slowing sales could soon drag that cash down too. So far the cash has kept growing, and we think that makes HubS",
-   "link": "https://www.trefis.com/stock/hubs/articles/638951/hubspot-s-price-expects-a-cash-drop-that-hasn-t-come/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T12:46:42+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:1e3bbe95-c155-35c4-8573-04ce99e1bdfd",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3341,21 +3389,6 @@
    "new": true
   },
   {
-   "id": "rss:4c6671a3-648a-375d-8dde-6a3e48a690cd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "Michael Burry Is Getting Close to Shorting Anthropic. Why ANT Stock’s Rocky Nasdaq-100 Debut Matters More for Your Money.",
-   "summary": "Burry says he's close to shorting Anthropic as the stock remains volatile after its Nasdaq-100 entry, with big share unlocks ahead in January and February.",
-   "link": "https://www.barchart.com/story/news/9449260/michael-burry-is-getting-close-to-shorting-anthropic-why-ant-stocks-rocky-nasdaq-100-debut-matters-more-for-your-money?.tsrc=rss",
-   "time": "2026-12-28T04:30:03+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:885a65ea-f0d6-37d3-b5b8-1a2b21cb1b51",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3420,23 +3453,6 @@
    "new": true
   },
   {
-   "id": "rss:d76164d6-55e1-3f58-adcc-2474fac599ea",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CVX",
-   "title": "4 Dividend Stocks Retirees Should Own in the Final Week of the Year",
-   "summary": "Year-end tax-loss selling can drag down solid companies for reasons that have nothing to do with their business. Four dividend payers from four sectors give retirees a way to turn that seasonal panic into income, but each one carries a risk worth weighing first.",
-   "link": "https://247wallst.com/investing/2026/12/27/4-dividend-stocks-retirees-should-own-in-the-final-week-of-the-year/?.tsrc=rss",
-   "time": "2026-12-27T17:00:50+00:00",
-   "touches": [
-    "CVX"
-   ],
-   "tags": [
-    "capital"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:5a52ee8e-c244-34ad-8b37-802ad0379847",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3481,21 +3497,6 @@
    "time": "2026-12-27T00:14:15+00:00",
    "touches": [
     "BA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:73f2e6de-b701-3aa4-8c60-46c66a85f4d9",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "Billionaire Nelson Peltz’s Firm Slashed One Financial Stock by 83% After Helping Take a Rival Private",
-   "summary": "Trian walked away from nearly all of its Invesco position just as the asset manager posted its strongest margin gain in years. Was Peltz's firm seeing a risk the numbers hide, or simply finishing a campaign that began in 2020?",
-   "link": "https://247wallst.com/investing/2026/12/26/billionaire-nelson-peltzs-firm-slashed-one-financial-stock-by-83-after-helping-take-a-rival-private/?.tsrc=rss",
-   "time": "2026-12-26T21:35:12+00:00",
-   "touches": [
-    "QQQ"
    ],
    "tags": [],
    "new": true
