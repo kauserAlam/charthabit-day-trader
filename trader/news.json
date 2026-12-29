@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T16:52:39.977932+00:00",
+ "checked": "2026-12-29T17:08:01.992814+00:00",
  "moves": [],
  "items": [
   {
@@ -13,6 +13,21 @@
    "time": "2026-12-29T16:43:01+00:00",
    "touches": [
     "PLTR"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9ec91997-0630-3879-94ff-d98b41234928",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "Elliott Wanted to Break Up Phillips 66. The Stock Has More Than Doubled Since",
+   "summary": "Elliott's push to dismantle Phillips 66 fell short, yet the stock soared anyway. Record refining margins now fuel huge buybacks, but a single geopolitical development could erase the windfall and test whether the integrated structure Elliott attacked was the smarter bet.",
+   "link": "https://247wallst.com/investing/2026/12/29/elliott-wanted-to-break-up-phillips-66-the-stock-has-more-than-doubled-since/?.tsrc=rss",
+   "time": "2026-12-29T16:42:27+00:00",
+   "touches": [
+    "SPY"
    ],
    "tags": [],
    "new": true
@@ -45,6 +60,21 @@
    "touches": [
     "META",
     "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:fd52427b-da64-3cbb-a33b-a900d195a0f1",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "Merck's Cancer Drug Loses Its Patent In 2028. Sell?",
+   "summary": "If you own Merck, half of your company's sales come from one cancer drug. It is called Keytruda. Its main US patent ends in December 2028, and Merck says cheaper copies could start then.",
+   "link": "https://www.trefis.com/stock/mrk/articles/638637/merck-s-cancer-drug-loses-its-patent-in-2028-sell/2026-12-29?.tsrc=rss",
+   "time": "2026-12-29T16:35:06+00:00",
+   "touches": [
+    "SPY"
    ],
    "tags": [],
    "new": true
@@ -2403,36 +2433,6 @@
    "time": "2026-12-28T18:00:05+00:00",
    "touches": [
     "DIS"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:72b07caf-77f5-3d21-80ab-627e27e3b317",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "What Does The Cuba Strike Mean For Stocks In 7 Days? In 5 Years?",
-   "summary": "The U.S. bombed a shipyard in the Port of Havana on Monday. You probably want to know what stocks will do this week. There is a better question. What will your savings look like in five years.",
-   "link": "https://www.trefis.com/stock/spy/articles/639233/what-does-the-cuba-strike-mean-for-stocks-in-7-days-in-5-years/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T18:00:05+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:b1e04d22-df21-36ce-8e1b-6a7a7c93165e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Retired With $1 Million? What The Cuba Strike Could Do To Your Savings",
-   "summary": "You live on your savings, and the U.S. just bombed a military site in the Port of Havana. Should you worry? The strike alone is not much of a reason. We checked what $1 million in stocks and bonds did after the last seven major U.S. strikes on a foreign government. A month later, it was worth more in six of those seven cases.",
-   "link": "https://www.trefis.com/stock/spy/articles/639222/retired-with-1-million-what-the-cuba-strike-could-do-to-your-savings/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T17:55:25+00:00",
-   "touches": [
-    "SPY"
    ],
    "tags": [],
    "new": true
