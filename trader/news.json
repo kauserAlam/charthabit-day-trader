@@ -1,7 +1,41 @@
 {
- "checked": "2026-12-29T19:23:00.861344+00:00",
+ "checked": "2026-12-29T19:41:37.968505+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:b2a23729-4096-371e-8783-39a2501cbab9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "How Long Can a Comeback Take? $1,000 in Harley-Davidson From 2006 Is Still Worth Less Than $800 After a More Than 50% Rally This Year",
+   "summary": "Harley-Davidson survived a credit crunch, tariff fights and a bankrupt electric spinoff, and its new CEO has the stock roaring. Yet two decades of patient holders still sit underwater while the S&P 500 soared. Can the next chapter finally close the gap?",
+   "link": "https://247wallst.com/investing/2026/12/29/how-long-can-a-comeback-take-1000-in-harley-davidson-from-2006-is-still-worth-less-than-800-after-a-more-than-50-rally-this-year/?.tsrc=rss",
+   "time": "2026-12-29T19:28:18+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [
+    "people",
+    "risk",
+    "macro"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:a3517586-efe5-3f5c-882e-49dbf4b1b3a8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Broadcom (AVGO), What Is Behind The Fresh Attention?",
+   "summary": "Frore Systems’ new collaboration with Broadcom (AVGO) zeroes in on a less talked about piece of AI hardware, cooling. The tie up targets Broadcom’s next generation multi kilowatt AI XPUs used by major hyperscalers. Broadcom sits in the thick of this AI build out, with the share price up 29.38% over the past month and 16.25% year to date, while its 1 year total shareholder return of 16.52% and roughly 7x 5 year total shareholder return point to long running momentum that recent AI hardware and...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-behind-fresh-attention-191924280.html?.tsrc=rss",
+   "time": "2026-12-29T19:19:24+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:0376fa95-30bc-4812-9e32-d5d6238d3147",
    "source": "Yahoo Finance",
@@ -173,6 +207,21 @@
    "time": "2026-12-29T18:36:21+00:00",
    "touches": [
     "BA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f9f8ce30-4d7e-39a3-a953-ccc34df30393",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "JPM",
+   "title": "Best Value Stocks to Buy in 2027 Amid AI Growth Fears",
+   "summary": "Today we walk investors through how to find highly ranked--Zacks Rank #1 (Strong Buy) or #2 (Buy)--value stocks to buy in 2027 as AI bubble fears ramp up.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/best-value-stocks-buy-2027-183100675.html?.tsrc=rss",
+   "time": "2026-12-29T18:31:00+00:00",
+   "touches": [
+    "JPM"
    ],
    "tags": [],
    "new": true
@@ -351,6 +400,21 @@
    "time": "2026-12-29T17:36:13+00:00",
    "touches": [
     "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:77aecd26-5b6e-3147-80f9-4c6919eb5081",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BA",
+   "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",
+   "summary": "Amazon, Microsoft and Alphabet lead the list of Wall Street's top Dow Jones stocks to buy now. Some other names might surprise you.",
+   "link": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in?.tsrc=rss",
+   "time": "2026-12-29T17:36:11+00:00",
+   "touches": [
+    "BA"
    ],
    "tags": [],
    "new": true
@@ -1979,23 +2043,6 @@
    "new": true
   },
   {
-   "id": "rss:ce2fa7a5-9580-31e3-8d9f-ca0a0e5c4974",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell?",
-   "summary": "Broadcom's custom AI chips are gaining market share with leading model developers, raising questions about Nvidia's long-term growth prospects.",
-   "link": "https://www.fool.com/investing/2026/12/29/broadcom-hock-tan-bad-news-nvidia-stock-time-to-sell/?.tsrc=rss",
-   "time": "2026-12-29T10:13:02+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:5f8b66a6-1eb7-32c4-9d39-65495296aea2",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2150,8 +2197,7 @@
    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS?.tsrc=rss",
    "time": "2026-12-29T00:19:50+00:00",
    "touches": [
-    "QQQ",
-    "SPY"
+    "QQQ"
    ],
    "tags": [
     "macro"
@@ -2854,21 +2900,6 @@
    "new": true
   },
   {
-   "id": "rss:baf14580-ff8f-3a55-9ab8-b7307d41b253",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "JPM",
-   "title": "Bank Of America's $496B Bond Problem, Explained",
-   "summary": "If you own Bank of America stock, old bonds are holding back the bank's profits. The bank keeps $496 billion of bonds that pay about 1.9% a year. A 10-year Treasury now pays about 5%. Most of that pile was built in 2020 and 2021, when rates were near zero. Its rival JPMorgan holds about $275 billion like that, and they pay more.",
-   "link": "https://www.trefis.com/stock/jpm/articles/638362/bank-of-america-holds-496b-of-low-paying-bonds-buy-jpmorgan-stock-instead/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T16:25:05+00:00",
-   "touches": [
-    "JPM"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:c24a2966-9dda-39ca-96c0-15d4856a180c",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3398,21 +3429,6 @@
    "new": true
   },
   {
-   "id": "rss:28434b57-bb76-38c5-9377-1e175d1807d2",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "Retail Therapy: Consumer ETFs Diverge As EVGO, GM And Albertsons Rally — ELF, HAS And SIG Drag",
-   "summary": "Consumer discretionary stocks outperformed staples during the holiday-shortened week.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-etf-diverge-evgo-gm-albertsons-rally-elf-has-sig-stocks-drag/cNdMiHGRa9S?.tsrc=rss",
-   "time": "2026-12-28T09:12:20+00:00",
-   "touches": [
-    "QQQ"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:7550352f-104d-350c-9b7a-bc5fc4968a2d",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3472,38 +3488,6 @@
    "tags": [
     "analyst"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:8f41c3d4-a264-392c-895a-aa6b48b2609b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "BA",
-   "title": "Musk: “Truth Is the First Casualty in War.” A Bill to Pause SpaceX’s Federal Funds Is the Bigger Risk",
-   "summary": "Key TakeawaysSpaceX says it slowed Starlink in Ukraine in October over unauthorized drone use, then restored it, and Elon Musk called the coverage misinformation. A House bill would freeze new federal funding, NASA deals and FAA and FCC licenses for SpaceX pending an independent investigation.",
-   "link": "https://www.tikr.com/blog/musk-truth-is-the-first-casualty-in-war-a-bill-to-pause-spacexs-federal-funds-is-the-bigger-risk?ref=yahoofinance&tlnk=yf-261227-849729p7&.tsrc=rss",
-   "time": "2026-12-27T13:07:39+00:00",
-   "touches": [
-    "BA"
-   ],
-   "tags": [
-    "legal"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:93f08c59-6413-3372-99ea-cd747004ad97",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "BA",
-   "title": "3 Key Takeaways Investors Should Know About Archer Aviation Stock",
-   "summary": "Archer's commercial strategy bets on selling aircraft to operators before running its own fleet, a choice that shapes how much capital it burns.",
-   "link": "https://www.fool.com/earnings/takeaways/2026/12/26/3-key-takeaways-investors-should-know-about-archer-aviation-stock/?.tsrc=rss",
-   "time": "2026-12-27T00:14:15+00:00",
-   "touches": [
-    "BA"
-   ],
-   "tags": [],
    "new": true
   },
   {
