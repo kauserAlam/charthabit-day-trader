@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T19:07:15.861910+00:00",
+ "checked": "2026-12-29T19:23:00.861344+00:00",
  "moves": [],
  "items": [
   {
@@ -46,6 +46,21 @@
    "time": "2026-12-29T18:52:01+00:00",
    "touches": [
     "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:968ce73d-42aa-3396-88c5-98cbff6540cf",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Opinion: The AI Trade “Looks Awfully Bubbly,” per Former CEA Chair Jared Bernstein. Meta’s Lenders Are Already Nervous",
+   "summary": "Key TakeawaysMeta Platforms (META) generated negative third-quarter free cash flow of $2. 1 billion as its interest expenses increased.",
+   "link": "https://www.tikr.com/blog/opinion-the-ai-trade-looks-awfully-bubbly-per-former-cea-chair-jared-bernstein-metas-lenders-are-already-nervous?ref=yahoofinance&tlnk=yf-261229-4856f53q&.tsrc=rss",
+   "time": "2026-12-29T18:50:25+00:00",
+   "touches": [
+    "META"
    ],
    "tags": [],
    "new": true
@@ -145,6 +160,21 @@
    "tags": [
     "earnings"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:b2aaf042-c6f1-3253-bc5b-7f9c656aa816",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BA",
+   "title": "Forget Nvidia: Boeing Has More to Lose From China’s Answer to the Chip Law",
+   "summary": "Key TakeawaysPresident Trump said Sunday he won’t sign the chip export bill, but it’s still set to become law, and China has promised countermeasures. Boeing looks more exposed than Nvidia, since Xiamen Airlines’ order for 50 737-8s, worth about $7.",
+   "link": "https://www.tikr.com/blog/forget-nvidia-boeing-has-more-to-lose-from-chinas-answer-to-the-chip-law?ref=yahoofinance&tlnk=yf-261229-58f9vpqj&.tsrc=rss",
+   "time": "2026-12-29T18:36:21+00:00",
+   "touches": [
+    "BA"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -1128,24 +1158,6 @@
    "new": true
   },
   {
-   "id": "rss:65234a1a-0f4e-3bf8-b8c9-0f50e2625e51",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Meta Platforms (META) Has A $36 Billion AI Chip Accounting Risk",
-   "summary": "Meta Platforms (NasdaqGS:META) is facing higher credit default swap pricing, signalling costlier protection on its debt-linked risk. Traders have pushed Meta CDS spreads sharply wider in recent sessions as debt funded AI build outs draw closer scrutiny. A Cerebras Systems lawsuit has flagged a US$36b AI chip lifespan accounting issue that could affect how hyperscalers book data center hardware. The jump in Meta CDS costs and the US$36b AI chip lifespan dispute only captures part of the risk...",
-   "link": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-36-billion-140610745.html?.tsrc=rss",
-   "time": "2026-12-29T14:06:10+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "legal",
-    "risk"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:35fd5b2f-d24f-3f6f-8c38-24c8b327928d",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2087,7 +2099,7 @@
    "kind": "headline",
    "ticker": "INTC",
    "title": "Wall Street losing ground as declines in big tech and travel stocks weigh on market",
-   "summary": "stocks fell Tuesday as shares in big technology and travel-related companies weighed on the market for the second day in a row.4% in afternoon trading after drifting between small gains and losses in the early going.",
+   "summary": "stocks fell Tuesday as shares in big technology and travel-related companies weighed on the market for the second day in a row.5% in afternoon trading after drifting between small gains and losses in the early going.",
    "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-despite-losses-041735155.html?.tsrc=rss",
    "time": "2026-12-29T04:17:35+00:00",
    "touches": [
@@ -3488,21 +3500,6 @@
    "summary": "Archer's commercial strategy bets on selling aircraft to operators before running its own fleet, a choice that shapes how much capital it burns.",
    "link": "https://www.fool.com/earnings/takeaways/2026/12/26/3-key-takeaways-investors-should-know-about-archer-aviation-stock/?.tsrc=rss",
    "time": "2026-12-27T00:14:15+00:00",
-   "touches": [
-    "BA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e223670c-7e0d-336d-9d69-a7b126d4a47c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "BA",
-   "title": "UPS Pays $5.4 Billion in Dividends and Just Ordered 20 Boeing 777s. Can Its Cash Cover Both?",
-   "summary": "Key TakeawaysUPS stock is up 14% in 2026, while rival FedEx has gained 6. 3%.",
-   "link": "https://www.tikr.com/blog/ups-pays-5-4-billion-in-dividends-and-just-ordered-20-boeing-777s-can-its-cash-cover-both?ref=yahoofinance&tlnk=yf-261226-xcj76g5q&.tsrc=rss",
-   "time": "2026-12-26T16:50:33+00:00",
    "touches": [
     "BA"
    ],
