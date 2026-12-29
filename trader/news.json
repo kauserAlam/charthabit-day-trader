@@ -1,7 +1,53 @@
 {
- "checked": "2026-12-29T19:54:15.481507+00:00",
+ "checked": "2026-12-29T20:09:30.297837+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:837de34b-baee-3fdd-a668-d932b02b1dc8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Meta Stock Faces a $45.8 Billion Legal Tally, 2.3 Times Its Reserve",
+   "summary": "Shares edge 0.19% lower as a count of 2026 penalties and settlements exceeds the money Meta has set aside.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-faces-45-8-200616056.html?.tsrc=rss",
+   "time": "2026-12-29T20:06:16+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:a3cbead2-19de-38ad-a505-cb358968ccd4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Prince Alwaleed's Firm Sold $2 Billion in Stocks, Including Meta and Citi. Should You Follow?",
+   "summary": "Kingdom Holding trimmed its stakes in 12 global companies, and its reasons for selling may have little to do with the stocks themselves.",
+   "link": "https://www.fool.com/investing/2026/12/29/prince-alwaleed-s-firm-sold-usd2-billion-in-stocks-including-meta-and-citi-should-you-follow/?.tsrc=rss",
+   "time": "2026-12-29T19:56:51+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5e304659-c802-37f5-b0e0-de391a38df02",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year",
+   "summary": "One of the largest buyers of AI hardware just vouched for the pricing discipline at NVIDIA (NASDAQ:NVDA). SpaceX (NASDAQ:SPCX) founder Elon Musk replied on X early on December 29 to a Yahoo Finance post. In it, Yahoo Finance's Brian Sozzi discussed NVIDIA \"rolling out the red carpet for SpaceX.\" Elon Musk wrote: \"As far as […]",
+   "link": "https://247wallst.com/investing/2026/12/29/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-pushing-back-on-talk-of-a-spacex-discount-nvda-stock-has-lost-25-this-year/?.tsrc=rss",
+   "time": "2026-12-29T19:55:44+00:00",
+   "touches": [
+    "AVGO",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:659a89f9-b562-3b7c-8263-6c87d9751683",
    "source": "Yahoo Finance",
@@ -802,23 +848,6 @@
    "new": true
   },
   {
-   "id": "rss:a0e6dc1a-4232-4cd3-9c93-50b009541f6e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX stock rises after seeking approval to bring Starlink-like network to the moon",
-   "summary": "SpaceX (SPCX) stock jumped more than 2% Tuesday after news that the rocket company is seeking permission from the FCC to launch a network of 605 satellites to bring high-speed internet to the moon.",
-   "link": "https://finance.yahoo.com/technology/article/spacex-stock-rises-after-seeking-approval-to-bring-starlink-like-network-to-the-moon-161004502.html?.tsrc=rss",
-   "time": "2026-12-29T16:10:04+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "regulatory"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:398b9f6a-3d5c-38c2-aa91-08ad162ea2b3",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1135,21 +1164,6 @@
    "new": true
   },
   {
-   "id": "rss:3e28a956-6db1-4248-8202-6d73a19c4c07",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "How to protect your portfolio from AI trade 'whiplash'",
-   "summary": "After a volatile year for the AI trade, investors face the challenge of navigating uncertainty going into 2027. Roundhill Investments chief investment strategist Drew Pettit joins Jake Conley and Brooke DiPalma on The 8:30 to discuss the threat of \"whiplash risk\" and why he recommends keeping cybersecurity stocks and cash-rich companies at the core of investors' portfolios.",
-   "link": "https://finance.yahoo.com/video/how-to-protect-your-portfolio-from-ai-trade-whiplash-143120167.html?.tsrc=rss",
-   "time": "2026-12-29T14:31:20+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:df88fd05-291a-3d40-93b3-fcd4446e6f8a",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1179,21 +1193,6 @@
    "tags": [
     "macro"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:dcc4d07b-35b2-3487-89ee-29be0918edf7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Everli Is Building Autonomous Grocery Shopping for the Age of AI Agents",
-   "summary": "Company is developing an agent-ready platform so that personal AI agents, such as Anthropic’s Claude, OpenAI’s ChatGPT, Google’s Gemini and Meta’s Muse, can plan, fill and complete the weekly grocery shop, with Everli’s shoppers picking and delivering the order NEW YORK, Dec. 29, 2026 (GLOBE NEWSWIRE) -- Everli Global Holdings, Inc. (Nasdaq: EVRL, EVRLW) (“Everli” or the “Company”), a leading e-grocery technology and fulfillment platform in Italy, today announced that it is developing autonomous",
-   "link": "https://finance.yahoo.com/technology/ai/articles/everli-building-autonomous-grocery-shopping-142000983.html?.tsrc=rss",
-   "time": "2026-12-29T14:20:00+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1845,13 +1844,12 @@
    "id": "rss:b7015cbe-ec41-36b4-a6cb-82496760da32",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AVGO",
+   "ticker": "QQQ",
    "title": "$100,000 In Nasdaq Fund QQQ: $50,000 Of It Copies Your S&P 500 Fund",
    "summary": "Say you have $1 million in VOO. It is a fund of the S&P 500, about 500 of the biggest US companies. Now you put $100,000 into QQQ, a fund of about 100 big companies on the Nasdaq exchange. What did you just buy.",
    "link": "https://www.trefis.com/stock/qqq/articles/639503/100-000-in-nasdaq-fund-qqq-50-000-of-it-copies-your-s-p-500-fund/2026-12-29?.tsrc=rss",
    "time": "2026-12-29T12:00:56+00:00",
    "touches": [
-    "AVGO",
     "QQQ"
    ],
    "tags": [],
