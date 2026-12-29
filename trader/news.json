@@ -1,7 +1,73 @@
 {
- "checked": "2026-12-29T17:08:01.992814+00:00",
+ "checked": "2026-12-29T17:26:42.741819+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:ef668dc1-05c5-3759-8418-e467ff971a93",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Cathie Wood's Futurist Expects Tesla-SpaceX Talks to Restart as Valuation Gap Hits $573B",
+   "summary": "In August, Cathie Wood‘s chief futurist, Brett Winton, expected Tesla (NASDAQ:TSLA) and SpaceX (NASDAQ:SPCX) to announce a merger by year-end. Now Winton expects talks to restart within three to six months, Stocktwits reported Tuesday, citing his CNBC interview. Elon Musk’s...",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64483896/tesla-spacex-merger-valuation-gap?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "time": "2026-12-29T17:14:31+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:a90359a0-e896-3a14-8bfd-e8daecd6b98e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Broadcom CEO Hock Tan Sold $17 Million of Stock Last Week. The Shares Have Surged 29% in a Month. Should Investors Worry?",
+   "summary": "Broadcom's CEO cashed out right as the stock caught fire, and he wasn't the only executive heading for the exits. Before you read anything into the timing, see what the bulls and bears each make of it.",
+   "link": "https://247wallst.com/investing/2026/12/29/broadcom-ceo-hock-tan-sold-17-million-of-stock-last-week-the-shares-have-surged-29-in-a-month-should-investors-worry/?.tsrc=rss",
+   "time": "2026-12-29T17:02:31+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:3617cc2e-e81a-346a-8da2-4c0d63a2de66",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "‘Everyone Has a Tax Loss,’ Says Jim Cramer of NVIDIA. The Stock Has Tumbled 24% This Year. Here’s What It Means for a 65-Year-Old With $200,000 in NVDA",
+   "summary": "Revenue doubled, guidance keeps climbing, and still NVIDIA holders are staring at red ink while rival chip stocks soar. Two investors with the same 1,417 shares face opposite tax problems before December 31, and only one of them is sitting on a loss.",
+   "link": "https://247wallst.com/investing/2026/12/29/everyone-has-a-tax-loss-says-jim-cramer-of-nvidia-the-stock-has-tumbled-24-this-year-heres-what-it-means-for-a-65-year-old-with-200000-in-nvda/?.tsrc=rss",
+   "time": "2026-12-29T17:02:29+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:6f6ee6b9-918c-31e3-aba6-5e4762066be4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Is Reddit Stock's Next Big Thing Already Here?",
+   "summary": "Reddit stock has lost about half its value over the past year, while the S&P 500 returned about 8%. The business kept growing through that fall, and management is now trying a change to how people use the site, one it says is better for its ad sales. Could that change make Reddit a much bigger business, and what has to go right first.",
+   "link": "https://www.trefis.com/stock/rddt/articles/639747/is-reddit-stock-s-next-big-thing-already-here/2026-12-29?.tsrc=rss",
+   "time": "2026-12-29T16:53:26+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:0b7a832c-8b7a-3376-8449-9cbe85353f4d",
    "source": "Yahoo Finance",
@@ -44,6 +110,21 @@
    "touches": [
     "META",
     "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:8c7629cf-4028-3256-8b55-a7849d124e51",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CAT",
+   "title": "Caterpillar Is Down 45% From Its June High. What Will It Take to Get Back to $1,050?",
+   "summary": "Key TakeawaysCaterpillar is down 45% from its June 30 high. GE Vernova and Vertiv fell too as investors pulled back from AI-power stocks.",
+   "link": "https://www.tikr.com/blog/caterpillar-is-down-45-from-its-june-high-what-will-it-take-to-get-back-to-1050?ref=yahoofinance&tlnk=yf-261229-g5x4mxxq&.tsrc=rss",
+   "time": "2026-12-29T16:36:56+00:00",
+   "touches": [
+    "CAT"
    ],
    "tags": [],
    "new": true
@@ -1129,21 +1210,6 @@
    "new": true
   },
   {
-   "id": "rss:35851d5a-4476-374c-be27-99eeb3143413",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Zacks Investment Ideas feature highlights: SpaceX, Anthropic and Meta Platforms",
-   "summary": "SPCX eyes a potential breakout in 2027, fueled by explosive AI revenue growth, rocket reusability breakthroughs and a chart pattern resembling META's.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-132500987.html?.tsrc=rss",
-   "time": "2026-12-29T13:25:00+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:f90715ca-3566-37e2-93ed-52627d8825d6",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1956,21 +2022,6 @@
    "new": true
   },
   {
-   "id": "rss:4bc461a9-c1ee-3c95-87ec-e98c1f9cb5dd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Is Synopsys (SNPS) A Bargain On Ansys Integration Hopes?",
-   "summary": "Why Synopsys Is Back In Focus Synopsys (SNPS) has moved back onto investors' radar after analysts highlighted the business as a preferred way to gain exposure to AI driven chip design heading into 2027. That renewed attention comes as the stock trades roughly flat over the past month, following a 12% decline over the past year. Recent trading tells a mixed story. Momentum has faded in the short term, with the share price down 11% over the past week and lower year to date, while the 5 year...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/synopsys-snps-bargain-ansys-integration-030806885.html?.tsrc=rss",
-   "time": "2026-12-29T03:08:06+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:7ac8ce82-0f4a-3e8f-bc01-fcac68359b73",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2016,21 +2067,6 @@
    "time": "2026-12-29T00:07:17+00:00",
    "touches": [
     "QQQ"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:247ba9f2-3e20-3614-92f9-0da149a6f109",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "SITM Stock's Dip Pays Only If The Cash Follows",
-   "summary": "Buying SiTime after a sharp fall has usually paid off, so a slip from its December high can look like another chance. The stock closed at about $158 on December 24, about 10% below its December 17 close. SiTime's past falls paid off while its sales were growing, and its sales are growing faster now than at any time in its record back to 2019. What a buyer has to count on today is the cash catching up with the sales.",
-   "link": "https://www.trefis.com/stock/sitm/articles/638925/sitm-stock-s-dip-pays-only-if-the-cash-follows/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T22:53:17+00:00",
-   "touches": [
-    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -3805,21 +3841,6 @@
    "summary": "Most people don't plan to have too much in one stock. You bought some Caterpillar shares years ago, or got them at work, and they grew into a big part of your savings. Then the stock fell about 46% from its high at the end of June. If you'll soon live on this money, the real question is how much of it one company should carry.",
    "link": "https://www.trefis.com/stock/cat/articles/638162/is-too-much-of-your-money-in-caterpillar-stock/2026-12-23?.tsrc=rss",
    "time": "2026-12-23T20:10:04+00:00",
-   "touches": [
-    "CAT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:4b5603c0-73cb-3744-9e24-715ea8be452e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CAT",
-   "title": "SpaceX Promises All 69 Mississippi Turbines “Will Be Removed by July 2027.” Grok’s Compute Rides on a 1.2 GW Plant",
-   "summary": "Key TakeawaysSpaceX said on Dec. 22 that it’s working to remove all 69 temporary gas turbines at its Southaven, Mississippi site by July 2027, under an agreed order it signed with state regulators in July.",
-   "link": "https://www.tikr.com/blog/spacex-promises-all-69-mississippi-turbines-will-be-removed-by-july-2027-groks-compute-rides-on-a-1-2-gw-plant?ref=yahoofinance&tlnk=yf-261223-77x4qcf3&.tsrc=rss",
-   "time": "2026-12-23T16:51:05+00:00",
    "touches": [
     "CAT"
    ],
