@@ -1,7 +1,37 @@
 {
- "checked": "2026-12-29T17:39:20.239313+00:00",
+ "checked": "2026-12-29T17:54:36.017656+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:dd77637b-6c7b-30c8-a529-7d8d880a4fc1",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Opinion: Expect “a Trillion and a Half of Capex Spending Next Year.” Nvidia’s Bears Are Fighting the Budget",
+   "summary": "Key TakeawaysNvidia (NVDA) could benefit from the $1. 5 trillion in capital expenditures Citi strategist Stuart Kaiser expects in 2027.",
+   "link": "https://www.tikr.com/blog/opinion-expect-a-trillion-and-a-half-of-capex-spending-next-year-nvidias-bears-are-fighting-the-budget?ref=yahoofinance&tlnk=yf-261229-8c56pqx9&.tsrc=rss",
+   "time": "2026-12-29T17:36:52+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:07d44e9b-ed1a-337e-8b6e-af5956e56b9a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Michael Burry Says the AI Bubble Is Busted, Warns on Nvidia and Shorts Palantir (PLTR) Again",
+   "summary": "“The Big Short” investor Michael Burry believes the AI bubble has burst. He warns that funding problems tied to Nvidia (NVDA) could bring forward the peak in AI spending. Burry has also renewed his short position in Palantir (PLTR), calling its nearly $500 billion valuation “laughable.” His Palantir bet adds to his concerns about the prices investors are paying for some AI-related stocks. “I think Nvidia getting in trouble really threatened the financing of the build-out,” Burry told The New Yor",
+   "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-says-ai-bubble-173201946.html?.tsrc=rss",
+   "time": "2026-12-29T17:32:01+00:00",
+   "touches": [
+    "PLTR"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:493f2e57-3294-38bc-bd5d-c1bc30d3c565",
    "source": "Yahoo Finance",
@@ -81,6 +111,23 @@
     "META"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:74f110e0-1be9-3afc-b204-3fef1117022c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "3 Reasons Why Growth Investors Shouldn't Overlook Broadcom Inc. (AVGO)",
+   "summary": "Broadcom Inc. (AVGO) possesses solid growth attributes, which could help it handily outperform the market.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-why-growth-investors-164502012.html?.tsrc=rss",
+   "time": "2026-12-29T16:45:02+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [
+    "analyst"
+   ],
    "new": true
   },
   {
@@ -1101,21 +1148,6 @@
    "new": true
   },
   {
-   "id": "rss:cf4c56c5-ed21-360e-9ff0-43cdccee6af1",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Opinion: Beware “an Abrupt End to the AI Investment Cycle,” per Morgan Stanley. Oracle’s Bonds Would Sell Off First",
-   "summary": "Key TakeawaysMorgan Stanley’s Serena Tang said an “abrupt end to the AI investment cycle” would hurt stocks, and credit would sell off along with them. Oracle’s bonds look the most exposed, with $187.",
-   "link": "https://www.tikr.com/blog/opinion-beware-an-abrupt-end-to-the-ai-investment-cycle-per-morgan-stanley-oracles-bonds-would-sell-off-first?ref=yahoofinance&tlnk=yf-261229-63988gg4&.tsrc=rss",
-   "time": "2026-12-29T13:37:02+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:3de7d77e-b7dd-3ff0-91e9-0c1c026c475d",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1955,23 +1987,6 @@
    "tags": [
     "people",
     "macro"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:2dada888-0262-3b81-a23a-f033e18f15d0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Semis Should Drive “50% of the Earnings Growth” for the S&P 500 in 2027. One Nvidia Miss Moves the Index",
-   "summary": "Key TakeawaysChip stocks are expected to deliver 50% of the S&P 500’s earnings growth in 2027, NewEdge Wealth’s Cameron Dawson said on Bloomberg Surveillance. Nvidia is the biggest piece: analysts expect it to add roughly $170 billion of profit in the fiscal year that covers most of 2027, so even a 10% miss would show up in the index.",
-   "link": "https://www.tikr.com/blog/semis-should-drive-50-of-the-earnings-growth-for-the-sp-500-in-2027-one-nvidia-miss-moves-the-index?ref=yahoofinance&tlnk=yf-261229-3rvv5w63&.tsrc=rss",
-   "time": "2026-12-29T06:26:51+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "earnings"
    ],
    "new": true
   },
@@ -3108,23 +3123,6 @@
    ],
    "tags": [
     "regulatory"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:ba01b86e-4876-4b60-866f-e35b3ec4399c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "US strikes Cuba, Chip Act to become law, Singapore charges Megaspeed",
-   "summary": "The 8:30 hosts Jake Conley, Defiance ETFs CIO Sylvia Jablonski, and Washington Crossing Advisors Senior Portfolio Manager Chad Morganlander discuss stock futures slipping as the US launches a 'Precision Strike' on Cuba. Plus, what message does the President send by not signing or vetoing the Export Controls Modernization Act? Co-founder, Managing Partner, and Director of Economic Policy at Veda Partners, Henrietta Treyz, joins 'The 8:30' to analyze whether the US precision strikes on a Cuban munitions depot signal a push for regime change.",
-   "link": "https://finance.yahoo.com/video/us-strikes-cuba-chip-act-to-become-law-singapore-charges-megaspeed-144031796.html?.tsrc=rss",
-   "time": "2026-12-28T14:40:31+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [
-    "macro"
    ],
    "new": true
   },
