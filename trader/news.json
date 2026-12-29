@@ -1,7 +1,89 @@
 {
- "checked": "2026-12-29T13:31:35.348292+00:00",
+ "checked": "2026-12-29T13:46:43.875555+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:2cc9f0e0-f838-3bc6-8d02-18ff71348eea",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "QQQ",
+   "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments",
+   "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.03% and the actively t",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-134109778.html?.tsrc=rss",
+   "time": "2026-12-29T13:41:09+00:00",
+   "touches": [
+    "QQQ",
+    "SPY"
+   ],
+   "tags": [
+    "macro"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:e21eb660-fb5b-3cdd-9dad-88e8d880b46f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps",
+   "summary": "Wood's latest semiconductor trade reveals an intriguing strategic shift.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-bets-9-million-133359295.html?.tsrc=rss",
+   "time": "2026-12-29T13:33:59+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:b2bd2457-14e2-33ef-9620-0d572c88ac1c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Marvell Was One of 2026’s Biggest Winners. Our Bull Case Puts It at $340+",
+   "summary": "Record revenue, surging estimates, and a share price cut nearly in half from its peak. Marvell's numbers and its chart point in opposite directions, and export controls could decide which one turns out to be right.",
+   "link": "https://247wallst.com/investing/2026/12/29/marvell-was-one-of-2026s-biggest-winners-our-bull-case-puts-it-at-340/?.tsrc=rss",
+   "time": "2026-12-29T13:33:50+00:00",
+   "touches": [
+    "AVGO",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:b8db5a25-6d6f-38b6-96df-5855ec60c470",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "TSLA",
+   "title": "Tesla faces possible US recall as door probe reaches five models",
+   "summary": "US safety regulators have expanded their investigation into Tesla Inc (NASDAQ:TSLA) electronic door handles to cover all five models, bringing 3.7 million vehicles under scrutiny. Regulators are examining whether a loss of power could leave occupants trapped inside their vehicles or prevent...",
+   "link": "https://www.proactiveinvestors.com/companies/news/1104122/tesla-faces-possible-us-recall-as-door-probe-reaches-five-models-1104122.html?.tsrc=rss",
+   "time": "2026-12-29T13:27:00+00:00",
+   "touches": [
+    "TSLA"
+   ],
+   "tags": [
+    "legal",
+    "risk"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:4f8c3f9a-383d-34e1-bb81-fca8769edf2f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "Chevron Owners Are Watching The Wrong Price",
+   "summary": "Most people who own Chevron think of it as an oil company, so they watch the price of crude. The stock returned about 47% with dividends over the past year, against about 8% for the S&P 500. But in the three months to September, Chevron's oil and gas fields earned less while its refineries earned more, and management expects refining margins to ease in time. So we think the next six months for Chevron turn on how long those refining profits last. Below are the events most likely to move Chevron",
+   "link": "https://www.trefis.com/stock/cvx/articles/639829/chevron-owners-are-watching-the-wrong-price/2026-12-29?.tsrc=rss",
+   "time": "2026-12-29T13:25:24+00:00",
+   "touches": [
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:daca6ceb-ce3d-31ae-8407-66240dce9cc0",
    "source": "Yahoo Finance",
@@ -52,6 +134,21 @@
    "new": true
   },
   {
+   "id": "rss:b01ee9b2-7909-398b-bd11-cea02f5df6c1",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Micron’s and Sandisk’s “Excess Profitability” Is Hyperscaler Spending, per Josh Brown. Memory’s Boom Now Rides Big Tech’s Margins",
+   "summary": "Key TakeawaysOn CNBC’s Halftime Report, Josh Brown said the “excess profitability” flowing into Micron, Sandisk and Dell is the hyperscalers’ own spending. So memory investors should watch Big Tech’s profits as closely as they watch chip prices.",
+   "link": "https://www.tikr.com/blog/microns-and-sandisks-excess-profitability-is-hyperscaler-spending-per-josh-brown-memorys-boom-now-rides-big-techs-margins?ref=yahoofinance&tlnk=yf-261229-whm5qhm6&.tsrc=rss",
+   "time": "2026-12-29T13:06:33+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:6293ac65-916c-3d87-8246-1d090f23cf99",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -74,7 +171,7 @@
    "kind": "headline",
    "ticker": "SPY",
    "title": "4 S&P 500 Healthcare Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
-   "summary": "The broad market rose in 2026, but several large healthcare dividend stocks fell behind. The S&P 500 returned 8.24% from December 31, 2025, through December 29, 2026. Over the same stretch, Zoetis (NYSE:ZTS) lost 31.84%, Abbott Laboratories (NYSE:ABT) fell 11.9%, The Cigna Group (NYSE:CI) slipped 1.37%, and CVS Health (NYSE:CVS) gained only 3.64%. All four […]",
+   "summary": "While the S&P 500 climbed in 2026, four big healthcare payers of dividends stumbled, each for a different reason. One has a breakup plan, another a pet-owner problem. Which comeback looks strongest, and what could derail it?",
    "link": "https://247wallst.com/investing/2026/12/29/4-sp-500-healthcare-dividend-stocks-that-struggled-in-2026-and-can-rebound-in-2027/?.tsrc=rss",
    "time": "2026-12-29T13:05:12+00:00",
    "touches": [
@@ -212,6 +309,22 @@
    "time": "2026-12-29T12:51:06+00:00",
    "touches": [
     "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:80a66b3b-f777-34fe-9432-07f88b06b472",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Jim Cramer: Nvidia Is the Rare Stock Where “Everyone Has a Tax Loss.” That Selling Ends December 31st",
+   "summary": "Key TakeawaysJim Cramer says Nvidia is a rare stock where everyone has a tax loss, and investors have until Dec. 31 to book losses for 2026.",
+   "link": "https://www.tikr.com/blog/jim-cramer-nvidia-is-the-rare-stock-where-everyone-has-a-tax-loss-that-selling-ends-december-31st?ref=yahoofinance&tlnk=yf-261229-jj6rq9qc&.tsrc=rss",
+   "time": "2026-12-29T12:50:40+00:00",
+   "touches": [
+    "AVGO",
+    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -502,13 +615,12 @@
    "id": "rss:400c836e-9a40-32e7-8c5a-c873da6ecab2",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
+   "ticker": "SPCX",
    "title": "Musk: “The Only Thing That Matters Is Calendar Efficiency” in AI Training. That’s Good News for Nvidia",
    "summary": "Key TakeawaysElon Musk said on Dec. 25 that “the only thing that matters is calendar efficiency” when SpaceX trains its AI models.",
    "link": "https://www.tikr.com/blog/musk-the-only-thing-that-matters-is-calendar-efficiency-in-ai-training-thats-good-news-for-nvidia?ref=yahoofinance&tlnk=yf-261229-ffvhvchw&.tsrc=rss",
    "time": "2026-12-29T12:20:41+00:00",
    "touches": [
-    "NVDA",
     "SPCX"
    ],
    "tags": [],
@@ -529,21 +641,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:bde1e4a3-9c84-3026-9363-b45cb4b021b9",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "4 Semiconductor Stocks Poised for a Blockbuster 2027",
-   "summary": "TSM, NVDA, MRVL and ADI enter 2027 with growth opportunities spanning AI infrastructure, advanced chipmaking, industrial automation and automotive electronics.",
-   "link": "https://finance.yahoo.com/technology/articles/4-semiconductor-stocks-poised-blockbuster-122000961.html?.tsrc=rss",
-   "time": "2026-12-29T12:20:00+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1158,6 +1255,24 @@
    "new": true
   },
   {
+   "id": "rss:5f8b66a6-1eb7-32c4-9d39-65495296aea2",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "INTC",
+   "title": "AI Agents Would Need “Something Like 40x” More CPUs, Says Cloudflare’s CEO. That’s Great News for AMD and Arm",
+   "summary": "Key TakeawaysCloudflare (NET:NYSE)‘s CEO estimates CPU supply would need to rise about 40x if every knowledge worker had an AI agent running around the clock, and he calls that conservative. Bernstein’s forecast, a server CPU market 3.",
+   "link": "https://www.tikr.com/blog/ai-agents-40x-more-cpus-amd-arm-stock?ref=yahoofinance&tlnk=yf-261229-2g9x9cjr&.tsrc=rss",
+   "time": "2026-12-29T09:23:32+00:00",
+   "touches": [
+    "INTC"
+   ],
+   "tags": [
+    "earnings",
+    "people"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:a04c3d9c-f841-3274-b6a4-4a2f620cbbd2",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1332,23 +1447,6 @@
    ],
    "tags": [
     "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:7c954d11-dfd8-30b0-b845-f7ac7301c834",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Walmart Is “Basically Now a Tech Company,” Says Marissa Mayer. Its 3% Net Margin Doesn’t Look Like One Yet",
-   "summary": "Key TakeawaysWalmart director and former Yahoo CEO Marissa Mayer called Walmart “basically now a tech company,” pointing to its automated fulfillment centers. Walmart supplied about 87% of Symbotic’s revenue last fiscal year.",
-   "link": "https://www.tikr.com/blog/walmart-is-basically-now-a-tech-company-says-marissa-mayer-its-3-net-margin-doesnt-look-like-one-yet?ref=yahoofinance&tlnk=yf-261229-jf5q49f2&.tsrc=rss",
-   "time": "2026-12-29T05:50:37+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [
-    "people"
    ],
    "new": true
   },
@@ -1698,7 +1796,6 @@
    "time": "2026-12-29T00:07:17+00:00",
    "touches": [
     "AAPL",
-    "MSFT",
     "QQQ"
    ],
    "tags": [],
@@ -1885,21 +1982,6 @@
    "time": "2026-12-28T21:17:24+00:00",
    "touches": [
     "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:f446c75a-f5d6-30ba-b0e8-eea1248027b6",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
-   "summary": "After years of breathless previews, ambitious corporate pronouncements and frustrating delays, Tesla has begun to roll out its long-range electric Semi truck. With a 500-mile range, the company hopes it finally will disrupt the trucking industry in the same way that its electric vehicles transformed cars in America. Electric trucks have the potential to put an important dent in climate change, analysts and climate experts say. While the growth of electric vehicles for consumers have stalled in r",
-   "link": "https://washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/?.tsrc=rss",
-   "time": "2026-12-28T21:12:49+00:00",
-   "touches": [
-    "TSLA"
    ],
    "tags": [],
    "new": true
@@ -2218,13 +2300,12 @@
    "id": "rss:16031dfc-33ce-3c7b-9d6c-75e3237c2c6b",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AVGO",
+   "ticker": "INTC",
    "title": "Nvidia Out-Earned Micron and Broadcom Combined in Free Cash Flow. Memory’s Boom Still Trails Nvidia’s",
    "summary": "Key TakeawaysNvidia (NVDA) generated $148. 7 billion in trailing free cash flow, compared with $136.",
    "link": "https://www.tikr.com/blog/nvidia-out-earned-micron-and-broadcom-combined-in-free-cash-flow-memorys-boom-still-trails-nvidias?ref=yahoofinance&tlnk=yf-261228-xwx6jgqh&.tsrc=rss",
    "time": "2026-12-28T18:26:18+00:00",
    "touches": [
-    "AVGO",
     "INTC",
     "NVDA"
    ],
@@ -2265,13 +2346,12 @@
    "id": "rss:b1e04d22-df21-36ce-8e1b-6a7a7c93165e",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AVGO",
+   "ticker": "SPY",
    "title": "Retired With $1 Million? What The Cuba Strike Could Do To Your Savings",
    "summary": "You live on your savings, and the U.S. just bombed a military site in the Port of Havana. Should you worry? The strike alone is not much of a reason. We checked what $1 million in stocks and bonds did after the last seven major U.S. strikes on a foreign government. A month later, it was worth more in six of those seven cases.",
    "link": "https://www.trefis.com/stock/spy/articles/639222/retired-with-1-million-what-the-cuba-strike-could-do-to-your-savings/2026-12-28?.tsrc=rss",
    "time": "2026-12-28T17:55:25+00:00",
    "touches": [
-    "AVGO",
     "SPY"
    ],
    "tags": [],
@@ -2507,8 +2587,7 @@
    "link": "https://247wallst.com/investing/2026/12/28/forget-palantir-and-nvidia-comfort-systems-beat-every-sp-500-stock-over-5-years/?.tsrc=rss",
    "time": "2026-12-28T16:12:02+00:00",
    "touches": [
-    "PLTR",
-    "SPY"
+    "PLTR"
    ],
    "tags": [],
    "new": true
@@ -2736,21 +2815,6 @@
    "summary": "Reports of a massive Chinese appetite for Intel's newest inference chip have lit up the stock, but not one of those orders is confirmed. Several hurdles stand between the hype and a triple-digit share price in 2027.",
    "link": "https://247wallst.com/investing/2026/12/28/intels-new-ai-chip-has-2-million-china-orders-heres-what-actually-matters/?.tsrc=rss",
    "time": "2026-12-28T14:27:06+00:00",
-   "touches": [
-    "INTC"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:31f97f78-10de-3ce0-89bd-f429084245dc",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "INTC",
-   "title": "AMD Stock Is Up 125% in 2026, and a New AI Agent Test Hands It Another Win Over Intel",
-   "summary": "A replay of AI coding-agent sessions put two server chips on the clock, and the gap in machine time was bigger than most investors expected. Intel still ships most servers, but a supply shortage may be hiding a problem.",
-   "link": "https://247wallst.com/investing/2026/12/28/amd-stock-is-up-125-in-2026-and-a-new-ai-agent-test-hands-it-another-win-over-intel/?.tsrc=rss",
-   "time": "2026-12-28T14:07:06+00:00",
    "touches": [
     "INTC"
    ],
@@ -3173,21 +3237,6 @@
    "tags": [
     "capital"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:c4f94090-e186-3798-85a3-1c289767f95f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend",
-   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I",
-   "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html?.tsrc=rss",
-   "time": "2026-12-24T17:12:08+00:00",
-   "touches": [
-    "QQQ"
-   ],
-   "tags": [],
    "new": true
   }
  ],
