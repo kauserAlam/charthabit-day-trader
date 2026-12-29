@@ -3,20 +3,20 @@
   "symbol": "CAT",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-23",
+  "date": "2026-12-29",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 576.38,
-  "level": 575.97,
+  "time": "10:05 AM",
+  "bar_start": "10:00",
+  "bar_index": 6,
+  "price": 587.38,
+  "level": 587.0,
   "interval": "5m",
   "opening_range": {
-    "high": 575.97,
-    "low": 569.8,
+    "high": 587.0,
+    "low": 584.49,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-23T18:30:54Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-29T15:13:31Z",
+  "reason": "the 10:00 bar closed above the range high"
 }
