@@ -1,7 +1,39 @@
 {
- "checked": "2026-12-29T13:46:43.875555+00:00",
+ "checked": "2026-12-29T14:02:09.974635+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:4ba15bd0-71e1-4070-bbd9-7c1f4800a412",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Retail can cost less than DTC, says Olive & June CEO",
+   "summary": "Olive & June founder and CEO Sarah Gibson Tuttle explains why she went to Target when direct-to-consumer sale was in vogue, why she says bulk-shipped retail can cost less than DTC, and how her first Target end cap sold out in about 10 days.",
+   "link": "https://finance.yahoo.com/video/retail-cost-less-dtc-says-140000802.html?.tsrc=rss",
+   "time": "2026-12-29T14:00:00+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:8bb81516-2a0c-4200-9340-ee4187cde60b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "China's CXMT removed from Pentagon blacklist: What this means",
+   "summary": "The US has removed Chinese memory chipmaker ChangXin Memory Technologies (688825.SS) from the Pentagon's blacklist as Congress' latest chip export control bill is set to become law. Roundhill Investments chief investment strategist Drew Pettit joins Jake Conley and Brooke DiPalma on The 8:30 to discuss the implications of those two events.",
+   "link": "https://finance.yahoo.com/video/chinas-cxmt-removed-from-pentagon-blacklist-what-this-means-134837291.html?.tsrc=rss",
+   "time": "2026-12-29T13:48:37+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:2cc9f0e0-f838-3bc6-8d02-18ff71348eea",
    "source": "Yahoo Finance",
@@ -52,6 +84,21 @@
    "new": true
   },
   {
+   "id": "rss:ce8a34ed-da91-364d-9109-9fea12874651",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Nvidia Has “Become the Co-Signer for the AI Boom.” Its Holders Now Carry Its Customers’ Debts",
+   "summary": "Key TakeawaysNvidia (NVDA) has guaranteed up to $118 billion in partner obligations, including $105 billion tied to a data center campus leased to OpenAI. Anthropic (ANT) is reportedly seeking $17 billion in chip financing, while CoreWeave (CRWV) faces rising interest expenses.",
+   "link": "https://www.tikr.com/blog/nvidia-has-become-the-co-signer-for-the-ai-boom-its-holders-now-carry-its-customers-debts?ref=yahoofinance&tlnk=yf-261229-m47jgffj&.tsrc=rss",
+   "time": "2026-12-29T13:32:46+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:b8db5a25-6d6f-38b6-96df-5855ec60c470",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -82,6 +129,23 @@
     "MSFT"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f90715ca-3566-37e2-93ed-52627d8825d6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "INTC",
+   "title": "Warning for Intel Holders: 2027 Estimates Are “Probably Too High,” per Dan Niles",
+   "summary": "Key TakeawaysIntel stock has fallen 51% since Sept. 30, and Dan Niles says analysts’ 2027 earnings estimates are “probably too high.",
+   "link": "https://www.tikr.com/blog/warning-for-intel-holders-2027-estimates-are-probably-too-high-per-dan-niles?ref=yahoofinance&tlnk=yf-261229-xwc334pq&.tsrc=rss",
+   "time": "2026-12-29T13:20:45+00:00",
+   "touches": [
+    "INTC"
+   ],
+   "tags": [
+    "earnings"
+   ],
    "new": true
   },
   {
@@ -299,6 +363,22 @@
    "new": true
   },
   {
+   "id": "rss:01dd4659-c0ec-3e77-8057-e578639bf908",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "The Zacks Analyst Blog Highlights Apple, Visa, Cisco Systems, XMax and Perma-Pipe International",
+   "summary": "AAPL, V and CSCO benefit from AI innovation, digital payments and networking demand, while XMAX and PPIH pursue business expansion opportunities.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-apple-125500880.html?.tsrc=rss",
+   "time": "2026-12-29T12:55:00+00:00",
+   "touches": [
+    "AAPL",
+    "CSCO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:5f10882e-58ce-3bdd-b34c-31566d6a4f2d",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -309,6 +389,39 @@
    "time": "2026-12-29T12:51:06+00:00",
    "touches": [
     "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6a9f9621-a396-31d3-a0ce-46a269564dd7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "The Zacks Analyst Blog Highlights Anthropic, Meta Platforms, Alphabet and Microsoft",
+   "summary": "ANT surges 47.5% in a month on growing AI adoption, but stretched valuation, rising compute costs and declining earnings estimates warrant caution.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/zacks-analyst-blog-highlights-anthropic-125100287.html?.tsrc=rss",
+   "time": "2026-12-29T12:51:00+00:00",
+   "touches": [
+    "META",
+    "MSFT"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:27f810de-cebc-3986-b324-dd39e2e82568",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Dropping CXMT From the Blacklist Makes It Easier for Apple to Buy Chinese Memory. Micron’s Phone Pullback Looks Timely",
+   "summary": "Key TakeawaysMicron Technology (MU:NASDAQ) stock fell 2% today after the Pentagon said it’s removing China’s CXMT from its list of Chinese military companies, which makes it easier for Apple (AAPL:NASDAQ) and HP (HPQ:NYSE) to buy CXMT’s memory. CXMT’s reprieve lands in phone and PC memory, the business Micron has been shrinking in favor of data-center chips.",
+   "link": "https://www.tikr.com/blog/apple-cxmt-chinese-memory-micron-stock?ref=yahoofinance&tlnk=yf-261229-f3c2rchw&.tsrc=rss",
+   "time": "2026-12-29T12:50:51+00:00",
+   "touches": [
+    "AAPL"
    ],
    "tags": [],
    "new": true
@@ -574,8 +687,7 @@
    "link": "https://247wallst.com/investing/2026/12/29/heres-who-pays-if-the-worlds-biggest-chipmaker-hikes-prices-10-in-2027/?.tsrc=rss",
    "time": "2026-12-29T12:25:40+00:00",
    "touches": [
-    "AAPL",
-    "NVDA"
+    "AAPL"
    ],
    "tags": [],
    "new": true
@@ -584,13 +696,12 @@
    "id": "rss:1f3e07e9-710b-3fff-9491-3644f0a1458f",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "NVDA",
+   "ticker": "SPY",
    "title": "Selling $500,000 Of Nvidia: Is Waiting Until January Worth $2,700?",
    "summary": "You own Nvidia shares worth $500,000, and you want to sell them. You paid $100,000, years ago. So most of the money is gain, and the gain is taxed.",
    "link": "https://www.trefis.com/stock/nvda/articles/638569/selling-500-000-of-nvidia-is-waiting-until-january-worth-2-700/2026-12-29?.tsrc=rss",
    "time": "2026-12-29T12:25:26+00:00",
    "touches": [
-    "NVDA",
     "SPY"
    ],
    "tags": [],
@@ -1386,13 +1497,12 @@
    "id": "rss:8b9b85f5-ea1f-336a-8905-8ddbdb9cfd74",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "META",
    "title": "The First “Million-Dollar Journeyman Electrician” Could Arrive by 2029, per SemiAnalysis. That’s Why Meta and Amazon Are Building Modular",
    "summary": "Key TakeawaysSemiAnalysis’s model puts the first million-dollar journeyman electrician as early as 2029, if the AI buildout keeps accelerating and builders only raise pay. Meta and Amazon are moving data center work into factories.",
    "link": "https://www.tikr.com/blog/the-first-million-dollar-journeyman-electrician-could-arrive-by-2029-per-semianalysis-thats-why-meta-and-amazon-are-building-modular?ref=yahoofinance&tlnk=yf-261229-24cppxm7&.tsrc=rss",
    "time": "2026-12-29T06:50:31+00:00",
    "touches": [
-    "AMZN",
     "META"
    ],
    "tags": [],
@@ -1706,22 +1816,6 @@
    "new": true
   },
   {
-   "id": "rss:f13bbef5-457b-349c-9c1b-615c76088435",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "Renting Out Chips “to Take Advantage of the Shortage” Ends When the Shortage Does. CoreWeave and Nebius Should Worry",
-   "summary": "Key TakeawaysCoreWeave (CRWV) and Nebius (NBIS) face long-term pricing risks as supplies of Nvidia (NVDA) chips expand. Taiwan Semiconductor Manufacturing (TSM) plans to spend $60 billion to $64 billion on capital expenditures in 2026, while IREN (IREN) has secured a $9.",
-   "link": "https://www.tikr.com/blog/renting-out-chips-to-take-advantage-of-the-shortage-ends-when-the-shortage-does-coreweave-and-nebius-should-worry?ref=yahoofinance&tlnk=yf-261228-3xh95gmr&.tsrc=rss",
-   "time": "2026-12-29T00:50:17+00:00",
-   "touches": [
-    "MSFT",
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:8e823e65-c210-34e5-be89-87c000bd74a4",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1817,21 +1911,6 @@
    "new": true
   },
   {
-   "id": "rss:f536dcf7-c441-3b1e-a2f6-9b3787802331",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Apple (AAPL) In Focus After Lawmakers Warn China Chip Curbs Could Threaten Taiwan",
-   "summary": "Lawmakers in Washington are warning that tighter limits on US chip exports to China could spur a Chinese move against Taiwan, affecting Apple (NasdaqGS:AAPL) and other US tech groups that buy semiconductors from Taiwanese producers. Members of Congress argue that new export controls on advanced chips may shift Beijing's calculus on Taiwan by threatening its access to critical technology and manufacturing capacity. Policy experts cited Taiwan's role as a key supplier of cutting edge...",
-   "link": "https://finance.yahoo.com/technology/articles/apple-aapl-focus-lawmakers-warn-231204121.html?.tsrc=rss",
-   "time": "2026-12-28T23:12:04+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:288ac485-3777-358a-bf0b-4c4f973ffbdd",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1890,23 +1969,6 @@
     "AVGO"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:d619bbd8-148d-4606-9ef6-9a91bdc3df37",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
-   "summary": "Recursive self-denial: Deirdre Bosa breaks down why US tech controls are at a crossroads. Plus, new data suggest cybersecurity may not be fueling AI growth as we assumed. And stocks close lower as chip export controls and a US strike on Cuba weigh on sentiment, with more to digest on OpenAI's (OPAI.PVT) revenue problem. Joining the show are the CEOs of Eon.io and Axiom Math, Ramp's (RAMP.PVT) chief economist, and Navan (NAVN) CFO Aurelien Nolf.",
-   "link": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html?.tsrc=rss",
-   "time": "2026-12-28T22:50:34+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [
-    "people"
-   ],
    "new": true
   },
   {
@@ -2185,21 +2247,6 @@
    "summary": "If you're thinking about buying Anthropic, the usual rule of thumb for a new stock is easy to find. When the lock-up ends, the early holders sell, and the price falls. Anthropic's lock-up doesn't end on one day, though. It loosens in small slices, and on the day the first slice came free, Tuesday, Dec 15, the stock closed up about 5%. We think that makes the lock-up a calendar you can plan around rather than a cliff, and the longest lock-up on its early stockholders ends no later than Nov 18, 20",
    "link": "https://www.trefis.com/stock/amzn/articles/638961/amazon-backed-anthropic-s-lock-up-is-a-calendar-not-a-cliff/2026-12-28?.tsrc=rss",
    "time": "2026-12-28T19:30:03+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:67a03443-eaf7-3a3b-a838-8e83515fc6a4",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Roblox Stock's Run Was Hiding In Plain Sight",
-   "summary": "When a stock jumps the way Roblox has, most people assume something sudden set it off. The shares rose about 63% from June 26 to Thursday's close, against about 2% for the S&P 500, taking them from about $48 to about $78. Yet its own filings had shown for months that it was losing less on each dollar of sales while the stock fell. We think the run was readable before June, even if its timing was not.",
-   "link": "https://www.trefis.com/stock/rblx/articles/639135/roblox-stock-s-run-was-hiding-in-plain-sight/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T19:22:09+00:00",
    "touches": [
     "META"
    ],
@@ -2807,21 +2854,6 @@
    "new": true
   },
   {
-   "id": "rss:966f2594-2587-36b4-9068-4999424ffdc5",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "INTC",
-   "title": "Intel’s New AI Chip Has 2 Million China Orders—Here’s What Actually Matters",
-   "summary": "Reports of a massive Chinese appetite for Intel's newest inference chip have lit up the stock, but not one of those orders is confirmed. Several hurdles stand between the hype and a triple-digit share price in 2027.",
-   "link": "https://247wallst.com/investing/2026/12/28/intels-new-ai-chip-has-2-million-china-orders-heres-what-actually-matters/?.tsrc=rss",
-   "time": "2026-12-28T14:27:06+00:00",
-   "touches": [
-    "INTC"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:4d82ca7e-e08b-304d-9e31-9b8f4428b4b8",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3220,23 +3252,6 @@
     "CSCO"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e37c3fb1-43c4-35d8-8d97-19149b87aa43",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CSCO",
-   "title": "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
-   "summary": "Cisco's share price has soared while its payout crawls forward, leaving income investors with a puzzle. Can a Dow networking giant with a sliver of yield still earn a place in a retirement portfolio, and what are the risks hiding behind the AI boom?",
-   "link": "https://247wallst.com/investing/2026/12/24/cisco-stock-has-surged-73-in-2026-but-its-dividend-grew-just-2-4/?.tsrc=rss",
-   "time": "2026-12-24T17:47:39+00:00",
-   "touches": [
-    "CSCO"
-   ],
-   "tags": [
-    "capital"
-   ],
    "new": true
   }
  ],
