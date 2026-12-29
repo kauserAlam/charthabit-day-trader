@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T20:51:57Z",
- "phase": "open",
+ "generated_at": "2026-12-29T21:07:25Z",
+ "phase": "after_close",
  "ran": [
   {
    "job": "clock",
@@ -8,7 +8,11 @@
   },
   {
    "job": "news",
-   "seconds": 16.4
+   "seconds": 16.7
+  },
+  {
+   "job": "results",
+   "seconds": 4.3
   }
  ],
  "errors": []

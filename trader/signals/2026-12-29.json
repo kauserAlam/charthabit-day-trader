@@ -696,7 +696,15 @@
      }
     ]
    },
-   "posted_at": "2026-12-29T14:57:37Z"
+   "posted_at": "2026-12-29T14:57:37Z",
+   "result": {
+    "outcome": "close",
+    "exit_price": 139.63,
+    "exit_time": "3:55 PM",
+    "R": 0.31,
+    "complete": true
+   },
+   "late": false
   },
   {
    "symbol": "CVX",
@@ -1393,7 +1401,14 @@
      }
     ]
    },
-   "posted_at": "2026-12-29T14:57:37Z"
+   "posted_at": "2026-12-29T14:57:37Z",
+   "result": {
+    "outcome": "target",
+    "exit_price": 215.43,
+    "exit_time": "10:05 AM",
+    "R": 2.0
+   },
+   "late": false
   },
   {
    "symbol": "DIS",
@@ -2090,7 +2105,14 @@
      }
     ]
    },
-   "posted_at": "2026-12-29T14:57:37Z"
+   "posted_at": "2026-12-29T14:57:37Z",
+   "result": {
+    "outcome": "stop",
+    "exit_price": 135.12,
+    "exit_time": "10:55 AM",
+    "R": -1.0
+   },
+   "late": false
   },
   {
    "symbol": "BA",
@@ -2766,7 +2788,14 @@
      }
     ]
    },
-   "posted_at": "2026-12-29T15:13:57Z"
+   "posted_at": "2026-12-29T15:13:57Z",
+   "result": {
+    "outcome": "stop",
+    "exit_price": 162.01,
+    "exit_time": "10:15 AM",
+    "R": -1.0
+   },
+   "late": false
   },
   {
    "symbol": "CAT",
@@ -3442,7 +3471,14 @@
      }
     ]
    },
-   "posted_at": "2026-12-29T15:13:57Z"
+   "posted_at": "2026-12-29T15:13:57Z",
+   "result": {
+    "outcome": "stop",
+    "exit_price": 585.74,
+    "exit_time": "10:15 AM",
+    "R": -1.0
+   },
+   "late": false
   },
   {
    "symbol": "JPM",
@@ -4118,7 +4154,15 @@
      }
     ]
    },
-   "posted_at": "2026-12-29T15:13:57Z"
+   "posted_at": "2026-12-29T15:13:57Z",
+   "result": {
+    "outcome": "stop",
+    "exit_price": 311.41,
+    "exit_time": "10:15 AM",
+    "R": -1.0
+   },
+   "late": false
   }
- ]
+ ],
+ "score_tries": 1
 }

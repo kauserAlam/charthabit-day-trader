@@ -1,7 +1,55 @@
 {
- "checked": "2026-12-29T20:51:57.326648+00:00",
+ "checked": "2026-12-29T21:07:25.616086+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:9b18f766-1b73-3f4f-8c53-d615b7318913",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+   "summary": "Tech stocks were lower late Tuesday afternoon, with the State Street Technology Select Sector SPDR E",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205653723.html?.tsrc=rss",
+   "time": "2026-12-29T20:56:53+00:00",
+   "touches": [
+    "META",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:4bd22fa6-4d91-3a83-bcc8-be717592e5bb",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Erste Upgrades Broadcom Stock to Buy as Contracted Revenue Reaches $186 Billion",
+   "summary": "Shares edge 0.18% higher a day after the rating change, with AI chips approaching two-thirds of Broadcom's sales.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/erste-upgrades-broadcom-stock-buy-205336179.html?.tsrc=rss",
+   "time": "2026-12-29T20:53:36+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [
+    "analyst"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:7a99a7cf-a7ec-3a6c-8a3c-addccb8ea523",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Jefferies Says SpaceX Could Add 10 Gigawatts of AI Capacity in 2027",
+   "summary": "Shares rise 1.93% as the target implies nearly six times the computing power SpaceX had installed at the end of September.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/jefferies-says-spacex-could-add-204425099.html?.tsrc=rss",
+   "time": "2026-12-29T20:44:25+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:69c0eab9-d703-3716-84ef-4050ade9eec3",
    "source": "Yahoo Finance",
@@ -825,8 +873,7 @@
    "link": "https://finance.yahoo.com/technology/ai/articles/top-midday-stories-ceos-ai-163840035.html?.tsrc=rss",
    "time": "2026-12-29T16:38:40+00:00",
    "touches": [
-    "META",
-    "SPCX"
+    "META"
    ],
    "tags": [],
    "new": true
@@ -954,23 +1001,6 @@
    ],
    "tags": [
     "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:edec5a5b-aa09-3558-a91a-e0cd94ac05cd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Is Amazon Stock Increasing Your Market Risk?",
-   "summary": "If you own Amazon.com, or are thinking about buying it, the shares probably sit next to money that already follows the stock market. Amazon pays no dividend, so all you earn from it comes from the share price. Does Amazon add to the ups and downs you already have, and has it paid you for them.",
-   "link": "https://www.trefis.com/stock/amzn/articles/639757/is-amazon-stock-increasing-your-market-risk/2026-12-29?.tsrc=rss",
-   "time": "2026-12-29T15:50:04+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "capital"
    ],
    "new": true
   },
@@ -1847,21 +1877,6 @@
    "touches": [
     "CSCO",
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:7095335d-e911-3d2d-80ae-1e8dbd871411",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "3 long-term tech stocks to buy and hold through AI uncertainty",
-   "summary": "Investing.com -- A screen of US tech stocks with market caps above $100B, ROIC above 15%, five-year revenue CAGR above 10%, and debt/equity below 100% returned 17 matches. Three stand out for a 5+ year hold: Microsoft (MSFT) and Alphabet A (GOOGL) as the core, and Broadcom (AVGO) as the higher-growth, higher-risk option. These are screen-based candidates, not recommendations. Screener figures are snapshots and may lag live prices.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/3-long-term-tech-stocks-120319385.html?.tsrc=rss",
-   "time": "2026-12-29T12:03:19+00:00",
-   "touches": [
-    "AVGO"
    ],
    "tags": [],
    "new": true
