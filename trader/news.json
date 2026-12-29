@@ -1,7 +1,87 @@
 {
- "checked": "2026-12-29T19:41:37.968505+00:00",
+ "checked": "2026-12-29T19:54:15.481507+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:659a89f9-b562-3b7c-8263-6c87d9751683",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Michael Burry’s New Broadcom (AVGO) Bet Could Be Timely",
+   "summary": "Michael Burry’s new bet on Broadcom (AVGO) could be timely as the next phase of artificial intelligence (AI) growth takes shape. The California-headquartered semiconductor company has been among the biggest winners in AI’s rise over the past few years. Driven by demand for custom AI accelerators and networking gear, Broadcom’s annual revenue jumped from $63.89 billion in Fiscal 2025 to $106.53 billion in Fiscal 2026, while fourth-quarter AI semiconductor sales surged 245% year-over-year to $22.3",
+   "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-broadcom-avgo-bet-194725387.html?.tsrc=rss",
+   "time": "2026-12-29T19:47:25+00:00",
+   "touches": [
+    "AVGO",
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e54ffcca-7144-319e-bcca-1ac47ffa49da",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Musk: No Rival Is Building for Mars, So “Their Goals Are Simply Too Low.” Is Rocket Lab Aiming Too Small?",
+   "summary": "Key TakeawaysDays after SpaceX recovered a full Starship for the first time, Elon Musk said rival launchers’ “goals are simply too low” because none of them is building for Mars. SpaceX’s 2025 revenue was about 31x Rocket Lab’s, and Musk expects Starship to widen that lead.",
+   "link": "https://www.tikr.com/blog/musk-no-rival-is-building-for-mars-so-their-goals-are-simply-too-low-is-rocket-lab-aiming-too-small?ref=yahoofinance&tlnk=yf-261229-g2rrvh4v&.tsrc=rss",
+   "time": "2026-12-29T19:46:28+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:b25b194f-2eaa-374e-b911-87fe98aab4c5",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Opinion: A Tesla-SpaceX Combination Would Be “the Best Positioned AI Company, Period,” per Gene Munster. Time to Buy Tesla?",
+   "summary": "Key TakeawaysTesla (TSLA) and SpaceX (SPCX) terminated merger discussions on December 7, though Gene Munster expects negotiations to resume in 2027. Alphabet (GOOG) and Amazon (AMZN) reported cloud revenue growth of 103% and 39%, respectively, in the third quarter.",
+   "link": "https://www.tikr.com/blog/opinion-a-tesla-spacex-combination-would-be-the-best-positioned-ai-company-period-per-gene-munster-time-to-buy-tesla?ref=yahoofinance&tlnk=yf-261229-v69v2mjc&.tsrc=rss",
+   "time": "2026-12-29T19:44:43+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:cc231e1f-8324-3c08-ad6f-ad64d7095019",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
+   "summary": "Big Tech buyers are increasingly exploring alternatives to Nvidia chips as CEO Jensen Huang deals with political scrutiny and leadership turmoil following his brief exit, Reuters reported.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/google-amd-reportedly-gain-ground-on-nvidia-as-huang-faces-washington-fallout/cNdDcoKRafJ?.tsrc=rss",
+   "time": "2026-12-29T19:38:57+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:fd2bf531-f5bf-33ec-b91c-d8f2cb550d5d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "COP",
+   "title": "How Many Shares of EOG Resources or ConocoPhillips Pay $1,000 a Month in Dividends?",
+   "summary": "Key TakeawaysAt today’s prices, about 2,728 shares of EOG Resources, about $410,200, pay $1,000 a month in dividends, compared with about 3,226 shares of ConocoPhillips, about $450,000. Over the twelve months to Sept.",
+   "link": "https://www.tikr.com/blog/how-many-shares-of-eog-resources-or-conocophillips-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261229-h6fcxjmm&.tsrc=rss",
+   "time": "2026-12-29T19:30:26+00:00",
+   "touches": [
+    "COP"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:b2a23729-4096-371e-8783-39a2501cbab9",
    "source": "Yahoo Finance",
@@ -414,7 +494,12 @@
    "link": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in?.tsrc=rss",
    "time": "2026-12-29T17:36:11+00:00",
    "touches": [
-    "BA"
+    "BA",
+    "CAT",
+    "CSCO",
+    "CVX",
+    "DIS",
+    "JPM"
    ],
    "tags": [],
    "new": true
@@ -785,21 +870,6 @@
    "new": true
   },
   {
-   "id": "rss:26f806a6-3f7d-3833-967f-6fe81c06e2c9",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "VZ or SPCX: Which Is the Better Value Stock Right Now?",
-   "summary": "VZ vs. SPCX: Which Stock Is the Better Value Option?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/vz-spcx-better-value-stock-154002329.html?.tsrc=rss",
-   "time": "2026-12-29T15:40:02+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:2889b8eb-1f4c-35e9-aa85-8a04825d5a1b",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -810,21 +880,6 @@
    "time": "2026-12-29T15:35:03+00:00",
    "touches": [
     "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:8514ac46-b083-3d86-a5d9-bc0c51c2a76f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Is SpaceX Stock a Buy Near $150? Here's My Honest Answer.",
-   "summary": "SpaceX might be a buy at $150, but I have reservations -- and an even better idea for a space stock.",
-   "link": "https://www.fool.com/investing/2026/12/29/is-spacex-stock-a-buy-near-150-heres-my-honest-answer/?.tsrc=rss",
-   "time": "2026-12-29T15:35:01+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -1168,38 +1223,6 @@
    "time": "2026-12-29T14:14:00+00:00",
    "touches": [
     "INTC"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:3d997d5d-d80c-3b3d-b3fc-0b287970b4cb",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "‘At Least Four Neocloud Acquisitions Next Year,’ Says SemiAnalysis’ Abhilash Jain. IREN Has Plunged 63% This Year. Is It a Target or a Buyer?",
-   "summary": "A SemiAnalysis consultant expects a wave of GPU cloud takeovers, and one beaten-down stock fits the profile better than any other. Contracts with Microsoft and NVIDIA complicate the picture, and a February deadline may settle which side of the deal IREN lands on.",
-   "link": "https://247wallst.com/investing/2026/12/29/at-least-four-neocloud-acquisitions-next-year-says-semianalysis-abhilash-jain-iren-has-plunged-63-this-year-is-it-a-target-or-a-buyer/?.tsrc=rss",
-   "time": "2026-12-29T14:12:38+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "deal"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:10eeec2d-698e-3281-858b-57bcd3d26edb",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Meta’s 2026 Legal Bill Could Reach $45.8 Billion",
-   "summary": "Meta set aside billions for lawsuits, yet one new tally shows the real exposure dwarfs that cushion. Investors shrugged, and the reasons involve a shaky violation count, a decade-long payment plan, and a condition that may never trigger.",
-   "link": "https://247wallst.com/investing/2026/12/29/metas-2026-legal-bill-could-reach-45-8-billion/?.tsrc=rss",
-   "time": "2026-12-29T14:07:36+00:00",
-   "touches": [
-    "META"
    ],
    "tags": [],
    "new": true
@@ -1996,21 +2019,6 @@
    "new": true
   },
   {
-   "id": "rss:93a9a08a-0d4a-360d-b5ba-b38f0d306018",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Frore Systems Collaborates with Broadcom to Deliver LiquidJet to Cool Next-Generation 3.5D AI XPUs",
-   "summary": "Frore Systems, developer of LiquidJet® advanced liquid cooling solutions for high density compute, today announced it has collaborated with Broadcom to deliver their advanced 3D short-loop multi-stage LiquidJet coldplates to cool its next-generation AI XPUs used by the world's largest hyperscalers.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/frore-systems-collaborates-broadcom-deliver-105100968.html?.tsrc=rss",
-   "time": "2026-12-29T10:51:00+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:e64eac8c-f0bb-3f9c-a842-f52f3a9fcdcb",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2744,23 +2752,6 @@
    "new": true
   },
   {
-   "id": "rss:525841c4-b57d-4494-bf7e-74969ddc84ce",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "INTC",
-   "title": "Chip stocks are booming, but are they predictable?",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi recaps a wild year for chip stocks, pointing to movement from the Philadelphia Semiconductor Index (^SOX), Nvidia (NVDA) shares down, Intel (INTC) issuing a summer earnings warning, and Micron (MU) and SanDisk (SNDK) surging on AI memory demand.",
-   "link": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html?.tsrc=rss",
-   "time": "2026-12-28T17:08:20+00:00",
-   "touches": [
-    "INTC"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:8e2c1406-e11b-3f71-a427-34ba3743e2b2",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2816,21 +2807,6 @@
    "time": "2026-12-28T16:53:00+00:00",
    "touches": [
     "CSCO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:c59f7f12-1ada-3c11-945d-0abc99ae2ce1",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "JPM",
-   "title": "PNC Expects Over $1B in NII Growth in 2027: What's Driving Optimism?",
-   "summary": "PNC Financial expects NII growth of $1-$1.1 billion in 2027. Can fixed-rate asset repricing, commercial loan growth and rising deposits sustain this momentum?",
-   "link": "https://finance.yahoo.com/economy/policy/articles/pnc-expects-over-1b-nii-164400617.html?.tsrc=rss",
-   "time": "2026-12-28T16:44:00+00:00",
-   "touches": [
-    "JPM"
    ],
    "tags": [],
    "new": true
@@ -3414,21 +3390,6 @@
    "new": true
   },
   {
-   "id": "rss:82c985e2-989e-36ec-baf6-7463a1bd6dff",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "DIS",
-   "title": "Kevin O’Leary Says California ‘Needs Better Management’ After ‘Shark Tank’ Left for Atlanta Because Jobs Go Where Conditions Are Right",
-   "summary": "Quick Read Kevin O’Leary says California needs better economic management, arguing that high costs and business conditions are pushing companies and jobs to other states. He pointed to Shark Tank’s move from California to Atlanta as an example. O’Leary argues...",
-   "link": "https://finance.yahoo.com/economy/policy/articles/kevin-o-leary-says-california-114505551.html?.tsrc=rss",
-   "time": "2026-12-28T11:45:05+00:00",
-   "touches": [
-    "DIS"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:7550352f-104d-350c-9b7a-bc5fc4968a2d",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3437,21 +3398,6 @@
    "summary": "Key TakeawaysExxon Mobil stock is up 30. 6% in 2026, a little behind Chevron’s 34.",
    "link": "https://www.tikr.com/blog/exxon-is-up-30-6-in-2026-its-2027-growth-plan-assumes-the-strait-of-hormuz-stays-open?ref=yahoofinance&tlnk=yf-261228-cmrg4x2p&.tsrc=rss",
    "time": "2026-12-28T08:55:33+00:00",
-   "touches": [
-    "CVX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e6d2bd37-117a-30b5-bf77-270d65059a6a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CVX",
-   "title": "Zacks Industry Outlook Highlights ExxonMobil, Chevron, BP and Shell",
-   "summary": "ExxonMobil, Chevron, BP and Shell have been highlighted in this Industry Outlook article.",
-   "link": "https://finance.yahoo.com/energy/articles/zacks-industry-outlook-highlights-exxonmobil-061000450.html?.tsrc=rss",
-   "time": "2026-12-28T06:10:00+00:00",
    "touches": [
     "CVX"
    ],
@@ -3583,23 +3529,6 @@
     "CSCO"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:c81d54d5-04c9-33b8-a93c-97111f8b311c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CSCO",
-   "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
-   "summary": "Nvidia built the chips that launched the AI boom, yet three companies that assemble and connect them left it far behind this year. One of them still looks cheap, and its CFO just warned about a margin squeeze.",
-   "link": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/?.tsrc=rss",
-   "time": "2026-12-25T18:17:22+00:00",
-   "touches": [
-    "CSCO"
-   ],
-   "tags": [
-    "people"
-   ],
    "new": true
   },
   {
@@ -3756,21 +3685,6 @@
    "summary": "Caterpillar's revenue reached almost $78 billion over the 12 months ended Sept. 30, while Vertiv's was more than $13 billion.",
    "link": "https://www.fool.com/coverage/better-buy/2026/12/23/caterpillar-vs-vertiv-which-industrial-stock-is-a-better-buy-for-2027/?.tsrc=rss",
    "time": "2026-12-23T21:50:02+00:00",
-   "touches": [
-    "CAT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:f6395902-4545-37fd-aa66-4331c089334b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CAT",
-   "title": "Is Too Much Of Your Money In Caterpillar Stock?",
-   "summary": "Most people don't plan to have too much in one stock. You bought some Caterpillar shares years ago, or got them at work, and they grew into a big part of your savings. Then the stock fell about 46% from its high at the end of June. If you'll soon live on this money, the real question is how much of it one company should carry.",
-   "link": "https://www.trefis.com/stock/cat/articles/638162/is-too-much-of-your-money-in-caterpillar-stock/2026-12-23?.tsrc=rss",
-   "time": "2026-12-23T20:10:04+00:00",
    "touches": [
     "CAT"
    ],
