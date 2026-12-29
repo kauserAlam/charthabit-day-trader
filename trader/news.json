@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T15:13:34.758476+00:00",
+ "checked": "2026-12-29T15:20:16.576954+00:00",
  "moves": [],
  "items": [
   {
@@ -296,6 +296,23 @@
     "META"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:4dec9110-c3bc-3aca-8c13-14ee28ebb800",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "JPM",
+   "title": "Can TXCP's Expanding IB Franchise Drive Revenue Diversification?",
+   "summary": "Texas Capital's record Q3'26 IB and trading revenues support a higher 2026 fee income outlook, while an improving deal pipeline bodes well for 2027.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/txcps-expanding-ib-franchise-drive-140700688.html?.tsrc=rss",
+   "time": "2026-12-29T14:07:00+00:00",
+   "touches": [
+    "JPM"
+   ],
+   "tags": [
+    "deal"
+   ],
    "new": true
   },
   {
@@ -3059,21 +3076,6 @@
    "time": "2026-12-28T13:49:57+00:00",
    "touches": [
     "CSCO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:67d62042-c955-3edc-b979-6087ac271aa6",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "JPM",
-   "title": "Tempus to Present at the 2027 J.P. Morgan Healthcare Conference",
-   "summary": "CHICAGO, December 28, 2026--Tempus AI, Inc. (NASDAQ: TEM) today announced the company will participate in the upcoming 2027 J.P. Morgan Healthcare Conference in San Francisco.",
-   "link": "https://finance.yahoo.com/healthcare/articles/tempus-present-2027-j-p-133000318.html?.tsrc=rss",
-   "time": "2026-12-28T13:30:00+00:00",
-   "touches": [
-    "JPM"
    ],
    "tags": [],
    "new": true
