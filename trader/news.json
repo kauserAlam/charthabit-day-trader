@@ -1,7 +1,56 @@
 {
- "checked": "2026-12-29T18:20:53.508506+00:00",
+ "checked": "2026-12-29T18:39:28.023233+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:9038d734-1ac1-3510-83ec-752606a0e795",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX shares climb after filing FCC bid for 605-satellite Lunarlink network",
+   "summary": "Investing.com -- SpaceX (NASDAQ:SPCX) has asked the Federal Communications Commission for permission to launch Lunarlink, a 605-satellite network designed to bring high-speed internet and communications to the Moon. SpaceX shares rose 2.3% in Tuesday trading after the filing came out, reversing earlier losses.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-shares-climb-filing-fcc-183057213.html?.tsrc=rss",
+   "time": "2026-12-29T18:30:57+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:224cd42a-9d3b-45ca-83df-0246b6bae282",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "What should your New Year's investing resolutions be?",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi and his expert panel share their New Year's investing resolutions as the market heads into 2027. Today's Market Hang panel consists of Futurum Group CEO Daniel Newman, Alumni Ventures managing partner Laura Rippy, and MarketWatch editor-in-chief Mark DeCambre.",
+   "link": "https://finance.yahoo.com/video/what-should-your-new-years-investing-resolutions-be-182923186.html?.tsrc=rss",
+   "time": "2026-12-29T18:29:23+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:e90f9ded-165a-46b4-a00f-28f75ec775b0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DIS",
+   "title": "Is Disney's spousal health cut a cost-cutting playbook for the S&P 493?",
+   "summary": "Yahoo Finance's Brian Sozzi and his panel of experts weigh in on Disney's (DIS) decision to cut healthcare coverage for some spouses and whether other companies should follow suit. Today's panel includes Laura Rippy, Alumni Ventures Managing Partner; Daniel Newman, Futurum CEO; and Mark DeCambre, MarketWatch Editor-in-Chief.",
+   "link": "https://finance.yahoo.com/video/is-disneys-spousal-health-cut-a-cost-cutting-playbook-for-the-sp-493-182817312.html?.tsrc=rss",
+   "time": "2026-12-29T18:28:17+00:00",
+   "touches": [
+    "DIS"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
   {
    "id": "rss:f8da607f-e021-373b-8e49-dbb9e3a4b816",
    "source": "Yahoo Finance",
@@ -761,21 +810,6 @@
    "new": true
   },
   {
-   "id": "rss:a4b1faaf-43c4-3d2c-9bb0-fa234bf2d57b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "World's most valuable companies: How does Europe compare with the US?",
-   "summary": "Apple alone is worth more than all 16 European companies in the world's top 100 combined. The AI boom has further cemented US dominance, but where does Europe's best chance of catching up lie?View on euronews",
-   "link": "https://www.euronews.com/2026/12/29/worlds-most-valuable-companies-how-does-europe-compare-with-the-us?.tsrc=rss",
-   "time": "2026-12-29T14:55:24+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:0bd14f47-9760-3c5b-b846-bd123daae8a8",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -789,23 +823,6 @@
     "CVX"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:6ae115ec-6d3c-3e6d-ba99-6fe6515f290a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "‘Combined They Would Be a More Powerful Force,’ Says ARK’s Brett Winton. Tesla Has Sunk 14% This Year. Here’s When He Expects Merger Talks to Resume",
-   "summary": "Tesla and SpaceX walked away from the table in December, yet one prominent ARK analyst sees a reunion coming sooner than most expect. Bulls and bears each have hard numbers, and one boardroom signal could settle the argument.",
-   "link": "https://247wallst.com/investing/2026/12/29/combined-they-would-be-a-more-powerful-force-says-arks-brett-winton-tesla-has-sunk-14-this-year-heres-when-he-expects-merger-talks-to-resume/?.tsrc=rss",
-   "time": "2026-12-29T14:52:25+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "deal"
-   ],
    "new": true
   },
   {
@@ -3421,21 +3438,6 @@
    "time": "2026-12-28T06:10:00+00:00",
    "touches": [
     "CVX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:abda45c5-64c7-3f35-aa1f-5a3391960765",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "DIS",
-   "title": "Disney’s Marvel gamble is paying off in an unexpected way",
-   "summary": "A record-breaking Christmas run is drawing attention to another business that generated $2.42 billion in annual operating income.",
-   "link": "https://www.thestreet.com/entertainment/disneys-marvel-gamble-is-paying-off-in-an-unexpected-way?.tsrc=rss",
-   "time": "2026-12-27T22:17:00+00:00",
-   "touches": [
-    "DIS"
    ],
    "tags": [],
    "new": true
