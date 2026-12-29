@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T16:26:08.247160+00:00",
+ "checked": "2026-12-29T16:37:28.779954+00:00",
  "moves": [],
  "items": [
   {
@@ -14,6 +14,36 @@
    "touches": [
     "META",
     "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:1a69048c-4e3e-3769-a71b-9b476f220c85",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Elon Musk Expands SpaceX Stock Giveaway After $2.8 Billion Gift",
+   "summary": "Millions more American children could become SpaceX shareholders.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-expands-spacex-stock-162018125.html?.tsrc=rss",
+   "time": "2026-12-29T16:20:18+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:1d217f7e-022e-3470-838b-2c014ff743c8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "MercadoLibre Stock Is 42% Off Its High, and an Insider Is Buying",
+   "summary": "A director put $5 million of his own money into MercadoLibre, then watched it sink underwater within days. Brazil's new tax law, a thinning margin, and a swelling loan book now decide whether his bet pays off.",
+   "link": "https://247wallst.com/investing/2026/12/29/mercadolibre-stock-is-42-off-its-high-and-an-insider-is-buying/?.tsrc=rss",
+   "time": "2026-12-29T16:12:33+00:00",
+   "touches": [
+    "SPY"
    ],
    "tags": [],
    "new": true
@@ -1248,21 +1278,6 @@
    "new": true
   },
   {
-   "id": "rss:5f10882e-58ce-3bdd-b34c-31566d6a4f2d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Space Launch Shortage Will Peak In 2028 And 2029, Says Space Capital’s Chad Anderson — ‘But It’s Temporary’",
-   "summary": "Speaking to CNBC on Tuesday, Anderson said SpaceX will sell excess Starship capacity, as they do with Falcon 9.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/space-launch-shortage-will-peak-in-2028-and-2029-says-space-capital-s-chad-anderson-but-it-s-temporary/cNdwstZRaOo?.tsrc=rss",
-   "time": "2026-12-29T12:51:06+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:6a9f9621-a396-31d3-a0ce-46a269564dd7",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2389,21 +2404,6 @@
    "summary": "You live on your savings, and the U.S. just bombed a military site in the Port of Havana. Should you worry? The strike alone is not much of a reason. We checked what $1 million in stocks and bonds did after the last seven major U.S. strikes on a foreign government. A month later, it was worth more in six of those seven cases.",
    "link": "https://www.trefis.com/stock/spy/articles/639222/retired-with-1-million-what-the-cuba-strike-could-do-to-your-savings/2026-12-28?.tsrc=rss",
    "time": "2026-12-28T17:55:25+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:2e516e15-9075-3d43-9d77-d36fc9a86a5e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "US Attacks Cuba: 5 Things Investors Must Know",
-   "summary": "The United States bombed a military site in Havana early on Monday. Here are five things to know if you own stocks, or live on your savings. The short version is to stay calm and watch oil.",
-   "link": "https://www.trefis.com/stock/rcl/articles/638817/us-attacks-cuba-5-things-investors-must-know/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T17:55:24+00:00",
    "touches": [
     "SPY"
    ],
