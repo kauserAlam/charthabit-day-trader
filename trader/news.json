@@ -1,7 +1,54 @@
 {
- "checked": "2026-12-29T15:39:23.350054+00:00",
+ "checked": "2026-12-29T16:09:46.321270+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:721ab5d2-8398-32eb-8b2e-e2126c2ae939",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Michael Burry Just Shorted Palantir at $208. JPMorgan Sees $262. I’m Still Buying",
+   "summary": "A famous contrarian calls the valuation laughable and bets against it, yet one investor keeps adding shares after every earnings report. The risks are real, from a sky-high multiple to a stock that sinks on good news, so why does he refuse to sell?",
+   "link": "https://247wallst.com/investing/2026/12/29/michael-burry-just-shorted-palantir-at-208-jpmorgan-sees-262-im-still-buying/?.tsrc=rss",
+   "time": "2026-12-29T15:57:33+00:00",
+   "touches": [
+    "PLTR"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:2889b8eb-1f4c-35e9-aa85-8a04825d5a1b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Why Marvell's UALink Retreat Is Not Bad News",
+   "summary": "When a company says one of its products no longer has a market, most owners hear bad news. Marvell Technology said that about its dedicated UALink switches on its December 1 call. Yet management also said its leading customers had moved to Ethernet for the same job, and its talks with several large customers continue. We think Marvell changed its route and kept its market, and its Ethernet scale-up switch sales are where you will see whether that holds.",
+   "link": "https://www.trefis.com/stock/mrvl/articles/639797/why-marvell-s-ualink-retreat-is-not-bad-news/2026-12-29?.tsrc=rss",
+   "time": "2026-12-29T15:35:03+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:8514ac46-b083-3d86-a5d9-bc0c51c2a76f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Is SpaceX Stock a Buy Near $150? Here's My Honest Answer.",
+   "summary": "SpaceX might be a buy at $150, but I have reservations -- and an even better idea for a space stock.",
+   "link": "https://www.fool.com/investing/2026/12/29/is-spacex-stock-a-buy-near-150-heres-my-honest-answer/?.tsrc=rss",
+   "time": "2026-12-29T15:35:01+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:cd82e944-99af-32fe-bb37-04cebc1b8593",
    "source": "Yahoo Finance",
@@ -15,6 +62,25 @@
     "PLTR"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:cde6db55-e8af-3728-b902-2407a351c9fe",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Is NVIDIA the Biggest Bargain in the Stock Market Right Now?",
+   "summary": "Revenue doubled and earnings crushed estimates, yet NVIDIA shares keep sliding. A CEO exit, a credit downgrade, and export probes have spooked investors, but one number in our model suggests the market may be badly misreading the damage.",
+   "link": "https://247wallst.com/investing/2026/12/29/is-nvidia-the-biggest-bargain-in-the-stock-market-right-now/?.tsrc=rss",
+   "time": "2026-12-29T15:33:03+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [
+    "earnings",
+    "analyst",
+    "people"
+   ],
    "new": true
   },
   {
@@ -43,6 +109,36 @@
    "time": "2026-12-29T15:25:19+00:00",
    "touches": [
     "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f26194a6-cf70-3654-9ba2-cc317626079f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "INTC",
+   "title": "Alibaba Is Down 54% From Its January High. What Will It Take to Get Back to $180?",
+   "summary": "Key TakeawaysAlibaba is down 54% from its January high. AI spending turned its free cash flow negative, and US curbs cut into its access to Nvidia’s chips.",
+   "link": "https://www.tikr.com/blog/alibaba-is-down-54-from-its-january-high-what-will-it-take-to-get-back-to-180?ref=yahoofinance&tlnk=yf-261229-2r78c9cc&.tsrc=rss",
+   "time": "2026-12-29T15:24:49+00:00",
+   "touches": [
+    "INTC"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:0bc30d7c-8b2c-3b8d-87dd-fd7eb73f7333",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "INTC",
+   "title": "Jim Cramer: “Robots Use a Huge Amount of CPUs, Not GPUs.” Is AMD the Robotics Winner Instead of Nvidia?",
+   "summary": "Key TakeawaysJim Cramer said on CNBC on Dec. 22 that robots run on CPUs, and he backed AMD (AMD:NASDAQ) and Arm Holdings (ARM:NASDAQ) over Nvidia (NVDA:NASDAQ) on that view.",
+   "link": "https://www.tikr.com/blog/jim-cramer-robots-cpus-amd-vs-nvidia-stock?ref=yahoofinance&tlnk=yf-261229-j9c6g7v9&.tsrc=rss",
+   "time": "2026-12-29T15:21:23+00:00",
+   "touches": [
+    "INTC"
    ],
    "tags": [],
    "new": true
@@ -157,6 +253,22 @@
    "new": true
   },
   {
+   "id": "rss:3e9f7dde-a35c-4fcc-a25f-6a314a3b39a3",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Stock market's geopolitical blind spots, a holiday sanity check, and crypto traders' fears",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi makes the case that investors shouldn't be surprised when the blowback from geopolitical events such as the US airstrikes on Cuba and growing trade tensions with China over chip export controls comes back to haunt the market's year-end rally. Benchmark Company Managing Director & Senior Research Analyst Mark Palmer joins 'Sozzi Unleashed' to discuss the digital assets space and investors' fears about losses in Bitcoin (BTC-USD).",
+   "link": "https://finance.yahoo.com/video/stock-markets-geopolitical-blind-spots-a-holiday-sanity-check-and-crypto-traders-fears-150431611.html?.tsrc=rss",
+   "time": "2026-12-29T15:04:31+00:00",
+   "touches": [
+    "PLTR",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:8d05ae72-8e3d-39ee-ba55-e55017224f8d",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -182,6 +294,22 @@
    "time": "2026-12-29T14:55:24+00:00",
    "touches": [
     "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:0bd14f47-9760-3c5b-b846-bd123daae8a8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "COP",
+   "title": "Oil Prices Remain High: Will ExxonMobil's Upstream Business Gain?",
+   "summary": "XOM's low-cost Permian and Guyana assets stand to gain from firm oil prices, but its valuation tops the industry. Will upstream strength drive further gains?",
+   "link": "https://finance.yahoo.com/energy/articles/oil-prices-remain-high-exxonmobils-145500680.html?.tsrc=rss",
+   "time": "2026-12-29T14:55:00+00:00",
+   "touches": [
+    "COP",
+    "CVX"
    ],
    "tags": [],
    "new": true
@@ -1271,36 +1399,6 @@
    "new": true
   },
   {
-   "id": "rss:15e6a69e-d1ac-38fa-8b6a-0105d145e507",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX Is Worth $2.1 Trillion. Here's What Has to Go Right in 2027 to Justify That.",
-   "summary": "SpaceX is expensive, but if its growth holds, it's priced correctly.",
-   "link": "https://www.fool.com/investing/2026/12/29/spacex-is-worth-usd2-1-trillion-here-s-what-has-to-go-right-in-2027-to-justify-that/?.tsrc=rss",
-   "time": "2026-12-29T12:05:02+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:8cae83f5-3622-30fa-90cd-b0b04de12240",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Is Elon Musk’s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch",
-   "summary": "Elon Musk denies SpaceX gets Nvidia discounts. Here is the good news and the $10.48 billion catch for NVDA stock.",
-   "link": "https://beincrypto.com/musk-spacex-nvidia-discount-nvda-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "time": "2026-12-29T12:04:11+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:7095335d-e911-3d2d-80ae-1e8dbd871411",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2079,23 +2177,6 @@
    "new": true
   },
   {
-   "id": "rss:e379cf94-d20e-3a8b-87fc-67de635bf03d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "What Does Broadcom (AVGO) Joining AI Infrastructure Talks Mean As Debt Risk Rises?",
-   "summary": "Broadcom (NasdaqGS:AVGO) joined Digital Infrastructure World and the Open Compute Project Foundation on a new collaboration focused on megawatt scale AI infrastructure deployments. The partnership involves Broadcom contributing networking and connectivity expertise to help define reference designs for large scale AI data center builds. Credit default swap contracts tied to debt issued by AI focused hyperscalers including Broadcom linked borrowers recorded a record surge in recent...",
-   "link": "https://finance.yahoo.com/technology/ai/articles/does-broadcom-avgo-joining-ai-200740597.html?.tsrc=rss",
-   "time": "2026-12-28T20:07:40+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "risk"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:5a2a73d4-c3f0-33b2-adb7-eb1c07e876be",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2153,21 +2234,6 @@
    "time": "2026-12-28T19:44:27+00:00",
    "touches": [
     "CVX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:425cd9f1-4bbf-317b-9f78-b5f2a6b1d22f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Warren Buffett Wanted a Moat. This $12 Billion ETF Owns Only Companies Morningstar Says Have One, and Has Averaged About 13.8% a Year Since 2012",
-   "summary": "A fund built on Buffett's favorite idea has drawn billions from investors, yet it has never beaten the plain S&P 500 index fund over any period we checked. So why would a retiree still consider it, and what does it cost to try?",
-   "link": "https://247wallst.com/investing/etf/2026/12/28/warren-buffett-wanted-a-moat-this-12-billion-etf-owns-only-companies-morningstar-says-have-one-and-has-averaged-about-13-8-a-year-since-2012/?.tsrc=rss",
-   "time": "2026-12-28T19:33:26+00:00",
-   "touches": [
-    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -2849,21 +2915,6 @@
    "new": true
   },
   {
-   "id": "rss:2b5e2fa4-ab3a-465c-9847-81c587d4c270",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "INTC",
-   "title": "Chip stocks fall as Trump lets AI chip export limits on China become law",
-   "summary": "Chip stocks are falling Monday morning after the Export Controls bill is likely to take effect.",
-   "link": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html?.tsrc=rss",
-   "time": "2026-12-28T15:21:01+00:00",
-   "touches": [
-    "INTC"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:bec8dcaf-0256-3d5a-bfb4-37fd61377164",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2874,21 +2925,6 @@
    "time": "2026-12-28T15:13:28+00:00",
    "touches": [
     "CVX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:ec3f4ea9-782c-3009-92fb-396dd4828ded",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "INTC",
-   "title": "US Stocks Fall In Morning Trade –  NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike",
-   "summary": "Semiconductor stocks came under pressure on Monday after President Donald Trump said he would allow the chip export control bill to become a law, while rare earth stocks extended gains amid concerns over Chinese retaliation.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/us-stocks-fall-in-morning-trade-nvda-intc-usar-crml-shares-in-focus-amid-chip-export-control-cuba-strike/cNdMYLERaa2?.tsrc=rss",
-   "time": "2026-12-28T15:11:22+00:00",
-   "touches": [
-    "INTC"
    ],
    "tags": [],
    "new": true
@@ -3254,36 +3290,6 @@
    "new": true
   },
   {
-   "id": "rss:1064d4b6-3da2-3c1f-9c77-a60736383680",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "AppLovin And Shopify Lead Our Ranking Of Founders",
-   "summary": "We tested big US-listed companies still run by a founder: did the stock beat the S&P 500 while the founder was in charge, and is the business behind it sound? Adam Foroughi of AppLovin and Tobi Lütke of Shopify lead those who passed both tests, almost level. Two of the most famous founders missed the list: Palantir's share count grew too fast, and Nvidia's cash hasn't kept up with its profit.",
-   "link": "https://www.trefis.com/stock/app/articles/638204/10-best-founders-for-shareholders-applovin-s-adam-foroughi-is-first/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T13:01:49+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:39efb0ae-70b4-3706-8e30-a650ca011392",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "Is Trending Stock Palantir Technologies Inc. (PLTR) a Buy Now?",
-   "summary": "Palantir Technologies (PLTR) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-palantir-technologies-inc-130003058.html?.tsrc=rss",
-   "time": "2026-12-28T13:00:03+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:410e2fc1-dfd5-3da9-825e-e3e037967fbd",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3386,23 +3392,6 @@
     "CVX"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:885a65ea-f0d6-37d3-b5b8-1a2b21cb1b51",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CVX",
-   "title": "Chevron Deal Resets Latin American Oil With Ecopetrol Stock In The Spotlight",
-   "summary": "Venezuela’s oil chessboard has been reset, with U.S.-backed deals, Chevron’s more than $7b commitment and tighter Chinese access to heavy crude reshaping who controls some of the world’s thickest, most contested barrels. That shift can reroute cash flows, trade routes and bargaining power. This article spotlights 3 stocks from our Integrated and Upstream Oil & Gas Majors with Latin American Exposure screener that appear positively exposed to this new mix of politics and energy flows. The...",
-   "link": "https://finance.yahoo.com/energy/articles/chevron-deal-resets-latin-american-020851529.html?.tsrc=rss",
-   "time": "2026-12-28T02:08:51+00:00",
-   "touches": [
-    "CVX"
-   ],
-   "tags": [
-    "deal"
-   ],
    "new": true
   },
   {
@@ -3705,6 +3694,23 @@
     "COP"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d935a907-af8d-3db2-b3f6-cbeda55b9819",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "COP",
+   "title": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
+   "summary": "Spot crude is surging while futures quietly bet the shortage will fade. A choke point in the Middle East keeps traders paying up today, but one market signal suggests the squeeze has an expiration date. Who profits when it breaks?",
+   "link": "https://247wallst.com/investing/2026/12/24/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next-5/?.tsrc=rss",
+   "time": "2026-12-24T14:21:40+00:00",
+   "touches": [
+    "COP"
+   ],
+   "tags": [
+    "macro"
+   ],
    "new": true
   },
   {
