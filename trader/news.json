@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T14:02:09.974635+00:00",
+ "checked": "2026-12-29T14:17:34.016575+00:00",
  "moves": [],
  "items": [
   {
@@ -20,6 +20,100 @@
    "new": true
   },
   {
+   "id": "rss:3232e91e-8999-3366-a94b-96ac9ef36a7f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Apple vs. Meta: Steady 30% Climb vs. 20% Analyst Upside—Stop Calling Both “Safe” AI Plays",
+   "summary": "Apple and Meta both posted blowout quarters, yet one is squeezed by memory costs while the other burns cash on data centers. Only one of them looks priced for trouble, and it may not be the one you expect.",
+   "link": "https://247wallst.com/investing/2026/12/29/apple-vs-meta-steady-30-climb-vs-20-analyst-upside-stop-calling-both-safe-ai-plays/?.tsrc=rss",
+   "time": "2026-12-29T13:59:27+00:00",
+   "touches": [
+    "AAPL",
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:bc9a8ece-25e5-3a99-a9ee-a7d09c3cbfc8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "TUM and SimForge to Open-Source Munich Digital Twin and 10,000 Autonomous Driving Scenarios Built on NVIDIA Open Models and Libraries",
+   "summary": "The Technical University of Munich (TUM) and SimForge, a member of the NVIDIA Inception program for startups, today announced plans to open-source a digital twin covering 12 square kilometers of Munich, its high-definition semantic map, NVIDIA Omniverse NuRec datasets reconstructed from EDGAR drive logs, and 10,000 corner-case driving scenarios. The release will give researchers a shared environment for replaying real-world encounters, varying how they unfold, and comparing how autonomous drivin",
+   "link": "https://finance.yahoo.com/technology/ai/articles/tum-simforge-open-source-munich-135800976.html?.tsrc=rss",
+   "time": "2026-12-29T13:58:00+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:a352dd3e-d038-318d-9a79-d84cf84e9eb0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Amazon's Anthropic Stake Could Lose $110 Billion",
+   "summary": "The easy way to read Anthropic's stock market debut is that Amazon.com, which owns a big slice of the AI company, came out the big winner. Amazon's own stock hasn't shown much of it: since Anthropic listed in November, Amazon is up about 6% while Anthropic is up about 59%. If Anthropic fell back to its first-day close, the shares Amazon holds outright would lose about $110 billion of market value before tax, more than Amazon earned in all of 2025. That swing would tell you nothing about how Amaz",
+   "link": "https://www.trefis.com/stock/amzn/articles/639819/amazon-s-anthropic-stake-could-lose-110-billion/2026-12-29?.tsrc=rss",
+   "time": "2026-12-29T13:55:44+00:00",
+   "touches": [
+    "AMZN",
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:35fd5b2f-d24f-3f6f-8c38-24c8b327928d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Cathie Wood Dumps $4 Million Worth of Palantir Stock",
+   "summary": "Cathie Wood Pulls Back From Palantir Stock Again as ARK Rotates Into Semiconductor Shares",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-4-million-135311949.html?.tsrc=rss",
+   "time": "2026-12-29T13:53:11+00:00",
+   "touches": [
+    "PLTR"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:691b2875-9f50-3154-8c85-08e326e89569",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "OpenAI Could Own $77 Billion of AMD for Almost Nothing",
+   "summary": "OpenAI's penny-priced AMD warrant looks like a free lottery ticket, but the real price tag sits somewhere else entirely. Zero shares have vested so far, and the buyer's finances raise a question AMD investors can't ignore.",
+   "link": "https://247wallst.com/investing/2026/12/29/openai-could-own-77-billion-of-amd-for-almost-nothing/?.tsrc=rss",
+   "time": "2026-12-29T13:52:34+00:00",
+   "touches": [
+    "META",
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9432163a-b607-35aa-9faf-e84a0d809493",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "INTC",
+   "title": "Intel's Cash Can Outlast A Year-Long PC Slump",
+   "summary": "Intel stock has lost about half its value since late September, and the fear now is a PC slump that lasts all of 2027. That would hurt, because PC chips are still Intel's biggest business. But Intel holds more cash than debt, so a long slump looks like a cost it can pay, not a threat to the company. The catch is that the cost would land in a year when Intel already expects to spend more cash than it takes in.",
+   "link": "https://www.trefis.com/stock/intc/articles/639806/intel-s-cash-can-outlast-a-year-long-pc-slump/2026-12-29?.tsrc=rss",
+   "time": "2026-12-29T13:50:43+00:00",
+   "touches": [
+    "INTC",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:8bb81516-2a0c-4200-9340-ee4187cde60b",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -30,6 +124,22 @@
    "time": "2026-12-29T13:48:37+00:00",
    "touches": [
     "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:30762818-e7cb-36d8-88a6-0a5e90b477c4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Michael Burry Spots a Big Problem With Nvidia Stock",
+   "summary": "Nvidia's dependence on Jensen Huang raises uncomfortable questions.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-spots-big-problem-134833004.html?.tsrc=rss",
+   "time": "2026-12-29T13:48:33+00:00",
+   "touches": [
+    "NVDA",
+    "PLTR"
    ],
    "tags": [],
    "new": true
@@ -50,6 +160,22 @@
    "tags": [
     "macro"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:cf4c56c5-ed21-360e-9ff0-43cdccee6af1",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Opinion: Beware “an Abrupt End to the AI Investment Cycle,” per Morgan Stanley. Oracle’s Bonds Would Sell Off First",
+   "summary": "Key TakeawaysMorgan Stanley’s Serena Tang said an “abrupt end to the AI investment cycle” would hurt stocks, and credit would sell off along with them. Oracle’s bonds look the most exposed, with $187.",
+   "link": "https://www.tikr.com/blog/opinion-beware-an-abrupt-end-to-the-ai-investment-cycle-per-morgan-stanley-oracles-bonds-would-sell-off-first?ref=yahoofinance&tlnk=yf-261229-63988gg4&.tsrc=rss",
+   "time": "2026-12-29T13:37:02+00:00",
+   "touches": [
+    "META",
+    "NVDA"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -264,6 +390,21 @@
    "new": true
   },
   {
+   "id": "rss:b56279d8-b6ff-374c-b9d3-f8a43b67f522",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Can NFLX's Global Growth Strategy Sustain Double-Digit Revenue Gains?",
+   "summary": "Netflix leans on membership growth, pricing and advertising to sustain double-digit revenue gains despite intensifying competition.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nflxs-global-growth-strategy-sustain-130200618.html?.tsrc=rss",
+   "time": "2026-12-29T13:02:00+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:7de16cd9-b102-369c-8a53-99126d3d6a1f",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -311,6 +452,21 @@
    "new": true
   },
   {
+   "id": "rss:a9b9ee5e-d217-3e19-8bae-40842b2d72a3",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Here is What to Know Beyond Why Broadcom Inc. (AVGO) is a Trending Stock",
+   "summary": "Zacks.com users have recently been watching Broadcom Inc. (AVGO) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-broadcom-inc-130005595.html?.tsrc=rss",
+   "time": "2026-12-29T13:00:05+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:f9b1b2ac-7ce6-430e-b57a-ccc7124d1dfd",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -342,6 +498,24 @@
     "META"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:4fa6b11e-90f7-3ec6-8081-8004a558e559",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "QQQ",
+   "title": "7 ETF Investment Themes Likely to Prevail in 2027",
+   "summary": "Sticky inflation and global tensions loom large, but AI adoption, cybersecurity, obesity drugs, defense and short-term bonds may offer ETF prospects in 2027.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/7-etf-investment-themes-likely-130000473.html?.tsrc=rss",
+   "time": "2026-12-29T13:00:00+00:00",
+   "touches": [
+    "QQQ",
+    "SPY"
+   ],
+   "tags": [
+    "macro"
+   ],
    "new": true
   },
   {
@@ -598,21 +772,6 @@
    "new": true
   },
   {
-   "id": "rss:71e36dfa-6ee5-321d-9738-1e10e2968b0c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift",
-   "summary": "Jensen Huang just gave away shares worth more than most fortunes, yet the move barely registers next to what the stock's slide has cost his family. A closer look at the filing reveals where the real money went and what it says about NVIDIA's valuation.",
-   "link": "https://247wallst.com/investing/2026/12/29/jensen-huangs-family-still-holds-115-billion-of-nvidia-after-a-126-million-gift/?.tsrc=rss",
-   "time": "2026-12-29T12:32:35+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:0b4c0167-9735-4c4d-bf3b-67a2e6a5d38e",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -630,23 +789,6 @@
    "new": true
   },
   {
-   "id": "rss:16fd962b-655a-3d61-b779-fcdd0c1768b1",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Digi Power X Receives $21.4 Million Customer Deposit for $171.6 Million, 1.6 MW AI Compute Contract",
-   "summary": "Customer deposits expected to fund over 60% of the NVIDIA Vera Rubin GPU acquisition costs; Company targets up to 10 MW of additional AI compute capacity in 2027MIAMI BEACH, FL / ACCESS Newswire / December 29, 2026 / (NASDAQ:DGXX)(Cboe Canada:DGX) (\"Digi Power X\" or the \"Company\"), an AI data center infrastructure operator, today announced receipt of a $21.4 million customer deposit under its five-year, $171.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/digi-power-x-receives-21-123000865.html?.tsrc=rss",
-   "time": "2026-12-29T12:30:00+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "deal"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:5121be79-4074-35f1-bb0a-4a8d290fe6dc",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -656,23 +798,7 @@
    "link": "https://finance.yahoo.com/technology/ai/articles/taiwan-warns-trump-americas-ai-122854612.html?.tsrc=rss",
    "time": "2026-12-29T12:28:54+00:00",
    "touches": [
-    "AAPL",
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:ca281d28-9c7d-3313-8880-8ff636a14186",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Nvidia vs Anthropic: Who will dominate the AI trade in 2027?",
-   "summary": "Investing.com – Nvidia enters 2027 having lost more than 40% from its 52-week high, while Anthropic has rallied 86% from its November IPO price of $83.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-vs-anthropic-dominate-ai-122828814.html?.tsrc=rss",
-   "time": "2026-12-29T12:28:28+00:00",
-   "touches": [
-    "NVDA"
+    "AAPL"
    ],
    "tags": [],
    "new": true
@@ -1317,6 +1443,23 @@
    "new": true
   },
   {
+   "id": "rss:f74a9824-db92-37ca-a1de-64e3adf99547",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CSCO",
+   "title": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
+   "summary": "Key TakeawaysCisco research found AI agents use up to 450% more network traffic than humans on the same task. Arista’s CFO says agent-driven networks run at 70% to 80% utilization, up from 30% to 40%.",
+   "link": "https://www.tikr.com/blog/ai-agents-generate-up-to-450-more-traffic-than-humans-per-cisco-research-thats-great-news-for-cisco-and-arista?ref=yahoofinance&tlnk=yf-261229-vhh7pwjq&.tsrc=rss",
+   "time": "2026-12-29T10:16:48+00:00",
+   "touches": [
+    "CSCO"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:ceeb3ac4-7fd3-3d61-9c3a-4895866112f0",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1435,13 +1578,12 @@
    "id": "rss:4753d37f-9f52-3ed8-9145-98d36cbcb774",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "INTC",
    "title": "A $37 Billion Fund Bought These 3 Stocks Last Quarter",
    "summary": "Key TakeawaysDragoneer Investment Group, a $37 billion firm, opened new positions in SK hynix and Intel last quarter and added 39% to its Amazon stake. SK hynix and Intel made up about half of its 13F stocks at Sept.",
    "link": "https://www.tikr.com/blog/a-37-billion-fund-bought-these-3-stocks-last-quarter?ref=yahoofinance&tlnk=yf-261229-cwqcvwf3&.tsrc=rss",
    "time": "2026-12-29T08:10:59+00:00",
    "touches": [
-    "AMZN",
     "INTC"
    ],
    "tags": [],
@@ -1459,21 +1601,6 @@
    "touches": [
     "META",
     "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:0fdee3b2-51b1-305f-b2a2-53d5ad32b14f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Shopify Is Near a Record, but 100 Times Operating Profit “Makes It Tough to Own.” Time to Take Profits?",
-   "summary": "Key Takeaways:Shopify closed at a record on Dec. 24 and ended Dec.",
-   "link": "https://www.tikr.com/blog/shopify-is-near-a-record-but-100-times-operating-profit-makes-it-tough-to-own-time-to-take-profits?ref=yahoofinance&tlnk=yf-261229-8mj59589&.tsrc=rss",
-   "time": "2026-12-29T07:36:41+00:00",
-   "touches": [
-    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -1799,23 +1926,6 @@
    "new": true
   },
   {
-   "id": "rss:23cf9c71-b9d7-3e57-b872-8ca1e6bebf26",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "Microsoft CEO pours cold water on Wall Street’s biggest bet",
-   "summary": "One candid post challenges Silicon Valley’s favorite narrative.",
-   "link": "https://www.thestreet.com/technology/microsoft-ceo-satya-nadella-cools-wall-street-ai-hype?.tsrc=rss",
-   "time": "2026-12-29T01:03:00+00:00",
-   "touches": [
-    "MSFT"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:8e823e65-c210-34e5-be89-87c000bd74a4",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1891,21 +2001,6 @@
    "touches": [
     "AAPL",
     "QQQ"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:40e437e5-7579-32a7-a59e-35e27793592c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "AAPL Stock On Track To Be Top Gainer Among Mag7 In 2026; This Analyst Thinks Siri AI Could Decide Its 2027 Performance",
-   "summary": "Apple outperformed its peers in 2026, but sustaining that momentum will depend on Siri’s AI developments, analysts at Monness Crespi Hardt think.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/aapl-stock-on-track-to-be-top-gainer-among-mag7-in-2026-this-analyst-thinks-siri-ai-could-decide-its-2027-performance/cNduRXaRaa0?.tsrc=rss",
-   "time": "2026-12-28T23:16:06+00:00",
-   "touches": [
-    "AAPL"
    ],
    "tags": [],
    "new": true
@@ -2067,22 +2162,6 @@
    "new": true
   },
   {
-   "id": "rss:d76fc6fb-8898-3271-a691-96a63cf3b886",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
-   "summary": "If you asked me whether Apple (AAPL) is a premium business worth a premium price, I would say yes without hesitation. However, if you asked me whether I would buy the stock at its Christmas Eve closing price of $345.67, I might need a little more time to think about it. I have always admired the iPhone maker’s ability to remain relevant in an industry where technological advancements can render even the most successful products obsolete. What I find even more impressive is how the company has ma",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html?.tsrc=rss",
-   "time": "2026-12-28T20:49:00+00:00",
-   "touches": [
-    "AAPL",
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:1795a0e5-f351-4a1c-886b-e682677a2ff1",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2113,23 +2192,6 @@
    "new": true
   },
   {
-   "id": "rss:fc058367-8068-3758-88e5-066fea20aec1",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It.",
-   "summary": "The social media giant's next earnings report could give investors a good idea of how much of next year's revenue growth will translate to profit growth.",
-   "link": "https://www.fool.com/investing/2026/12/28/meta-stock-has-gained-31-since-nov-20-here-s-the-1-number-that-could-change-my-mind-about-it/?.tsrc=rss",
-   "time": "2026-12-28T20:39:02+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:e354f7d7-f81c-33b2-bbf1-28a4c0845ae3",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2157,21 +2219,6 @@
    "time": "2026-12-28T20:30:05+00:00",
    "touches": [
     "CSCO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:dbbcb34f-7d2d-37ec-89a9-89a5a1c75c9d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "You can ask an outside AI bot to shop on Amazon now, but it still can’t hit “buy”",
-   "summary": "Within weeks of letting the first AI, Amazon is already in talks with Meta and OpenAI to help users commit shopping with their own terms.",
-   "link": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/?.tsrc=rss",
-   "time": "2026-12-28T20:26:19+00:00",
-   "touches": [
-    "META"
    ],
    "tags": [],
    "new": true
@@ -2239,21 +2286,6 @@
    "new": true
   },
   {
-   "id": "rss:c79be206-27a9-3b82-bb5c-d006ca20e412",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Amazon-Backed Anthropic's Lock-Up Is A Calendar, Not A Cliff",
-   "summary": "If you're thinking about buying Anthropic, the usual rule of thumb for a new stock is easy to find. When the lock-up ends, the early holders sell, and the price falls. Anthropic's lock-up doesn't end on one day, though. It loosens in small slices, and on the day the first slice came free, Tuesday, Dec 15, the stock closed up about 5%. We think that makes the lock-up a calendar you can plan around rather than a cliff, and the longest lock-up on its early stockholders ends no later than Nov 18, 20",
-   "link": "https://www.trefis.com/stock/amzn/articles/638961/amazon-backed-anthropic-s-lock-up-is-a-calendar-not-a-cliff/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T19:30:03+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:85a757f6-6859-35da-9ae3-e160e8aa32a4",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2307,21 +2339,6 @@
    "summary": "Broadcom has big upside potential heading into 2027.",
    "link": "https://www.fool.com/investing/2026/12/28/prediction-a-usd10-000-investment-in-broadcom-stock-will-be-worth-this-much-by-year-end-2027/?.tsrc=rss",
    "time": "2026-12-28T18:50:02+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:01fa4745-e693-3bb5-b830-a1c8191adab0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Is Broadcom Stock a Buy Right Now?",
-   "summary": "The chipmaking and software giant still has a bright future.",
-   "link": "https://www.fool.com/investing/2026/12/28/is-broadcom-stock-a-buy-right-now/?.tsrc=rss",
-   "time": "2026-12-28T18:35:02+00:00",
    "touches": [
     "AVGO"
    ],
@@ -2593,21 +2610,6 @@
    "new": true
   },
   {
-   "id": "rss:38f9dd10-c1a9-3e02-9c1a-e38fe0ca26c0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Gold, Silver Or Copper For $100,000 In 2027?",
-   "summary": "Silver has lost almost two-thirds of its price since its January 2026 high. If you like a bargain, you may be asking which metal bounces first in 2027: silver, gold or copper.",
-   "link": "https://www.trefis.com/stock/gld/articles/638359/gold-silver-or-copper-for-100-000-in-2027/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T16:20:06+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:3c2e9a44-7dc7-3cb0-ac5a-fc3304681a32",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2742,23 +2744,6 @@
     "INTC"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:d39b86ff-4643-4507-b7e4-888b4f88eb62",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "INTC",
-   "title": "2027 expectations in markets, AI, and healthcare",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi discusses Goldman Sachs's expectation that AI investment will rise another $500 billion in 2027, to an annualized $1.4 trillion by year-end, despite growing political backlash against data centers. Medtronic Former CEO & Harvard University Executive Education Fellow Bill George joins the show to talk about healthcare and leadership issues that are on the horizon in 2027.",
-   "link": "https://finance.yahoo.com/video/2027-expectations-in-markets-ai-and-healthcare-150636042.html?.tsrc=rss",
-   "time": "2026-12-28T15:06:36+00:00",
-   "touches": [
-    "INTC"
-   ],
-   "tags": [
-    "people"
-   ],
    "new": true
   },
   {
@@ -3071,36 +3056,6 @@
    "new": true
   },
   {
-   "id": "rss:dcabf156-6987-33c7-beea-2b0cced6d42c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "Prediction: Palo Alto Networks Will Be Worth More Than Palantir by the End of 2027",
-   "summary": "With AI cyber threats accelerating and Palantir priced for perfection, Palo Alto Networks is poised to close an $89 billion valuation gap.",
-   "link": "https://www.fool.com/investing/2026/12/27/prediction-palo-alto-networks-will-be-worth-more-than-palantir-by-the-end-of-2027/?.tsrc=rss",
-   "time": "2026-12-27T14:31:01+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:dc1be3f0-39b3-3030-a3b2-26ca121906fe",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "Palantir Just Set an All-Time High. Is It a Buy for 2027?",
-   "summary": "Palantir's rally has made its stock valuation unbelievable.",
-   "link": "https://www.fool.com/investing/2026/12/27/palantir-just-set-an-all-time-high-is-it-a-buy-for-2027/?.tsrc=rss",
-   "time": "2026-12-27T13:22:01+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:73f2e6de-b701-3aa4-8c60-46c66a85f4d9",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3218,36 +3173,6 @@
    "summary": "Why investing for the long run, especially if you buy certain popular stocks, could reap huge rewards.",
    "link": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-cisco-systems-10-123002517.html?.tsrc=rss",
    "time": "2026-12-25T12:30:02+00:00",
-   "touches": [
-    "CSCO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:df2ab990-7c4a-3a54-99ad-7b4a8efe18e9",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-   "summary": "Apple was the best-performing asset examined, while Ethereum produced the largest loss.",
-   "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217?.tsrc=rss",
-   "time": "2026-12-25T11:11:01+00:00",
-   "touches": [
-    "QQQ"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:45797705-69a1-3d9e-90d7-bf8e0e9d2976",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CSCO",
-   "title": "Cisco Systems (CSCO) Rises Higher Than Market: Key Facts",
-   "summary": "In the latest trading session, Cisco Systems (CSCO) closed at $133.23, marking a +1.63% move from the previous day.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-rises-higher-214504806.html?.tsrc=rss",
-   "time": "2026-12-24T21:45:04+00:00",
    "touches": [
     "CSCO"
    ],
