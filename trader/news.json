@@ -1,7 +1,100 @@
 {
- "checked": "2026-12-29T16:37:28.779954+00:00",
+ "checked": "2026-12-29T16:52:39.977932+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:0b7a832c-8b7a-3376-8449-9cbe85353f4d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Palantir's Market Cap Has Reached $500 Billion. Could It Hit $1 Trillion in 2027?",
+   "summary": "The AI data analytics company's 96% revenue growth shows how extraordinary the demand for its AI software is.",
+   "link": "https://www.fool.com/investing/2026/12/29/palantir-s-market-cap-has-reached-usd500-billion-could-it-hit-usd1-trillion-in-2027/?.tsrc=rss",
+   "time": "2026-12-29T16:43:01+00:00",
+   "touches": [
+    "PLTR"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:74d2c794-dd57-3a45-ab87-03510454be8b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Top Midday Stories: CEOs of AI Giants to Testify Feb. 9 Before House Panel; Google Says Cyber Attacker Breached Gemini Cloud Testing Environment",
+   "summary": "All three major US stock indexes were down in late-morning trading Tuesday, as geopolitical tensions",
+   "link": "https://finance.yahoo.com/technology/ai/articles/top-midday-stories-ceos-ai-163840035.html?.tsrc=rss",
+   "time": "2026-12-29T16:38:40+00:00",
+   "touches": [
+    "META",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:fd8f3296-8d7b-3922-86ea-cca34ba785ca",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Update: Market Chatter: CEOs of AI Giants to Testify Feb. 9 Before House Panel",
+   "summary": "(Update with Rep. Frank Pallone's statement in the second paragraph.) SpaceX's (SPCX) Elon Musk,",
+   "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-ceos-ai-giants-163551258.html?.tsrc=rss",
+   "time": "2026-12-29T16:35:51+00:00",
+   "touches": [
+    "META",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2dd26aef-d1c5-3799-a420-eb288752bb66",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Here’s What Strengthens Space Exploration Technologies Corp.’s (SPCX) Competitive Position",
+   "summary": "Nightview Capital, an investment management company, released its Q3 2026 investor letter for the Nightview Fund. The letter can be downloaded here. The firm compared the current artificial intelligence boom to Britain’s railway speculation in the 1840s, highlighting how correctly identifying transformative technologies does not necessarily translate into successful investments, particularly when valuations become excessive. […]",
+   "link": "https://finance.yahoo.com/technology/articles/strengthens-space-exploration-technologies-corp-163351766.html?.tsrc=rss",
+   "time": "2026-12-29T16:33:51+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:07938dc0-c10a-341b-9566-dd49ec2d85d6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Bloom Energy, GE Vernova Could Be Big AI Winners In 2027 As Data Centers Race To Secure Their Own Power, Says Baird’s Ross Mayfield",
+   "summary": "Speaking to CNBC on Tuesday, Mayfield said semiconductor export controls and potential restrictions on data center development could be headwinds for the broader AI trade.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/bloom-energy-ge-vernova-could-be-big-ai-winners-in-2027-as-data-centers-race-to-secure-their-own-power-says-baird-s-ross-mayfield/cNdwyViRaOy?.tsrc=rss",
+   "time": "2026-12-29T16:28:55+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e907edf9-7994-3e5d-b7c7-9896e8e9d038",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "OpenAI Is Reportedly Missing Its Targets, and CoreWeave Stock Shrugged It Off",
+   "summary": "A bad OpenAI headline sent CoreWeave sliding before the bell, then the stock turned around by the close. Behind the rebound sits an interest bill that outruns operating profit, and one test that could prove the bears wrong.",
+   "link": "https://247wallst.com/investing/2026/12/29/openai-is-reportedly-missing-its-targets-and-coreweave-stock-shrugged-it-off/?.tsrc=rss",
+   "time": "2026-12-29T16:27:38+00:00",
+   "touches": [
+    "AVGO",
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:7fe717c7-1804-4ecf-8f49-e696569ddf03",
    "source": "Yahoo Finance",
@@ -114,6 +207,21 @@
    "tags": [
     "capital"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:26f806a6-3f7d-3833-967f-6fe81c06e2c9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "VZ or SPCX: Which Is the Better Value Stock Right Now?",
+   "summary": "VZ vs. SPCX: Which Stock Is the Better Value Option?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/vz-spcx-better-value-stock-154002329.html?.tsrc=rss",
+   "time": "2026-12-29T15:40:02+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -647,21 +755,6 @@
    "new": true
   },
   {
-   "id": "rss:deeeb218-6ebb-3549-8db5-edc261356e47",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Tesla, SpaceX Will Likely ‘Come Back To The Table’ Within 3 To 6 Months, Says ARK’s Chief Futurist",
-   "summary": "Winton said SpaceX’s financial metrics look materially better than Tesla’s, but highlighted the EV company’s Cybercab as a cash flow machine.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/tesla-spacex-will-likely-come-back-to-the-table-within-3-to-6-months-says-ark-s-chief-futurist/cNdwH6NRaOA?.tsrc=rss",
-   "time": "2026-12-29T14:12:27+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:10eeec2d-698e-3281-858b-57bcd3d26edb",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -797,21 +890,6 @@
    "time": "2026-12-29T13:52:34+00:00",
    "touches": [
     "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:cfe26d1d-8218-318f-b024-fde226a745a2",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Jefferies: SpaceX Adding 37% of New US Data Center Capacity. “Where the AI Trade Goes Next Year Hinges on SpaceX”",
-   "summary": "Key TakeawaysJefferies estimates SpaceX could add 10 gigawatts of data center capacity in 2027, about 37% of the 27 gigawatts expected across the US. For now, the evidence suggests SpaceX can keep renting at a premium, which matters for Nvidia, Anthropic, CoreWeave and IREN too.",
-   "link": "https://www.tikr.com/blog/jefferies-spacex-adding-37-of-new-us-data-center-capacity-where-the-ai-trade-goes-next-year-hinges-on-spacex?ref=yahoofinance&tlnk=yf-261229-3gp282x9&.tsrc=rss",
-   "time": "2026-12-29T13:51:18+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -1030,8 +1108,7 @@
    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-132500987.html?.tsrc=rss",
    "time": "2026-12-29T13:25:00+00:00",
    "touches": [
-    "META",
-    "SPCX"
+    "META"
    ],
    "tags": [],
    "new": true
@@ -1197,31 +1274,15 @@
    "new": true
   },
   {
-   "id": "rss:a54424df-c61b-3427-b01f-36b6471922d4",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Sheryl Sandberg nearly took Facebook's first offer — until her husband stepped in. Why asking for more can pay off big",
-   "summary": "While better offers aren’t guaranteed, you should negotiate based on the value you will bring to the company.",
-   "link": "https://finance.yahoo.com/small-business/articles/sheryl-sandberg-nearly-took-facebooks-130000628.html?.tsrc=rss",
-   "time": "2026-12-29T13:00:00+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:f9b1b2ac-7ce6-430e-b57a-ccc7124d1dfd",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "META",
+   "ticker": "PLTR",
    "title": "Some of the wildest stuff tech CEOs said in 2026",
    "summary": "Tech CEOs spent much of 2026 explaining how artificial intelligence would cure diseases, eliminate jobs, and improve your human relationships. A few also had some explaining to do about their own relationships.",
    "link": "https://finance.yahoo.com/technology/article/some-of-the-wildest-stuff-tech-ceos-said-in-2026-130000229.html?.tsrc=rss",
    "time": "2026-12-29T13:00:00+00:00",
    "touches": [
-    "META",
     "PLTR"
    ],
    "tags": [],
@@ -1246,23 +1307,6 @@
    "new": true
   },
   {
-   "id": "rss:9665edd1-abff-4d8e-950e-86c574b10551",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Salesforce CEO Marc Benioff unfollows everyone on X except Elon Musk in dramatic social media purge",
-   "summary": "Salesforce CEO does some year-end social media housecleaning.",
-   "link": "https://finance.yahoo.com/markets/article/salesforce-ceo-marc-benioff-unfollows-everyone-on-x-except-elon-musk-in-dramatic-social-media-purge-125844096.html?.tsrc=rss",
-   "time": "2026-12-29T12:58:24+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:01dd4659-c0ec-3e77-8057-e578639bf908",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1275,23 +1319,6 @@
     "CSCO"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:6a9f9621-a396-31d3-a0ce-46a269564dd7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "The Zacks Analyst Blog Highlights Anthropic, Meta Platforms, Alphabet and Microsoft",
-   "summary": "ANT surges 47.5% in a month on growing AI adoption, but stretched valuation, rising compute costs and declining earnings estimates warrant caution.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/zacks-analyst-blog-highlights-anthropic-125100287.html?.tsrc=rss",
-   "time": "2026-12-29T12:51:00+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "earnings"
-   ],
    "new": true
   },
   {
@@ -1869,6 +1896,21 @@
    "new": true
   },
   {
+   "id": "rss:af4bfe76-6642-3069-860e-2f9ec5903483",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "INTC",
+   "title": "Wall Street losing ground as declines in big tech and travel stocks weigh on market",
+   "summary": "stocks fell Tuesday as shares in big technology and travel-related companies weighed on the market for the second day in a row.3% in morning trading after drifting between small gains and losses in the early going.",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-despite-losses-041735155.html?.tsrc=rss",
+   "time": "2026-12-29T04:17:35+00:00",
+   "touches": [
+    "INTC"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:a4b17be9-6b1c-30ac-9542-dc00cc7f957a",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2100,21 +2142,6 @@
    "time": "2026-12-28T20:45:55+00:00",
    "touches": [
     "INTC"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:8b0e3a63-4197-384c-a743-33eee94f8fde",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Dear Broadcom Stock Fans, Mark Your Calendars for January 1",
-   "summary": "President Donald Trump says he’d allow the controversial Export Controls Modernization Act to become law without his signature. Here’s what it would mean for Broadcom stock.",
-   "link": "https://www.barchart.com/story/news/9457541/dear-broadcom-stock-fans-mark-your-calendars-for-january-1?.tsrc=rss",
-   "time": "2026-12-28T20:44:51+00:00",
-   "touches": [
-    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -2674,6 +2701,23 @@
    "new": true
   },
   {
+   "id": "rss:67ffb8e8-293e-3c5a-843f-66e7f50ca739",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CSCO",
+   "title": "3 Cybersecurity ETFs Riding the AI Security Boom Into 2027",
+   "summary": "Cybersecurity ETFs SPAM, HACK and CIBR outperformed tech in 2026, posting strong gains with differing fees, holdings concentration, and assets under management for investors to weigh.",
+   "link": "https://www.marketbeat.com/articles/3-cybersecurity-etfs-riding-the-ai-security-boom-into-2027/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "time": "2026-12-28T16:40:00+00:00",
+   "touches": [
+    "CSCO"
+   ],
+   "tags": [
+    "risk"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:e5a348a0-ef5f-3175-aa20-41f4bf730fc5",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2821,21 +2865,6 @@
    "time": "2026-12-28T15:50:06+00:00",
    "touches": [
     "DIS"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:535b6b1e-c4b7-3d0b-8aba-4113e970ab7a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "INTC",
-   "title": "AMD’s 10-Year Return Is Extraordinary. Can AI Fuel Another Run?",
-   "summary": "AMD's record quarter still sent the stock tumbling, and the AI orders keep stacking up. One chip rollout, a cash flow slide, and a swelling inventory pile will decide whether the next leg higher arrives or stalls.",
-   "link": "https://247wallst.com/investing/2026/12/28/amds-10-year-return-is-extraordinary-can-ai-fuel-another-run/?.tsrc=rss",
-   "time": "2026-12-28T15:33:02+00:00",
-   "touches": [
-    "INTC"
    ],
    "tags": [],
    "new": true
@@ -3059,21 +3088,6 @@
    "tags": [
     "macro"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:1ef4371f-1c40-31f2-8ec7-b358507d60e3",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "Buying Palantir Stock Is A Bet Its Growth Lasts",
-   "summary": "The worry about buying Palantir Technologies stock now is easy to understand, because it has climbed about 84% since late June and closed on Thursday just below its highest close of the past year. Over the full year, though, the stock returned about 7%, less than the roughly 9% of the S&P 500, while Palantir's sales over the twelve months to September grew about 87%. The business has been catching up with its share price, so the real risk for a buyer is whether that growth lasts.",
-   "link": "https://www.trefis.com/stock/pltr/articles/638950/buying-palantir-stock-is-a-bet-its-growth-lasts/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T14:40:06+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -3614,23 +3628,6 @@
    "summary": "Nvidia built the chips that launched the AI boom, yet three companies that assemble and connect them left it far behind this year. One of them still looks cheap, and its CFO just warned about a margin squeeze.",
    "link": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/?.tsrc=rss",
    "time": "2026-12-25T18:17:22+00:00",
-   "touches": [
-    "CSCO"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:b579105c-69c5-3480-928b-d2b6c11eaf82",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CSCO",
-   "title": "Cisco (CSCO) Commits CAD 9 Million To Agentic AI Research Consortium",
-   "summary": "Cisco Systems (NasdaqGS:CSCO) is funding a new Cisco University of Alberta Consortium for Agentic Research with a CAD 9 million commitment. The CUACAR partnership centers on agentic AI that can independently pursue goals in complex real world environments. Cisco appointed Turing Award winner Dr. Richard Sutton as Chief AI Advisor to guide this program and broader AI efforts. The CUACAR launch and Dr. Sutton's appointment only capture one piece of Cisco's wider AI infrastructure story. Take a...",
-   "link": "https://finance.yahoo.com/technology/ai/articles/cisco-csco-commits-cad-9-180626002.html?.tsrc=rss",
-   "time": "2026-12-25T18:06:26+00:00",
    "touches": [
     "CSCO"
    ],
