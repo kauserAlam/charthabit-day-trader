@@ -1,7 +1,22 @@
 {
- "checked": "2026-12-29T17:26:42.741819+00:00",
+ "checked": "2026-12-29T17:39:20.239313+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:493f2e57-3294-38bc-bd5d-c1bc30d3c565",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX Looks To Connect The Moon With Earth — Seeks FCC Nod For 605-Satellite Lunarlink Network",
+   "summary": "SpaceX plans to deploy 288 satellites in lunar orbit and 317 satellites to support communications aboard Starship and other spacecraft traveling between Earth and the Moon",
+   "link": "https://stocktwits.com/news-articles/markets/equity/spacex-looks-to-connect-the-moon-with-earth-seeks-fcc-nod-for-605-satellite-lunarlink-network/cNdwCDSRafR?.tsrc=rss",
+   "time": "2026-12-29T17:16:01+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:ef668dc1-05c5-3759-8418-e467ff971a93",
    "source": "Yahoo Finance",
@@ -785,21 +800,6 @@
    "tags": [
     "macro"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:2e93310e-2fa2-3ed4-88b0-1e0abb82fedf",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Jim Cramer Picks SpaceX and Anthropic as His Top AI Stocks for 2027",
-   "summary": "Jim Cramer Buys SpaceX and Anthropic Stock as AI Investment Race Heats Up",
-   "link": "https://finance.yahoo.com/technology/ai/articles/jim-cramer-picks-spacex-anthropic-142459295.html?.tsrc=rss",
-   "time": "2026-12-29T14:24:59+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1698,6 +1698,23 @@
     "SPY"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:65a2d09f-7c4d-34fa-a00d-92334b70467c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "INTC",
+   "title": "Nasdaq Futures Slip as Rising Bond Yields Weigh on Chip Stocks",
+   "summary": "March Nasdaq 100 E-Mini futures (NQH27) are down -0.36% this morning as a surge in Treasury yields dampened risk appetite, spurring selling in chip stocks.",
+   "link": "https://www.barchart.com/story/news/9462832/nasdaq-futures-slip-as-rising-bond-yields-weigh-on-chip-stocks?.tsrc=rss",
+   "time": "2026-12-29T11:34:03+00:00",
+   "touches": [
+    "INTC"
+   ],
+   "tags": [
+    "macro"
+   ],
    "new": true
   },
   {
@@ -2856,21 +2873,6 @@
    "time": "2026-12-28T16:05:25+00:00",
    "touches": [
     "CVX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:b2058184-726d-3cc8-9043-d2c8aac1e077",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "INTC",
-   "title": "Prediction: This Will Be the Top-Performing AI Semiconductor Stock in 2027",
-   "summary": "Cerebras Systems is my pick to be the top-performing semiconductor stock in 2027.",
-   "link": "https://www.fool.com/investing/2026/12/28/prediction-this-will-be-the-top-performing-ai-semiconductor-stock-in-2027/?.tsrc=rss",
-   "time": "2026-12-28T16:05:02+00:00",
-   "touches": [
-    "INTC"
    ],
    "tags": [],
    "new": true
