@@ -1,7 +1,41 @@
 {
- "checked": "2026-12-29T18:39:28.023233+00:00",
+ "checked": "2026-12-29T18:51:43.005316+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:d73d4d2e-37c1-4edb-9a78-d7faf51a019c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Can Oracle survive its massive AI bet?",
+   "summary": "Yahoo Finance's Brian Sozzi and his panel of experts take a deep dive into Oracle's (ORCL) balance sheet to assess the company's financial health and whether it can deliver on its AI ambitions or is headed for serious financial trouble. Today's panel includes Laura Rippy, Alumni Ventures Managing Partner; Daniel Newman, Futurum CEO; and Mark DeCambre, MarketWatch Editor-in-Chief.",
+   "link": "https://finance.yahoo.com/video/can-oracle-survive-its-massive-ai-bet-184309596.html?.tsrc=rss",
+   "time": "2026-12-29T18:43:09+00:00",
+   "touches": [
+    "META",
+    "SPCX"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:12581a16-8633-3b74-b8a5-80e3030e952d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Sector Update: Tech Stocks Fall Tuesday Afternoon",
+   "summary": "Tech stocks were lower Tuesday afternoon, with the State Street Technology Select Sector SPDR ETF (X",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-tuesday-183924949.html?.tsrc=rss",
+   "time": "2026-12-29T18:39:24+00:00",
+   "touches": [
+    "META",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:9038d734-1ac1-3510-83ec-752606a0e795",
    "source": "Yahoo Finance",
@@ -764,21 +798,6 @@
    "new": true
   },
   {
-   "id": "rss:73604a15-b101-4e59-8322-9469defd8b6a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Did Elon Musk just unlock a secret weapon for SpaceX in the AI arms race?",
-   "summary": "Elon Musk's SpaceX (SPCX) is reportedly receiving major discounts from Nvidia (NVDA) — which Musk himself denies any special pricing is taking place — as the space venture plans to spend nearly $250 billion on Nvidia chips in 2027. Yahoo Finance Executive Editor Brian Sozzi dives deeper into SpaceX's relationship with Nvidia.",
-   "link": "https://finance.yahoo.com/video/did-elon-musk-just-unlock-a-secret-weapon-for-spacex-in-the-ai-arms-race-150534994.html?.tsrc=rss",
-   "time": "2026-12-29T15:05:34+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:3e9f7dde-a35c-4fcc-a25f-6a314a3b39a3",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -788,8 +807,7 @@
    "link": "https://finance.yahoo.com/video/stock-markets-geopolitical-blind-spots-a-holiday-sanity-check-and-crypto-traders-fears-150431611.html?.tsrc=rss",
    "time": "2026-12-29T15:04:31+00:00",
    "touches": [
-    "PLTR",
-    "SPCX"
+    "PLTR"
    ],
    "tags": [],
    "new": true
@@ -1132,38 +1150,6 @@
    "summary": "OpenAI's penny-priced AMD warrant looks like a free lottery ticket, but the real price tag sits somewhere else entirely. Zero shares have vested so far, and the buyer's finances raise a question AMD investors can't ignore.",
    "link": "https://247wallst.com/investing/2026/12/29/openai-could-own-77-billion-of-amd-for-almost-nothing/?.tsrc=rss",
    "time": "2026-12-29T13:52:34+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:147aaad9-460b-3d84-a962-e7e9408ea94e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Opinion: AI Stocks Have “a Slow Leak Out of the Balloon.” Nvidia’s Strong Earnings Won’t Patch It",
-   "summary": "Key TakeawaysNvidia trades at 9. 8x forward earnings as of Dec.",
-   "link": "https://www.tikr.com/blog/opinion-ai-stocks-have-a-slow-leak-out-of-the-balloon-nvidias-strong-earnings-wont-patch-it?ref=yahoofinance&tlnk=yf-261229-v6v2x9cv&.tsrc=rss",
-   "time": "2026-12-29T13:50:56+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:7327542c-e857-3e5e-b236-1b72f26f60fd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "If Meta Wins Enterprise Agents, It’s “Bigger Than SAP, Salesforce, ServiceNow” Combined, per Jason Lemkin. Salesforce Holders Should Worry",
-   "summary": "Key TakeawaysOn 20VC, SaaStr’s Jason Lemkin said that if Meta wins horizontal agents in the enterprise, the business would be bigger than SAP, Salesforce and ServiceNow combined. Those three bring in close to $100 billion a year, so Lemkin’s prize would be about half the size of Meta’s entire 2025 revenue.",
-   "link": "https://www.tikr.com/blog/if-meta-wins-enterprise-agents-its-bigger-than-sap-salesforce-servicenow-combined-per-jason-lemkin-salesforce-holders-should-worry?ref=yahoofinance&tlnk=yf-261229-hmx4653w&.tsrc=rss",
-   "time": "2026-12-29T13:50:45+00:00",
    "touches": [
     "META"
    ],
@@ -3599,21 +3585,6 @@
     "earnings",
     "capital"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:93bffb1a-c7a0-3956-80c4-a461dbb031c0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "BA",
-   "title": "Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did.",
-   "summary": "Private defense contractors may be worth a lot more than Lockheed or Boeing when they finally go public.",
-   "link": "https://www.fool.com/investing/2026/12/26/would-you-pay-9x-sales-for-a-defense-stock-because-this-private-equity-firm-just-did/?.tsrc=rss",
-   "time": "2026-12-26T12:27:01+00:00",
-   "touches": [
-    "BA"
-   ],
-   "tags": [],
    "new": true
   },
   {
