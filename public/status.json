@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:32:39Z",
+ "generated_at": "2026-12-29T12:00:30Z",
  "phase": "premarket",
  "ran": [
   {
@@ -7,20 +7,8 @@
    "seconds": 0.1
   },
   {
-   "job": "daily",
-   "seconds": 117.2
-  },
-  {
    "job": "news",
-   "seconds": 37.2
-  },
-  {
-   "job": "earnings",
-   "seconds": 6.4
-  },
-  {
-   "job": "congress",
-   "seconds": 0.3
+   "seconds": 54.4
   }
  ],
  "errors": []
