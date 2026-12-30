@@ -1,7 +1,86 @@
 {
- "checked": "2026-12-30T16:53:11.314746+00:00",
+ "checked": "2026-12-30T17:09:14.221178+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:54ab1ffd-29b9-3417-9eee-78ad396d206c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Elon Musk Called AI ‘Labs’ ‘Extremely Pretentious’ This Morning. Now SpaceX Is Sliding 3% on a Report It Used Anthropic’s AI to Train Grok",
+   "summary": "Hours before a damaging New York Times report, SpaceX (NASDAQ:SPCX) founder Elon Musk was on X mocking AI companies that call themselves \"labs.\" SpaceX stock is at $149.70 in early trading, down 3%. The selling followed the Times report that SpaceX engineers used AI models from Anthropic (NASDAQ:ANT) to help improve Grok, the chatbot that sits […]",
+   "link": "https://247wallst.com/investing/2026/12/30/elon-musk-called-ai-labs-extremely-pretentious-this-morning-now-spacex-is-sliding-3-on-a-report-it-used-anthropics-ai-to-train-grok/?.tsrc=rss",
+   "time": "2026-12-30T16:57:28+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:c821338a-69e7-35ea-b5b4-6a96e8215d0e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Intuitive Machines Stock Is Down 43% in 2026, and SpaceX Just Moved Onto Its Turf",
+   "summary": "SpaceX wants to blanket the Moon with 605 communications satellites, and Intuitive Machines already depends on its rockets to reach lunar orbit. Is the smaller company's head start a shield, or is its biggest supplier about to become its toughest rival?",
+   "link": "https://247wallst.com/investing/2026/12/30/intuitive-machines-stock-is-down-43-in-2026-and-spacex-just-moved-onto-its-turf/?.tsrc=rss",
+   "time": "2026-12-30T16:57:23+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:bfe5d7ee-ee37-36f7-83f4-ec8929ab1832",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "4 S&P 500 Consumer Staples Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
+   "summary": "While the S&P 500 climbed, four packaged food giants lost double digits, and each one now carries a dated catalyst and a dividend under pressure. Only one has the clearest path back, and its stock fell the least of the group's strongest operators.",
+   "link": "https://247wallst.com/investing/2026/12/30/4-sp-500-consumer-staples-dividend-stocks-that-struggled-in-2026-and-can-rebound-in-2027/?.tsrc=rss",
+   "time": "2026-12-30T16:56:49+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:f6b23fe5-10cd-3908-bd61-9222accac07a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "AST SpaceMobile Is Down 7% Today and 66% This Year as Its Carrier-Deal Rally Fades. What Will It Take to Get ASTS Stock Back to $30?",
+   "summary": "The carrier-deal rally that lifted AST SpaceMobile (NASDAQ:ASTS) in late December is fading, and the stock is back under the level it held only days ago. AST SpaceMobile stock is at $24.65, down 7% in early trade, from the prior close of $26.47. The shares are down 66% year to date (YTD), measured from the […]",
+   "link": "https://247wallst.com/investing/2026/12/30/ast-spacemobile-is-down-7-today-and-66-this-year-as-its-carrier-deal-rally-fades-what-will-it-take-to-get-asts-stock-back-to-30/?.tsrc=rss",
+   "time": "2026-12-30T16:54:22+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:7e67cf8e-ada2-30db-9881-db6802118138",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Companies Have Shifted to “Token Minimization” on AI Bills, per Dan Niles. That’s Bad News for Nvidia and Anthropic",
+   "summary": "Key TakeawaysTech investor Dan Niles says AI users have gone from maximizing their token use to minimizing it, as companies set their 2027 budgets. That’s bad news for Nvidia and Anthropic.",
+   "link": "https://www.tikr.com/blog/companies-have-shifted-to-token-minimization-on-ai-bills-per-dan-niles-thats-bad-news-for-nvidia-and-anthropic?ref=yahoofinance&tlnk=yf-261230-qq4368q4&.tsrc=rss",
+   "time": "2026-12-30T16:52:30+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:c627f370-20d0-3b6a-8dcf-450e4b71789d",
    "source": "Yahoo Finance",
@@ -62,6 +141,23 @@
     "SPCX"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f257b707-10df-336a-8f41-c9bbe8628755",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CSCO",
+   "title": "Arista Stock Prices In Growth Management Expects To Slow",
+   "summary": "The case for buying Arista Networks starts with its results. The company makes the switches that move data inside AI data centers, and its sales grew 58.5% from a year earlier in the quarter that ended in September. What gives a buyer pause is the price you pay for that growth, at a time when management itself expects growth to slow in 2027.",
+   "link": "https://www.trefis.com/stock/anet/articles/640149/arista-stock-prices-in-growth-management-expects-to-slow/2026-12-30?.tsrc=rss",
+   "time": "2026-12-30T16:40:08+00:00",
+   "touches": [
+    "CSCO"
+   ],
+   "tags": [
+    "earnings"
+   ],
    "new": true
   },
   {
@@ -261,6 +357,21 @@
    "summary": "Key TakeawaysOn Pivot, Scott Galloway called Snap the biggest asymmetric upside in media and tech, saying separating its hardware could take the stock from about $5 to $30. Meta Platforms (META:NASDAQ) can pay for its glasses losses out of a huge ad business.",
    "link": "https://www.tikr.com/blog/snap-stock-hardware-spinoff-scott-galloway?ref=yahoofinance&tlnk=yf-261230-hgrpm58g&.tsrc=rss",
    "time": "2026-12-30T16:12:21+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:0aa91c33-3b0b-3c0e-a3d6-a4326462e30e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Voters Sided Against Data Centers in 40 of 41 Ballot Measures. That’s a Risk to Nvidia’s Buyers",
+   "summary": "Key TakeawaysOn Nov. 3, voters sided against data centers in 40 of 41 local ballot measures, and New York is extending its pause on the largest new data centers through 2027.",
+   "link": "https://www.tikr.com/blog/voters-sided-against-data-centers-in-40-of-41-ballot-measures-thats-a-risk-to-nvidias-buyers?ref=yahoofinance&tlnk=yf-261230-6q5g2hfq&.tsrc=rss",
+   "time": "2026-12-30T16:11:43+00:00",
    "touches": [
     "META"
    ],
@@ -957,23 +1068,6 @@
    "new": true
   },
   {
-   "id": "rss:68e64951-d54f-39eb-aa00-31771ed20351",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Markets Flattish in Penultimate Trading Day of 2026",
-   "summary": "AI warnings flash from corporate insiders while bond yields creep higher, ahead of Fed minutes out later today.",
-   "link": "https://finance.yahoo.com/markets/articles/markets-flattish-penultimate-trading-day-142600889.html?.tsrc=rss",
-   "time": "2026-12-30T14:26:00+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "macro"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:0abfcd08-ed53-3ec8-b9f6-85355ed4a76f",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1211,23 +1305,6 @@
    "new": true
   },
   {
-   "id": "rss:22b7956c-a47f-3015-9596-ab3afa1f2447",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Is Tesla Stock a Buy Below $400 Without a SpaceX Deal? Here's My Honest Take.",
-   "summary": "A merger with SpaceX would benefit Tesla, but it still stands on its own as a viable investment for risk-seeking investors.",
-   "link": "https://www.fool.com/investing/2026/12/30/is-tesla-stock-a-buy-below-400-without-a-spacex-deal-heres-my-honest-take/?.tsrc=rss",
-   "time": "2026-12-30T14:05:01+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "deal"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:5e4043c5-d23d-3524-b366-6db2d4cd828c",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1310,23 +1387,6 @@
    "new": true
   },
   {
-   "id": "rss:e51fa537-4a03-3abe-b5bc-c891b08eb66e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Broadcom Stock Takes Center Stage in $15.7 Billion Oracle Chip Deal",
-   "summary": "Oracle Stock Gets a Powerful Funding Lifeline From Broadcom",
-   "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-stock-takes-center-stage-135004774.html?.tsrc=rss",
-   "time": "2026-12-30T13:50:04+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "deal"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:1e99c854-5e50-3920-9128-04d71799913f",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1341,21 +1401,6 @@
    "tags": [
     "capital"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:08263cf6-87f6-4ada-a386-b5f9ba3fd3ff",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Elon Musk just revealed what makes Tesla and SpaceX different from other companies",
-   "summary": "A rare glimpse into how Elon Musk leads.",
-   "link": "https://finance.yahoo.com/markets/article/elon-musk-just-revealed-what-makes-tesla-and-spacex-different-from-other-companies-134051367.html?.tsrc=rss",
-   "time": "2026-12-30T13:40:51+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1466,21 +1511,6 @@
    "new": true
   },
   {
-   "id": "rss:566767e8-4f59-367f-bf01-a68a2e22885c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Ackman’s 16-Stock Fortress vs. ARK’s SpaceX Pivot: One Portfolio Is Built to Compound, the Other to Detonate",
-   "summary": "Bill Ackman bets on 16 cash-generating giants while Cathie Wood piles into SpaceX and Rocket Lab. One strategy funds itself, the other burns billions chasing milestones that may slip. Which approach survives 2027?",
-   "link": "https://247wallst.com/investing/2026/12/30/ackmans-16-stock-fortress-vs-arks-spacex-pivot-one-portfolio-is-built-to-compound-the-other-to-detonate/?.tsrc=rss",
-   "time": "2026-12-30T13:27:55+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:1dcb6123-bb84-3b54-9a4d-f75df6f27899",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1553,21 +1583,6 @@
    "time": "2026-12-30T13:08:58+00:00",
    "touches": [
     "SHOP"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:a69cad95-3d75-384d-aa2c-cb3d7d356055",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX Now Makes More From AI Than From Rockets and Starlink Combined",
-   "summary": "SpaceX's biggest revenue engine now runs on two customers who can walk away on 90 days' notice, while a quieter business still earns the profits. Which one is the market really paying a $2 trillion price for?",
-   "link": "https://247wallst.com/investing/2026/12/30/spacex-now-makes-more-from-ai-than-from-rockets-and-starlink-combined/?.tsrc=rss",
-   "time": "2026-12-30T13:07:57+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -1801,8 +1816,8 @@
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "PANW",
-   "title": "Cybersecurity stocks rise premarket as AI-driven attacks escalate",
-   "summary": "Investing.com -- Cybersecurity stocks are trading higher in premarket trading Wednesday as a growing number of security incidents disclosed at major companies, including Google and RS Group, over the last few days keep the threat of cyberattacks in focus.",
+   "title": "Cybersecurity stocks surge as AI-driven attacks escalate",
+   "summary": "Investing.com -- Cybersecurity stocks are trading higher in midday trading Wednesday as a growing number of security incidents disclosed at major companies, including Google and RS Group, over the last few days keep the threat of cyberattacks in focus.",
    "link": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-rise-premarket-ai-122451428.html?.tsrc=rss",
    "time": "2026-12-30T12:24:51+00:00",
    "touches": [
@@ -2336,21 +2351,6 @@
    "new": true
   },
   {
-   "id": "rss:d37f3407-dedb-3aca-a645-5e01ba882a0d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "The S&P 500 Curse? 2026’s New Members Are Down 6% on Average",
-   "summary": "Axiom is about to join the S&P 500, and the index keeps adding stocks right after their biggest runs. Does that timing quietly cost SPY owners, or is the real damage happening somewhere investors rarely look?",
-   "link": "https://247wallst.com/investing/2026/12/29/the-sp-500-curse-2026s-new-members-are-down-6-on-average/?.tsrc=rss",
-   "time": "2026-12-29T21:32:32+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:971dc346-3276-358c-a6e0-64ebe7ce7277",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2393,6 +2393,23 @@
     "LMT"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9b2a6140-8f3a-3a37-8ee3-0763343d0abd",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BA",
+   "title": "Air taxi company Wisk Aero to lay off hundreds following Archer takeover",
+   "summary": "Days after air taxi company Archer Aviation completed its acquisition of Wisk Aero, Wisk notified 306 employees that their jobs would be cut.",
+   "link": "https://finance.yahoo.com/technology/articles/air-taxi-company-wisk-aero-191252069.html?.tsrc=rss",
+   "time": "2026-12-29T19:12:52+00:00",
+   "touches": [
+    "BA"
+   ],
+   "tags": [
+    "deal"
+   ],
    "new": true
   },
   {
@@ -2900,21 +2917,6 @@
    "time": "2026-12-29T12:00:56+00:00",
    "touches": [
     "QQQ"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:f8e0a72a-508a-3b6b-9cdf-00a159a9cf0b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CSCO",
-   "title": "Can Extreme Networks' 3 Growth Engines Sustain Its FY2027 Momentum?",
-   "summary": "EXTR raises its growth outlook as larger enterprise wins, Platform ONE adoption and industry disruption fuel momentum. What's driving the opportunity?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/extreme-networks-3-growth-engines-120000651.html?.tsrc=rss",
-   "time": "2026-12-29T12:00:00+00:00",
-   "touches": [
-    "CSCO"
    ],
    "tags": [],
    "new": true
