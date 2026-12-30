@@ -1,7 +1,101 @@
 {
- "checked": "2026-12-30T22:37:45.160062+00:00",
+ "checked": "2026-12-30T23:38:07.007212+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:f839a6a6-9259-3896-a748-262f3cb9d3f4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "QQQ",
+   "title": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
+   "summary": "Investors Are Betting Big on These 5 Tech Stocks for a 2027 Comeback",
+   "link": "https://finance.yahoo.com/markets/options/articles/nvidia-microsoft-alphabet-just-got-231325292.html?.tsrc=rss",
+   "time": "2026-12-30T23:13:25+00:00",
+   "touches": [
+    "QQQ"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5d8c46dd-8291-3ac1-ab2d-28e8d72416fe",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers",
+   "summary": "OpenAI hardware chief Richard Ho told Semafor that AI-driven optimization could eventually push the company to build its own chip fabrication plants.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/open-ai-reportedly-weighs-full-vertical-integration-as-ai-reshapes-silicon-and-data-centers/cNdzLKLRaXT?.tsrc=rss",
+   "time": "2026-12-30T23:09:28+00:00",
+   "touches": [
+    "AMD"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:59a6bd70-49c6-3e7f-9b2f-0abf2aaf5ba0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Roundhill CEO Delivers Blunt Warning to Tesla Stock Investors",
+   "summary": "Tesla's $20 Billion AI Gamble Puts Stock on Track for First Loss Since 2022",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/roundhill-ceo-delivers-blunt-warning-230719712.html?.tsrc=rss",
+   "time": "2026-12-30T23:07:19+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:a0cbabfe-ef89-3dbb-a9e5-643e57905957",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "QQQ",
+   "title": "If I Only Had $100 per Month to Invest, Here's the ETF I'd Buy Without a Second Thought",
+   "summary": "Is your index fund as diversified as it looks? My pick holds the whole S&P 500 at about 0.2% per stock.",
+   "link": "https://www.fool.com/investing/2026/12/30/if-i-only-had-usd100-per-month-to-invest-here-s-the-etf-i-d-buy-without-a-second-thought/?.tsrc=rss",
+   "time": "2026-12-30T22:57:02+00:00",
+   "touches": [
+    "QQQ"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6d435d14-f2f8-3695-aa74-ecf405061ce8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "Palo Alto Networks Stock Climbs to Record High Despite Rare StoneX Downgrade",
+   "summary": "StoneX Sounds Alarm on Palo Alto Stock as Shares Smash 52-Week High",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stock-climbs-225556264.html?.tsrc=rss",
+   "time": "2026-12-30T22:55:56+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [
+    "analyst"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:7d6dfb2a-e0f1-33fa-9600-f65adc07c37c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Wall Street Just Had Its Biggest IPO Year Ever. But Two Companies Are Masking a 38% Collapse In Listings.",
+   "summary": "Despite raising a record $230.3 billion in 2026, the US IPO market is struggling to attract mid-sized companies as investors increasingly favor multibillion-dollar offerings.",
+   "link": "https://www.ibtimes.com/spacex-anthropic-drive-record-us-ipo-fundraising-3811430?.tsrc=rss",
+   "time": "2026-12-30T22:48:01+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:1b22284e-b2bd-3676-8ebb-cdc72bae3b96",
    "source": "Yahoo Finance",
@@ -70,6 +164,21 @@
    "new": true
   },
   {
+   "id": "rss:c46fcf0b-e552-3b87-9ee8-eac0c1d914be",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "LMT",
+   "title": "Lockheed Martin (LMT) Advances While Market Declines: Some Information for Investors",
+   "summary": "In the latest trading session, Lockheed Martin (LMT) closed at $634.31, marking a +1.11% move from the previous day.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-lmt-advances-while-220005846.html?.tsrc=rss",
+   "time": "2026-12-30T22:00:05+00:00",
+   "touches": [
+    "LMT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:5169de89-65e0-33d7-87a9-e4afe945564b",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -130,6 +239,21 @@
    "time": "2026-12-30T21:48:11+00:00",
    "touches": [
     "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:ddc6780a-32e7-3601-8664-8e7fdcd22e2a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CSCO",
+   "title": "Cisco Systems (CSCO) Ascends While Market Falls: Some Facts to Note",
+   "summary": "In the most recent trading session, Cisco Systems (CSCO) closed at $137.38, indicating a +1.8% shift from the previous trading day.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-ascends-while-214503946.html?.tsrc=rss",
+   "time": "2026-12-30T21:45:03+00:00",
+   "touches": [
+    "CSCO"
    ],
    "tags": [],
    "new": true
@@ -769,21 +893,6 @@
    "new": true
   },
   {
-   "id": "rss:9da2830b-97cc-3855-b05e-d73859ded73f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Update: Market Chatter: SpaceX Covertly Used Anthropic AI Models to Train Grok",
-   "summary": "(Updates with a statement from Elon Musk in the penultimate paragraph.) SpaceX (SPCX) engineers c",
-   "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-spacex-covertly-used-183512607.html?.tsrc=rss",
-   "time": "2026-12-30T18:35:12+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:b7f28f6b-2c0d-3d34-87a0-d8dfe52d5848",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -842,21 +951,6 @@
    "time": "2026-12-30T18:23:19+00:00",
    "touches": [
     "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:6dc060e3-eb9c-3a85-bb0f-e1ff057b3fff",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Texas Gov.-Elect Gina Hinojosa Will Take Office in 3 Weeks. Here's Why That's Good News for SpaceX Stock.",
-   "summary": "The changing political landscape in Texas may not be as problematic for Elon Musk's AI ambitions as investors think.",
-   "link": "https://www.fool.com/investing/2026/12/30/texas-gov-elect-gina-hinojosa-will-take-office-in-3-weeks-here-s-why-that-s-good-news-for-spacex-stock/?.tsrc=rss",
-   "time": "2026-12-30T18:20:02+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -1606,8 +1700,7 @@
    "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-leads-surprising-wall-153232546.html?.tsrc=rss",
    "time": "2026-12-30T15:32:32+00:00",
    "touches": [
-    "CSCO",
-    "PANW"
+    "CSCO"
    ],
    "tags": [],
    "new": true
@@ -1853,23 +1946,6 @@
     "SPY"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5e4043c5-d23d-3524-b366-6db2d4cd828c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "AMD Has Ripped 121% in a Year: Is It Too Late to Buy?",
-   "summary": "Key TakeawaysAMD is up 121% in a year and had made all of that gain by June, helped by Meta’s deal to deploy up to 6 gigawatts of its GPUs and a first-quarter beat. The stock has fallen 28% from its October intraday high even though AMD posted record third-quarter revenue of $13.",
-   "link": "https://www.tikr.com/blog/amd-has-ripped-121-in-a-year-is-it-too-late-to-buy?ref=yahoofinance&tlnk=yf-261230-3rw9379r&.tsrc=rss",
-   "time": "2026-12-30T14:04:52+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [
-    "deal"
-   ],
    "new": true
   },
   {
@@ -2724,8 +2800,7 @@
    "link": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in?.tsrc=rss",
    "time": "2026-12-29T17:36:11+00:00",
    "touches": [
-    "BA",
-    "CSCO"
+    "BA"
    ],
    "tags": [],
    "new": true
@@ -3223,38 +3298,6 @@
    "new": true
   },
   {
-   "id": "rss:54354c46-89d6-3854-a426-a9513b407099",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus",
-   "summary": "President Donald Trump on Monday directed targeted military strikes against Cuba",
-   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS?.tsrc=rss",
-   "time": "2026-12-29T00:19:50+00:00",
-   "touches": [
-    "QQQ"
-   ],
-   "tags": [
-    "macro"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:20ad3196-6c11-3c04-870c-a6e50f423223",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
-   "summary": "The internet really did change the world, and plenty of investors still got crushed. Steve Eisman sees the same trap in AI, and it may already be hiding inside the index funds sitting in your retirement accounts.",
-   "link": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/?.tsrc=rss",
-   "time": "2026-12-29T00:07:17+00:00",
-   "touches": [
-    "QQQ"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:33daac76-3898-3869-8036-7329cf2b93f3",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3282,53 +3325,6 @@
     "NET"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:339a1c14-f65c-3ec5-b98b-6afef2665f42",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "ETFs' $2 Trillion Year, Give or Take a Hockey Team",
-   "summary": "<p>Boring core funds took more than half of 2026's $2.16 trillion in ETF inflows, active managers captured 65% of implied fees, bond buyers shunned duration, and the referees walked off the field.</p>",
-   "link": "https://www.etf.com/sections/features/etfs-2-trillion-year-give-or-take-hockey-team?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss",
-   "time": "2026-12-28T20:35:24+00:00",
-   "touches": [
-    "QQQ"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5a2a73d4-c3f0-33b2-adb7-eb1c07e876be",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "Moving $500,000 From an S&P 500 Fund Into JEPQ at the End of 2022 Would Have Paid About $282,000 in Checks. The Cost So Far Is About $36,000",
-   "summary": "A retiree swapped his S&P 500 fund for a high-yield covered-call ETF and has banked a small fortune in monthly checks. Four years later, the real scorecard tells a different story, and the tax bill could make it worse.",
-   "link": "https://247wallst.com/personal-finance/2026/12/28/moving-500000-from-an-sp-500-fund-into-jepq-at-the-end-of-2022-would-have-paid-about-282000-in-checks-the-cost-so-far-is-about-36000/?.tsrc=rss",
-   "time": "2026-12-28T20:06:22+00:00",
-   "touches": [
-    "QQQ"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:1b78c885-6156-3854-b4a7-5d133189bc15",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "LMT",
-   "title": "3 Dividend Stocks that Crushed the S&P 500 in 2026: More Upside Ahead?",
-   "summary": "Sunoco, Lockheed Martin and Altria group shares have all considerably outpaced the broad market, while also offering hefty dividend yields and top Zacks Ranks.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/3-dividend-stocks-crushed-p-183700237.html?.tsrc=rss",
-   "time": "2026-12-28T18:37:00+00:00",
-   "touches": [
-    "LMT"
-   ],
-   "tags": [
-    "capital"
-   ],
    "new": true
   },
   {
