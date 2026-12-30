@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:32:36Z",
+ "generated_at": "2026-12-30T12:00:30Z",
  "phase": "premarket",
  "ran": [
   {
@@ -7,26 +7,9 @@
    "seconds": 0.1
   },
   {
-   "job": "daily",
-   "seconds": 143.1
-  },
-  {
    "job": "news",
-   "seconds": 49.1
-  },
-  {
-   "job": "earnings",
-   "seconds": 6.4
-  },
-  {
-   "job": "congress",
-   "seconds": 0.3
+   "seconds": 30.6
   }
  ],
- "errors": [
-  {
-   "job": "news",
-   "message": "TimeoutError: The read operation timed out"
-  }
- ]
+ "errors": []
 }
