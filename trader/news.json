@@ -1,7 +1,119 @@
 {
- "checked": "2026-12-30T15:20:37.181938+00:00",
+ "checked": "2026-12-30T15:40:14.516351+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:bd5c600a-5408-49a7-a594-f0360331e9c3",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Tesla is headed for its biggest annual stock decline since 2022",
+   "summary": "Tesla (TSLA) is slated to end 2026 on a low note, with the stock down nearly 15% year to date as of yesterday's close.",
+   "link": "https://finance.yahoo.com/technology/article/tesla-is-headed-for-its-biggest-annual-stock-decline-since-2022-153234891.html?.tsrc=rss",
+   "time": "2026-12-30T15:32:34+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e4368b44-ad40-3147-b657-229cb6190180",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "‘Why Does It Keep Doing Broke Stuff?’ Ed Zitron Asks Why Oracle, Not OpenAI, Is Buying OpenAI’s Chips",
+   "summary": "OpenAI spent more than a year developing its own artificial intelligence chip, but now it could end up renting it from Oracle (NYSE:ORCL). Broadcom (NASDAQ:AVGO), which helped OpenAI design the chip, has reportedly agreed to lend Oracle up to $15.7...",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64505296/openai-oracle-chip-financing-zitron?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "time": "2026-12-30T15:31:05+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d47b1c1c-745c-31c7-9c57-e92274b7cddb",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "Zscaler Soars 6%, Palo Alto Up 5% as FBI Probes Theft of Google’s Gemini Code",
+   "summary": "Key TakeawaysZscaler stock rose 6% today as security stocks rallied on a reported FBI probe into the theft of Google’s Gemini AI code. Palo Alto Networks and Cloudflare rose too, but Zscaler’s gain mostly tracks CrowdStrike, which is buying it with stock.",
+   "link": "https://www.tikr.com/blog/zscaler-soars-6-palo-alto-up-5-as-fbi-probes-theft-of-googles-gemini-code?ref=yahoofinance&tlnk=yf-261230-xp7r4mpv&.tsrc=rss",
+   "time": "2026-12-30T15:27:45+00:00",
+   "touches": [
+    "NET",
+    "PANW"
+   ],
+   "tags": [
+    "legal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:0b0c794d-4d82-3ae3-a79e-b717fa37cda5",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Meta Canceled 6,000 Open Roles on Top of 8,000 Layoffs as AI Replaces Hiring. That’s Great News for Meta’s Margins",
+   "summary": "Key TakeawaysMeta canceled 6,000 open roles on top of 8,000 layoffs, and its pay bill fell last quarter. Depreciation from the AI buildout is climbing, so analysts expect Meta’s operating margin to fall to 33.",
+   "link": "https://www.tikr.com/blog/meta-canceled-6000-open-roles-on-top-of-8000-layoffs-as-ai-replaces-hiring-thats-great-news-for-metas-margins?ref=yahoofinance&tlnk=yf-261230-6mcxcvx8&.tsrc=rss",
+   "time": "2026-12-30T15:21:54+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:75d9a272-09ae-450d-a9d2-4b07d3eabd75",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Alexandr Wang apologizes for 'dumb and wrong' comments. For Meta investors, his AI results speak louder.",
+   "summary": "Meta's Alexandr Wang is in the hot seat again.",
+   "link": "https://finance.yahoo.com/technology/article/alexandr-wang-apologizes-for-dumb-and-wrong-comments-for-meta-investors-his-ai-results-speak-louder-152118997.html?.tsrc=rss",
+   "time": "2026-12-30T15:21:18+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:8ab71456-3a4a-3c73-a6e5-c50781d5794b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its Entire History — and It Still Wants to Go Public.",
+   "summary": "One private company is spending at a pace that public investors have never had to price, and Oracle, NVIDIA and Broadcom are tied to the bill. A rival that already went public is showing how wide the gap has become.",
+   "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/?.tsrc=rss",
+   "time": "2026-12-30T15:19:44+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6394b8bd-3356-3b85-9cef-418264b564da",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CSCO",
+   "title": "Cisco Stock Finally Beat Its Dot-Com Peak… Sort Of",
+   "summary": "Cisco's share price has finally cleared its 2000 bubble high, yet two other yardsticks tell a humbler story. Buybacks, inflation, and a margin squeeze decide whether this comeback is real or just a trick of the numbers.",
+   "link": "https://247wallst.com/investing/2026/12/30/cisco-stock-finally-beat-its-dot-com-peak-sort-of/?.tsrc=rss",
+   "time": "2026-12-30T15:08:20+00:00",
+   "touches": [
+    "CSCO"
+   ],
+   "tags": [
+    "macro"
+   ],
+   "new": true
+  },
   {
    "id": "rss:41a77e9b-1233-4aa1-a051-f0c3fb1e5595",
    "source": "Yahoo Finance",
@@ -57,7 +169,7 @@
    "kind": "headline",
    "ticker": "SPCX",
    "title": "4 Million More Children Are Getting Free SpaceX Stock Today. Here’s What It Could Be Worth When They Turn 18.",
-   "summary": "Four million more American children are getting two shares of SpaceX (NASDAQ:SPCX) in their Trump Accounts today. Treasury Secretary Scott Bessent said another 4 million accounts had been claimed. Take a child born in 2026 whose parent claimed the account. That child now holds the $1,000 federal seed contribution plus two SpaceX shares worth about […]",
+   "summary": "Two free SpaceX shares just landed in millions more kids' accounts, but the stock may be the least important part of the story. One small family habit could matter far more by age 18, and one tax rule could catch parents off guard.",
    "link": "https://247wallst.com/personal-finance/2026/12/30/4-million-more-children-are-getting-free-spacex-stock-today-heres-what-it-could-be-worth-when-they-turn-18/?.tsrc=rss",
    "time": "2026-12-30T15:02:25+00:00",
    "touches": [
@@ -118,6 +230,21 @@
    "new": true
   },
   {
+   "id": "rss:6d1c8927-bd3d-34dc-be11-357e255e564a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Opinion: “Don’t Hesitate. It’s Go Time,” per Morgan Stanley’s Mike Wilson. Is the Dip in Nvidia and Microsoft a Gift?",
+   "summary": "Key TakeawaysMorgan Stanley’s Mike Wilson told investors to buy on Nov. 30, and the bank re-aired the call on Dec.",
+   "link": "https://www.tikr.com/blog/opinion-dont-hesitate-its-go-time-per-morgan-stanleys-mike-wilson-is-the-dip-in-nvidia-and-microsoft-a-gift?ref=yahoofinance&tlnk=yf-261230-8rv8h86w&.tsrc=rss",
+   "time": "2026-12-30T14:51:25+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:cf5fe641-88a6-30ae-b986-8871a6a68d8e",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -167,6 +294,21 @@
    "tags": [
     "earnings"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:7aa84ad7-9150-4404-8b78-893ff1b9daf0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Meta's Wang apologizes for remarks on AI, Wyoming declares state of emergency over cyberattacks",
+   "summary": "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to unpack META (META) Chief AI Officer Alexandr Wang's remarks and discuss the broader economic implications of artificial intelligence. Plus, Wyoming Governor Mark Gordon (R) declared a state of emergency on Monday after a series of cyberattacks targeted state websites, leading to the deployment of the National Guard.",
+   "link": "https://finance.yahoo.com/video/metas-wang-apologizes-for-remarks-on-ai-wyoming-declares-state-of-emergency-over-cyberattacks-144101864.html?.tsrc=rss",
+   "time": "2026-12-30T14:41:01+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -259,6 +401,23 @@
     "SPY"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:68e64951-d54f-39eb-aa00-31771ed20351",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Markets Flattish in Penultimate Trading Day of 2026",
+   "summary": "AI warnings flash from corporate insiders while bond yields creep higher, ahead of Fed minutes out later today.",
+   "link": "https://finance.yahoo.com/markets/articles/markets-flattish-penultimate-trading-day-142600889.html?.tsrc=rss",
+   "time": "2026-12-30T14:26:00+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [
+    "macro"
+   ],
    "new": true
   },
   {
@@ -366,6 +525,21 @@
    "summary": "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to discuss The Information reporting that Broadcom (AVGO) is the lender behind the $15.7 billion Oracle (ORCL) is borrowing to buy OpenAI (OPAI.PVT)-designed chips.",
    "link": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html?.tsrc=rss",
    "time": "2026-12-30T14:18:46+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:fd1dac5e-4e6b-304e-a967-1f994ea896e8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Snowflake's Product Revenues Accelerate: Can It Outpace AVGO & ORCL?",
+   "summary": "SNOW is bringing new users in through CoWork as existing customers expand their use of the AI Data Cloud and product revenue growth accelerates.",
+   "link": "https://finance.yahoo.com/technology/articles/snowflakes-product-revenues-accelerate-outpace-141800128.html?.tsrc=rss",
+   "time": "2026-12-30T14:18:00+00:00",
    "touches": [
     "AVGO"
    ],
@@ -1057,23 +1231,6 @@
    "new": true
   },
   {
-   "id": "rss:b060ec85-f626-3fca-98af-874249e0df3c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "US Equity Futures Rise Pre-Bell as Traders Await Fed December Minutes",
-   "summary": "US equity futures were edging higher pre-bell Wednesday as traders awaited the release of the Federa",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-130607148.html?.tsrc=rss",
-   "time": "2026-12-30T13:06:07+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "macro"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:27c6a917-736f-3191-8700-765275ca24d1",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1289,46 +1446,13 @@
    "id": "rss:e73a27f1-61af-3962-9228-7abe5c5cd68b",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AVGO",
+   "ticker": "CSCO",
    "title": "How Far Could Broadcom Stock Fall Next Year?",
    "summary": "Broadcom now gets most of its sales from AI chips, and on December 9 it raised its AI revenue target for fiscal 2027, the year that began in November, to $125 billion from $115 billion. How much of that arrives depends on a few big customers getting new data centers running in time, so the year ahead is hard to call for Broadcom stock. If you own it, how far could it move on you, and is that more than you signed up for.",
    "link": "https://www.trefis.com/stock/avgo/articles/640211/how-far-could-broadcom-stock-fall-next-year/2026-12-30?.tsrc=rss",
    "time": "2026-12-30T12:40:09+00:00",
    "touches": [
-    "AVGO",
     "CSCO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:25551e92-d62a-34dc-a2e4-cb1ca009c9be",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Alphabet Stock's Bigger Risk Is Spending, Not Stolen Code",
-   "summary": "When a hacker steals code from an AI company, the natural worry is that the company's lead walks out the door with it. Alphabet said on Tuesday that an attacker had copied code for two of its Gemini AI models. What was taken, though, came from versions of two widely available models, and the company says the attacker got no training data and showed no sign of reaching the models it hasn't released. We think Alphabet's real lead in AI is the money it spends every year on the computers that build",
-   "link": "https://www.trefis.com/stock/googl/articles/640224/alphabet-stock-s-bigger-risk-is-spending-not-stolen-code/2026-12-30?.tsrc=rss",
-   "time": "2026-12-30T12:35:34+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "risk"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:4956bb48-8c65-36b7-8528-efd30c1ea6ff",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Amazon Just Locked Up 20 Years of Nuclear Power. Here’s the Stock to Research Before Investing More in AMZN",
-   "summary": "Amazon just claimed every megawatt from Pennsylvania's Beaver Valley reactors, but the AI giant paying the bill and the company selling the power look very different on valuation, growth, and risk. Which one fits a retirement portfolio better?",
-   "link": "https://247wallst.com/investing/2026/12/30/amazon-just-locked-up-20-years-of-nuclear-power-heres-the-stock-to-research-before-investing-more-in-amzn/?.tsrc=rss",
-   "time": "2026-12-30T12:33:57+00:00",
-   "touches": [
-    "META"
    ],
    "tags": [],
    "new": true
@@ -1411,23 +1535,6 @@
    "new": true
   },
   {
-   "id": "rss:ed9f42d2-f280-3d15-94a5-79b751785392",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Opinion: The March Quarter Is the One to Be “So Scared About,” per Dan Niles. Nvidia’s Dip Isn’t Done",
-   "summary": "Key TakeawaysDan Niles is most worried about the March quarter, when seasonal weakness, data center limits, China restrictions and slower growth at OpenAI and Anthropic could all weigh on AI guidance. He thinks Microsoft, Amazon, Alphabet and Meta could hold up, which leaves Nvidia with the most to lose.",
-   "link": "https://www.tikr.com/blog/opinion-the-march-quarter-is-the-one-to-be-so-scared-about-per-dan-niles-nvidias-dip-isnt-done?ref=yahoofinance&tlnk=yf-261230-mpgq47fh&.tsrc=rss",
-   "time": "2026-12-30T12:20:49+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:51b3bb37-e72e-3f6c-beb6-340cd6622292",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1461,13 +1568,12 @@
    "id": "rss:e0be68e6-a99e-33e5-836d-c6400eb36864",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AVGO",
+   "ticker": "CSCO",
    "title": "These 3 Tech Giants Keep Raising Their Dividends and One Has Done It for 23 Straight Years",
    "summary": "Their yields look tiny, yet three AI-linked tech names keep boosting payouts while free cash flow covers the checks with room to spare. One of them also carries a hidden catch that makes its headline coverage look better than it is.",
    "link": "https://247wallst.com/investing/2026/12/30/these-3-tech-giants-keep-raising-their-dividends-and-one-has-done-it-for-23-straight-years/?.tsrc=rss",
    "time": "2026-12-30T12:17:27+00:00",
    "touches": [
-    "AVGO",
     "CSCO"
    ],
    "tags": [],
@@ -1566,38 +1672,6 @@
    "new": true
   },
   {
-   "id": "rss:7dc55e39-c069-3694-b5ef-4316a6f59aef",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "India Answers Elon Musk's Ambani Claim. Is SpaceX Finally Ready to Benefit?",
-   "summary": "Elon Musk's Starlink got an answer from India on its Ambani complaint, but SpaceX still has no airwaves or launch date.",
-   "link": "https://beincrypto.com/elon-musk-starlink-india-launch-delay/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "time": "2026-12-30T11:54:30+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:1246cca9-f707-3b4c-8638-50ad2e738ba7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "What Next For Astera Labs Stock After The Drop?",
-   "summary": "Astera Labs stock fell 5.3% on Tuesday, December 29, a day the S&P 500 slipped 0.3%. The earnings calendar and S&P index releases showed nothing for the company from December 26 to December 29, and it filed nothing with the SEC on December 28. Chip stocks fell broadly that day, and 29 of the 32 other companies in Astera's sub-industry with a market value of $2 billion or more closed lower.",
-   "link": "https://www.trefis.com/stock/alab/articles/640309/what-next-for-astera-labs-stock-after-the-drop/2026-12-30?.tsrc=rss",
-   "time": "2026-12-30T11:50:35+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:abc85df7-787e-37d9-8309-5aaa039102db",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1623,21 +1697,6 @@
    "time": "2026-12-30T11:39:34+00:00",
    "touches": [
     "SHOP"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5de7f1a8-2cb6-3d3f-bc48-c3ed7d967dc6",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "11 Big Funds Bought Spotify Last Quarter, While 15 Sold. Who’s Right?",
-   "summary": "Key TakeawaysOf the 482 big funds that have filed 13Fs for the quarter ended Sept. 30, 11 bought Spotify and 15 sold it.",
-   "link": "https://www.tikr.com/blog/11-big-funds-bought-spotify-last-quarter-while-15-sold-whos-right?ref=yahoofinance&tlnk=yf-261230-h3v6x8mm&.tsrc=rss",
-   "time": "2026-12-30T11:38:08+00:00",
-   "touches": [
-    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -2062,21 +2121,6 @@
    "new": true
   },
   {
-   "id": "rss:8bdade63-c340-3f95-8185-54683950cc6f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "After 167%, Palo Alto Networks' Upside Starts Small",
-   "summary": "Most people who own Palo Alto Networks see a cybersecurity stock that has already had its big year, and that's fair, since the shares returned about 167% over the past year, against about 8% for the S&P 500. What could push them meaningfully higher from here is a product that is still small. We think it is real and selling, but the price appears to assume it gets big, and Palo Alto's profit hasn't kept up with its sales.",
-   "link": "https://www.trefis.com/stock/panw/articles/639739/after-167-palo-alto-networks-upside-starts-small/2026-12-29?.tsrc=rss",
-   "time": "2026-12-29T22:23:19+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:f447e4b0-9d4b-4c8c-8870-cacba104a71d",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2374,6 +2418,23 @@
     "CSCO"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:7b3d75ee-050d-38a9-a0f6-f64cb32f78c9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SHOP",
+   "title": "Shopify stock soars thanks to AI shopping?",
+   "summary": "Shopify’s Toronto-listed shares closed at a record $257.88 on Dec. 24. Strong holiday sales and a checkout deal with Meta show why investors are taking AI shopping seriously.",
+   "link": "https://ca.finance.yahoo.com/video/shopify-stock-soars-thanks-ai-172700497.html?.tsrc=rss",
+   "time": "2026-12-29T17:27:00+00:00",
+   "touches": [
+    "SHOP"
+   ],
+   "tags": [
+    "deal"
+   ],
    "new": true
   },
   {
@@ -3008,21 +3069,6 @@
    "new": true
   },
   {
-   "id": "rss:2c0c674c-1e53-33ff-b8b7-e95f10cf1cf8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CSCO",
-   "title": "IBM Stock Is Priced For Debt, Not Decline",
-   "summary": "You might expect an old tech company like International Business Machines to trade cheaply because its business is fading, and its shares do look cheap for the cash it produces. IBM's free cash flow, the cash left after running the business and paying for equipment, came to 5.2% of its stock market value over the twelve months to September. That is more than the 4.2% for the median S&P 500 company, and if you count the debt IBM owes beyond its cash, the figure is 4.3%. Yet twelve-month free cash",
-   "link": "https://www.trefis.com/stock/ibm/articles/638944/ibm-stock-is-priced-for-debt-not-decline/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T20:30:05+00:00",
-   "touches": [
-    "CSCO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:5a2a73d4-c3f0-33b2-adb7-eb1c07e876be",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3396,21 +3442,6 @@
    "new": true
   },
   {
-   "id": "rss:a500f393-abdc-3a83-b5f9-13acd8af2c58",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SHOP",
-   "title": "Shopify (SHOP), What Is Drawing Fresh Attention To The Stock?",
-   "summary": "Shopify (NasdaqGS:SHOP) is in focus after merchants on its platform processed record holiday sales of US$18.1b over Black Friday and Cyber Monday, supported by AI tools like Shell and third party shopping agents. That holiday surge has been reflected in Shopify’s recent trading, with the share price up 26.95% over 30 days and 24.98% over 90 days, while the year to date share price return of 14.50% and a three year total shareholder return of 131.05% point to momentum that has built over a...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-drawing-fresh-attention-180609904.html?.tsrc=rss",
-   "time": "2026-12-27T18:06:09+00:00",
-   "touches": [
-    "SHOP"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:ea071512-8f47-38e9-8645-148be9869d7e",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3691,23 +3722,6 @@
     "NET"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:a37e4a34-dd74-3c77-a3ee-f29f56ffcbb5",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "ADBE",
-   "title": "Figma Stock Went From $122 to $14 in Under 17 Months",
-   "summary": "Revenue is climbing, free cash flow is positive, and analysts still see big upside. So why does the market keep punishing Figma, and what would it take for the next earnings report to change the story?",
-   "link": "https://247wallst.com/investing/2026/12/23/figma-stock-went-from-122-to-14-in-under-17-months/?.tsrc=rss",
-   "time": "2026-12-23T15:38:47+00:00",
-   "touches": [
-    "ADBE"
-   ],
-   "tags": [
-    "earnings"
-   ],
    "new": true
   }
  ],
