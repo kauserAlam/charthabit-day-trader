@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T17:28:03.418395+00:00",
+ "checked": "2026-12-30T17:35:17.567372+00:00",
  "moves": [],
  "items": [
   {
@@ -31,6 +31,23 @@
    ],
    "tags": [
     "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:26aad931-2c72-3670-9585-151b5b60bf41",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "Should You Sell Fortinet Stock As Growth Slows?",
+   "summary": "Fortinet makes the firewalls and security subscriptions that large companies use to protect their networks, and its sales are growing faster than they were a year ago, but more slowly than in the June quarter. The stock has run much further than the business, though, more than doubling over that time. For owners, the question is whether the business can keep up with the price, and the company's own forecast has growth slowing in the last three months of 2026.",
+   "link": "https://www.trefis.com/stock/ftnt/articles/640163/should-you-sell-fortinet-stock-as-growth-slows/2026-12-30?.tsrc=rss",
+   "time": "2026-12-30T17:10:05+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [
+    "earnings"
    ],
    "new": true
   },
@@ -1057,21 +1074,6 @@
    "new": true
   },
   {
-   "id": "rss:7aa84ad7-9150-4404-8b78-893ff1b9daf0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Meta's Wang apologizes for remarks on AI, Wyoming declares state of emergency over cyberattacks",
-   "summary": "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to unpack META (META) Chief AI Officer Alexandr Wang's remarks and discuss the broader economic implications of artificial intelligence. Plus, Wyoming Governor Mark Gordon (R) declared a state of emergency on Monday after a series of cyberattacks targeted state websites, leading to the deployment of the National Guard.",
-   "link": "https://finance.yahoo.com/video/metas-wang-apologizes-for-remarks-on-ai-wyoming-declares-state-of-emergency-over-cyberattacks-144101864.html?.tsrc=rss",
-   "time": "2026-12-30T14:41:01+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:5f7f836b-ca4e-3fe4-8290-227e4daf52ab",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1284,8 +1286,7 @@
    "link": "https://247wallst.com/investing/2026/12/30/you-cant-put-the-genie-back-in-the-bottle-says-dan-ives-nvidia-is-down-24-this-year-as-megaspeed-questions-linger-before-ces/?.tsrc=rss",
    "time": "2026-12-30T14:17:48+00:00",
    "touches": [
-    "AMD",
-    "AVGO"
+    "AMD"
    ],
    "tags": [],
    "new": true
@@ -1319,21 +1320,6 @@
    "time": "2026-12-30T14:15:39+00:00",
    "touches": [
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:42ea8edd-0d3e-3a25-b5d8-55bc1163d108",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Opinion: AI Will Create Companies “Bigger Than Apple, Bigger Than NVIDIA.” Today’s Giants Aren’t Guaranteed to Stay on Top",
-   "summary": "Key TakeawaysAbout a month after its IPO, Anthropic is worth about $2. 1 trillion, roughly the same as SpaceX, and only a few companies are bigger, including Apple, Nvidia, Alphabet and Amazon.",
-   "link": "https://www.tikr.com/blog/opinion-ai-will-create-companies-bigger-than-apple-bigger-than-nvidia-todays-giants-arent-guaranteed-to-stay-on-top?ref=yahoofinance&tlnk=yf-261230-xw64hxpr&.tsrc=rss",
-   "time": "2026-12-30T14:11:26+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -1385,6 +1371,21 @@
    "tags": [
     "deal"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:7d86336b-ecc7-3f2b-a22a-6f0f80c1730b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Broadcom Stock Could Have Another 50% Rally Ahead. Here’s My Price Prediction",
+   "summary": "Broadcom's AI chip revenue nearly tripled last quarter, yet Wall Street's average target still falls far short of one bold number. What would it take for the stock to close that gap in 2027, and what could derail it?",
+   "link": "https://247wallst.com/investing/2026/12/30/broadcom-stock-could-have-another-50-rally-ahead-heres-my-price-prediction/?.tsrc=rss",
+   "time": "2026-12-30T14:04:48+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -1997,23 +1998,6 @@
     "SHOP"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:2f4605e9-3cff-31b2-b694-0655ab4be01f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "Oil Prices, Fed Minutes Cap Wall Street Pre-Bell; Asia, Europe Up",
-   "summary": "Wall Street futures were mixed and muted pre-bell Wednesday as traders weighed softening oil prices",
-   "link": "https://finance.yahoo.com/economy/policy/articles/oil-prices-fed-minutes-cap-111510919.html?.tsrc=rss",
-   "time": "2026-12-30T11:15:10+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [
-    "macro"
-   ],
    "new": true
   },
   {
@@ -3779,21 +3763,6 @@
    "time": "2026-12-23T20:50:01+00:00",
    "touches": [
     "DDOG"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:17800281-35cc-4f39-a5f7-0700e423958b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NET",
-   "title": "Anthropic was 2026's biggest market mover — and it didn't have a ticker for 10 months: Chart of the Day",
-   "summary": "From the SaaSpocalypse to bitcoin's crash, these were Anthropic's four market moves of 2026.",
-   "link": "https://finance.yahoo.com/markets/article/anthropic-was-2026s-biggest-market-mover--and-it-didnt-have-a-ticker-for-10-months-chart-of-the-day-173041075.html?.tsrc=rss",
-   "time": "2026-12-23T17:30:41+00:00",
-   "touches": [
-    "NET"
    ],
    "tags": [],
    "new": true
