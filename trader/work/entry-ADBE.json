@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "ADBE",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-30",
+  "status": "triggered",
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 205.54,
+  "level": 205.44,
+  "interval": "5m",
+  "opening_range": {
+    "high": 205.44,
+    "low": 203.86,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-30T15:13:15Z",
+  "reason": "the 9:50 bar closed above the range high"
+}

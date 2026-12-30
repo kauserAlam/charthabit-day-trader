@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "ADBE",
+  "side": "buy",
+  "date": "2026-12-30",
+  "setup": "orb",
+  "entry": 205.54,
+  "entry_time": "9:55 AM",
+  "entry_bar": 4,
+  "interval": "5m",
+  "opening_range": {
+    "high": 205.44,
+    "low": 203.86,
+    "minutes": 15
+  },
+  "stop": 204.65,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 207.32,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 0.89,
+  "reward_risk": 2.0,
+  "flat_by": "15:55",
+  "stop_detail": "($205.44 + $203.86) / 2 = $204.65",
+  "created_at": "2026-12-30T15:13:15Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}
