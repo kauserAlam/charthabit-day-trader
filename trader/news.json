@@ -1,7 +1,115 @@
 {
- "checked": "2026-12-30T18:21:28.314193+00:00",
+ "checked": "2026-12-30T18:40:46.086094+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:9da2830b-97cc-3855-b05e-d73859ded73f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Update: Market Chatter: SpaceX Covertly Used Anthropic AI Models to Train Grok",
+   "summary": "(Updates with a statement from Elon Musk in the penultimate paragraph.) SpaceX (SPCX) engineers c",
+   "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-spacex-covertly-used-183512607.html?.tsrc=rss",
+   "time": "2026-12-30T18:35:12+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:b7f28f6b-2c0d-3d34-87a0-d8dfe52d5848",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CSCO",
+   "title": "Cisco Stock Hits Record High – Is More Upside Ahead in 2027?",
+   "summary": "Cisco Systems (CSCO) stock rose 2% in Tuesday’s regular trading, hitting a new all-time high. The stock is up another 1.5% in premarket trading today. The gain came as cybersecurity stocks rallied after Alphabet (GOOGL) disclosed that an unauthorized party had obtained copies of code from two Gemini AI models. Heading into 2027, analysts have a Moderate Buy consensus on CSCO stock, with an average price target of $127.75. This implies 5.3% downside from its December 29 closing price of $134.95.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-high-182900248.html?.tsrc=rss",
+   "time": "2026-12-30T18:29:00+00:00",
+   "touches": [
+    "CSCO",
+    "PANW"
+   ],
+   "tags": [
+    "analyst"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:417b21d2-3b4f-3933-b1ce-11605bb5c280",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street",
+   "summary": "Wall Street expects five tech giants to spend more on capital investments next year than the rest of the S&P 500 combined. Amazon (NASDAQ:AMZN), Alphabet (NASDAQ:GOOGL) (NASDAQ:GOOG), Microsoft (NASDAQ:MSFT), Meta Platforms (NASDAQ:META) and Oracle (NYSE:ORCL) could spend a combined $1.2...",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64513545/big-tech-sp500-spending-2027?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "time": "2026-12-30T18:23:19+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6dc060e3-eb9c-3a85-bb0f-e1ff057b3fff",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Texas Gov.-Elect Gina Hinojosa Will Take Office in 3 Weeks. Here's Why That's Good News for SpaceX Stock.",
+   "summary": "The changing political landscape in Texas may not be as problematic for Elon Musk's AI ambitions as investors think.",
+   "link": "https://www.fool.com/investing/2026/12/30/texas-gov-elect-gina-hinojosa-will-take-office-in-3-weeks-here-s-why-that-s-good-news-for-spacex-stock/?.tsrc=rss",
+   "time": "2026-12-30T18:20:02+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:cbee35d3-0ff5-3df7-aea8-aabff9249141",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
+   "summary": "Stocks keep climbing while Treasurys pay more than the S&P 500 earns. Morgan Stanley's Andrew Sheets says that gap leaves one thing standing between investors and a painful repricing, and retirees holding both assets should know what it is.",
+   "link": "https://247wallst.com/investing/2026/12/30/the-10-year-treasury-yield-is-above-5-and-morgan-stanley-has-a-warning-for-stock-investors/?.tsrc=rss",
+   "time": "2026-12-30T18:17:39+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2c308899-d32f-34fc-bd91-e19a7903d921",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX shares fall over 3% after Anthropic blocks access to AI models",
+   "summary": "SpaceX Corp (NASDAQ:SPCX) shares dropped over 3% to $149.19 on Wednesday afternoon after a report that Anthropic (NASDAQ:ANT) had blocked the company's employees from using its artificial intelligence (AI) models following allegations they were used to train Grok. The New York Times reported...",
+   "link": "https://www.proactiveinvestors.com/companies/news/1104153/spacex-shares-fall-over-3-after-anthropic-blocks-access-to-ai-models-1104153.html?.tsrc=rss",
+   "time": "2026-12-30T18:17:00+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:ae0bdcea-c37d-33ed-88e1-427575fb67ac",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Broadcom Could Lend Oracle $15.7 Billion for OpenAI's Nvidia Rival",
+   "summary": "The loan's 5.5% rate is well below the 7% to 8.65% Oracle paid on bonds in November",
+   "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-could-lend-oracle-15-181551924.html?.tsrc=rss",
+   "time": "2026-12-30T18:15:51+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:8edae846-0420-4911-b697-880b400a99d4",
    "source": "Yahoo Finance",
@@ -13,6 +121,51 @@
    "time": "2026-12-30T18:11:53+00:00",
    "touches": [
     "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:8f92298b-5100-351e-8684-f2200694f9b5",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Snap To Pay $350M, Launch In-App Protections In Teen Addiction Settlement",
+   "summary": "Snapchat has agreed to pay $350 million to 39 U.S. states and territories while enforcing new and updated in-app protections for teens, including a 90-minute daily time limit.",
+   "link": "https://www.mediapost.com/publications/article/420406/snap-to-pay-350m-launch-in-app-protections-in-te.html?.tsrc=rss",
+   "time": "2026-12-30T18:11:35+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:b97a54a3-e7d6-3b2b-813b-490d550d70c7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Oracle Eyes $15.7 Billion Broadcom Loan for OpenAI Chips",
+   "summary": "Supplier financing could help Oracle expand its AI infrastructure without putting further immediate pressure on cash reserves.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/oracle-eyes-15-7-billion-181105679.html?.tsrc=rss",
+   "time": "2026-12-30T18:11:05+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:95c6b4a9-45de-31e2-8a60-67bf625a3b3c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Did The Market Get Marvell Stock Right?",
+   "summary": "Marvell Technology stock gained about 86% in the year to Tuesday, December 29, while the S&P 500 returned about 8%. Along the way, Nvidia took a stake in Marvell in March, and on December 1 Marvell raised its sales outlook again. For that price to make sense, Marvell's sales have to keep speeding up, and its profit and cash have to keep pace.",
+   "link": "https://www.trefis.com/stock/mrvl/articles/640161/did-the-market-get-marvell-stock-right/2026-12-30?.tsrc=rss",
+   "time": "2026-12-30T18:10:04+00:00",
+   "touches": [
+    "AMD"
    ],
    "tags": [],
    "new": true
@@ -30,6 +183,39 @@
     "QQQ"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e8abeeb7-4aa7-3705-b52c-41ac269cb7ca",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "LMT",
+   "title": "Musk: All Academic Aerospace Research Is “Less Relevant to the Future” Than SpaceX’s. Does Its R&D Back Him Up?",
+   "summary": "Key TakeawaysElon Musk said on X that all the research in every academic aerospace lab on Earth would be “less relevant to the future” than SpaceX’s. SpaceX spent $3.",
+   "link": "https://www.tikr.com/blog/musk-all-academic-aerospace-research-is-less-relevant-to-the-future-than-spacexs-does-its-rd-back-him-up?ref=yahoofinance&tlnk=yf-261230-9h4wvg6x&.tsrc=rss",
+   "time": "2026-12-30T18:08:48+00:00",
+   "touches": [
+    "LMT",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2bad73b3-a83a-3d7d-a6ac-91d9fe2f77e7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "Cloudflare Doubled in 2026. Now Comes a $2.3 Billion Bill for Its Biggest AI Deal",
+   "summary": "Key TakeawaysCloudflare shares are up 100. 9% this year, far ahead of Akamai’s 43.",
+   "link": "https://www.tikr.com/blog/cloudflare-doubled-in-2026-now-comes-a-2-3-billion-bill-for-its-biggest-ai-deal?ref=yahoofinance&tlnk=yf-261230-qcccq632&.tsrc=rss",
+   "time": "2026-12-30T18:08:00+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [
+    "deal"
+   ],
    "new": true
   },
   {
@@ -97,6 +283,21 @@
    "new": true
   },
   {
+   "id": "rss:d12208ca-7ab1-3f32-bc12-6769e41e4789",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "Bill Ackman Warns of Growing AI Cybersecurity Threat",
+   "summary": "The billionaire investor wants security executives to work together against increasingly sophisticated cyberattacks.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/bill-ackman-warns-growing-ai-180240705.html?.tsrc=rss",
+   "time": "2026-12-30T18:02:40+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:bd4c6c95-1a43-3d1b-b5ea-372d7fbabedd",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -126,6 +327,23 @@
     "SPCX"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e510e7f7-d1a0-3456-b234-a76f9d56a739",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Opinion: The Chip Slice of S&P Earnings “Is Overstated” as AI Data Centers Get Pushed Out. Nvidia Holders Should Brace",
+   "summary": "Key TakeawaysScott Krohner said on CNBC’s Closing Bell that earnings expectations for chip companies tied to AI capex are overstated, and he expects downward revisions as AI data centers keep getting pushed out. Analysts expect Nvidia’s normalized EPS to rise 72% in the year ending January 2028, Broadcom’s to rise 69% in fiscal 2027 and Micron’s to more than double.",
+   "link": "https://www.tikr.com/blog/opinion-the-chip-slice-of-sp-earnings-is-overstated-as-ai-data-centers-get-pushed-out-nvidia-holders-should-brace?ref=yahoofinance&tlnk=yf-261230-mvxr7v4r&.tsrc=rss",
+   "time": "2026-12-30T17:51:00+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [
+    "earnings"
+   ],
    "new": true
   },
   {
@@ -666,8 +884,8 @@
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "SPCX",
-   "title": "SpaceX shares fall after report it used Anthropic’s AI to train Grok",
-   "summary": "Investing.com -- Shares of SpaceX fell more than 3% on Wednesday after the New York Times reported that Anthropic had blocked the company from using its artificial intelligence models, following allegations that SpaceX engineers used them to train its Grok chatbot.",
+   "title": "Musk denies Anthropic blocked SpaceX and Tesla, calls relationship \"very good\"",
+   "summary": "Shares of SpaceX fell more than 2.9% on Wednesday after the New York Times reported that Anthropic had blocked the company from using its artificial intelligence models, following allegations that SpaceX engineers used them to train its Grok chatbot.",
    "link": "https://finance.yahoo.com/technology/ai/articles/spacex-shares-fall-report-used-162321952.html?.tsrc=rss",
    "time": "2026-12-30T16:23:21+00:00",
    "touches": [
@@ -705,21 +923,6 @@
    "touches": [
     "AMD",
     "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e1598a69-7aed-3238-a1c4-1994dc5d7722",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Jim Cramer Said to Dump Nvidia for SpaceX. Nvidia Is Up 14% Since, SPCX 5%",
-   "summary": "Jim Cramer wants investors to walk away from two of the market's hottest chip names and bet on a rocket company for the next decade. The executives running those chipmakers tell a very different story, and their numbers are hard to ignore.",
-   "link": "https://247wallst.com/investing/2026/12/30/jim-cramer-said-to-dump-nvidia-for-spacex-nvidia-is-up-14-since-spcx-5/?.tsrc=rss",
-   "time": "2026-12-30T16:17:04+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -963,21 +1166,6 @@
    "new": true
   },
   {
-   "id": "rss:bd5c600a-5408-49a7-a594-f0360331e9c3",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Tesla is headed for its biggest annual stock decline since 2022",
-   "summary": "Tesla (TSLA) is slated to end 2026 on a low note, with the stock down nearly 15% year to date as of yesterday's close.",
-   "link": "https://finance.yahoo.com/technology/article/tesla-is-headed-for-its-biggest-annual-stock-decline-since-2022-153234891.html?.tsrc=rss",
-   "time": "2026-12-30T15:32:34+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:c8be7528-1ce4-3b07-ac6a-5fb8bf893022",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1089,38 +1277,6 @@
    "new": true
   },
   {
-   "id": "rss:0b0c794d-4d82-3ae3-a79e-b717fa37cda5",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Meta Canceled 6,000 Open Roles on Top of 8,000 Layoffs as AI Replaces Hiring. That’s Great News for Meta’s Margins",
-   "summary": "Key TakeawaysMeta canceled 6,000 open roles on top of 8,000 layoffs, and its pay bill fell last quarter. Depreciation from the AI buildout is climbing, so analysts expect Meta’s operating margin to fall to 33.",
-   "link": "https://www.tikr.com/blog/meta-canceled-6000-open-roles-on-top-of-8000-layoffs-as-ai-replaces-hiring-thats-great-news-for-metas-margins?ref=yahoofinance&tlnk=yf-261230-6mcxcvx8&.tsrc=rss",
-   "time": "2026-12-30T15:21:54+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:75d9a272-09ae-450d-a9d2-4b07d3eabd75",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Alexandr Wang apologizes for 'dumb and wrong' comments. For Meta investors, his AI results speak louder.",
-   "summary": "Meta's Alexandr Wang is in the hot seat again.",
-   "link": "https://finance.yahoo.com/technology/article/alexandr-wang-apologizes-for-dumb-and-wrong-comments-for-meta-investors-his-ai-results-speak-louder-152118997.html?.tsrc=rss",
-   "time": "2026-12-30T15:21:18+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:8ab71456-3a4a-3c73-a6e5-c50781d5794b",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1150,21 +1306,6 @@
    "tags": [
     "macro"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:41a77e9b-1233-4aa1-a051-f0c3fb1e5595",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Elon Musk's golden rule that he wants SpaceX, Tesla employees to follow",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi breaks down Elon Musk's one major rule he lays out for employees to follow: \"work on whatever the limiting factor is\" for any kind of problem.",
-   "link": "https://finance.yahoo.com/video/elon-musks-golden-rule-that-he-wants-spacex-tesla-employees-to-follow-150806293.html?.tsrc=rss",
-   "time": "2026-12-30T15:08:06+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1304,21 +1445,6 @@
    "new": true
   },
   {
-   "id": "rss:18c35b53-73bd-3a6c-94fd-926a43be6d35",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Nvidia “Has Been Losing Market Share,” per Dan Niles. Evercore Sees Its Share Above 65% in 2028. Who’s Right?",
-   "summary": "Key TakeawaysDan Niles says Nvidia (NVDA:NASDAQ) has been losing market share for about a year as hyperscalers design their own chips, and he isn’t interested in the stock. Evercore expects custom chips to win more units but sees Nvidia keeping more than 65% of AI chip revenue by the end of 2028.",
-   "link": "https://www.tikr.com/blog/nvidia-market-share-dan-niles-vs-evercore?ref=yahoofinance&tlnk=yf-261230-396vq2g4&.tsrc=rss",
-   "time": "2026-12-30T14:37:49+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:774df219-ebbb-369d-9380-bc40da2a1171",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1346,23 +1472,6 @@
     "BA"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:c019ddcc-7b33-36d9-a029-7f2cbadfef89",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "How Does Qualcomm Stock Do In A Market Crash?",
-   "summary": "Most people who own Qualcomm see it as a solid company to hold through a crash. It has raised its dividend nine times since early 2017 without a cut. But in the market crashes of 2000 and early 2025, Qualcomm fell further than the market, and today it sits about 35% below its May high. If you plan to retire soon and live on this money, a good stock can still be the wrong place for money you need in the next few years.",
-   "link": "https://www.trefis.com/stock/qcom/articles/640340/how-does-qualcomm-stock-do-in-a-market-crash/2026-12-30?.tsrc=rss",
-   "time": "2026-12-30T14:25:23+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "capital"
-   ],
    "new": true
   },
   {
@@ -1397,21 +1506,6 @@
    "tags": [
     "people"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:d0b4173f-846f-336e-95c0-1784936ad27f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Sandisk Stock Carries More Memory-Price Risk Than Micron",
-   "summary": "If you're deciding between Sandisk and Micron Technology after this year's slide, Sandisk probably looks like the bargain. It has lost about 70% from its June high, while Micron is down about 41%. The gap fits the two businesses, though. Sandisk makes flash memory, the kind Micron's own chief executive says gets hit harder when demand weakens. In its most recent soft spell, Sandisk's profit margin dropped fast while Micron's barely moved. We think much of Sandisk's deeper fall is the market char",
-   "link": "https://www.trefis.com/stock/mu/articles/640328/sandisk-stock-carries-more-memory-price-risk-than-micron/2026-12-30?.tsrc=rss",
-   "time": "2026-12-30T14:20:18+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1822,8 +1916,7 @@
    "time": "2026-12-30T12:56:45+00:00",
    "touches": [
     "CSCO",
-    "NET",
-    "PANW"
+    "NET"
    ],
    "tags": [
     "deal"
@@ -1845,21 +1938,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:245bcb83-78f9-32ba-9bf8-f6b34ced94dd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "4 cybersecurity stocks to buy in the sector’s new golden age",
-   "summary": "Investing.com -- Bank of America named its preferred cybersecurity stocks in a new note to clients, saying artificial intelligence is ushering in a new golden age for the sector.",
-   "link": "https://finance.yahoo.com/technology/articles/4-cybersecurity-stocks-buy-sector-125207861.html?.tsrc=rss",
-   "time": "2026-12-30T12:52:07+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2156,21 +2234,6 @@
    "new": true
   },
   {
-   "id": "rss:aa6b31e6-67bd-3a4d-9407-f94a6a494f76",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Prediction: A $1,000 Investment in AMD Stock Will Be Worth This Much in 5 Years",
-   "summary": "AMD is primed for a big jump over the next five years, even in a conservative scenario.",
-   "link": "https://www.fool.com/investing/2026/12/30/prediction-a-usd1-000-investment-in-amd-stock-will-be-worth-this-much-in-5-years/?.tsrc=rss",
-   "time": "2026-12-30T10:26:01+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:f4d61ec3-1f60-3ea5-92d1-e4cb43d10870",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2271,21 +2334,6 @@
    "time": "2026-12-30T04:40:59+00:00",
    "touches": [
     "QQQ"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:6b792133-fddd-3d61-9912-46ba60bee144",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Jim Cramer Sees Weeks of ‘Purgatory’ for Stocks After Death Cross Hits S&P 500 and Dow",
-   "summary": "CNBC host Jim Cramer said investors face more than a month of limbo for some “terrific” stocks after the S&P 500 and Dow Jones Industrial Average flashed a death cross, as top tech CEOs are set to face congressional hearings next year. Warns of ‘Purgatory’ After Death Cross In a post on X Tuesday, Cramer said the “death cross alert is back” and warned investors to expect an “endless jeremiad” of bearish commentary. With Congressional hearings on AI safety also coming, the ‘Mad Money’ host said t",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-sees-weeks-purgatory-033136820.html?.tsrc=rss",
-   "time": "2026-12-30T03:31:36+00:00",
-   "touches": [
-    "SPY"
    ],
    "tags": [],
    "new": true
@@ -2880,21 +2928,6 @@
    "new": true
   },
   {
-   "id": "rss:7628b27f-b07c-3662-9698-462810916f91",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CSCO",
-   "title": "Cisco Stock's Risk Is Hiding In Its Product Margin",
-   "summary": "The case for owning Cisco Systems stock usually starts with the AI networking gear it sells to the biggest cloud companies. That gear is mostly hardware, and hardware earns Cisco less. Its margin on the products it sells, the share of each sales dollar left after the cost of making them, fell three and a half percentage points from a year earlier in the quarter that ended in October. With the stock priced higher against its sales than at any quarter end in ten years, that slipping margin is the",
-   "link": "https://www.trefis.com/stock/csco/articles/639768/cisco-stock-s-risk-is-hiding-in-its-product-margin/2026-12-29?.tsrc=rss",
-   "time": "2026-12-29T13:00:19+00:00",
-   "touches": [
-    "CSCO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:53851c16-f6f3-31f2-aafe-f9deb567bcdf",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3278,21 +3311,6 @@
    "summary": "U.S. jets bombed a port in Havana early on Monday, and you may be tempted to buy defense stocks such as Lockheed Martin. Be careful. We checked the last seven major U.S. strikes on a foreign government, from Libya in 2011 to the Iran war this February. A month later, defense stocks were lower than before the strike in four of those seven cases.",
    "link": "https://www.trefis.com/stock/lmt/articles/639220/should-you-buy-defense-stocks-on-cuba-they-were-lower-a-month-after-4-of-7-past-strikes/2026-12-28?.tsrc=rss",
    "time": "2026-12-28T17:55:25+00:00",
-   "touches": [
-    "LMT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:2e516e15-9075-3d43-9d77-d36fc9a86a5e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "LMT",
-   "title": "US Attacks Cuba: 5 Things Investors Must Know",
-   "summary": "The United States bombed a military site in Havana early on Monday. Here are five things to know if you own stocks, or live on your savings. The short version is to stay calm and watch oil.",
-   "link": "https://www.trefis.com/stock/rcl/articles/638817/us-attacks-cuba-5-things-investors-must-know/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T17:55:24+00:00",
    "touches": [
     "LMT"
    ],
