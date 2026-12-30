@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "DDOG",
+  "side": "buy",
+  "date": "2026-12-30",
+  "setup": "orb",
+  "entry": 204.2,
+  "entry_time": "9:50 AM",
+  "entry_bar": 3,
+  "interval": "5m",
+  "opening_range": {
+    "high": 201.27,
+    "low": 197.06,
+    "minutes": 15
+  },
+  "stop": 199.16,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 214.28,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 5.04,
+  "reward_risk": 2.0,
+  "flat_by": "15:55",
+  "stop_detail": "($201.27 + $197.06) / 2 = $199.165, rounded down",
+  "created_at": "2026-12-30T14:57:44Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}

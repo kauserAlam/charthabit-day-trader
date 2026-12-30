@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "LMT",
+  "side": "buy",
+  "date": "2026-12-30",
+  "setup": "orb",
+  "entry": 633.36,
+  "entry_time": "9:50 AM",
+  "entry_bar": 3,
+  "interval": "5m",
+  "opening_range": {
+    "high": 632.61,
+    "low": 625.39,
+    "minutes": 15
+  },
+  "stop": 629.0,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 642.08,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 4.36,
+  "reward_risk": 2.0,
+  "flat_by": "15:55",
+  "stop_detail": "($632.61 + $625.39) / 2 = $629",
+  "created_at": "2026-12-30T14:57:45Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}

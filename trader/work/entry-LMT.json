@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "LMT",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-30",
+  "status": "triggered",
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 633.36,
+  "level": 632.61,
+  "interval": "5m",
+  "opening_range": {
+    "high": 632.61,
+    "low": 625.39,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-30T14:57:45Z",
+  "reason": "the 9:45 bar closed above the range high"
+}
