@@ -1,7 +1,311 @@
 {
- "checked": "2026-12-30T21:09:41.701627+00:00",
+ "checked": "2026-12-30T22:37:45.160062+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:1b22284e-b2bd-3676-8ebb-cdc72bae3b96",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "StoneX Downgrades Palo Alto Networks Stock and Drops Its $400 Target",
+   "summary": "The firm moved to Hold over valuation, yet the shares rose 5.21% as security companies rallied for a second day.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stonex-downgrades-palo-alto-networks-221524542.html?.tsrc=rss",
+   "time": "2026-12-30T22:15:24+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [
+    "analyst"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:ee7a68d1-8f1b-37c7-a430-778d3e221a3c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Oracle Could Borrow $15.7 Billion at 5.5% for OpenAI's Chips",
+   "summary": "Oracle's quarterly report describes the supplier loan, and none of it had been used by November 30.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/oracle-could-borrow-15-7-220739716.html?.tsrc=rss",
+   "time": "2026-12-30T22:07:39+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f5e379a5-f532-4d7e-9444-cfe5571f866f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+   "summary": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill.",
+   "link": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html?.tsrc=rss",
+   "time": "2026-12-30T22:05:00+00:00",
+   "touches": [
+    "AMD",
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:eb1816e2-10ba-456a-846c-e1d3a7690597",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "OpenAI's chip bet could change its IPO story",
+   "summary": "Google (GOOG) showed with Gemini 4 Neon how custom silicon can deliver an edge on cost and pricing, and now OpenAI (OPAI.PVT) wants the same with Jalapeño. Deirdre Bosa argues the chip may not fix OpenAI's (OPAI.PVT) losses before an IPO, but it could change the narrative. Daniel Newman, CEO of The Futurum Group, joins to discuss the chip race and the Big Tech balance sheets behind it.",
+   "link": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html?.tsrc=rss",
+   "time": "2026-12-30T22:03:55+00:00",
+   "touches": [
+    "AMD",
+    "AVGO",
+    "SPCX"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:5169de89-65e0-33d7-87a9-e4afe945564b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CSCO",
+   "title": "You Haven't Missed Cisco, But The Bar Is High",
+   "summary": "If you have watched Cisco Systems stock this year, it probably feels like you missed it. The shares have returned about 27% over the past three months, dividends included, and on Tuesday they closed at their highest price of the past year. The business behind that run is real, but this price pays for Cisco to beat its own forecast, so its next report decides whether you are late.",
+   "link": "https://www.trefis.com/stock/csco/articles/640297/you-haven-t-missed-cisco-but-the-bar-is-high/2026-12-30?.tsrc=rss",
+   "time": "2026-12-30T21:55:48+00:00",
+   "touches": [
+    "CSCO",
+    "PANW"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:3bdc07eb-e0eb-3dd4-a66c-39312698bda9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "Cloudflare Stock Rises 7.7%. A $7.9 Billion AI Contract Matters More",
+   "summary": "The shares gained with other security companies, but a December agreement could add over $1 billion of yearly revenue.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-stock-rises-7-7-215112321.html?.tsrc=rss",
+   "time": "2026-12-30T21:51:12+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:162b566f-8bfd-3bc5-97ac-7d6c6f3104bd",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Oracle Is “Done With the Capital Raising” for Four Years, per Jim Lebenthal. That Takes Away the Bears’ Favorite Argument",
+   "summary": "Key TakeawaysOracle Corporation (ORCL) says its $20 billion capital raise completes funding for its planned investment cycle through fiscal 2030, excluding debt refinancing. Broadcom (AVGO) reportedly agreed to lend Oracle up to $15.",
+   "link": "https://www.tikr.com/blog/oracle-is-done-with-the-capital-raising-for-four-years-per-jim-lebenthal-that-takes-away-the-bears-favorite-argument?ref=yahoofinance&tlnk=yf-261230-6f2g7x8m&.tsrc=rss",
+   "time": "2026-12-30T21:50:36+00:00",
+   "touches": [
+    "AMD",
+    "AVGO",
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:993c1337-d468-3de9-92e0-0eea14dd7647",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX Falls 2% on Report It Trained Grok on Claude: Musk Slams “Half-Truths and Outright Lies”",
+   "summary": "Key TakeawaysSpaceX stock fell 2% after The New York Times reported its engineers used Anthropic’s Claude to help train Grok until Anthropic cut off access at SpaceX. Elon Musk disputed the report and said his other company signed a long-term agreement with Anthropic last week.",
+   "link": "https://www.tikr.com/blog/spacex-falls-2-on-report-it-trained-grok-on-claude-musk-slams-half-truths-and-outright-lies?ref=yahoofinance&tlnk=yf-261230-j9wcjm9j&.tsrc=rss",
+   "time": "2026-12-30T21:48:11+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9dc64c61-09a3-3bb4-9cb5-6615c29d2d9e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "6th Palm Beach CorpGov Forum: Complete 15 Panel Coverage",
+   "summary": "CorpGov is pleased to share full coverage of the sixth annual Palm Beach CorpGov Forum, which took place on Nov. 4-5, 2026, at the Palm Beach Lake Pavilion and The Cove Club, along with a reception at Cucina Palm Beach. The Forum featured a VC-focused keynote panel on Wednesday evening and a full day of panels on […]",
+   "link": "https://finance.yahoo.com/technology/ai/articles/6th-palm-beach-corpgov-forum-214209238.html?.tsrc=rss",
+   "time": "2026-12-30T21:42:09+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:46e5cc05-a2c7-3d8b-aac2-6b5e500c0498",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "A “Shortage of DSP Chips” Is Credo’s Opening Against Marvell’s Estimated 60% to 70% Share",
+   "summary": "Key TakeawaysCredo Technology (CRDO) has an opening as shortages squeeze a high-end optical DSP market where Marvell Technology (MRVL) holds an estimated 60% to 70% share. Broadcom (AVGO) accounts for another 20% to 30% of the market, while Applied Optoelectronics (AAOI) has qualified two 1.",
+   "link": "https://www.tikr.com/blog/a-shortage-of-dsp-chips-is-credos-opening-against-marvells-estimated-60-to-70-share?ref=yahoofinance&tlnk=yf-261230-w9c656fg&.tsrc=rss",
+   "time": "2026-12-30T21:36:38+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:a08c847f-34be-3b0a-a387-c9d276435b13",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Musk Says Grok 4.8 Beats Neon on “Several Benchmarks.” Alphabet’s AI Lead Looks Thinner Than It Did",
+   "summary": "Key TakeawaysElon Musk says SpaceX’s Grok 4. 8 is beating Google’s Gemini Neon on several benchmarks, and a beta is due shortly after Christmas.",
+   "link": "https://www.tikr.com/blog/musk-says-grok-4-8-beats-neon-on-several-benchmarks-alphabets-ai-lead-looks-thinner-than-it-did?ref=yahoofinance&tlnk=yf-261230-r25h6q5m&.tsrc=rss",
+   "time": "2026-12-30T21:36:30+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:bf6b31a0-0671-3255-b2d0-a2d584edd71d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now",
+   "summary": "Nvidia stands to profit from a $250 billion chip order, but the bigger winner may be the customer placing it.",
+   "link": "https://www.fool.com/investing/2026/12/30/nvidia-vs-spacex-heres-the-better-artificial-intelligence-ai-stock-to-buy-with-1000-right-now/?.tsrc=rss",
+   "time": "2026-12-30T21:35:01+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:db2effd1-a102-3488-8bfd-bcd7bf245b51",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Why Broadcom’s $15.7B AI Loan Deserves a Closer Look",
+   "summary": "Most people who own Broadcom picture its AI chip business simply. A big tech company orders custom chips, Broadcom ships them, and the cash comes in. Broadcom's own annual report complicates that picture. It says that in October the company agreed to lend a customer up to $15.7 billion so that customer could buy its AI racks. Broadcom can afford that loan, but its books already show sales running ahead of the cash that pays for them, and that gap is what an owner should watch now.",
+   "link": "https://www.trefis.com/stock/avgo/articles/640270/broadcom-sells-ai-chips-faster-than-buyers-pay/2026-12-30?.tsrc=rss",
+   "time": "2026-12-30T21:33:00+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5f533ee9-7677-3e5a-bc6d-927f0df467a5",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
+   "summary": "Baidu's balance sheet says the market is paying nothing for its search engine, cloud business, and robotaxis. So why does the stock keep sinking, and what could keep that cash out of shareholders' hands?",
+   "link": "https://247wallst.com/investing/2026/12/30/baidu-stock-trades-for-less-than-its-net-cash-and-investments-buy-the-dip/?.tsrc=rss",
+   "time": "2026-12-30T21:32:35+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:30739543-eee0-3d8f-8ca2-dda6b9f723ff",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
+   "summary": "US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead. The Nasdaq 100 Index and the S&P 500 Index closed down 0.7% and 0.8%, respectively. The Philadelphia Semiconductor Index, known as the SOX, dipped 1.5%. SpaceX retreated 2.3% after the New York Times reported engineers at the company covertly used Anthropic PBC's artificial intelligence models to train its Grok chatbot, pushing Anthropic to cut off access. Meta dropped 2.3% after Alexandr Wang, one of Mark Zuckerberg's highest-profile hires, apologized for remarks he made disparaging human intelligence.",
+   "link": "https://finance.yahoo.com/video/us-stocks-fall-third-day-212436391.html?.tsrc=rss",
+   "time": "2026-12-30T21:24:36+00:00",
+   "touches": [
+    "META",
+    "SPCX"
+   ],
+   "tags": [
+    "macro"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:14e2efbc-28df-3dc9-9082-9fc785a47978",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Snap Soars 6% on Landmark Teen Safety Settlement of Up to $500 Million: “An Important Step Forward”",
+   "summary": "Key TakeawaysSnap shares jumped 6% after it agreed to pay about $350 million over eight years, or about $500 million if every state joins, to settle teen-safety claims. That’s small next to Meta’s August deal of up to $18.",
+   "link": "https://www.tikr.com/blog/snap-soars-6-on-landmark-teen-safety-settlement-of-up-to-500-million-an-important-step-forward?ref=yahoofinance&tlnk=yf-261230-3657p8m2&.tsrc=rss",
+   "time": "2026-12-30T21:21:14+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:3891093e-6166-4c5d-986c-392da451f635",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "The AI race is becoming a custom chip race",
+   "summary": "Deirdre Bosa opens up her show, \"Deirdre Bosa Live,\" with a look at why custom artificial intelligence (AI) chips are becoming just as important as the models they power. Bosa highlights Google's (GOOG, GOOGL) Gemini 4 Neon and the moves Oracle (ORCL) and OpenAI (OPAI.PVT) are making to develop their own chips, examining how custom silicon is becoming a critical competitive advantage in the AI race.",
+   "link": "https://finance.yahoo.com/video/the-ai-race-is-becoming-a-custom-chip-race-211552261.html?.tsrc=rss",
+   "time": "2026-12-30T21:15:52+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d0f2c761-804d-31dd-bfb7-6248daefa32b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Super Micro's Backlog Waits on Customer Build-Outs",
+   "summary": "When an AI server maker's stock drops hard, the easy guess is that demand for its servers is fading. Super Micro Computer stock lost about 36% over the past three months, against a drop of about 4% for the S&P 500. Yet on November 3 the company raised its sales target for its fiscal year, and management said demand is not what limits it. Super Micro's upside sits mostly in orders it has already taken, waiting on its customers' data centers.",
+   "link": "https://www.trefis.com/stock/smci/articles/640185/super-micro-stock-demand-isn-t-what-holds-it-back/2026-12-30?.tsrc=rss",
+   "time": "2026-12-30T21:04:24+00:00",
+   "touches": [
+    "AMD"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6b8ed25c-6f06-305f-a173-d8e8681df4f7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "Why Cybersecurity Stocks Okta, CrowdStrike and Palo Alto Are Climbing Wednesday, and What Wall Street Sees Next",
+   "summary": "Even Google got hacked over Christmas, and cybersecurity stocks are rising in response. The company said Tuesday that an attacker had stolen code from two of its Gemini AI models. On Wednesday, British industrial supplier RS Group warned that a separate cyber incident would hurt its sales and profit. Okta (NASDAQ:OKTA), CrowdStrike (NASDAQ:CRWD) and Palo Alto Networks (NASDAQ:PANW) are among the stocks moving higher. Okta is up about 4% in premarket trading, while CrowdStrike and Palo Alto are e",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-cybersecurity-stocks-okta-crowdstrike-210418879.html?.tsrc=rss",
+   "time": "2026-12-30T21:04:18+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [
+    "risk"
+   ],
+   "new": true
+  },
   {
    "id": "rss:913102d5-22d1-36ee-8497-d6af8d63ac29",
    "source": "Yahoo Finance",
@@ -590,21 +894,6 @@
    "new": true
   },
   {
-   "id": "rss:2c308899-d32f-34fc-bd91-e19a7903d921",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX shares fall over 3% after Anthropic blocks access to AI models",
-   "summary": "SpaceX Corp (NASDAQ:SPCX) shares dropped over 3% to $149.19 on Wednesday afternoon after a report that Anthropic (NASDAQ:ANT) had blocked the company's employees from using its artificial intelligence (AI) models following allegations they were used to train Grok. The New York Times reported...",
-   "link": "https://www.proactiveinvestors.com/companies/news/1104153/spacex-shares-fall-over-3-after-anthropic-blocks-access-to-ai-models-1104153.html?.tsrc=rss",
-   "time": "2026-12-30T18:17:00+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:ae0bdcea-c37d-33ed-88e1-427575fb67ac",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -704,8 +993,7 @@
    "link": "https://www.tikr.com/blog/musk-all-academic-aerospace-research-is-less-relevant-to-the-future-than-spacexs-does-its-rd-back-him-up?ref=yahoofinance&tlnk=yf-261230-9h4wvg6x&.tsrc=rss",
    "time": "2026-12-30T18:08:48+00:00",
    "touches": [
-    "LMT",
-    "SPCX"
+    "LMT"
    ],
    "tags": [],
    "new": true
@@ -741,23 +1029,6 @@
    ],
    "tags": [
     "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:f87f0654-44d3-37d3-8185-501d8bd6b028",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "What Is SpaceX (SPCX) Planning With Its Lunarlink Moon Internet FCC Filing?",
-   "summary": "Space Exploration Technologies (NasdaqGS:SPCX) has applied to the FCC for approval of a new Lunarlink satellite internet network serving the Moon. The proposed Lunarlink system is intended to provide high speed connectivity to lunar surface assets and spacecraft traveling between Earth and the Moon. SpaceX plans to use Lunarlink as communications infrastructure for both government programs and commercial lunar missions as demand for cislunar services develops. The Lunarlink FCC filing, which...",
-   "link": "https://finance.yahoo.com/technology/articles/spacex-spcx-planning-lunarlink-moon-180722040.html?.tsrc=rss",
-   "time": "2026-12-30T18:07:22+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "regulatory"
    ],
    "new": true
   },
@@ -832,27 +1103,9 @@
    "time": "2026-12-30T17:52:32+00:00",
    "touches": [
     "AMD",
-    "AVGO",
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e510e7f7-d1a0-3456-b234-a76f9d56a739",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Opinion: The Chip Slice of S&P Earnings “Is Overstated” as AI Data Centers Get Pushed Out. Nvidia Holders Should Brace",
-   "summary": "Key TakeawaysScott Krohner said on CNBC’s Closing Bell that earnings expectations for chip companies tied to AI capex are overstated, and he expects downward revisions as AI data centers keep getting pushed out. Analysts expect Nvidia’s normalized EPS to rise 72% in the year ending January 2028, Broadcom’s to rise 69% in fiscal 2027 and Micron’s to more than double.",
-   "link": "https://www.tikr.com/blog/opinion-the-chip-slice-of-sp-earnings-is-overstated-as-ai-data-centers-get-pushed-out-nvidia-holders-should-brace?ref=yahoofinance&tlnk=yf-261230-mvxr7v4r&.tsrc=rss",
-   "time": "2026-12-30T17:51:00+00:00",
-   "touches": [
     "AVGO"
    ],
-   "tags": [
-    "earnings"
-   ],
+   "tags": [],
    "new": true
   },
   {
@@ -866,21 +1119,6 @@
    "time": "2026-12-30T17:50:00+00:00",
    "touches": [
     "DDOG"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5f8f81a7-c966-3ebf-87d9-a59a4c27cf84",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
-   "summary": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
-   "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok?.tsrc=rss",
-   "time": "2026-12-30T17:46:32+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -976,23 +1214,6 @@
    "new": true
   },
   {
-   "id": "rss:f6a22903-d767-3e36-87e4-3cfb3e63531e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Broadcom-Oracle Chip Financing Deal May Add Pressure on Nvidia, Wedbush Says",
-   "summary": "Broadcom's (AVGO) reported agreement to finance an Oracle (ORCL) data center project for OpenAI coul",
-   "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-oracle-chip-financing-deal-171117014.html?.tsrc=rss",
-   "time": "2026-12-30T17:11:17+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "deal"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:26aad931-2c72-3670-9585-151b5b60bf41",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1010,23 +1231,6 @@
    "new": true
   },
   {
-   "id": "rss:ecffaaae-e36f-3afe-8e95-e81366ac41cf",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Why Oracle's New Chip Loan Could Point Some Investors To ETFs",
-   "summary": "You can own Oracle directly or hold it through a fund that owns Oracle alongside many other businesses. Owning a single stock means you feel that company’s specific issues more sharply, such as Simply Wall St’s flags on its high level of debt or its dividend not being well covered by free cash flows. A fund that includes Oracle spreads how much those risks can move your portfolio, and it also softens the full impact if things go well. The fresh twist is Oracle’s proposed plan to borrow up to...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-oracles-chip-loan-could-170943063.html?.tsrc=rss",
-   "time": "2026-12-30T17:09:43+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "capital"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:992aa6d7-f986-3dc8-975a-67abc073a394",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1039,23 +1243,6 @@
     "SHOP"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:61101262-30d8-3f01-a127-0867c47c331e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Nvidia, Micron or Broadcom: Where Would $1,000 Go the Furthest?",
-   "summary": "One AI chip giant has sunk while its rivals have soared, and our price target model rates all three a buy at the same confidence. The real split shows up in how far a $1,000 bet could stretch.",
-   "link": "https://247wallst.com/investing/2026/12/30/nvidia-micron-or-broadcom-where-would-1000-go-the-furthest/?.tsrc=rss",
-   "time": "2026-12-30T17:03:10+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "analyst"
-   ],
    "new": true
   },
   {
@@ -1088,21 +1275,6 @@
    "tags": [
     "capital"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:7e67cf8e-ada2-30db-9881-db6802118138",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Companies Have Shifted to “Token Minimization” on AI Bills, per Dan Niles. That’s Bad News for Nvidia and Anthropic",
-   "summary": "Key TakeawaysTech investor Dan Niles says AI users have gone from maximizing their token use to minimizing it, as companies set their 2027 budgets. That’s bad news for Nvidia and Anthropic.",
-   "link": "https://www.tikr.com/blog/companies-have-shifted-to-token-minimization-on-ai-bills-per-dan-niles-thats-bad-news-for-nvidia-and-anthropic?ref=yahoofinance&tlnk=yf-261230-qq4368q4&.tsrc=rss",
-   "time": "2026-12-30T16:52:30+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1170,21 +1342,6 @@
    "new": true
   },
   {
-   "id": "rss:3545017c-a55e-3b5d-8109-7d8487098ad7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Top Midday Stories: SpaceX Covertly Used Anthropic AI Models to Train Grok; Oracle Arranges to Borrow $15.7 Billion to Buy OpenAI Chips",
-   "summary": "All three major US stock indexes were down in late-morning trading Wednesday, as investors look ahea",
-   "link": "https://finance.yahoo.com/technology/ai/articles/top-midday-stories-spacex-covertly-163422215.html?.tsrc=rss",
-   "time": "2026-12-30T16:34:22+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:bff32b4a-ba82-30d8-8462-d06978e73884",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1227,21 +1384,6 @@
    "time": "2026-12-30T16:28:51+00:00",
    "touches": [
     "AMD"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:dc299a86-ef29-33fc-ba4f-9aecfebe9054",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Your Arista Gain Now Depends On Beating Forecasts",
-   "summary": "The easy reading of Arista Networks right now is that everything lines up. On November 3, management said it was increasing its revenue outlook for the year, and the stock has climbed about 42% since then while the S&P 500 slipped about 2%. But you now pay more for each dollar of Arista's sales than at any quarter end in the past ten years, so the stock needs the company to keep beating its own forecasts.",
-   "link": "https://www.trefis.com/stock/anet/articles/640232/arista-networks-stock-now-needs-its-outlook-to-hold/2026-12-30?.tsrc=rss",
-   "time": "2026-12-30T16:25:02+00:00",
-   "touches": [
-    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -1361,6 +1503,21 @@
    "new": true
   },
   {
+   "id": "rss:7342549b-0224-3e68-90db-3ff082f4e33c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "Dan Ives Says Palo Alto Will Benefit From Strong Cybersecurity Spending in 2027. What This Means for PANW Stock.",
+   "summary": "Dan Ives of Yorkville Ives expects strong 2027 cybersecurity spending to carry Palo Alto Networks toward his $550 target, though the stock has more than doubled this year and already trades above the average Wall Street target.",
+   "link": "https://www.barchart.com/story/news/9481161/dan-ives-says-palo-alto-will-benefit-from-strong-cybersecurity-spending-in-2027-what-this-means-for-panw-stock?.tsrc=rss",
+   "time": "2026-12-30T16:02:39+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:1af15bb5-5421-379f-9378-dbb80767e6eb",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1395,21 +1552,6 @@
    "new": true
   },
   {
-   "id": "rss:dd1a0d1a-f78c-31c1-92ed-3f53f30626b9",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Meta Faces New Scrutiny Ahead of Crucial Hearing",
-   "summary": "Leaked remarks raise uncomfortable questions about Meta's AI ambitions.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/meta-faces-scrutiny-ahead-crucial-154340401.html?.tsrc=rss",
-   "time": "2026-12-30T15:43:40+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:15eaa65a-1bab-3ddb-8b39-bbbb8ffb4e32",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1420,21 +1562,6 @@
    "time": "2026-12-30T15:42:41+00:00",
    "touches": [
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:31a339f6-13b8-3bfb-b773-15f46e128115",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Nasdaq's Record 15-Year Streak Faces a Major Test",
-   "summary": "A historic winning streak faces mounting AI profitability concerns.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaqs-record-15-streak-faces-154220269.html?.tsrc=rss",
-   "time": "2026-12-30T15:42:20+00:00",
-   "touches": [
-    "META"
    ],
    "tags": [],
    "new": true
@@ -1470,21 +1597,6 @@
    "new": true
   },
   {
-   "id": "rss:35eedc68-4d7b-382f-aadd-8c08e43e12d6",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "If Americans Are Idiots, What Happens To The Economy?",
-   "summary": "Meta's chief AI officer said something so blunt about humans that he had to apologize within hours. The real question he raised is what happens to American jobs, spending, and the global economy if AI delivers on that promise.",
-   "link": "https://247wallst.com/investing/2026/12/30/if-americans-are-idiots-what-happens-to-the-economy/?.tsrc=rss",
-   "time": "2026-12-30T15:35:29+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:c8be7528-1ce4-3b07-ac6a-5fb8bf893022",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1510,8 +1622,7 @@
    "link": "https://www.tikr.com/blog/zscaler-soars-6-palo-alto-up-5-as-fbi-probes-theft-of-googles-gemini-code?ref=yahoofinance&tlnk=yf-261230-xp7r4mpv&.tsrc=rss",
    "time": "2026-12-30T15:27:45+00:00",
    "touches": [
-    "NET",
-    "PANW"
+    "NET"
    ],
    "tags": [
     "legal"
@@ -1576,28 +1687,11 @@
    "time": "2026-12-30T15:07:44+00:00",
    "touches": [
     "CSCO",
-    "NET",
-    "PANW"
+    "NET"
    ],
    "tags": [
     "risk"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:187ebb75-0aef-4c7f-a3a6-829e16b772cc",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi details why Wyoming has declared a state of emergency and mobilized the National Guard following a cyberattack that crippled state systems. Plus, Meta (META) Chief AI officer Alexandr Wang has found himself in hot water this week after audio of remarks from a private retreat was leaked to The New York Times, in which the executive used offensive language belittling human intelligence in favor of AI's capabilities.",
-   "link": "https://finance.yahoo.com/video/wall-streets-year-end-momentum-loss-cyber-risks-afoot-metas-ai-chief-in-hot-water-150510316.html?.tsrc=rss",
-   "time": "2026-12-30T15:05:10+00:00",
-   "touches": [
-    "META",
-    "PANW"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1611,7 +1705,6 @@
    "time": "2026-12-30T14:56:10+00:00",
    "touches": [
     "AMD",
-    "PANW",
     "QQQ"
    ],
    "tags": [
@@ -1667,23 +1760,6 @@
     "SPY"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:892ca498-23a4-314c-8f4b-92854d40f8f1",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "Palo Alto, GE Vernova downgraded: Wall Street's top analyst calls",
-   "summary": "Palo Alto, GE Vernova downgraded: Wall Street's top analyst calls",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-initiated-lululemon-downgraded-wall-133354953.html?.tsrc=rss",
-   "time": "2026-12-30T14:38:37+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [
-    "analyst"
-   ],
    "new": true
   },
   {
@@ -1849,32 +1925,15 @@
    "new": true
   },
   {
-   "id": "rss:ba4a4217-d767-3d3e-98e6-7715dff051bd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Are Computer and Technology Stocks Lagging  Broadcom (AVGO) This Year?",
-   "summary": "Here is how Broadcom Inc. (AVGO) and Advanced Micro Devices (AMD) have performed compared to their sector so far this year.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/computer-technology-stocks-lagging-broadcom-134002285.html?.tsrc=rss",
-   "time": "2026-12-30T13:40:02+00:00",
-   "touches": [
-    "AMD",
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:b8511b9a-40ee-3a87-a184-3ceb27750c23",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMD",
+   "ticker": "SPY",
    "title": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations",
    "summary": "A single unnamed executive says buyers are pulling back at the edge of Nvidia's sales channel, just as the chipmaker has $390 billion in supply promises to honor. Does the weakest Magnificent Seven stock have a real problem, or a bargain price?",
    "link": "https://247wallst.com/investing/2026/12/30/nvidia-stock-is-still-down-25-in-2026-and-now-its-distributors-are-seeing-cancellations/?.tsrc=rss",
    "time": "2026-12-30T13:37:34+00:00",
    "touches": [
-    "AMD",
     "SPY"
    ],
    "tags": [],
@@ -1891,21 +1950,6 @@
    "time": "2026-12-30T13:35:35+00:00",
    "touches": [
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:b77103ca-3f11-3fb6-b9ec-e0f5ecf64c3d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "2 Beaten-Down AI Chip Stocks That Could Help Make You a Fortune",
-   "summary": "Wall Street has been quick to punish AI chip stocks this fall, but I think two beaten-down names are still growing fast enough to reward patient investors.",
-   "link": "https://www.fool.com/investing/2026/12/30/2-beaten-down-ai-chip-stocks-that-could-help-make-you-a-fortune/?.tsrc=rss",
-   "time": "2026-12-30T13:35:01+00:00",
-   "touches": [
-    "AMD"
    ],
    "tags": [],
    "new": true
@@ -1951,21 +1995,6 @@
    "time": "2026-12-30T13:30:03+00:00",
    "touches": [
     "LMT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:1dcb6123-bb84-3b54-9a4d-f75df6f27899",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Down Nearly 30% From Its High, This Is My Favorite Way to Invest in the AI Chip Boom in 2027.",
-   "summary": "One of the biggest beneficiaries of the AI chip boom has become considerably more attractive following a sharp decline in its stock price.",
-   "link": "https://www.fool.com/investing/2026/12/30/down-nearly-30-from-its-high-this-is-my-favorite-way-to-invest-in-the-ai-chip-boom-in-2027/?.tsrc=rss",
-   "time": "2026-12-30T13:24:02+00:00",
-   "touches": [
-    "AMD"
    ],
    "tags": [],
    "new": true
@@ -2062,21 +2091,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:7a8ab42a-5537-372d-b1c9-f5f6bf317dd6",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "5 Best-Performing Country ETFs of Q4 2026",
-   "summary": "Country ETFs from the UAE, Qatar and India led Q4 gains as investors diversified beyond U.S. AI stocks.",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/5-best-performing-country-etfs-130000150.html?.tsrc=rss",
-   "time": "2026-12-30T13:00:00+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2940,23 +2954,6 @@
    "new": true
   },
   {
-   "id": "rss:3de7d77e-b7dd-3ff0-91e9-0c1c026c475d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CSCO",
-   "title": "Zacks.com featured highlights include Micron Technology, Cisco Systems and TD SYNNEX",
-   "summary": "MU, CSCO and SNX emerge as top momentum picks under the Driehaus strategy, backed by strong earnings growth prospects and impressive earnings surprises.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-micron-133700677.html?.tsrc=rss",
-   "time": "2026-12-29T13:37:00+00:00",
-   "touches": [
-    "CSCO"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:9c50420c-12dc-3c29-8bd9-9db417b9d784",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3283,6 +3280,21 @@
    "time": "2026-12-28T22:23:08+00:00",
    "touches": [
     "NET"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:339a1c14-f65c-3ec5-b98b-6afef2665f42",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "QQQ",
+   "title": "ETFs' $2 Trillion Year, Give or Take a Hockey Team",
+   "summary": "<p>Boring core funds took more than half of 2026's $2.16 trillion in ETF inflows, active managers captured 65% of implied fees, bond buyers shunned duration, and the referees walked off the field.</p>",
+   "link": "https://www.etf.com/sections/features/etfs-2-trillion-year-give-or-take-hockey-team?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss",
+   "time": "2026-12-28T20:35:24+00:00",
+   "touches": [
+    "QQQ"
    ],
    "tags": [],
    "new": true
@@ -3753,21 +3765,6 @@
    "summary": "In December 2026, Datadog shifted from the Russell Midcap and Midcap Growth indices into the Russell Top 200 and Top 200 Growth benchmarks, reflecting its inclusion in larger cap index cohorts. Alongside this index reshuffle, Datadog kept rolling out AI driven monitoring and security features while reporting revenue that increased every quarter over the past two years. We will look at how Datadog's investment narrative is shaped by this index move and its expanding AI focused observability...",
    "link": "https://finance.yahoo.com/markets/stocks/articles/ai-product-growth-altering-investment-010937674.html?.tsrc=rss",
    "time": "2026-12-24T01:09:37+00:00",
-   "touches": [
-    "DDOG"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:b834192a-ccb5-325f-935b-52860b40a6bd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "DDOG",
-   "title": "Is Datadog (DDOG) Still Cheap As It Joins The Russell Top 200?",
-   "summary": "Index reshuffle puts Datadog in the large cap bucket Datadog (DDOG) just moved out of the Russell Midcap family and into the Russell Top 200 and Russell Top 200 Growth benchmarks, shifting how many large institutional investors gain exposure to the stock. The switch reflects a change in where the monitoring and security provider now sits in benchmark construction, rather than a statement on recent trading performance. For you as a shareholder or prospective buyer, the real question is how...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/datadog-ddog-still-cheap-joins-221016037.html?.tsrc=rss",
-   "time": "2026-12-23T22:10:16+00:00",
    "touches": [
     "DDOG"
    ],
