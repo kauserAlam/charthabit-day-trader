@@ -1,7 +1,39 @@
 {
- "checked": "2026-12-30T19:23:09.541983+00:00",
+ "checked": "2026-12-30T19:41:38.282438+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:2f0481fd-6faa-38c4-afaf-398758800519",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "LMT",
+   "title": "These 3 Defense Dividend Stocks Have Record Backlogs and Keep Giving Investors a Raise",
+   "summary": "Three defense giants have years of contracted work and dividends that rise like clockwork, yet each one faces a looming cash demand that could test the streak. Which payout looks safest, and which hidden cost deserves a closer look?",
+   "link": "https://247wallst.com/investing/2026/12/30/these-3-defense-dividend-stocks-have-record-backlogs-and-keep-giving-investors-a-raise/?.tsrc=rss",
+   "time": "2026-12-30T19:17:13+00:00",
+   "touches": [
+    "LMT"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:dff45aa6-5e6f-3393-bade-14776d5c66ff",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Not Good: UBS’s Bullish SpaceX Model Shows “Only a 14% Pre-Tax” Return on Capital in 2030, per Jim Chanos",
+   "summary": "Key TakeawaysSpaceX (SPCX) faces questions about its capital efficiency after short seller Jim Chanos said UBS’s bullish model implies a 14% pre-tax return on invested capital in 2030. Vertiv Holdings (VRT) reported organic orders more than doubling in the third quarter, while Rocket Lab (RKLB) raised the base price of several Neutron launches to $70 million.",
+   "link": "https://www.tikr.com/blog/not-good-ubss-bullish-spacex-model-shows-only-a-14-pre-tax-return-on-capital-in-2030-per-jim-chanos?ref=yahoofinance&tlnk=yf-261230-66vc625p&.tsrc=rss",
+   "time": "2026-12-30T19:12:33+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:ddd88036-1b4a-44c2-8514-83e28f7c1ead",
    "source": "Yahoo Finance",
@@ -11,6 +43,21 @@
    "summary": "AI now enables attacks \"on an industrial scale,\" France's prime minister warned. Cybersecurity stocks are jumping.",
    "link": "https://finance.yahoo.com/markets/article/ai-threats-send-crowdstrike-okta-and-other-cybersecurity-stocks-higher-191155957.html?.tsrc=rss",
    "time": "2026-12-30T19:11:55+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:3e636a4f-8530-3dc5-8090-b8b9b46c68f5",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "Will AI Security Demand Change Palo Alto Networks Stock Narrative",
+   "summary": "Cognizant recently added Palo Alto Networks’ Prisma AIRS to its Secure AI Services to give enterprise clients end to end protection across AI build, deployment, governance and runtime operations. The rollout, tested against eight real world AI security use cases, positions Prisma AIRS as core plumbing for securing models, agents, data pipelines and identities without forcing customers to rip out existing controls. We will now look at how this deeper Prisma AIRS adoption could reshape Palo...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ai-security-demand-change-palo-190659613.html?.tsrc=rss",
+   "time": "2026-12-30T19:06:59+00:00",
    "touches": [
     "PANW"
    ],
@@ -47,6 +94,21 @@
    "tags": [
     "deal"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:7fa28639-6ded-35de-b3d2-b59263dde4ea",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "AI’s Build-Out Is “a Credit Problem, Not the Underlying Rate Problem.” Oracle and Meta Holders Should Watch Spreads",
+   "summary": "Key TakeawaysGoldman Sachs expects five big US tech companies to sell $440 billion of bonds in 2027. Roundhill Investments’ Drew Pettit argues that credit spreads matter more than Treasury yields for funding the AI build-out.",
+   "link": "https://www.tikr.com/blog/ais-build-out-is-a-credit-problem-not-the-underlying-rate-problem-oracle-and-meta-holders-should-watch-spreads?ref=yahoofinance&tlnk=yf-261230-p8744586&.tsrc=rss",
+   "time": "2026-12-30T18:54:43+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -863,23 +925,6 @@
    "new": true
   },
   {
-   "id": "rss:e4801987-5e9d-4f77-8730-c47a6347e3af",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
-   "summary": "SpaceX and Tesla engineers were told last month they could no longer use Anthropic's AI after the Claude maker discovered that SpaceX employees had been secretly using its models to train rival chatbot Grok, the New York Times reported Wednesday.",
-   "link": "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html?.tsrc=rss",
-   "time": "2026-12-30T16:40:29+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "deal"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:f257b707-10df-336a-8f41-c9bbe8628755",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1541,23 +1586,6 @@
    "new": true
   },
   {
-   "id": "rss:8b4723b6-2bfd-3aab-b67a-a10c20049fb7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "CrowdStrike’s CEO Sold $61 Million of Stock in December as Cyber Stocks Ran Hot",
-   "summary": "A pre-set trading plan, a 132% run in the stock, and not a single insider buy in a year. The filings tell one story, but CrowdStrike's valuation may say far more about what comes next.",
-   "link": "https://247wallst.com/investing/2026/12/30/crowdstrikes-ceo-sold-61-million-of-stock-in-december-as-cyber-stocks-ran-hot/?.tsrc=rss",
-   "time": "2026-12-30T14:22:02+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:5e5cb39d-1878-3b5b-bc9f-9a5799b57600",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2196,7 +2224,8 @@
    "link": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html?.tsrc=rss",
    "time": "2026-12-30T11:00:00+00:00",
    "touches": [
-    "ADBE"
+    "ADBE",
+    "DDOG"
    ],
    "tags": [],
    "new": true
@@ -3281,21 +3310,6 @@
    "time": "2026-12-28T18:29:42+00:00",
    "touches": [
     "SHOP"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:d6a0347a-85e8-3d1d-99f8-232316c44074",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "LMT",
-   "title": "Should You Buy Defense Stocks On Cuba? They Were Lower A Month After 4 Of 7 Past Strikes",
-   "summary": "U.S. jets bombed a port in Havana early on Monday, and you may be tempted to buy defense stocks such as Lockheed Martin. Be careful. We checked the last seven major U.S. strikes on a foreign government, from Libya in 2011 to the Iran war this February. A month later, defense stocks were lower than before the strike in four of those seven cases.",
-   "link": "https://www.trefis.com/stock/lmt/articles/639220/should-you-buy-defense-stocks-on-cuba-they-were-lower-a-month-after-4-of-7-past-strikes/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T17:55:25+00:00",
-   "touches": [
-    "LMT"
    ],
    "tags": [],
    "new": true
