@@ -1,15 +1,32 @@
 {
- "generated_at": "2026-12-30T01:31:36Z",
- "phase": "after_close",
+ "generated_at": "2026-12-30T09:32:36Z",
+ "phase": "premarket",
  "ran": [
   {
    "job": "clock",
    "seconds": 0.1
   },
   {
+   "job": "daily",
+   "seconds": 143.1
+  },
+  {
    "job": "news",
-   "seconds": 17.0
+   "seconds": 49.1
+  },
+  {
+   "job": "earnings",
+   "seconds": 6.4
+  },
+  {
+   "job": "congress",
+   "seconds": 0.3
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "job": "news",
+   "message": "TimeoutError: The read operation timed out"
+  }
+ ]
 }
