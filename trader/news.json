@@ -1,7 +1,123 @@
 {
- "checked": "2026-12-30T16:09:55.374499+00:00",
+ "checked": "2026-12-30T16:26:17.732674+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:f7b945dc-e5a4-3935-8004-a3c9f400f364",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Snap Is “the Biggest Asymmetric Upside in Media and Tech,” per Scott Galloway. Spinning Off Its Hardware Is the Catalyst",
+   "summary": "Key TakeawaysOn Pivot, Scott Galloway called Snap the biggest asymmetric upside in media and tech, saying separating its hardware could take the stock from about $5 to $30. Meta Platforms (META:NASDAQ) can pay for its glasses losses out of a huge ad business.",
+   "link": "https://www.tikr.com/blog/snap-stock-hardware-spinoff-scott-galloway?ref=yahoofinance&tlnk=yf-261230-hgrpm58g&.tsrc=rss",
+   "time": "2026-12-30T16:12:21+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:14c5c7db-f4cc-3dad-af93-b2277b769881",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "Why the Global X Cybersecurity ETF Jumped Nearly 6% Today",
+   "summary": "Every stock in this cybersecurity ETF is rising today. A grim wave of data breaches explains why.",
+   "link": "https://www.fool.com/investing/2026/12/30/why-the-global-x-cybersecurity-etf-jumped-nearly-6-today/?.tsrc=rss",
+   "time": "2026-12-30T16:09:17+00:00",
+   "touches": [
+    "NET",
+    "PANW"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:89ff35cf-47c1-3853-b40b-825e10e32e4f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build",
+   "summary": "Cybersecurity stocks were among the top gainers on Wednesday after Alphabet disclosed a breach involving its Gemini AI models a day ago.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-market-santa-rally-hopes-struggle-ahead-of-fed-minutes-bitcoin-tracks-first-gain-in-5-sessions-oil-falls-on-high-inventory-build/cNdzd70RaQA?.tsrc=rss",
+   "time": "2026-12-30T16:08:08+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [
+    "risk",
+    "macro"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:7a05b1f7-a789-34b8-a5a3-65121bdfa9a4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Arm Is Up 56% in 2026 but Slipped This Week. Our Model Sees 42% More Upside",
+   "summary": "Arm has surged this year, yet a rough week has shaken some holders. A quantitative model now weighs in with a fresh price target and a confidence rating that might change how you view the chip designer's next move.",
+   "link": "https://247wallst.com/investing/2026/12/30/arm-is-up-56-in-2026-but-slipped-this-week-our-model-sees-42-more-upside/?.tsrc=rss",
+   "time": "2026-12-30T16:03:04+00:00",
+   "touches": [
+    "AMD",
+    "META"
+   ],
+   "tags": [
+    "analyst"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:1af15bb5-5421-379f-9378-dbb80767e6eb",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "Palo Alto, Anthropic, and NRG All Rise",
+   "summary": "Today's biggest winners and losers in the stock market. On this episode of Stock Movers: - Palo Alto Networks (PANW) shares are moving after they were cut to hold at StoneX, citing valuation and acquisitions. - Anthropic (ANT) shares are among AI stocks edging higher this morning despite concerns over a major AI hack at Google. - NRG Energy (NRG) is rising after it signed a 15-year power purchase agreement with a \"leading, investment-grade\" hyperscaler for about one gigawatt of power generation supported by its 1.2 gigawatt Texas natural gas project.",
+   "link": "https://finance.yahoo.com/video/palo-alto-anthropic-nrg-rise-160220675.html?.tsrc=rss",
+   "time": "2026-12-30T16:02:20+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [
+    "risk"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:db89e62a-1973-3340-9fa6-f97d8116f305",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "ADBE",
+   "title": "How Far Could Microsoft Stock Fall Next Year?",
+   "summary": "On its October 28 earnings call, Microsoft said some outside AI computing capacity it had counted on was delayed to the second half of its fiscal year, while customer demand was still running ahead of its supply. Because new capacity sets how fast its cloud business can grow, the coming year is harder to call for the stock. So how far could Microsoft stock move on you over that year, and is that more than you signed up for.",
+   "link": "https://www.trefis.com/stock/msft/articles/640204/how-far-could-microsoft-stock-fall-next-year/2026-12-30?.tsrc=rss",
+   "time": "2026-12-30T16:00:04+00:00",
+   "touches": [
+    "ADBE"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:cc717ee9-43e0-3fe6-a7c7-d6a7a9c433c7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Broadcom Agreed To Lend Up To $15.7 Billion, Reportedly To Oracle. The Loan Isn't The Real Risk",
+   "summary": "If you own an S&P 500 fund, you own some Broadcom, the AI chip maker. It has agreed to lend a customer up to $15.7 billion to buy its chips. That customer is reportedly Oracle, according to The Information. If it runs short, Broadcom loses more than the loan. It loses a buyer.",
+   "link": "https://www.trefis.com/stock/avgo/articles/640080/broadcom-agreed-to-lend-up-to-15-7-billion-to-buy-its-chips-the-loan-isn-t-the-real-risk/2026-12-30?.tsrc=rss",
+   "time": "2026-12-30T16:00:04+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:dd1a0d1a-f78c-31c1-92ed-3f53f30626b9",
    "source": "Yahoo Finance",
@@ -58,6 +174,21 @@
    "time": "2026-12-30T15:38:50+00:00",
    "touches": [
     "LMT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6446f745-a0fb-38ec-8e4b-b2340c0c60ea",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Opinion: With Nvidia, “You Already Know a Guide Down Is Coming,” per Dan Niles. Is the Dip a Trap?",
+   "summary": "Key TakeawaysSatori Fund portfolio manager Dan Niles says Nvidia’s late-February report will bring a guide down as the company starts renting out some of its chips. Rentals and an extra week in the January quarter mostly move revenue around the calendar, so a lower guide wouldn’t, on its own, mean demand has slipped.",
+   "link": "https://www.tikr.com/blog/opinion-with-nvidia-you-already-know-a-guide-down-is-coming-per-dan-niles-is-the-dip-a-trap?ref=yahoofinance&tlnk=yf-261230-vh6p765x&.tsrc=rss",
+   "time": "2026-12-30T15:37:48+00:00",
+   "touches": [
+    "AMD"
    ],
    "tags": [],
    "new": true
@@ -184,6 +315,21 @@
    "touches": [
     "AMD",
     "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:1ffb3bb3-8978-411f-bdc4-475d4682b43f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Buy the dip isn't dead, but don't count on a V-shaped stock rebound",
+   "summary": "Troy Gayeski, Future Standard Chief Market Strategist, joins Yahoo Finance Executive Editor Brian Sozzi to examine why the buy-the-dip strategy may not be dead and why a sustained V-shaped rebound appears improbable without several factors.",
+   "link": "https://finance.yahoo.com/video/buy-the-dip-isnt-dead-but-dont-count-on-a-v-shaped-stock-rebound-152253215.html?.tsrc=rss",
+   "time": "2026-12-30T15:22:53+00:00",
+   "touches": [
+    "META"
    ],
    "tags": [],
    "new": true
@@ -915,21 +1061,6 @@
    "new": true
   },
   {
-   "id": "rss:05a77578-7482-3dd8-9297-026326eda8a5",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Is Nebius Stock a Buy as AI Cloud Growth Meets Heavy Capital Spending?",
-   "summary": "Nebius' discounted sales multiple and large AI contracts are weighed against $40 billion-$45 billion of planned 2027 spending and execution risks.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nebius-stock-buy-ai-cloud-135100973.html?.tsrc=rss",
-   "time": "2026-12-30T13:51:00+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:e51fa537-4a03-3abe-b5bc-c891b08eb66e",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -944,38 +1075,6 @@
    "tags": [
     "deal"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:7eab6739-e0e6-3845-9b74-075a54ab381c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Update: US Equity Futures Rise Pre-Bell as Traders Await Fed December Minutes",
-   "summary": "(Updates with economic data, recent oil price movement, world markets' overview and corporate stock",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-134918708.html?.tsrc=rss",
-   "time": "2026-12-30T13:49:18+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "macro"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:b9b2b22d-6b8f-325c-9d49-a6c3f8306bfd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Nebius Stock Fell 10.4% in One Week. Is the Selloff Over Just Yet?",
-   "summary": "Nebius shares are down 10.4% in a week as rapid AI cloud growth collides with capacity delays, heavy investment and customer concentration.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nebius-stock-fell-10-4-134700565.html?.tsrc=rss",
-   "time": "2026-12-30T13:47:00+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1391,13 +1490,12 @@
    "id": "rss:3a34d705-417b-397e-8512-a3b9bc279818",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AVGO",
+   "ticker": "CSCO",
    "title": "Cybersecurity stocks’ 2027 upside potential: Biggest names compared",
    "summary": "Investing.com -- No major pure-play cybersecurity stock shows positive upside right now. All six sit above both the InvestingPro fair value and the analyst targets. The list was built from the top holdings of the First Trust NASDAQ Cybersecurity ETF, excluding Zscaler (ZS) — set to be acquired by CrowdStrike — as well as Cisco and Broadcom, which were treated as diversified tech rather than pure cyber.",
    "link": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-2027-upside-potential-125645088.html?.tsrc=rss",
    "time": "2026-12-30T12:56:45+00:00",
    "touches": [
-    "AVGO",
     "CSCO",
     "NET",
     "PANW"
@@ -1809,21 +1907,6 @@
    "new": true
   },
   {
-   "id": "rss:cf99d502-289e-4643-9d47-67d442375835",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "The Q-day threat became real this year. It might get even more real in 2027.",
-   "summary": "Next year will be defined by companies bracing for a new computing paradigm.",
-   "link": "https://finance.yahoo.com/technology/article/the-q-day-threat-became-real-this-year-it-might-get-even-more-real-in-2027-110000565.html?.tsrc=rss",
-   "time": "2026-12-30T11:00:00+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:52fde4c6-d385-3244-b589-59d283b8ce62",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1958,23 +2041,6 @@
     "CSCO"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:c7cf6450-04d4-3d96-aa96-3870f6324e57",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "Bill Ackman Flags ‘Massive Global Cyber Security Problem’ As Palantir Security Chief Posts Tips After Google Gemini AI Hack — CRWD, PANW, OKTA Inch Higher",
-   "summary": "Alphabet on Tuesday said a hacker stole copies of code for versions of its Gemini 4 Hydrogen and Gemini 4 Carbon models.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/bill-ackman-flags-massive-global-cyber-security-problem-as-palantir-security-chief-posts-tips-after-google-gemini-ai-hack-crwd-panw-okta-inch-higher/cNdyq3xRafC?.tsrc=rss",
-   "time": "2026-12-30T06:44:26+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [
-    "risk"
-   ],
    "new": true
   },
   {
@@ -2136,13 +2202,12 @@
    "id": "rss:f447e4b0-9d4b-4c8c-8870-cacba104a71d",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMD",
+   "ticker": "CSCO",
    "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
    "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights & Strategy, joins to discuss.",
    "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html?.tsrc=rss",
    "time": "2026-12-29T22:14:31+00:00",
    "touches": [
-    "AMD",
     "CSCO"
    ],
    "tags": [
@@ -2162,21 +2227,6 @@
    "time": "2026-12-29T22:08:00+00:00",
    "touches": [
     "BA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:fee9274c-3d10-3a6e-bbf2-ae4b00721b4a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Baidu (BIDU) Stock Slides Nearly 4% as Trump’s Chip Decision Puts AI Growth at Risk",
-   "summary": "Baidu Inc. (BIDU) shares fell 3.96% to $60.90 on Monday, approaching their 52-week low, as investors sold Chinese technology stocks ahead of tighter U.S. restrictions on advanced AI chip exports. The sell-off followed President Donald Trump’s announcement on Sunday that he would allow the Export Controls Modernization Act of 2026 to become law without his signature. The legislation, which passed unanimously in both chambers of Congress, is set to become law on January 1, 2027. The timing is far",
-   "link": "https://finance.yahoo.com/technology/ai/articles/baidu-bidu-stock-slides-nearly-214757290.html?.tsrc=rss",
-   "time": "2026-12-29T21:47:57+00:00",
-   "touches": [
-    "AMD"
    ],
    "tags": [],
    "new": true
@@ -2303,21 +2353,6 @@
     "risk",
     "macro"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:f6073caa-b32e-3163-b6b9-7328b9c86e19",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends",
-   "summary": "Microsoft rebuilt itself around the cloud and AI, and long-term holders cashed in. Yet the past year has punished new buyers while a $170 billion spending plan raises a nagging question about who actually profits from it.",
-   "link": "https://247wallst.com/investing/2026/12/29/microsoft-turned-1000-into-more-than-7300-in-10-years-before-counting-dividends/?.tsrc=rss",
-   "time": "2026-12-29T18:47:02+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
    "new": true
   },
   {
