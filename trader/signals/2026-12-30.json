@@ -698,7 +698,15 @@
      }
     ]
    },
-   "posted_at": "2026-12-30T14:58:25Z"
+   "posted_at": "2026-12-30T14:58:25Z",
+   "result": {
+    "outcome": "close",
+    "exit_price": 202.42,
+    "exit_time": "3:55 PM",
+    "R": -0.35,
+    "complete": true
+   },
+   "late": false
   },
   {
    "symbol": "LMT",
@@ -1395,7 +1403,15 @@
      }
     ]
    },
-   "posted_at": "2026-12-30T14:58:25Z"
+   "posted_at": "2026-12-30T14:58:25Z",
+   "result": {
+    "outcome": "close",
+    "exit_price": 634.69,
+    "exit_time": "3:55 PM",
+    "R": 0.31,
+    "complete": true
+   },
+   "late": false
   },
   {
    "symbol": "NET",
@@ -2092,7 +2108,15 @@
      }
     ]
    },
-   "posted_at": "2026-12-30T14:58:25Z"
+   "posted_at": "2026-12-30T14:58:25Z",
+   "result": {
+    "outcome": "close",
+    "exit_price": 417.61,
+    "exit_time": "3:55 PM",
+    "R": -0.33,
+    "complete": true
+   },
+   "late": false
   },
   {
    "symbol": "BA",
@@ -2761,7 +2785,14 @@
      }
     ]
    },
-   "posted_at": "2026-12-30T15:13:39Z"
+   "posted_at": "2026-12-30T15:13:39Z",
+   "result": {
+    "outcome": "stop",
+    "exit_price": 160.89,
+    "exit_time": "10:30 AM",
+    "R": -1.0
+   },
+   "late": false
   },
   {
    "symbol": "SHOP",
@@ -3430,7 +3461,14 @@
      }
     ]
    },
-   "posted_at": "2026-12-30T15:13:39Z"
+   "posted_at": "2026-12-30T15:13:39Z",
+   "result": {
+    "outcome": "stop",
+    "exit_price": 178.28,
+    "exit_time": "11:10 AM",
+    "R": -1.0
+   },
+   "late": false
   },
   {
    "symbol": "ADBE",
@@ -4120,7 +4158,15 @@
      }
     ]
    },
-   "posted_at": "2026-12-30T15:13:39Z"
+   "posted_at": "2026-12-30T15:13:39Z",
+   "result": {
+    "outcome": "stop",
+    "exit_price": 204.65,
+    "exit_time": "10:35 AM",
+    "R": -1.0
+   },
+   "late": false
   }
- ]
+ ],
+ "score_tries": 1
 }

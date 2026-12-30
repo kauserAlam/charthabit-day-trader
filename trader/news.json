@@ -1,7 +1,41 @@
 {
- "checked": "2026-12-30T20:50:57.425008+00:00",
+ "checked": "2026-12-30T21:06:20.539996+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:6efbf7f3-4412-3039-b2d4-27c7f3009121",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
+   "summary": "Broadcom is a top AI stock pick for 2027.",
+   "link": "https://www.fool.com/investing/2026/12/30/not-nvidia-not-amd-this-is-the-ai-computing-stock-i-m-eyeing-in-2027/?.tsrc=rss",
+   "time": "2026-12-30T20:50:02+00:00",
+   "touches": [
+    "AMD",
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e6a30211-192c-3f82-8ee7-a650e4d04ead",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "EigenQ Soars 26% in Second Day After SPAC Merger as CEO Pitches Quantum-Safe Security on CNBC",
+   "summary": "Key TakeawaysEigenQ shares jumped 26% in their second day on Nasdaq after its CEO pitched quantum-safe security on CNBC. The company is still working toward its first commercial sales, so the move rests on the story.",
+   "link": "https://www.tikr.com/blog/eigenq-soars-26-in-second-day-after-spac-merger-as-ceo-pitches-quantum-safe-security-on-cnbc?ref=yahoofinance&tlnk=yf-261230-cqpj8qp3&.tsrc=rss",
+   "time": "2026-12-30T20:43:41+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [
+    "deal",
+    "people"
+   ],
+   "new": true
+  },
   {
    "id": "rss:3f327ea0-1b5e-3810-bbe4-54849306e9a4",
    "source": "Yahoo Finance",
@@ -77,6 +111,21 @@
    "tags": [
     "earnings"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:2deb9ac9-911c-3530-ae21-f65b6cfd9aa6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Musk: SpaceX’s Smaller Grok Is “Insanely Fast.” Anthropic’s Cheaper Sonnet Is the Obvious Target",
+   "summary": "Key TakeawaysElon Musk called SpaceX’s smaller, 500-billion-parameter Grok very fast on Dec. 27, after an X user asked him to release it against Anthropic’s Sonnet.",
+   "link": "https://www.tikr.com/blog/musk-spacexs-smaller-grok-is-insanely-fast-anthropics-cheaper-sonnet-is-the-obvious-target?ref=yahoofinance&tlnk=yf-261230-3j7229x4&.tsrc=rss",
+   "time": "2026-12-30T20:20:30+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -895,21 +944,6 @@
    "new": true
   },
   {
-   "id": "rss:43025348-d324-3213-be77-e6377b1128d0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX Reportedly Cut Off From Anthropic AI Models After Using Claude To Train Grok",
-   "summary": "Access to Anthropic AI models at Tesla and SpaceX was “disabled effective immediately” last month, according to a report from The New York Times.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/space-x-reportedly-cut-off-from-anthropic-ai-models-after-using-claude-to-train-grok/cNdz43FRaQt?.tsrc=rss",
-   "time": "2026-12-30T17:20:42+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:57dbf08b-8b25-3988-891d-7e1a71369636",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1208,23 +1242,6 @@
     "AVGO"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5d704ccc-a9df-3007-9589-bb40beafec26",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Oracle Stock Faces a Bigger AI Trap After $16 Billion Deal",
-   "summary": "OpenAI's custom chips could challenge Nvidia's lucrative AI business.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/oracle-stock-faces-bigger-ai-162317198.html?.tsrc=rss",
-   "time": "2026-12-30T16:23:17+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "deal"
-   ],
    "new": true
   },
   {
@@ -1715,23 +1732,6 @@
    "new": true
   },
   {
-   "id": "rss:8b4723b6-2bfd-3aab-b67a-a10c20049fb7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "CrowdStrike’s CEO Sold $61 Million of Stock in December as Cyber Stocks Ran Hot",
-   "summary": "A pre-set trading plan, a 132% run in the stock, and not a single insider buy in a year. The filings tell one story, but CrowdStrike's valuation may say far more about what comes next.",
-   "link": "https://247wallst.com/investing/2026/12/30/crowdstrikes-ceo-sold-61-million-of-stock-in-december-as-cyber-stocks-ran-hot/?.tsrc=rss",
-   "time": "2026-12-30T14:22:02+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:5e5cb39d-1878-3b5b-bc9f-9a5799b57600",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2123,23 +2123,6 @@
    "time": "2026-12-30T12:55:12+00:00",
    "touches": [
     "DDOG"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:95bbb8db-24c2-39ca-8f21-bfd412cae51d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "The Worry For Texas Instruments Holders Is The Price",
-   "summary": "The case for owning Texas Instruments stock right now is that its chip business is booming again. Sales grew about 28% from a year earlier in the three months to September, and the company kept more of each dollar as profit. What should worry a holder is the price of all that. The shares trade at more than 37 times the company's earnings over the past year, and that price likely assumes profit margins keep climbing back toward their 2022 high.",
-   "link": "https://www.trefis.com/stock/txn/articles/640236/the-worry-for-texas-instruments-holders-is-the-price/2026-12-30?.tsrc=rss",
-   "time": "2026-12-30T12:45:11+00:00",
-   "touches": [
-    "AMD"
    ],
    "tags": [
     "earnings"
