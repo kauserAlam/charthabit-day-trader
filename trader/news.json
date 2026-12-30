@@ -1,14 +1,123 @@
 {
- "checked": "2026-12-30T18:06:00.163432+00:00",
+ "checked": "2026-12-30T18:21:28.314193+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:8edae846-0420-4911-b697-880b400a99d4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns",
+   "summary": "The AI trade could get ugly in 2027, according to Future Standard chief market strategist Troy Gayeski.",
+   "link": "https://finance.yahoo.com/markets/article/stock-market-factors-are-converging-for-a-sloppier-mess-in-2027-strategist-warns-181153852.html?.tsrc=rss",
+   "time": "2026-12-30T18:11:53+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:ec57950a-d794-3dd7-a8cf-3154bd243e6b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "QQQ",
+   "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
+   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-us-180916043.html?.tsrc=rss",
+   "time": "2026-12-30T18:09:16+00:00",
+   "touches": [
+    "QQQ"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6e49d86d-9c86-337d-af2a-77ce1be22326",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CSCO",
+   "title": "Cisco Earns Top Dow Stock of 2026 Status, By Far",
+   "summary": "Cisco stock relied on a massive post-earnings pop and technical support in the fall",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-earns-top-dow-stock-180732902.html?.tsrc=rss",
+   "time": "2026-12-30T18:07:32+00:00",
+   "touches": [
+    "CSCO"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:f87f0654-44d3-37d3-8185-501d8bd6b028",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "What Is SpaceX (SPCX) Planning With Its Lunarlink Moon Internet FCC Filing?",
+   "summary": "Space Exploration Technologies (NasdaqGS:SPCX) has applied to the FCC for approval of a new Lunarlink satellite internet network serving the Moon. The proposed Lunarlink system is intended to provide high speed connectivity to lunar surface assets and spacecraft traveling between Earth and the Moon. SpaceX plans to use Lunarlink as communications infrastructure for both government programs and commercial lunar missions as demand for cislunar services develops. The Lunarlink FCC filing, which...",
+   "link": "https://finance.yahoo.com/technology/articles/spacex-spcx-planning-lunarlink-moon-180722040.html?.tsrc=rss",
+   "time": "2026-12-30T18:07:22+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "regulatory"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:3ac254b2-062c-3857-b51a-8ed31ef018c0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Oracle borrowing up to $16B to buy OpenAI’s Jalapeño chips: report",
+   "summary": "Broadcom has agreed to provide Oracle with a loan of up to $15.7 billion to finance the purchases under an arrangement that could see Oracle own the chips outright and lease them back to OpenAI, the report said.",
+   "link": "https://nypost.com/2026/12/30/business/oracle-borrowing-up-to-16b-to-buy-openais-jalapeno-chips-report/?.tsrc=rss",
+   "time": "2026-12-30T18:07:02+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:dc4b6105-ec61-3053-9d90-dad580597e54",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Oklo Stock Has 3 Catalysts That Could Drive Its Next Major Move",
+   "summary": "Oklo built a working reactor in 229 days, yet its shares have lost most of their value this year. Three upcoming milestones could change that story, but a few stubborn hurdles stand between this stock and a comeback.",
+   "link": "https://247wallst.com/investing/2026/12/30/oklo-stock-has-3-catalysts-that-could-drive-its-next-major-move/?.tsrc=rss",
+   "time": "2026-12-30T18:03:10+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:bd4c6c95-1a43-3d1b-b5ea-372d7fbabedd",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "Eaton Has a $20 Billion Backlog and Its Worst Quarter in a Decade",
+   "summary": "Record sales, a raised outlook and orders stacking up faster than ever, yet Eaton's stock keeps sliding. One political shock and a crowded AI trade are testing whether the backlog can protect a premium valuation.",
+   "link": "https://247wallst.com/investing/2026/12/30/eaton-has-a-20-billion-backlog-and-its-worst-quarter-in-a-decade/?.tsrc=rss",
+   "time": "2026-12-30T18:02:07+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:e152baba-c751-3003-ab15-9e4fc166dcf2",
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "AMD",
    "title": "‘We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,’ Says Elon Musk. NVIDIA Is Down 26% This Year. Here’s What It Means for a 62-Year-Old With $200,000 in NVIDIA",
-   "summary": "One of the largest AI chip fleets on the planet runs on hardware from NVIDIA (NASDAQ:NVDA), yet NVIDIA stock has spent 2026 falling. SpaceX (NASDAQ:SPCX) founder Elon Musk wrote on X on December 30, \"No, we now have over 1.2M Blackwells, of which 1M are GB300s, operational.\" Musk was replying to a post that estimated […]",
+   "summary": "Elon Musk's AI unit is running more than a million of NVIDIA's top chips, yet the stock keeps sliding. For investors close to retirement with a huge position, the gap between booming demand and a falling share price raises a hard question.",
    "link": "https://247wallst.com/investing/2026/12/30/we-now-have-over-1-2m-blackwells-of-which-1m-are-gb300s-operational-says-elon-musk-nvidia-is-down-26-this-year-heres-what-it-means-for-a-62-year-old-with-200000-in-nvidia/?.tsrc=rss",
    "time": "2026-12-30T17:52:32+00:00",
    "touches": [
@@ -1081,15 +1190,14 @@
    "id": "rss:187ebb75-0aef-4c7f-a3a6-829e16b772cc",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "META",
+   "ticker": "PANW",
    "title": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water",
    "summary": "Yahoo Finance Executive Editor Brian Sozzi details why Wyoming has declared a state of emergency and mobilized the National Guard following a cyberattack that crippled state systems. Plus, Meta (META) Chief AI officer Alexandr Wang has found himself in hot water this week after audio of remarks from a private retreat was leaked to The New York Times, in which the executive used offensive language belittling human intelligence in favor of AI's capabilities.",
    "link": "https://finance.yahoo.com/video/wall-streets-year-end-momentum-loss-cyber-risks-afoot-metas-ai-chief-in-hot-water-150510316.html?.tsrc=rss",
    "time": "2026-12-30T15:05:10+00:00",
    "touches": [
     "META",
-    "PANW",
-    "SPCX"
+    "PANW"
    ],
    "tags": [],
    "new": true
@@ -1300,36 +1408,6 @@
    "summary": "If you're deciding between Sandisk and Micron Technology after this year's slide, Sandisk probably looks like the bargain. It has lost about 70% from its June high, while Micron is down about 41%. The gap fits the two businesses, though. Sandisk makes flash memory, the kind Micron's own chief executive says gets hit harder when demand weakens. In its most recent soft spell, Sandisk's profit margin dropped fast while Micron's barely moved. We think much of Sandisk's deeper fall is the market char",
    "link": "https://www.trefis.com/stock/mu/articles/640328/sandisk-stock-carries-more-memory-price-risk-than-micron/2026-12-30?.tsrc=rss",
    "time": "2026-12-30T14:20:18+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:8c552813-2404-4903-a73d-970fa2d809fb",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
-   "summary": "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to discuss The Information reporting that Broadcom (AVGO) is the lender behind the $15.7 billion Oracle (ORCL) is borrowing to buy OpenAI (OPAI.PVT)-designed chips.",
-   "link": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html?.tsrc=rss",
-   "time": "2026-12-30T14:18:46+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:fd1dac5e-4e6b-304e-a967-1f994ea896e8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Snowflake's Product Revenues Accelerate: Can It Outpace AVGO & ORCL?",
-   "summary": "SNOW is bringing new users in through CoWork as existing customers expand their use of the AI Data Cloud and product revenue growth accelerates.",
-   "link": "https://finance.yahoo.com/technology/articles/snowflakes-product-revenues-accelerate-outpace-141800128.html?.tsrc=rss",
-   "time": "2026-12-30T14:18:00+00:00",
    "touches": [
     "AVGO"
    ],
@@ -2286,8 +2364,7 @@
    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX?.tsrc=rss",
    "time": "2026-12-29T22:53:25+00:00",
    "touches": [
-    "QQQ",
-    "SPY"
+    "QQQ"
    ],
    "tags": [],
    "new": true
@@ -2880,21 +2957,6 @@
    "new": true
   },
   {
-   "id": "rss:01dd4659-c0ec-3e77-8057-e578639bf908",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CSCO",
-   "title": "The Zacks Analyst Blog Highlights Apple, Visa, Cisco Systems, XMax and Perma-Pipe International",
-   "summary": "AAPL, V and CSCO benefit from AI innovation, digital payments and networking demand, while XMAX and PPIH pursue business expansion opportunities.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-apple-125500880.html?.tsrc=rss",
-   "time": "2026-12-29T12:55:00+00:00",
-   "touches": [
-    "CSCO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:6078ee70-171a-34d2-87f4-4b9d24abaeb6",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3208,21 +3270,6 @@
    "new": true
   },
   {
-   "id": "rss:ff6839eb-7932-3984-ab4a-3ec790feda34",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
-   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I",
-   "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181017020.html?.tsrc=rss",
-   "time": "2026-12-28T18:10:17+00:00",
-   "touches": [
-    "QQQ"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:d6a0347a-85e8-3d1d-99f8-232316c44074",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3332,21 +3379,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:821282a4-b422-389c-baf2-2ef27c94e4e4",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "Do You Already Own $42,000 Of Nvidia And Anthropic?",
-   "summary": "Your neighbor bought Anthropic stock, and brings it up every time you meet. You retire in a few months. Now you want some too.",
-   "link": "https://www.trefis.com/stock/ant/articles/638670/you-may-already-own-42-000-of-nvidia-and-anthropic-add-more/2026-12-28?.tsrc=rss",
-   "time": "2026-12-28T14:55:05+00:00",
-   "touches": [
-    "QQQ"
-   ],
-   "tags": [],
    "new": true
   },
   {
