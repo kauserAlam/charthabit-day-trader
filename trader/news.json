@@ -1,7 +1,90 @@
 {
- "checked": "2026-12-30T20:20:14.550896+00:00",
+ "checked": "2026-12-30T20:35:37.849686+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:bc1c33a3-19e7-3598-86f3-1c00144c15d1",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "5 Mega-Cap Stocks Hedge Funds Are Piling Into Ahead of 2027",
+   "summary": "Some of the biggest financial institutions believe that despite concerns relating to stock valuations and interest rates, as well as whether expenditure on AI will continue to be robust, there are further favorable conditions which may underpin further positive stock market performance in 2027. Strong company results, further investment in technology and favorable business prospects […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-mega-cap-stocks-hedge-202533337.html?.tsrc=rss",
+   "time": "2026-12-30T20:25:33+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:ca768440-ced9-3145-bba6-4f72fa19cdfd",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
+   "summary": "Nvidia and SpaceX both have solid upside potential in 2027, but one stock stands out.",
+   "link": "https://www.fool.com/investing/2026/12/30/nvidia-vs-spacex-my-prediction-is-that-a-usd10-000-investment-in-this-stock-will-be-worth-more-by-year-end-2027/?.tsrc=rss",
+   "time": "2026-12-30T20:20:02+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:0cc363eb-11c6-3ece-acb6-e3e0f0ff645e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Even if Micron’s 2027 Profits “Go Down 50%,” It Would Still Out-Earn Broadcom. So Which One Is Mispriced?",
+   "summary": "Key TakeawaysMicron Technology (MU) could earn roughly $104 billion in fiscal 2027 even if normalized earnings fall 50% below expectations. Broadcom (AVGO) and Advanced Micro Devices (AMD) could earn approximately $97 billion and $29 billion, respectively, using current earnings estimates and diluted share counts.",
+   "link": "https://www.tikr.com/blog/even-if-microns-2027-profits-go-down-50-it-would-still-out-earn-broadcom-so-which-one-is-mispriced?ref=yahoofinance&tlnk=yf-261230-6h56c9jq&.tsrc=rss",
+   "time": "2026-12-30T20:15:53+00:00",
+   "touches": [
+    "AMD",
+    "AVGO"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:73454e5b-337c-316d-b3c6-1cb015e47341",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Nvidia’s AI Chip Dominance Faces a 2027 Inference Test",
+   "summary": "Nvidia's revenue keeps climbing, yet its biggest customers are quietly building chips of their own. As AI shifts from training models to running them, which of four chipmakers stands to gain, and who should worry?",
+   "link": "https://247wallst.com/investing/2026/12/30/nvidias-ai-chip-dominance-faces-a-2027-inference-test/?.tsrc=rss",
+   "time": "2026-12-30T20:15:32+00:00",
+   "touches": [
+    "AMD",
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e459a548-0b43-3b1b-832b-d0672852f2a4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SHOP",
+   "title": "ServiceNow Is Down 45% in 2026 While Shopify Is Up 14%: Which Is the Better Buy?",
+   "summary": "Key TakeawaysServiceNow is down 45% in 2026 and Shopify is up 14%, even though ServiceNow beat the top of its own guidance in its latest quarter. Analysts still expect ServiceNow’s earnings per share to grow about 19% a year through 2028, so nearly all of the drop came from a lower multiple.",
+   "link": "https://www.tikr.com/blog/servicenow-is-down-45-in-2026-while-shopify-is-up-14-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-h54vp8rx&.tsrc=rss",
+   "time": "2026-12-30T20:07:21+00:00",
+   "touches": [
+    "SHOP"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
   {
    "id": "rss:896ea9b6-1bee-33a2-b97d-fd63ce0b62ba",
    "source": "Yahoo Finance",
@@ -389,21 +472,6 @@
    "summary": "The loan's 5.5% rate is well below the 7% to 8.65% Oracle paid on bonds in November",
    "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-could-lend-oracle-15-181551924.html?.tsrc=rss",
    "time": "2026-12-30T18:15:51+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:8edae846-0420-4911-b697-880b400a99d4",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns",
-   "summary": "The AI trade could get ugly in 2027, according to Future Standard chief market strategist Troy Gayeski.",
-   "link": "https://finance.yahoo.com/markets/article/stock-market-factors-are-converging-for-a-sloppier-mess-in-2027-strategist-warns-181153852.html?.tsrc=rss",
-   "time": "2026-12-30T18:11:53+00:00",
    "touches": [
     "AVGO"
    ],
@@ -1251,21 +1319,6 @@
    "new": true
   },
   {
-   "id": "rss:cc717ee9-43e0-3fe6-a7c7-d6a7a9c433c7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Broadcom Agreed To Lend Up To $15.7 Billion, Reportedly To Oracle. The Loan Isn't The Real Risk",
-   "summary": "If you own an S&P 500 fund, you own some Broadcom, the AI chip maker. It has agreed to lend a customer up to $15.7 billion to buy its chips. That customer is reportedly Oracle, according to The Information. If it runs short, Broadcom loses more than the loan. It loses a buyer.",
-   "link": "https://www.trefis.com/stock/avgo/articles/640080/broadcom-agreed-to-lend-up-to-15-7-billion-to-buy-its-chips-the-loan-isn-t-the-real-risk/2026-12-30?.tsrc=rss",
-   "time": "2026-12-30T16:00:04+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:dd1a0d1a-f78c-31c1-92ed-3f53f30626b9",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1399,8 +1452,7 @@
    "link": "https://finance.yahoo.com/technology/ai/articles/googles-ai-chip-production-could-152521834.html?.tsrc=rss",
    "time": "2026-12-30T15:25:21+00:00",
    "touches": [
-    "AMD",
-    "META"
+    "AMD"
    ],
    "tags": [],
    "new": true
@@ -2082,21 +2134,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:482a3a27-333e-316a-b3d8-5840b1dab888",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Why Crypto Stock Core Scientific Could Be a Big Winner in 2027",
-   "summary": "CORZ is expanding into AI data centers, with rising colocation revenues and major contracts positioning the crypto stock for 2027 growth.",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/why-crypto-stock-core-scientific-122900496.html?.tsrc=rss",
-   "time": "2026-12-30T12:29:00+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -3519,21 +3556,6 @@
    "time": "2026-12-27T19:12:45+00:00",
    "touches": [
     "NET"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:9cbe9995-dcd0-3313-9d06-c4a33598def9",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SHOP",
-   "title": "Shopify Stock Has Nearly Doubled From Its May Low. Here's My Price Estimate for the End of 2027.",
-   "summary": "How much of a premium can the e-commerce stock command as growth slows?",
-   "link": "https://www.fool.com/investing/2026/12/27/shopify-stock-has-nearly-doubled-from-its-may-low-here-s-my-price-estimate-for-the-end-of-2027/?.tsrc=rss",
-   "time": "2026-12-27T19:07:02+00:00",
-   "touches": [
-    "SHOP"
    ],
    "tags": [],
    "new": true
