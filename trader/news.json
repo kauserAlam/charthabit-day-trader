@@ -1,7 +1,67 @@
 {
- "checked": "2026-12-30T20:35:37.849686+00:00",
+ "checked": "2026-12-30T20:50:57.425008+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:3f327ea0-1b5e-3810-bbe4-54849306e9a4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Elon Musk Clarifies That He Cut Off Anthropic Usage At SpaceX Over ‘Tainted Data’",
+   "summary": "Elon Musk wrote in a post on X that he cut off Claude usage at SpaceX, not Anthropic.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/elon-musk-clarifies-that-he-cut-off-anthropic-usage-at-space-x-over-tainted-data/cNdzOLtRaXG?.tsrc=rss",
+   "time": "2026-12-30T20:38:57+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:4bb149ed-0d9a-3c09-8278-b2da48258c83",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?",
+   "summary": "You may be wondering whether to sell some stocks before the new year. The S&P 500, an index of 500 large US companies, is not ending 2026 at a high. On December 29, it was 5.4% below its October 6, 2026 record.",
+   "link": "https://www.trefis.com/stock/spy/articles/639884/the-s-p-500-is-ending-2026-5-below-its-record-should-you-sell-before-2027/2026-12-30?.tsrc=rss",
+   "time": "2026-12-30T20:35:03+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:abb42777-e203-362d-a2c8-4a038319d1d8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other",
+   "summary": "One Goldman unit trimmed its memory bets just as another told investors to buy Micron after a seven-day slide. Both claim to see the supply picture clearly, and only one can be right about what 2028 brings.",
+   "link": "https://247wallst.com/investing/2026/12/30/goldman-is-cutting-memory-stocks-with-one-hand-and-calling-micron-a-buy-with-the-other/?.tsrc=rss",
+   "time": "2026-12-30T20:32:27+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:3a317af6-575c-3dfb-9973-b895336064d9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "Borrowing Mistakes Are Rarest Around 53. How Do You Stay Sharp?",
+   "summary": "When are people best with loans and credit cards? At about age 53, according to a large study. After that, costly mistakes slowly creep back up.",
+   "link": "https://www.trefis.com/stock/spy/articles/638875/money-mistakes-are-rarest-at-53-how-do-you-stay-sharp/2026-12-30?.tsrc=rss",
+   "time": "2026-12-30T20:30:55+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:bc1c33a3-19e7-3598-86f3-1c00144c15d1",
    "source": "Yahoo Finance",
@@ -479,6 +539,21 @@
    "new": true
   },
   {
+   "id": "rss:8edae846-0420-4911-b697-880b400a99d4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns",
+   "summary": "The AI trade could get ugly in 2027, according to Future Standard chief market strategist Troy Gayeski.",
+   "link": "https://finance.yahoo.com/markets/article/stock-market-factors-are-converging-for-a-sloppier-mess-in-2027-strategist-warns-181153852.html?.tsrc=rss",
+   "time": "2026-12-30T18:11:53+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:8f92298b-5100-351e-8684-f2200694f9b5",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -884,23 +959,6 @@
    "new": true
   },
   {
-   "id": "rss:a373e608-3e6b-33fb-bef1-7756bd4b002d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX Is Down 32% From Its June High. What Will It Take to Get Back to $220?",
-   "summary": "Key TakeawaysSpaceX is down 32% from its June 16 intraday high after a rough start as a public company and a fall AI selloff that also hit Nvidia. At about 34x analysts’ 2028 earnings estimate, $220 sits below the multiple SpaceX trades at today, so getting there depends on those estimates holding.",
-   "link": "https://www.tikr.com/blog/spacex-is-down-32-from-its-june-high-what-will-it-take-to-get-back-to-220?ref=yahoofinance&tlnk=yf-261230-j7c3x25w&.tsrc=rss",
-   "time": "2026-12-30T17:09:52+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:ecffaaae-e36f-3afe-8e95-e81366ac41cf",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1179,8 +1237,7 @@
    "link": "https://247wallst.com/investing/2026/12/30/jensen-huang-wants-nvidia-to-get-paid-for-the-same-ai-chip-for-years-heres-the-catch-for-nvda-stock/?.tsrc=rss",
    "time": "2026-12-30T16:19:46+00:00",
    "touches": [
-    "AMD",
-    "AVGO"
+    "AMD"
    ],
    "tags": [],
    "new": true
@@ -2182,21 +2239,6 @@
    "new": true
   },
   {
-   "id": "rss:e44f6a5a-e113-3d49-bf93-912ffe7e743a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "The S&P 500 and the Dow Just Flashed Death Crosses on the Same Day",
-   "summary": "Two major indexes triggered the same ominous signal in one session, something that hasn't happened in over three decades of data. The last time one came this close to a record, the damage was brutal, but history offers a surprising twist.",
-   "link": "https://247wallst.com/investing/2026/12/30/the-sp-500-and-the-dow-just-flashed-death-crosses-on-the-same-day/?.tsrc=rss",
-   "time": "2026-12-30T12:03:30+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:396f14f3-cfa0-3691-8243-bbac951317f6",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2209,23 +2251,6 @@
     "BA"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:bddaea98-2e53-3455-9e08-05ea981e7a68",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Jobs Fell 6,000. Sell Stocks If They Fall Again?",
-   "summary": "America lost 6,000 jobs in November, and you may own stocks. The next jobs report is due Friday, January 8, 2027. If it shows a second loss, should you sell.",
-   "link": "https://www.trefis.com/stock/spy/articles/638824/jobs-fell-6-000-sell-stocks-if-they-fall-again/2026-12-30?.tsrc=rss",
-   "time": "2026-12-30T11:55:35+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [
-    "macro"
-   ],
    "new": true
   },
   {
@@ -2302,23 +2327,6 @@
     "CSCO"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:0755b3fe-33f2-31ab-95e2-8c90a0c20362",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "SCHD Beat the S&P 500 in 2026. Can It Do It Again in 2027?",
-   "summary": "Investors who dumped this dividend ETF during the 2023 bull run are now rushing back. A rules-based index quietly set up its portfolio before the AI bubble cracked, and the real question is whether that luck holds or the skill behind it does.",
-   "link": "https://247wallst.com/investing/etf/2026/12/30/schd-beat-the-sp-500-in-2026-can-it-do-it-again-in-2027/?.tsrc=rss",
-   "time": "2026-12-30T10:26:48+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [
-    "capital"
-   ],
    "new": true
   },
   {
@@ -3792,36 +3800,6 @@
    "summary": "Index reshuffle puts Datadog in the large cap bucket Datadog (DDOG) just moved out of the Russell Midcap family and into the Russell Top 200 and Russell Top 200 Growth benchmarks, shifting how many large institutional investors gain exposure to the stock. The switch reflects a change in where the monitoring and security provider now sits in benchmark construction, rather than a statement on recent trading performance. For you as a shareholder or prospective buyer, the real question is how...",
    "link": "https://finance.yahoo.com/markets/stocks/articles/datadog-ddog-still-cheap-joins-221016037.html?.tsrc=rss",
    "time": "2026-12-23T22:10:16+00:00",
-   "touches": [
-    "DDOG"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:50cc4adf-9e62-3249-89af-4382f81b1660",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "ADBE",
-   "title": "Adobe vs. Okta: Which Stock Is a Better Buy for 2027?",
-   "summary": "Adobe serves over 1 billion monthly active users, while Okta secures more than 20,000 customers with cloud-based identity software.",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/23/adobe-vs-okta-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-   "time": "2026-12-23T20:50:01+00:00",
-   "touches": [
-    "ADBE"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e048625f-8552-393b-8cc2-3b054354390e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "DDOG",
-   "title": "Datadog vs. Snowflake: Which Technology Stock Is a Better Buy for 2027?",
-   "summary": "Datadog generated net income of around $262 million, while Snowflake reported a net loss of about $1 billion over its latest twelve-month period.",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/23/datadog-vs-snowflake-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-   "time": "2026-12-23T20:50:01+00:00",
    "touches": [
     "DDOG"
    ],
