@@ -1,7 +1,37 @@
 {
- "checked": "2026-12-30T15:40:14.516351+00:00",
+ "checked": "2026-12-30T15:54:29.369087+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:f0090639-8597-3ee3-983e-8fa7bfca7af7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "LMT",
+   "title": "Rocket Lab Flew 26 Flawless Missions and Still Sank—The Quiet Reason I’m Still Buying",
+   "summary": "A company that never missed on the launch pad all year still watched its stock bleed. One investor keeps adding shares anyway, and the reasons go well beyond rockets, from a stubborn backlog to a Neutron delay that could still cut deep.",
+   "link": "https://247wallst.com/investing/2026/12/30/rocket-lab-flew-26-flawless-missions-and-still-sank-the-quiet-reason-im-still-buying/?.tsrc=rss",
+   "time": "2026-12-30T15:38:50+00:00",
+   "touches": [
+    "LMT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:35eedc68-4d7b-382f-aadd-8c08e43e12d6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "If Americans Are Idiots, What Happens To The Economy?",
+   "summary": "Meta's chief AI officer said something so blunt about humans that he had to apologize within hours. The real question he raised is what happens to American jobs, spending, and the global economy if AI delivers on that promise.",
+   "link": "https://247wallst.com/investing/2026/12/30/if-americans-are-idiots-what-happens-to-the-economy/?.tsrc=rss",
+   "time": "2026-12-30T15:35:29+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:bd5c600a-5408-49a7-a594-f0360331e9c3",
    "source": "Yahoo Finance",
@@ -13,6 +43,22 @@
    "time": "2026-12-30T15:32:34+00:00",
    "touches": [
     "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:c8be7528-1ce4-3b07-ac6a-5fb8bf893022",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CSCO",
+   "title": "Cisco Stock Leads a Surprising Wall Street Shift for 2027",
+   "summary": "Cybersecurity and networking companies dominate Wall Street's momentum rankings.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-leads-surprising-wall-153232546.html?.tsrc=rss",
+   "time": "2026-12-30T15:32:32+00:00",
+   "touches": [
+    "CSCO",
+    "PANW"
    ],
    "tags": [],
    "new": true
@@ -48,6 +94,53 @@
    "tags": [
     "legal"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:5b3f32fc-6406-3999-9157-4a006daec092",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Google's AI Chip Production Could Catch Nvidia's Next Year",
+   "summary": "Nvidia Faces New Threat as Google Targets Similar AI Chip Output",
+   "link": "https://finance.yahoo.com/technology/ai/articles/googles-ai-chip-production-could-152521834.html?.tsrc=rss",
+   "time": "2026-12-30T15:25:21+00:00",
+   "touches": [
+    "AMD",
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:3d4b76dd-5727-3157-8044-18ca9f97d1ed",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Snap Inc., owner of SnapChat, to pay up to $500 million to resolve states' child safety claims",
+   "summary": "Snap Inc., the Santa Monica-based parent of Snapchat, has agreed to pay up to $500 million and introduce new teen safety and parental control features as part of a settlement agreement with nearly 40 states, including California.",
+   "link": "https://finance.yahoo.com/media-advertising/articles/snap-inc-owner-snapchat-pay-152501765.html?.tsrc=rss",
+   "time": "2026-12-30T15:25:01+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:7d00e017-e9de-39a8-9496-499a02be542a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Wedbush Has a bullish Message For TSMC Stock Investors",
+   "summary": "Wedbush Spots Powerful AI Chip Signal in TSMC's Potential $80 Billion Blitz",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wedbush-bullish-message-tsmc-stock-152355570.html?.tsrc=rss",
+   "time": "2026-12-30T15:23:55+00:00",
+   "touches": [
+    "AMD",
+    "AVGO"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -1027,31 +1120,15 @@
    "new": true
   },
   {
-   "id": "rss:004f33d4-81e9-30ee-9ae8-726191c4fbca",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Musk, Altman and Amodei to Face Congress Over AI Regulation",
-   "summary": "Lawmakers want greater oversight of an industry that has grown rapidly with few federal restrictions.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/musk-altman-amodei-face-congress-132848226.html?.tsrc=rss",
-   "time": "2026-12-30T13:28:48+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:566767e8-4f59-367f-bf01-a68a2e22885c",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "META",
+   "ticker": "SPCX",
    "title": "Ackman’s 16-Stock Fortress vs. ARK’s SpaceX Pivot: One Portfolio Is Built to Compound, the Other to Detonate",
    "summary": "Bill Ackman bets on 16 cash-generating giants while Cathie Wood piles into SpaceX and Rocket Lab. One strategy funds itself, the other burns billions chasing milestones that may slip. Which approach survives 2027?",
    "link": "https://247wallst.com/investing/2026/12/30/ackmans-16-stock-fortress-vs-arks-spacex-pivot-one-portfolio-is-built-to-compound-the-other-to-detonate/?.tsrc=rss",
    "time": "2026-12-30T13:27:55+00:00",
    "touches": [
-    "META",
     "SPCX"
    ],
    "tags": [],
@@ -1114,8 +1191,7 @@
    "link": "https://247wallst.com/investing/2026/12/30/why-broadcom-bankrolling-oracles-chip-purchases-for-openai-would-matter/?.tsrc=rss",
    "time": "2026-12-30T13:11:01+00:00",
    "touches": [
-    "AVGO",
-    "META"
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -1376,21 +1452,6 @@
    "time": "2026-12-30T12:52:00+00:00",
    "touches": [
     "PANW"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5425513b-6829-31c8-9e05-f4919925f5ef",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Nvidia Faces “Tens of Billions of Dollars” in Legal Costs, per Jim Lebenthal. Its Cash Flow Can Absorb That",
-   "summary": "Key TakeawaysJim Lebenthal expects fines and lawsuits from the Megaspeed scandal to cost Nvidia tens of billions of dollars. Analysts expect about $179 billion of free cash flow this fiscal year, enough to pay a bill that size.",
-   "link": "https://www.tikr.com/blog/nvidia-faces-tens-of-billions-of-dollars-in-legal-costs-per-jim-lebenthal-its-cash-flow-can-absorb-that?ref=yahoofinance&tlnk=yf-261230-qv7qmjc2&.tsrc=rss",
-   "time": "2026-12-30T12:50:49+00:00",
-   "touches": [
-    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -2028,21 +2089,6 @@
    "new": true
   },
   {
-   "id": "rss:53371eb6-b026-319f-9888-448ed8534170",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "CRWD, PANW, RBRK Stocks Could Ride This AI-Driven Cybersecurity Wave In 2027 — What Wedbush Sees Coming",
-   "summary": "Wedbush sees CrowdStrike, Palo Alto and Rubrik benefiting from rising AI threats, higher cybersecurity budgets and growing recovery demand.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/crwd-panw-rbrk-stocks-cybersecurity-wedbush-2027-playbook/cNdykqrRaf0?.tsrc=rss",
-   "time": "2026-12-30T02:05:21+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:8d0cdcb4-2357-30b3-8082-eadca7cd2ddb",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2209,8 +2255,7 @@
    "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html?.tsrc=rss",
    "time": "2026-12-29T21:39:00+00:00",
    "touches": [
-    "ADBE",
-    "AMD"
+    "ADBE"
    ],
    "tags": [],
    "new": true
@@ -2226,21 +2271,6 @@
    "time": "2026-12-29T21:32:32+00:00",
    "touches": [
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:c2013d37-0756-348d-a582-dcb054859ec4",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
-   "summary": "Investing.com -- NVIDIA Corporation (NASDAQ:NVDA) is confronting a notable shift in its competitive landscape as major cloud and artificial intelligence customers increasingly weigh rival processors following a month of executive upheaval and political scrutiny in Washington. According to a Reuters report citing interviews with a dozen industry executives and political strategists, buyers who previously hesitated to explore alternatives out of fear of jeopardizing their chip allocations are now",
-   "link": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html?.tsrc=rss",
-   "time": "2026-12-29T21:30:03+00:00",
-   "touches": [
-    "AMD"
    ],
    "tags": [],
    "new": true
@@ -2927,23 +2957,6 @@
    "new": true
   },
   {
-   "id": "rss:f74a9824-db92-37ca-a1de-64e3adf99547",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CSCO",
-   "title": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
-   "summary": "Key TakeawaysCisco research found AI agents use up to 450% more network traffic than humans on the same task. Arista’s CFO says agent-driven networks run at 70% to 80% utilization, up from 30% to 40%.",
-   "link": "https://www.tikr.com/blog/ai-agents-generate-up-to-450-more-traffic-than-humans-per-cisco-research-thats-great-news-for-cisco-and-arista?ref=yahoofinance&tlnk=yf-261229-vhh7pwjq&.tsrc=rss",
-   "time": "2026-12-29T10:16:48+00:00",
-   "touches": [
-    "CSCO"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:5f8b66a6-1eb7-32c4-9d39-65495296aea2",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3190,23 +3203,6 @@
     "LMT"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:f46a6c49-278b-3deb-b7b5-2815590c389e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "LMT",
-   "title": "‘Starship Will Enable Radical Breakthroughs in Understanding the Universe,’ Says Elon Musk. SpaceX Stock Has Surged 22% in a Month",
-   "summary": "Elon Musk just predicted Starship will soon outlift the rest of Earth combined, and Wall Street is listening. Behind the rally sit chips, fuel cells, and a forecast that could make or break the next leg up.",
-   "link": "https://247wallst.com/investing/2026/12/28/starship-will-enable-radical-breakthroughs-in-understanding-the-universe-says-elon-musk-spacex-stock-has-surged-22-in-a-month/?.tsrc=rss",
-   "time": "2026-12-28T17:51:34+00:00",
-   "touches": [
-    "LMT"
-   ],
-   "tags": [
-    "earnings"
-   ],
    "new": true
   },
   {
