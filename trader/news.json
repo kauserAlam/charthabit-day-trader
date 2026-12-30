@@ -1,7 +1,24 @@
 {
- "checked": "2026-12-30T21:06:20.539996+00:00",
+ "checked": "2026-12-30T21:09:41.701627+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:913102d5-22d1-36ee-8497-d6af8d63ac29",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+   "summary": "Tech stocks were lower late Wednesday afternoon, with the State Street Technology Select Sector SPDR",
+   "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-fall-afternoon-205856769.html?.tsrc=rss",
+   "time": "2026-12-30T20:58:56+00:00",
+   "touches": [
+    "AVGO",
+    "NET",
+    "PANW"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:6efbf7f3-4412-3039-b2d4-27c7f3009121",
    "source": "Yahoo Finance",
@@ -14,6 +31,21 @@
    "touches": [
     "AMD",
     "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:a85e3713-cbfa-380c-b2d8-ac35a061d3b4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Musk: SpaceX Now Runs “Over 1.2M Blackwells.” Nvidia’s Would-Be Biggest Buyer Isn’t Slowing",
+   "summary": "Key TakeawaysElon Musk says SpaceX now runs more than 1. 2 million Nvidia Blackwell GPUs, more than double its count in September.",
+   "link": "https://www.tikr.com/blog/musk-spacex-now-runs-over-1-2m-blackwells-nvidias-would-be-biggest-buyer-isnt-slowing?ref=yahoofinance&tlnk=yf-261230-h2cxv4hp&.tsrc=rss",
+   "time": "2026-12-30T20:48:28+00:00",
+   "touches": [
+    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -884,21 +916,6 @@
    "new": true
   },
   {
-   "id": "rss:ab536d22-b609-3620-af0d-12c6408e168b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "AT&T Stock Needs 43 Cents by New Year’s Eve to Avoid a Losing Year",
-   "summary": "Two trading sessions stand between AT&T and a rare losing year, and the stock has spent months wrestling with SpaceX fears while Verizon races ahead. Can a company with solid growth outrun a deadline that few of its recent days have beaten?",
-   "link": "https://247wallst.com/investing/2026/12/30/att-stock-needs-43-cents-by-new-years-eve-to-avoid-a-losing-year/?.tsrc=rss",
-   "time": "2026-12-30T17:28:08+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:5995f85d-e07f-3812-8977-4d49aadf3e3c",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1223,21 +1240,6 @@
    "summary": "The easy reading of Arista Networks right now is that everything lines up. On November 3, management said it was increasing its revenue outlook for the year, and the stock has climbed about 42% since then while the S&P 500 slipped about 2%. But you now pay more for each dollar of Arista's sales than at any quarter end in the past ten years, so the stock needs the company to keep beating its own forecasts.",
    "link": "https://www.trefis.com/stock/anet/articles/640232/arista-networks-stock-now-needs-its-outlook-to-hold/2026-12-30?.tsrc=rss",
    "time": "2026-12-30T16:25:02+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e2b76b69-436c-3ece-bd0b-3b32eee21a00",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Why this strategist favors Nvidia and Broadcom despite tech fears",
-   "summary": "James Demmert, chief investment officer of Main Street Research, sees opportunity in semiconductor stocks while arguing against an oversized technology allocation.",
-   "link": "https://www.thestreet.com/investing/why-this-strategist-favors-nvidia-and-broadcom-despite-tech-fears?.tsrc=rss",
-   "time": "2026-12-30T16:25:00+00:00",
    "touches": [
     "AVGO"
    ],
@@ -1712,23 +1714,6 @@
     "BA"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:f5f3e9ca-5842-34c9-a596-4aea5615b916",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "Palo Alto Networks gets a rare downgrade amid \"increasingly demanding valuation\"",
-   "summary": "Investing.com -- StoneX cut its rating for Palo Alto Networks (NASDAQ: PANW) to Hold from Buy and withdrew its $400 price target in a note to clients on Wednesday, citing the cybersecurity company’s valuation and its move into costly AI infrastructure.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-gets-rare-142359342.html?.tsrc=rss",
-   "time": "2026-12-30T14:23:59+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [
-    "analyst"
-   ],
    "new": true
   },
   {
