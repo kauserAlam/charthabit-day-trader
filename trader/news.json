@@ -1,7 +1,37 @@
 {
- "checked": "2026-12-30T17:35:17.567372+00:00",
+ "checked": "2026-12-30T17:50:40.227339+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:ab536d22-b609-3620-af0d-12c6408e168b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "AT&T Stock Needs 43 Cents by New Year’s Eve to Avoid a Losing Year",
+   "summary": "Two trading sessions stand between AT&T and a rare losing year, and the stock has spent months wrestling with SpaceX fears while Verizon races ahead. Can a company with solid growth outrun a deadline that few of its recent days have beaten?",
+   "link": "https://247wallst.com/investing/2026/12/30/att-stock-needs-43-cents-by-new-years-eve-to-avoid-a-losing-year/?.tsrc=rss",
+   "time": "2026-12-30T17:28:08+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5995f85d-e07f-3812-8977-4d49aadf3e3c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CSCO",
+   "title": "Cisco Systems Just Hit a New All-Time High. Is the Stock a Buy for 2027?",
+   "summary": "Is Cisco stock poised to keep surging after hitting a new valuation high?",
+   "link": "https://www.fool.com/investing/2026/12/30/cisco-systems-just-hit-a-new-all-time-high-is-the-stock-a-buy-for-2027/?.tsrc=rss",
+   "time": "2026-12-30T17:24:02+00:00",
+   "touches": [
+    "CSCO"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:090452b4-c978-45ea-81f1-5a0f56293be3",
    "source": "Yahoo Finance",
@@ -11,6 +41,51 @@
    "summary": "Why Snap stock is rising after a child safety settlement with dozens of states.",
    "link": "https://finance.yahoo.com/markets/stocks/article/investors-shrug-off-snapchats-settlement-of-up-to-500-million-172334907.html?.tsrc=rss",
    "time": "2026-12-30T17:23:34+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:b8d263d7-bd56-324b-9b1f-fc6986ed1020",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "What Did SentinelOne Tell You Before Its Stock Ran?",
+   "summary": "If you missed SentinelOne, you missed a total return of about 144% between December 26, 2025 and December 29, 2026, while the S&P 500 returned about 8%. Over that year the security software company kept growing sales at much the same pace, and its losses shrank fast. The first evidence of that turn was public long before, while the stock was still falling.",
+   "link": "https://www.trefis.com/stock/s/articles/640248/what-did-sentinelone-tell-you-before-its-stock-ran/2026-12-30?.tsrc=rss",
+   "time": "2026-12-30T17:22:25+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:43025348-d324-3213-be77-e6377b1128d0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX Reportedly Cut Off From Anthropic AI Models After Using Claude To Train Grok",
+   "summary": "Access to Anthropic AI models at Tesla and SpaceX was “disabled effective immediately” last month, according to a report from The New York Times.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/space-x-reportedly-cut-off-from-anthropic-ai-models-after-using-claude-to-train-grok/cNdz43FRaQt?.tsrc=rss",
+   "time": "2026-12-30T17:20:42+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:57dbf08b-8b25-3988-891d-7e1a71369636",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Oklo Stock Just Gave Back Two Years of Gains",
+   "summary": "Oklo holds billions in cash, yet not a single commercial reactor is running and its bills keep growing. Before you trust that cash pile as a safety net, check who actually paid for it and how long it lasts.",
+   "link": "https://247wallst.com/investing/2026/12/30/oklo-stock-just-gave-back-two-years-of-gains/?.tsrc=rss",
+   "time": "2026-12-30T17:13:53+00:00",
    "touches": [
     "META"
    ],
@@ -45,6 +120,23 @@
    "time": "2026-12-30T17:10:05+00:00",
    "touches": [
     "PANW"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:a373e608-3e6b-33fb-bef1-7756bd4b002d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX Is Down 32% From Its June High. What Will It Take to Get Back to $220?",
+   "summary": "Key TakeawaysSpaceX is down 32% from its June 16 intraday high after a rough start as a public company and a fall AI selloff that also hit Nvidia. At about 34x analysts’ 2028 earnings estimate, $220 sits below the multiple SpaceX trades at today, so getting there depends on those estimates holding.",
+   "link": "https://www.tikr.com/blog/spacex-is-down-32-from-its-june-high-what-will-it-take-to-get-back-to-220?ref=yahoofinance&tlnk=yf-261230-j7c3x25w&.tsrc=rss",
+   "time": "2026-12-30T17:09:52+00:00",
+   "touches": [
+    "SPCX"
    ],
    "tags": [
     "earnings"
@@ -990,23 +1082,6 @@
    "new": true
   },
   {
-   "id": "rss:d72e4153-486d-309d-a471-b11850614b40",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Google Now Expects to Build as Many AI Chips as Nvidia in 2027",
-   "summary": "Google owns no chip factories, yet it is racing toward a production milestone that once belonged to Nvidia alone. A Meta lease, a swelling inventory pile, and one February earnings call will decide whether the bet pays off.",
-   "link": "https://247wallst.com/investing/2026/12/30/google-now-expects-to-build-as-many-ai-chips-as-nvidia-in-2027/?.tsrc=rss",
-   "time": "2026-12-30T14:52:39+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:6d1c8927-bd3d-34dc-be11-357e255e564a",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1053,23 +1128,6 @@
    ],
    "tags": [
     "macro"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:c439f802-920c-3b90-b409-c0187936a130",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Goldman Sachs Is Down 30% From Its July High. What Will It Take to Get Back to $1,150?",
-   "summary": "Key TakeawaysGoldman Sachs is down 30% from its July 15 high, and Morgan Stanley has fallen nearly as much, even though Goldman’s third-quarter EPS rose 39%. The worst losses came in November’s market-wide selloffs, including an AI rout on the morning Goldman and Apollo priced a $44 billion SpaceX chip financing.",
-   "link": "https://www.tikr.com/blog/goldman-sachs-is-down-29-from-its-july-high-what-will-it-take-to-get-back-to-1150?ref=yahoofinance&tlnk=yf-261230-9798cghg&.tsrc=rss",
-   "time": "2026-12-30T14:42:26+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "earnings"
    ],
    "new": true
   },
@@ -1202,21 +1260,6 @@
    "new": true
   },
   {
-   "id": "rss:b65755fb-2f83-3fa0-ad4b-eb14131036c0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Cathie Wood’s Flagship Fund Still Makes Tesla Its Biggest Bet. The Stock Is Down 14% This Year, but Baird Sees Two 2027 Catalysts",
-   "summary": "Tesla is limping toward its first annual loss since 2022, yet Cathie Wood refuses to trim her top holding. A Wall Street note names two milestones for 2027 that could change the story, and one analyst target sits below today's price.",
-   "link": "https://247wallst.com/investing/2026/12/30/cathie-woods-flagship-fund-still-makes-tesla-its-biggest-bet-the-stock-is-down-14-this-year-but-baird-sees-two-2027-catalysts/?.tsrc=rss",
-   "time": "2026-12-30T14:20:29+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:d0b4173f-846f-336e-95c0-1784936ad27f",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1262,21 +1305,6 @@
    "new": true
   },
   {
-   "id": "rss:b096798a-1920-3d07-b48a-936926faded9",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "‘That Could Be Very Bad for Anthropic,’ Says Ed Yardeni. The Stock Has Soared 67% in a Month. Here’s the New Threat He Sees",
-   "summary": "One of Anthropic's own partners is preparing to hand out near-frontier AI models for free, and a veteran strategist says the move could upend the Claude maker's business. Why would a chipmaker undercut the labs it invests in?",
-   "link": "https://247wallst.com/investing/2026/12/30/that-could-be-very-bad-for-anthropic-says-ed-yardeni-the-stock-has-soared-67-in-a-month-heres-the-new-threat-he-sees/?.tsrc=rss",
-   "time": "2026-12-30T14:17:50+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:5e5cb39d-1878-3b5b-bc9f-9a5799b57600",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1286,7 +1314,8 @@
    "link": "https://247wallst.com/investing/2026/12/30/you-cant-put-the-genie-back-in-the-bottle-says-dan-ives-nvidia-is-down-24-this-year-as-megaspeed-questions-linger-before-ces/?.tsrc=rss",
    "time": "2026-12-30T14:17:48+00:00",
    "touches": [
-    "AMD"
+    "AMD",
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -1371,21 +1400,6 @@
    "tags": [
     "deal"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:7d86336b-ecc7-3f2b-a22a-6f0f80c1730b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Broadcom Stock Could Have Another 50% Rally Ahead. Here’s My Price Prediction",
-   "summary": "Broadcom's AI chip revenue nearly tripled last quarter, yet Wall Street's average target still falls far short of one bold number. What would it take for the stock to close that gap in 2027, and what could derail it?",
-   "link": "https://247wallst.com/investing/2026/12/30/broadcom-stock-could-have-another-50-rally-ahead-heres-my-price-prediction/?.tsrc=rss",
-   "time": "2026-12-30T14:04:48+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1968,21 +1982,6 @@
    "tags": [
     "macro"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:abc85df7-787e-37d9-8309-5aaa039102db",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "Michael Burry Bet Against Palo Alto Stock. It Just Closed Above $500",
-   "summary": "Palo Alto Networks rose over 2% to above $510, about twice GuruFocus's estimate of fair value.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bet-against-palo-114037803.html?.tsrc=rss",
-   "time": "2026-12-30T11:40:37+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2924,21 +2923,6 @@
    "tags": [
     "people"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:2ed5be43-76fa-37a8-ba57-797bb7d16292",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CSCO",
-   "title": "America's Trade Gap Hit A Record $163 Billion. Should You Sell Your S&P 500 Fund?",
-   "summary": "If you own an S&P 500 fund, this sounds bad. America imported $163 billion more goods than it exported in November, the widest gap on record. Wide gaps can push up interest rates, and that can hurt stocks. Is your money in danger? Not from this alone.",
-   "link": "https://www.trefis.com/stock/spy/articles/639481/america-s-trade-gap-hit-a-record-163-billion-should-you-sell-your-s-p-500-fund/2026-12-29?.tsrc=rss",
-   "time": "2026-12-29T12:05:41+00:00",
-   "touches": [
-    "CSCO"
-   ],
-   "tags": [],
    "new": true
   },
   {
