@@ -1,7 +1,162 @@
 {
- "checked": "2026-12-30T16:37:32.653088+00:00",
+ "checked": "2026-12-30T16:53:11.314746+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:c627f370-20d0-3b6a-8dcf-450e4b71789d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX Stock Falls 3% After Embarrassing Grok Scandal",
+   "summary": "SpaceX stock falls after a report that Grok was secretly trained on Anthropic's AI. See what the customer is worth.",
+   "link": "https://beincrypto.com/spacex-stock-falls-grok-scandal-anthropic-ai/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "time": "2026-12-30T16:47:07+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:9b8335f7-1848-3180-9410-1b0f882efb85",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "Why CrowdStrike Stock Was Climbing Today",
+   "summary": "Another wave of cybersecurity threats is sending industry stocks higher.",
+   "link": "https://www.fool.com/investing/2026/12/30/why-crowdstrike-stock-was-climbing-today/?.tsrc=rss",
+   "time": "2026-12-30T16:43:30+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:06e3af09-c45d-3a1c-933c-727174468591",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Nebius Is Worth $27 Billion and Wants to Spend Up to $45 Billion Next Year. Buy or Sell?",
+   "summary": "Nebius has promised a spending spree bigger than the company itself, and one CFO quote makes the funding sound airtight. The fine print, a one-year loan, and a wave of convertible notes tell a more complicated story.",
+   "link": "https://247wallst.com/investing/2026/12/30/nebius-is-worth-27-billion-and-wants-to-spend-up-to-45-billion-next-year-buy-or-sell/?.tsrc=rss",
+   "time": "2026-12-30T16:42:36+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:e4801987-5e9d-4f77-8730-c47a6347e3af",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX stopped using Anthropic's AI to train Grok after getting caught, NYT reports",
+   "summary": "SpaceX and Tesla engineers were told last month they could no longer use Anthropic's AI after the Claude maker discovered that SpaceX employees had been secretly using its models to train rival chatbot Grok, the New York Times reported Wednesday.",
+   "link": "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html?.tsrc=rss",
+   "time": "2026-12-30T16:40:29+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e3d90bf4-1276-3f94-8a0d-48d0dc141204",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027",
+   "summary": "Nvidia and AMD both have strong upside in 2027, but one looks like the better buy.",
+   "link": "https://www.fool.com/investing/2026/12/30/nvidia-vs-amd-my-prediction-is-that-a-usd5-000-investment-in-this-stock-will-be-worth-more-by-year-end-2027/?.tsrc=rss",
+   "time": "2026-12-30T16:35:01+00:00",
+   "touches": [
+    "AMD"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:3545017c-a55e-3b5d-8109-7d8487098ad7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Top Midday Stories: SpaceX Covertly Used Anthropic AI Models to Train Grok; Oracle Arranges to Borrow $15.7 Billion to Buy OpenAI Chips",
+   "summary": "All three major US stock indexes were down in late-morning trading Wednesday, as investors look ahea",
+   "link": "https://finance.yahoo.com/technology/ai/articles/top-midday-stories-spacex-covertly-163422215.html?.tsrc=rss",
+   "time": "2026-12-30T16:34:22+00:00",
+   "touches": [
+    "AVGO",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:bff32b4a-ba82-30d8-8462-d06978e73884",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "Snowflake Was Left for Dead. Now It’s Up 40% in 2026, and Our Model Sees 46% More",
+   "summary": "Four straight quarters of accelerating growth pulled Snowflake out of the doghouse, yet a deep GAAP loss and a lofty valuation leave almost no room for error. Does the AI bet justify the price, or is the rally running ahead of reality?",
+   "link": "https://247wallst.com/investing/2026/12/30/snowflake-was-left-for-dead-now-its-up-40-in-2026-and-our-model-sees-46-more/?.tsrc=rss",
+   "time": "2026-12-30T16:33:03+00:00",
+   "touches": [
+    "DDOG"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:ffd86ae5-6b10-3bdd-a38a-2983bb39af50",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "Hormel Is The Second Highest-Yielding Dividend Aristocrat: Here’s What $5,000 Invested 10 Years Ago Is Worth Now",
+   "summary": "Sixty-one straight years of dividend hikes sound bulletproof, yet a decade of patient ownership left Hormel investors in a hole. Why a payout streak can hide a painful total return, and what might finally turn the story around.",
+   "link": "https://247wallst.com/investing/2026/12/30/hormel-is-the-second-highest-yielding-dividend-aristocrat-heres-what-5000-invested-10-years-ago-is-worth-now/?.tsrc=rss",
+   "time": "2026-12-30T16:30:42+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:2915e8ad-d081-3ac1-b15e-ae3b5b72b3ad",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "How Much Should Cerebras Stock's Fall Change Your View?",
+   "summary": "Cerebras Systems stock lost about 42% between July 2 and December 29, while the S&P 500 slipped about 1% over the same period. In that time the company reported two quarters of fast-growing sales with operating losses far larger than in the three quarters before them. If you own the shares or nearly bought them, the question is what the lower price now asks of the business, and what the fall has left untouched.",
+   "link": "https://www.trefis.com/stock/cbrs/articles/640150/how-much-should-cerebras-stock-s-fall-change-your-view/2026-12-30?.tsrc=rss",
+   "time": "2026-12-30T16:28:51+00:00",
+   "touches": [
+    "AMD"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:dc299a86-ef29-33fc-ba4f-9aecfebe9054",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Your Arista Gain Now Depends On Beating Forecasts",
+   "summary": "The easy reading of Arista Networks right now is that everything lines up. On November 3, management said it was increasing its revenue outlook for the year, and the stock has climbed about 42% since then while the S&P 500 slipped about 2%. But you now pay more for each dollar of Arista's sales than at any quarter end in the past ten years, so the stock needs the company to keep beating its own forecasts.",
+   "link": "https://www.trefis.com/stock/anet/articles/640232/arista-networks-stock-now-needs-its-outlook-to-hold/2026-12-30?.tsrc=rss",
+   "time": "2026-12-30T16:25:02+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:e2b76b69-436c-3ece-bd0b-3b32eee21a00",
    "source": "Yahoo Finance",
@@ -15,6 +170,23 @@
     "AVGO"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:0f96694c-b5e2-3472-bea6-09ae25ad128e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Rocket Lab Is Down 65% From Its May High. What Will It Take to Get Back to $150?",
+   "summary": "Key TakeawaysRocket Lab is down 65% from its May 27 high after the $8 billion Iridium deal, a Neutron delay into 2027 and a selloff that also hit SpaceX. Getting back to $150 would put Rocket Lab’s market value near $101 billion.",
+   "link": "https://www.tikr.com/blog/rocket-lab-is-down-64-from-its-may-high-what-will-it-take-to-get-back-to-150?ref=yahoofinance&tlnk=yf-261230-m2285gmf&.tsrc=rss",
+   "time": "2026-12-30T16:23:31+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "deal"
+   ],
    "new": true
   },
   {
@@ -55,7 +227,7 @@
    "kind": "headline",
    "ticker": "AMD",
    "title": "Jensen Huang Wants Nvidia to Get Paid for the Same AI Chip for Years. Here’s the Catch for NVDA Stock.",
-   "summary": "Jensen Huang wants NVIDIA (NASDAQ:NVDA) to collect on the same hardware for years. During a Dec. 22 appearance on the No Priors podcast, he described the shift plainly: \"Rather than selling the product, we're essentially going to be renting the product.\" Under this framework, NVIDIA would keep ownership of its computing systems for their full […]",
+   "summary": "Jensen Huang wants to rent Nvidia's most advanced chips instead of selling them, promising steadier revenue and tighter control. But renting shifts costly risks onto Nvidia's own books, and rivals are circling while its governance questions linger.",
    "link": "https://247wallst.com/investing/2026/12/30/jensen-huang-wants-nvidia-to-get-paid-for-the-same-ai-chip-for-years-heres-the-catch-for-nvda-stock/?.tsrc=rss",
    "time": "2026-12-30T16:19:46+00:00",
    "touches": [
@@ -71,15 +243,13 @@
    "kind": "headline",
    "ticker": "SPCX",
    "title": "Jim Cramer Said to Dump Nvidia for SpaceX. Nvidia Is Up 14% Since, SPCX 5%",
-   "summary": "Jim Cramer told The Master Investor Podcast that unusually low earnings multiples at NVIDIA (NASDAQ:NVDA) and Micron Technology (NASDAQ:MU) signal weaker earnings ahead. His words: \"Get out of Nvidia, get out of Micron, because these companies are not going to make their earnings estimates.\" He named SpaceX (NASDAQ:SPCX) as the stock he would want to […]",
+   "summary": "Jim Cramer wants investors to walk away from two of the market's hottest chip names and bet on a rocket company for the next decade. The executives running those chipmakers tell a very different story, and their numbers are hard to ignore.",
    "link": "https://247wallst.com/investing/2026/12/30/jim-cramer-said-to-dump-nvidia-for-spacex-nvidia-is-up-14-since-spcx-5/?.tsrc=rss",
    "time": "2026-12-30T16:17:04+00:00",
    "touches": [
     "SPCX"
    ],
-   "tags": [
-    "earnings"
-   ],
+   "tags": [],
    "new": true
   },
   {
@@ -95,6 +265,23 @@
     "META"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:3d419f96-ea17-3659-bc4c-391d0d477463",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Alphabet Is Down 11% in 2026 While Apple Is Up 26%: Which Is the Better Buy?",
+   "summary": "Key TakeawaysAlphabet stock is down 11% in 2026 and Apple is up 26%, but analysts expect Alphabet’s revenue to grow 24% this year and Apple’s 10% in its current fiscal year. Alphabet trades at 20x forward earnings, below its five-year average and below Meta and Microsoft.",
+   "link": "https://www.tikr.com/blog/alphabet-is-down-11-in-2026-while-apple-is-up-26-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-97j4f5wg&.tsrc=rss",
+   "time": "2026-12-30T16:10:35+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [
+    "earnings"
+   ],
    "new": true
   },
   {
@@ -944,23 +1131,6 @@
    "new": true
   },
   {
-   "id": "rss:29b52e66-e3e6-3fcb-88d6-b98e64c229b8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Snap joins Meta in striking historic social media settlement over child safety",
-   "summary": "Snap Inc. on Wednesday said it struck a settlement with a bipartisan group of 39 state and local attorneys general to resolve a child safety lawsuit .",
-   "link": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
-   "time": "2026-12-30T14:17:40+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "legal"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:f2493633-ad70-3f03-93e2-9e0752ef9220",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1067,8 +1237,7 @@
    "link": "https://www.tikr.com/blog/amd-has-ripped-121-in-a-year-is-it-too-late-to-buy?ref=yahoofinance&tlnk=yf-261230-3rw9379r&.tsrc=rss",
    "time": "2026-12-30T14:04:52+00:00",
    "touches": [
-    "AMD",
-    "META"
+    "AMD"
    ],
    "tags": [
     "deal"
@@ -1327,23 +1496,6 @@
    "new": true
   },
   {
-   "id": "rss:bae9c43a-e655-3a21-a4d4-34a0a808d1d6",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Opinion: Analysts’ Estimates Make 2026 the Peak for Nvidia. That’s a Warning for Anyone Buying the Dip",
-   "summary": "Key TakeawaysNvidia (NVDA:NASDAQ) nearly doubled its revenue in 2026, yet trades at 9. 7x forward earnings, against a 3-year average of 29x.",
-   "link": "https://www.tikr.com/blog/nvidia-stock-2026-peak-growth-buy-the-dip?ref=yahoofinance&tlnk=yf-261230-gqcpg63x&.tsrc=rss",
-   "time": "2026-12-30T13:20:56+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:5ade968c-9c45-3435-9181-15702ea52001",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1438,21 +1590,6 @@
    "new": true
   },
   {
-   "id": "rss:8b953c82-42c8-3b6b-869e-b34e6ad3b871",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX Is “the Largest Single Customer of NVIDIA,” per David Faber. One Buyer Now Swings Nvidia’s Estimates",
-   "summary": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia’s chips in 2027, and CNBC’s David Faber called it Nvidia’s largest single customer. That’s about a third of the $727 billion analysts expect Nvidia to bring in over its year to January 2028, so one buyer’s plans now move the estimates.",
-   "link": "https://www.tikr.com/blog/spacex-is-the-largest-single-customer-of-nvidia-per-david-faber-one-buyer-now-swings-nvidias-estimates?ref=yahoofinance&tlnk=yf-261230-82f462q7&.tsrc=rss",
-   "time": "2026-12-30T13:06:55+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:6525dc60-99b5-3fb6-86d2-a9a217610130",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1462,8 +1599,7 @@
    "link": "https://www.tikr.com/blog/musk-spacex-has-plenty-of-excess-compute-the-bottleneck-is-nvlink-and-ethernet-thats-where-nvidias-next-edge-is?ref=yahoofinance&tlnk=yf-261230-6r2cq8ww&.tsrc=rss",
    "time": "2026-12-30T13:06:32+00:00",
    "touches": [
-    "CSCO",
-    "SPCX"
+    "CSCO"
    ],
    "tags": [],
    "new": true
@@ -1479,23 +1615,6 @@
    "time": "2026-12-30T13:04:00+00:00",
    "touches": [
     "LMT"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:be8ba2f7-279f-31f1-93d3-1613cde04c3a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "2026's Mega IPOs - SpaceX & Anthropic: The Better Pick for 2027?",
-   "summary": "SPCX's 2027 outlook appears to outshine ANT's as AI growth and a projected earnings inflection strengthen its investment case.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/2026s-mega-ipos-spacex-anthropic-130100658.html?.tsrc=rss",
-   "time": "2026-12-30T13:01:00+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [
     "earnings"
@@ -1579,21 +1698,6 @@
    "time": "2026-12-30T12:52:00+00:00",
    "touches": [
     "PANW"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:2ae7f2fe-2429-3823-9dfe-07a05a209802",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "$10,000 Invested in Tesla the Day SpaceX Went Public Is Worth This Much Today",
-   "summary": "Which of Elon Musk's trillion-dollar companies has been the better stock?",
-   "link": "https://www.fool.com/investing/2026/12/30/10000-invested-in-tesla-the-day-spacex-went-public-is-worth-this-much-today/?.tsrc=rss",
-   "time": "2026-12-30T12:48:02+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -1901,8 +2005,7 @@
    "link": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html?.tsrc=rss",
    "time": "2026-12-30T11:00:00+00:00",
    "touches": [
-    "ADBE",
-    "PANW"
+    "ADBE"
    ],
    "tags": [],
    "new": true
@@ -1980,21 +2083,6 @@
    "time": "2026-12-30T09:28:00+00:00",
    "touches": [
     "CSCO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:0b129619-4a93-369f-8d90-060734091a14",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "NVDA, INTC, MU Face Emboldened China In 2027 — Huawei Touts Record $150B Sales This Year, More Investment",
-   "summary": "Chinese memory chipmakers CXMT and YMTC are also expanding aggressively.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/nvda-intc-mu-face-emboldened-china-in-2027-huawei-touts-record-150b-sales/cNdytDnRaQP?.tsrc=rss",
-   "time": "2026-12-30T08:26:37+00:00",
-   "touches": [
-    "AMD"
    ],
    "tags": [],
    "new": true
@@ -2085,21 +2173,6 @@
    "time": "2026-12-30T03:31:36+00:00",
    "touches": [
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:cc04af8f-d4b4-3077-91f3-f8b0f86d15b0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’",
-   "summary": "James Demmert favors Nvidia over Broadcom, seeing potential for NVDA to double by 2027.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/nvda-vs-avgo-strategist-picks-nvidia-over-broadcom-stocks-work-well-as-a-pair/cNdyZuKRafn?.tsrc=rss",
-   "time": "2026-12-30T03:24:07+00:00",
-   "touches": [
-    "AMD"
    ],
    "tags": [],
    "new": true
@@ -2320,25 +2393,6 @@
     "LMT"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:b2a23729-4096-371e-8783-39a2501cbab9",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "How Long Can a Comeback Take? $1,000 in Harley-Davidson From 2006 Is Still Worth Less Than $800 After a More Than 50% Rally This Year",
-   "summary": "Harley-Davidson survived a credit crunch, tariff fights and a bankrupt electric spinoff, and its new CEO has the stock roaring. Yet two decades of patient holders still sit underwater while the S&P 500 soared. Can the next chapter finally close the gap?",
-   "link": "https://247wallst.com/investing/2026/12/29/how-long-can-a-comeback-take-1000-in-harley-davidson-from-2006-is-still-worth-less-than-800-after-a-more-than-50-rally-this-year/?.tsrc=rss",
-   "time": "2026-12-29T19:28:18+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [
-    "people",
-    "risk",
-    "macro"
-   ],
    "new": true
   },
   {
