@@ -1,7 +1,52 @@
 {
- "checked": "2026-12-30T15:54:29.369087+00:00",
+ "checked": "2026-12-30T16:09:55.374499+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:dd1a0d1a-f78c-31c1-92ed-3f53f30626b9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Meta Faces New Scrutiny Ahead of Crucial Hearing",
+   "summary": "Leaked remarks raise uncomfortable questions about Meta's AI ambitions.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/meta-faces-scrutiny-ahead-crucial-154340401.html?.tsrc=rss",
+   "time": "2026-12-30T15:43:40+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:15eaa65a-1bab-3ddb-8b39-bbbb8ffb4e32",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "The Saudi Prince Who Got Rich on Citi Is Selling Citi Stock",
+   "summary": "Years ago, Prince Alwaleed's company was said to never sell its Citigroup shares. Now Kingdom Holding has quietly unloaded part of the position just as Citi wins a Saudi license, and the timing raises a question investors should weigh before January 14.",
+   "link": "https://247wallst.com/investing/2026/12/30/the-saudi-prince-who-got-rich-on-citi-is-selling-citi-stock/?.tsrc=rss",
+   "time": "2026-12-30T15:42:41+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:31a339f6-13b8-3bfb-b773-15f46e128115",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Nasdaq's Record 15-Year Streak Faces a Major Test",
+   "summary": "A historic winning streak faces mounting AI profitability concerns.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaqs-record-15-streak-faces-154220269.html?.tsrc=rss",
+   "time": "2026-12-30T15:42:20+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:f0090639-8597-3ee3-983e-8fa7bfca7af7",
    "source": "Yahoo Finance",
@@ -251,7 +296,9 @@
    "link": "https://finance.yahoo.com/video/wall-streets-year-end-momentum-loss-cyber-risks-afoot-metas-ai-chief-in-hot-water-150510316.html?.tsrc=rss",
    "time": "2026-12-30T15:05:10+00:00",
    "touches": [
-    "META"
+    "META",
+    "PANW",
+    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -917,23 +964,6 @@
    "new": true
   },
   {
-   "id": "rss:070f46f1-1766-3da5-8422-e8a1ba6a55ff",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Stock Market Today: S&P 500, Nasdaq Futures Rise After Two Days of Losses as Traders Await Fed Meeting Minutes",
-   "summary": "Stock futures are pointing to a higher open for major indexes on Wednesday as the market looks to rebound from a slump to start the holiday-shortened trading week.",
-   "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12302026-12430367?.tsrc=rss",
-   "time": "2026-12-30T13:48:01+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [
-    "macro"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:b9b2b22d-6b8f-325c-9d49-a6c3f8306bfd",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -942,21 +972,6 @@
    "summary": "Nebius shares are down 10.4% in a week as rapid AI cloud growth collides with capacity delays, heavy investment and customer concentration.",
    "link": "https://finance.yahoo.com/markets/stocks/articles/nebius-stock-fell-10-4-134700565.html?.tsrc=rss",
    "time": "2026-12-30T13:47:00+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:f2784708-b0e6-452c-8f94-bd42cebb37a5",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "'Humans are so stupid': Meta's AI chief on the future of business",
-   "summary": "In newly released audio reportedly obtained by The New York Times, Meta (META) Chief AI Officer Alexandr Wang said, \"Humans are so stupid. AI is definitely going to be better at building businesses.\" Wang also reportedly likened AI's impact on the economy to \"slurping bone marrow.\" Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to unpack Wang's remarks and discuss the broader economic implications of artificial intelligence.",
-   "link": "https://finance.yahoo.com/video/humans-are-so-stupid-metas-ai-chief-on-the-future-of-business-134647309.html?.tsrc=rss",
-   "time": "2026-12-30T13:46:47+00:00",
    "touches": [
     "META"
    ],
@@ -1055,23 +1070,6 @@
     "AMD"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:a2032bca-908c-33fc-b3f9-276377e448d5",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Meta’s S&P Warning vs. Oracle’s Downgrade Risk: Which AI Spender Hits the Credit Wall First?",
-   "summary": "Both Meta and Oracle are burning more cash than they earn to fund AI, and S&P is watching each one closely. Only one has a cushion if the rating agency moves, and the gap between them is wider than the headlines suggest.",
-   "link": "https://247wallst.com/investing/2026/12/30/metas-sp-warning-vs-oracles-downgrade-risk-which-ai-spender-hits-the-credit-wall-first/?.tsrc=rss",
-   "time": "2026-12-30T13:34:22+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "analyst"
-   ],
    "new": true
   },
   {
@@ -1701,21 +1699,6 @@
    "new": true
   },
   {
-   "id": "rss:458d3d89-4f43-3cd7-a070-1b3340709160",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Musk's AI Buildout, SpaceX & Sunlight: ETFs to Benefit",
-   "summary": "Musk's ambitious AI and SpaceX expansion could create opportunities across semiconductor, power, nuclear energy and space ETFs.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/musks-ai-buildout-spacex-sunlight-120000056.html?.tsrc=rss",
-   "time": "2026-12-30T12:00:00+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:bddaea98-2e53-3455-9e08-05ea981e7a68",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1814,9 +1797,9 @@
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "ADBE",
-   "title": "A stealth SaaSpocalypse is hammering Salesforce and ServiceNow: Chart of the Day",
-   "summary": "Software stocks look like they did fine this year — until you take out the cybersecurity winners.",
-   "link": "https://finance.yahoo.com/markets/article/a-stealth-saaspocalypse-is-hammering-salesforce-and-servicenow-chart-of-the-day-110000360.html?.tsrc=rss",
+   "title": "CrowdStrike and Datadog surge as SaaSpocalypse 2.0 leaves Salesforce and ServiceNow in the dust: Chart of the Day",
+   "summary": "AI is sorting software stocks into winners and losers, and the old guard is on the wrong side.",
+   "link": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html?.tsrc=rss",
    "time": "2026-12-30T11:00:00+00:00",
    "touches": [
     "ADBE",
@@ -2022,23 +2005,6 @@
     "QQQ"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:0c171447-4722-3494-bd1f-1864e840e163",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus",
-   "summary": "Investors will be watching for the Federal Reserve’s latest minutes from its December meeting.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-cuba-iran-santa-rally-fed-minutes-year-enddow-sp500-nasdaq-futures-today-cuba-iran-santa-rally-fed-minutes-year-end/cNdyNLuRaf8?.tsrc=rss",
-   "time": "2026-12-30T03:47:23+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [
-    "macro"
-   ],
    "new": true
   },
   {
@@ -2379,8 +2345,7 @@
    "link": "https://247wallst.com/investing/2026/12/29/southwest-airlines-has-gone-nowhere-in-a-decade-1000-invested-in-2016-is-still-worth-about-1000/?.tsrc=rss",
    "time": "2026-12-29T18:37:20+00:00",
    "touches": [
-    "BA",
-    "SPY"
+    "BA"
    ],
    "tags": [
     "earnings"

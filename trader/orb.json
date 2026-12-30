@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-30T15:51:24Z",
+  "created_at": "2026-12-30T16:06:45Z",
   "mode": "orb",
-  "as_of": "2026-12-30 10:51 ET",
+  "as_of": "2026-12-30 11:06 ET",
   "universe": 5895,
-  "scanned": 1553,
+  "scanned": 1443,
   "failed": 0,
-  "unconfirmed": 474,
+  "unconfirmed": 427,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -16,19 +16,6 @@
   },
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
-    {
-      "symbol": "AAL",
-      "setups": [
-        "orb"
-      ],
-      "price": 12.51,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 12.49,
-      "or_low": 12.31,
-      "pct_over": 0.09
-    },
     {
       "symbol": "AKAM",
       "setups": [
@@ -119,19 +106,6 @@
       "or_high": 214.91,
       "or_low": 209.48,
       "pct_over": 0.37
-    },
-    {
-      "symbol": "CACI",
-      "setups": [
-        "orb"
-      ],
-      "price": 718.05,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 715.69,
-      "or_low": 709.25,
-      "pct_over": 0.33
     },
     {
       "symbol": "CLS",
@@ -329,6 +303,19 @@
       "pct_over": 0.03
     },
     {
+      "symbol": "KYMR",
+      "setups": [
+        "orb"
+      ],
+      "price": 152.12,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 151.89,
+      "or_low": 150.56,
+      "pct_over": 0.15
+    },
+    {
       "symbol": "LMT",
       "setups": [
         "orb"
@@ -379,6 +366,19 @@
       "or_high": 419.61,
       "or_low": 406.3,
       "pct_over": 0.07
+    },
+    {
+      "symbol": "NTAP",
+      "setups": [
+        "orb"
+      ],
+      "price": 205.55,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 204.8,
+      "or_low": 202.0,
+      "pct_over": 0.37
     },
     {
       "symbol": "ORCL",
@@ -550,19 +550,6 @@
       "pct_over": 0.05
     },
     {
-      "symbol": "ADSK",
-      "setups": [
-        "orb"
-      ],
-      "price": 221.01,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 220.79,
-      "or_low": 219.09,
-      "pct_over": 0.1
-    },
-    {
       "symbol": "ANET",
       "setups": [
         "orb"
@@ -671,13 +658,13 @@
       "setups": [
         "orb"
       ],
-      "price": 289.59,
+      "price": 289.6,
       "at": "9:55 AM",
       "bar_start": "09:50",
       "bar_index": 4,
       "or_high": 289.2,
       "or_low": 282.22,
-      "pct_over": 0.13
+      "pct_over": 0.14
     },
     {
       "symbol": "MSFT",
@@ -979,32 +966,6 @@
       "pct_over": 0.23
     },
     {
-      "symbol": "DFLI",
-      "setups": [
-        "orb"
-      ],
-      "price": 3.87,
-      "at": "10:10 AM",
-      "bar_start": "10:05",
-      "bar_index": 7,
-      "or_high": 3.69,
-      "or_low": 1.85,
-      "pct_over": 4.88
-    },
-    {
-      "symbol": "IBN",
-      "setups": [
-        "orb"
-      ],
-      "price": 37.06,
-      "at": "10:10 AM",
-      "bar_start": "10:05",
-      "bar_index": 7,
-      "or_high": 37.06,
-      "or_low": 36.77,
-      "pct_over": 0.01
-    },
-    {
       "symbol": "LUV",
       "setups": [
         "orb"
@@ -1226,6 +1187,19 @@
       "pct_over": 0.03
     },
     {
+      "symbol": "TRP",
+      "setups": [
+        "orb"
+      ],
+      "price": 68.99,
+      "at": "10:20 AM",
+      "bar_start": "10:15",
+      "bar_index": 9,
+      "or_high": 68.94,
+      "or_low": 68.62,
+      "pct_over": 0.07
+    },
+    {
       "symbol": "XOM",
       "setups": [
         "orb"
@@ -1315,6 +1289,32 @@
       "or_high": 196.74,
       "or_low": 193.01,
       "pct_over": 0.06
+    },
+    {
+      "symbol": "NTSK",
+      "setups": [
+        "orb"
+      ],
+      "price": 44.4,
+      "at": "11:00 AM",
+      "bar_start": "10:55",
+      "bar_index": 17,
+      "or_high": 44.37,
+      "or_low": 42.05,
+      "pct_over": 0.07
+    },
+    {
+      "symbol": "DAL",
+      "setups": [
+        "orb"
+      ],
+      "price": 85.49,
+      "at": "11:05 AM",
+      "bar_start": "11:00",
+      "bar_index": 18,
+      "or_high": 85.47,
+      "or_low": 84.12,
+      "pct_over": 0.03
     }
   ]
 }
