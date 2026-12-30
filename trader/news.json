@@ -1,7 +1,22 @@
 {
- "checked": "2026-12-30T19:07:44.394317+00:00",
+ "checked": "2026-12-30T19:23:09.541983+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:ddd88036-1b4a-44c2-8514-83e28f7c1ead",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
+   "summary": "AI now enables attacks \"on an industrial scale,\" France's prime minister warned. Cybersecurity stocks are jumping.",
+   "link": "https://finance.yahoo.com/markets/article/ai-threats-send-crowdstrike-okta-and-other-cybersecurity-stocks-higher-191155957.html?.tsrc=rss",
+   "time": "2026-12-30T19:11:55+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:e32070b9-6fdf-4b38-bdf6-a800a5437a75",
    "source": "Yahoo Finance",
@@ -23,14 +38,14 @@
    "kind": "headline",
    "ticker": "SPCX",
    "title": "‘To Be Clear, They Did Not Cut Us Off, I Cut Them Off,’ Says Elon Musk. Anthropic Is Up 66% in a Month as Rosenblatt Lifts Its Target",
-   "summary": "\"To be clear, they did not cut us off, I cut them off,\" Tesla (NASDAQ:TSLA) CEO Elon Musk wrote on X on December 30, disputing a New York Times report about Anthropic (NASDAQ:ANT). Musk's post sets his account against the newspaper's reporting on how Anthropic handled access to its Claude models at SpaceX (NASDAQ:SPCX) and […]",
+   "summary": "Two versions of a SpaceX access shutdown are colliding, and one involves accusations of tainted data and Grok training. As Anthropic's rally meets a billion-dollar compute deal, the real question is who benefits from the fight.",
    "link": "https://247wallst.com/investing/2026/12/30/to-be-clear-they-did-not-cut-us-off-i-cut-them-off-says-elon-musk-anthropic-is-up-66-in-a-month-as-rosenblatt-lifts-its-target/?.tsrc=rss",
    "time": "2026-12-30T18:55:15+00:00",
    "touches": [
     "SPCX"
    ],
    "tags": [
-    "people"
+    "deal"
    ],
    "new": true
   },
@@ -1325,21 +1340,6 @@
    "new": true
   },
   {
-   "id": "rss:3d4b76dd-5727-3157-8044-18ca9f97d1ed",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Snap Inc., owner of Snapchat, to pay up to $500 million to resolve states' child safety claims",
-   "summary": "Snap Inc., the Santa Monica-based parent of Snapchat, has agreed to pay up to $500 million and introduce new teen safety and parental control features as part of a settlement agreement with nearly 40 states, including California.",
-   "link": "https://finance.yahoo.com/media-advertising/articles/snap-inc-owner-snapchat-pay-152501765.html?.tsrc=rss",
-   "time": "2026-12-30T15:25:01+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:7d00e017-e9de-39a8-9496-499a02be542a",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1351,21 +1351,6 @@
    "touches": [
     "AMD",
     "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:1ffb3bb3-8978-411f-bdc4-475d4682b43f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Buy the dip isn't dead, but don't count on a V-shaped stock rebound",
-   "summary": "Troy Gayeski, Future Standard Chief Market Strategist, joins Yahoo Finance Executive Editor Brian Sozzi to examine why the buy-the-dip strategy may not be dead and why a sustained V-shaped rebound appears improbable without several factors.",
-   "link": "https://finance.yahoo.com/video/buy-the-dip-isnt-dead-but-dont-count-on-a-v-shaped-stock-rebound-152253215.html?.tsrc=rss",
-   "time": "2026-12-30T15:22:53+00:00",
-   "touches": [
-    "META"
    ],
    "tags": [],
    "new": true
@@ -1618,23 +1603,6 @@
     "SPY"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:f5116fbd-e8f7-33ef-8cdd-9dffbd2f9abc",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "Which ETFs Hold Palo Alto Networks As Software Stocks Slip?",
-   "summary": "You can own Palo Alto Networks directly and let that single stock drive more of your portfolio’s ups and downs. Or you can own it inside a fund, where its results are blended with other companies. Simply Wall St flags risks such as shareholders being diluted in the past year and significant insider selling over the past 3 months. Holding the stock through an exchange traded fund softens how much those specific issues can move your overall holdings, and also limits how much its success helps...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-hold-palo-alto-networks-140939172.html?.tsrc=rss",
-   "time": "2026-12-30T14:09:39+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [
-    "earnings"
-   ],
    "new": true
   },
   {
