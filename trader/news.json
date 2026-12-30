@@ -1,14 +1,110 @@
 {
- "checked": "2026-12-30T17:09:14.221178+00:00",
+ "checked": "2026-12-30T17:28:03.418395+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:090452b4-c978-45ea-81f1-5a0f56293be3",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Investors shrug off Snapchat's settlement of up to $500 million",
+   "summary": "Why Snap stock is rising after a child safety settlement with dozens of states.",
+   "link": "https://finance.yahoo.com/markets/stocks/article/investors-shrug-off-snapchats-settlement-of-up-to-500-million-172334907.html?.tsrc=rss",
+   "time": "2026-12-30T17:23:34+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f6a22903-d767-3e36-87e4-3cfb3e63531e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Broadcom-Oracle Chip Financing Deal May Add Pressure on Nvidia, Wedbush Says",
+   "summary": "Broadcom's (AVGO) reported agreement to finance an Oracle (ORCL) data center project for OpenAI coul",
+   "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-oracle-chip-financing-deal-171117014.html?.tsrc=rss",
+   "time": "2026-12-30T17:11:17+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:ecffaaae-e36f-3afe-8e95-e81366ac41cf",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Why Oracle's New Chip Loan Could Point Some Investors To ETFs",
+   "summary": "You can own Oracle directly or hold it through a fund that owns Oracle alongside many other businesses. Owning a single stock means you feel that company’s specific issues more sharply, such as Simply Wall St’s flags on its high level of debt or its dividend not being well covered by free cash flows. A fund that includes Oracle spreads how much those risks can move your portfolio, and it also softens the full impact if things go well. The fresh twist is Oracle’s proposed plan to borrow up to...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-oracles-chip-loan-could-170943063.html?.tsrc=rss",
+   "time": "2026-12-30T17:09:43+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:992aa6d7-f986-3dc8-975a-67abc073a394",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SHOP",
+   "title": "Billionaire Investor Stanley Druckenmiller Eliminated His Fund's Position in Alphabet and Piled Into a Stock That Is Positioning Itself Like Shopify But for Videogames",
+   "summary": "Druckenmiller is considered one of the best investors ever.",
+   "link": "https://www.fool.com/investing/2026/12/30/billionaire-investor-stanley-druckenmiller-eliminated-his-fund-s-position-in-alphabet-and-piled-into-a-stock-that-is-positioning-itself-like-shopify-but-for-videogames/?.tsrc=rss",
+   "time": "2026-12-30T17:05:02+00:00",
+   "touches": [
+    "SHOP"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:61101262-30d8-3f01-a127-0867c47c331e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Nvidia, Micron or Broadcom: Where Would $1,000 Go the Furthest?",
+   "summary": "One AI chip giant has sunk while its rivals have soared, and our price target model rates all three a buy at the same confidence. The real split shows up in how far a $1,000 bet could stretch.",
+   "link": "https://247wallst.com/investing/2026/12/30/nvidia-micron-or-broadcom-where-would-1000-go-the-furthest/?.tsrc=rss",
+   "time": "2026-12-30T17:03:10+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [
+    "analyst"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:e5cb9f63-f231-371d-98a8-ba499f204d68",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "European Equities Higher in Wednesday Trading; Stellantis Sells StarPlus Energy Stake to Samsung SDI",
+   "summary": "European stock markets closed higher in Wednesday trading amid lower oil prices with the Stoxx 600 a",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-higher-wednesday-trading-170208256.html?.tsrc=rss",
+   "time": "2026-12-30T17:02:08+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:54ab1ffd-29b9-3417-9eee-78ad396d206c",
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "SPCX",
    "title": "Elon Musk Called AI ‘Labs’ ‘Extremely Pretentious’ This Morning. Now SpaceX Is Sliding 3% on a Report It Used Anthropic’s AI to Train Grok",
-   "summary": "Hours before a damaging New York Times report, SpaceX (NASDAQ:SPCX) founder Elon Musk was on X mocking AI companies that call themselves \"labs.\" SpaceX stock is at $149.70 in early trading, down 3%. The selling followed the Times report that SpaceX engineers used AI models from Anthropic (NASDAQ:ANT) to help improve Grok, the chatbot that sits […]",
+   "summary": "Hours before a bombshell report landed, Elon Musk was mocking rival AI companies for playing scientist. Now SpaceX shareholders are asking whose homework Grok copied, and why a smaller space peer is falling even harder.",
    "link": "https://247wallst.com/investing/2026/12/30/elon-musk-called-ai-labs-extremely-pretentious-this-morning-now-spacex-is-sliding-3-on-a-report-it-used-anthropics-ai-to-train-grok/?.tsrc=rss",
    "time": "2026-12-30T16:57:28+00:00",
    "touches": [
@@ -55,7 +151,7 @@
    "kind": "headline",
    "ticker": "SPCX",
    "title": "AST SpaceMobile Is Down 7% Today and 66% This Year as Its Carrier-Deal Rally Fades. What Will It Take to Get ASTS Stock Back to $30?",
-   "summary": "The carrier-deal rally that lifted AST SpaceMobile (NASDAQ:ASTS) in late December is fading, and the stock is back under the level it held only days ago. AST SpaceMobile stock is at $24.65, down 7% in early trade, from the prior close of $26.47. The shares are down 66% year to date (YTD), measured from the […]",
+   "summary": "A blockbuster deal with the three biggest U.S. carriers sent AST SpaceMobile soaring, then the rally cracked. With SpaceX closing in, heavy debt and costly launches ahead, one checkpoint could decide whether the comeback is real.",
    "link": "https://247wallst.com/investing/2026/12/30/ast-spacemobile-is-down-7-today-and-66-this-year-as-its-carrier-deal-rally-fades-what-will-it-take-to-get-asts-stock-back-to-30/?.tsrc=rss",
    "time": "2026-12-30T16:54:22+00:00",
    "touches": [
@@ -976,21 +1072,6 @@
    "new": true
   },
   {
-   "id": "rss:d9dc5468-860c-3c08-9e55-a8bf3d5b7ee9",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Nvidia Is Down 41%. Still Hold It For Heirs?",
-   "summary": "If you bought Nvidia years ago, you may plan to leave the shares to your heirs. Then no one pays tax on your gain. That tax break is real, but Nvidia's Dec. 29 close was 41% below its Oct. 6 record.",
-   "link": "https://www.trefis.com/stock/nvda/articles/629917/nvidia-is-down-41-still-hold-it-for-heirs/2026-12-30?.tsrc=rss",
-   "time": "2026-12-30T14:40:07+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:5f7f836b-ca4e-3fe4-8290-227e4daf52ab",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1033,21 +1114,6 @@
    "time": "2026-12-30T14:37:49+00:00",
    "touches": [
     "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:a3773676-d3b2-3c75-b886-591df191c198",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Meta Stock Once Turned $500,000 Into $116,000",
-   "summary": "Most people who own Meta Platforms see it as one of the strongest companies. It keeps about 33 cents of every dollar of sales as profit after its running costs. But a strong company can still have a stock that falls hard. From late 2021 to late 2022, $500,000 in Meta shrank to about $116,000. If you will soon live on this money, how far the stock can fall matters more than how good the company is.",
-   "link": "https://www.trefis.com/stock/meta/articles/640385/owners-of-meta-stock-once-saw-500-000-fall-to-116-000/2026-12-30?.tsrc=rss",
-   "time": "2026-12-30T14:35:32+00:00",
-   "touches": [
-    "META"
    ],
    "tags": [],
    "new": true
@@ -1319,36 +1385,6 @@
    "tags": [
     "deal"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:7d86336b-ecc7-3f2b-a22a-6f0f80c1730b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Broadcom Stock Could Have Another 50% Rally Ahead. Here’s My Price Prediction",
-   "summary": "Broadcom's AI chip revenue nearly tripled last quarter, yet Wall Street's average target still falls far short of one bold number. What would it take for the stock to close that gap in 2027, and what could derail it?",
-   "link": "https://247wallst.com/investing/2026/12/30/broadcom-stock-could-have-another-50-rally-ahead-heres-my-price-prediction/?.tsrc=rss",
-   "time": "2026-12-30T14:04:48+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:7ca5ae6d-4b8f-3a7e-b2c9-cd9d10528801",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
-   "summary": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could...",
-   "link": "https://www.proactiveinvestors.com/companies/news/1104145/oracle-said-to-be-exploring-15-7-billion-broadcom-loan-for-openai-s-jalapeno-chips-1104145.html?.tsrc=rss",
-   "time": "2026-12-30T13:57:00+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2098,6 +2134,21 @@
    "time": "2026-12-30T09:28:00+00:00",
    "touches": [
     "CSCO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:0b129619-4a93-369f-8d90-060734091a14",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "NVDA, INTC, MU Face Emboldened China In 2027 — Huawei Touts Record $150B Sales This Year, More Investment",
+   "summary": "Chinese memory chipmakers CXMT and YMTC are also expanding aggressively.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/nvda-intc-mu-face-emboldened-china-in-2027-huawei-touts-record-150b-sales/cNdytDnRaQP?.tsrc=rss",
+   "time": "2026-12-30T08:26:37+00:00",
+   "touches": [
+    "AMD"
    ],
    "tags": [],
    "new": true
@@ -3458,21 +3509,6 @@
    "summary": "How much of a premium can the e-commerce stock command as growth slows?",
    "link": "https://www.fool.com/investing/2026/12/27/shopify-stock-has-nearly-doubled-from-its-may-low-here-s-my-price-estimate-for-the-end-of-2027/?.tsrc=rss",
    "time": "2026-12-27T19:07:02+00:00",
-   "touches": [
-    "SHOP"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:8b126930-2168-3be1-868c-b54f5ee7f1d2",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SHOP",
-   "title": "How Investors Are Reacting To Shopify (SHOP) Shell Launch And Holiday Sales",
-   "summary": "Shopify recently reported a strong holiday season, with merchants processing US$18.1b in Black Friday and Cyber Monday sales and AI-driven traffic supporting higher order volumes. The launch of Shell, an AI app that lets merchants build custom software and store experiences inside existing Shopify plans, points to higher switching costs and deeper engagement rather than just short term transaction gains. We will look at how Shopify's long term commerce flywheel is affected by the Shell AI...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-shopify-shop-shell-190628546.html?.tsrc=rss",
-   "time": "2026-12-27T19:06:28+00:00",
    "touches": [
     "SHOP"
    ],
