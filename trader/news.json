@@ -1,21 +1,35 @@
 {
- "checked": "2026-12-30T20:09:18.005517+00:00",
+ "checked": "2026-12-30T20:20:14.550896+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:896ea9b6-1bee-33a2-b97d-fd63ce0b62ba",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Michael Burry Swapped His NVIDIA Calls for Broadcom Last Week. Broadcom Has Climbed 26% in a Month, While NVIDIA Is Falling 3% Today",
+   "summary": "Michael Burry walked away from NVIDIA and quietly picked a different AI chip winner, but he's not going all in. What's holding him back, and which upcoming report could decide whether his bet pays off?",
+   "link": "https://247wallst.com/investing/2026/12/30/michael-burry-swapped-his-nvidia-calls-for-broadcom-last-week-broadcom-has-climbed-26-in-a-month-while-nvidia-is-falling-3-today/?.tsrc=rss",
+   "time": "2026-12-30T19:56:32+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:481ec7f9-047c-3bb0-b48c-e749c405fef4",
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "SPCX",
    "title": "Elon Musk Says ‘Tesla Owners Are the Happiest’ After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets",
-   "summary": "Tesla (NASDAQ:TSLA) CEO Elon Musk spent December 30 praising Tesla's customers and factories on X, yet the stock remains far below where it began 2026. From a close of $449.72 on December 31, 2025, Tesla stock is down 15% year to date (YTD) to $382.82. The shares are down 0.4% in the afternoon as markets […]",
+   "summary": "Elon Musk is cheering Tesla's happiest owners and booming factories, but the stock tells a different story. A hawkish Fed and a looming delivery report could decide whether customer love can finally translate into a rebound.",
    "link": "https://247wallst.com/investing/2026/12/30/elon-musk-says-tesla-owners-are-the-happiest-after-a-consumer-reports-win-tesla-stock-has-dropped-15-this-year-as-fed-minutes-rattle-markets/?.tsrc=rss",
    "time": "2026-12-30T19:52:15+00:00",
    "touches": [
     "SPCX"
    ],
    "tags": [
-    "people",
     "macro"
    ],
    "new": true
@@ -1353,21 +1367,6 @@
    "touches": [
     "CSCO",
     "PANW"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e4368b44-ad40-3147-b657-229cb6190180",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "‘Why Does It Keep Doing Broke Stuff?’ Ed Zitron Asks Why Oracle, Not OpenAI, Is Buying OpenAI’s Chips",
-   "summary": "OpenAI spent more than a year developing its own artificial intelligence chip, but now it could end up renting it from Oracle (NYSE:ORCL). Broadcom (NASDAQ:AVGO), which helped OpenAI design the chip, has reportedly agreed to lend Oracle up to $15.7...",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64505296/openai-oracle-chip-financing-zitron?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-   "time": "2026-12-30T15:31:05+00:00",
-   "touches": [
-    "AVGO"
    ],
    "tags": [],
    "new": true
