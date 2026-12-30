@@ -1,7 +1,87 @@
 {
- "checked": "2026-12-30T16:26:17.732674+00:00",
+ "checked": "2026-12-30T16:37:32.653088+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:e2b76b69-436c-3ece-bd0b-3b32eee21a00",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Why this strategist favors Nvidia and Broadcom despite tech fears",
+   "summary": "James Demmert, chief investment officer of Main Street Research, sees opportunity in semiconductor stocks while arguing against an oversized technology allocation.",
+   "link": "https://www.thestreet.com/investing/why-this-strategist-favors-nvidia-and-broadcom-despite-tech-fears?.tsrc=rss",
+   "time": "2026-12-30T16:25:00+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:453ea51f-bc6d-337c-8c46-b0ecfabac170",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX shares fall after report it used Anthropic’s AI to train Grok",
+   "summary": "Investing.com -- Shares of SpaceX fell more than 3% on Wednesday after the New York Times reported that Anthropic had blocked the company from using its artificial intelligence models, following allegations that SpaceX engineers used them to train its Grok chatbot.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/spacex-shares-fall-report-used-162321952.html?.tsrc=rss",
+   "time": "2026-12-30T16:23:21+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5d704ccc-a9df-3007-9589-bb40beafec26",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Oracle Stock Faces a Bigger AI Trap After $16 Billion Deal",
+   "summary": "OpenAI's custom chips could challenge Nvidia's lucrative AI business.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/oracle-stock-faces-bigger-ai-162317198.html?.tsrc=rss",
+   "time": "2026-12-30T16:23:17+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:51c5edb9-7e83-3794-8b0f-d42d93362a12",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Jensen Huang Wants Nvidia to Get Paid for the Same AI Chip for Years. Here’s the Catch for NVDA Stock.",
+   "summary": "Jensen Huang wants NVIDIA (NASDAQ:NVDA) to collect on the same hardware for years. During a Dec. 22 appearance on the No Priors podcast, he described the shift plainly: \"Rather than selling the product, we're essentially going to be renting the product.\" Under this framework, NVIDIA would keep ownership of its computing systems for their full […]",
+   "link": "https://247wallst.com/investing/2026/12/30/jensen-huang-wants-nvidia-to-get-paid-for-the-same-ai-chip-for-years-heres-the-catch-for-nvda-stock/?.tsrc=rss",
+   "time": "2026-12-30T16:19:46+00:00",
+   "touches": [
+    "AMD",
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e1598a69-7aed-3238-a1c4-1994dc5d7722",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Jim Cramer Said to Dump Nvidia for SpaceX. Nvidia Is Up 14% Since, SPCX 5%",
+   "summary": "Jim Cramer told The Master Investor Podcast that unusually low earnings multiples at NVIDIA (NASDAQ:NVDA) and Micron Technology (NASDAQ:MU) signal weaker earnings ahead. His words: \"Get out of Nvidia, get out of Micron, because these companies are not going to make their earnings estimates.\" He named SpaceX (NASDAQ:SPCX) as the stock he would want to […]",
+   "link": "https://247wallst.com/investing/2026/12/30/jim-cramer-said-to-dump-nvidia-for-spacex-nvidia-is-up-14-since-spcx-5/?.tsrc=rss",
+   "time": "2026-12-30T16:17:04+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
   {
    "id": "rss:f7b945dc-e5a4-3935-8004-a3c9f400f364",
    "source": "Yahoo Finance",
@@ -293,7 +373,7 @@
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "META",
-   "title": "Snap Inc., owner of SnapChat, to pay up to $500 million to resolve states' child safety claims",
+   "title": "Snap Inc., owner of Snapchat, to pay up to $500 million to resolve states' child safety claims",
    "summary": "Snap Inc., the Santa Monica-based parent of Snapchat, has agreed to pay up to $500 million and introduce new teen safety and parental control features as part of a settlement agreement with nearly 40 states, including California.",
    "link": "https://finance.yahoo.com/media-advertising/articles/snap-inc-owner-snapchat-pay-152501765.html?.tsrc=rss",
    "time": "2026-12-30T15:25:01+00:00",
@@ -1279,21 +1359,6 @@
    "new": true
   },
   {
-   "id": "rss:a65e6bb0-0f65-3161-bd33-8e8a49c29b88",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Why Broadcom Bankrolling Oracle’s Chip Purchases for OpenAI Would Matter",
-   "summary": "A $15.7 billion credit line sits untouched, and the filings never name the lender or the chips. Reports point to a supplier funding its own customer, and the real story is what that arrangement says about Oracle's appetite for outside money.",
-   "link": "https://247wallst.com/investing/2026/12/30/why-broadcom-bankrolling-oracles-chip-purchases-for-openai-would-matter/?.tsrc=rss",
-   "time": "2026-12-30T13:11:01+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:495591f8-9565-3ed2-b9a9-4dfa99435d29",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1404,23 +1469,6 @@
    "new": true
   },
   {
-   "id": "rss:27c6a917-736f-3191-8700-765275ca24d1",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "3 Stocks With the Biggest Upside to Wall Street’s Price Targets",
-   "summary": "Analysts see Micron, Synopsys and Broadcom soaring far past today's prices, but our stricter model trims every target. One of the three still holds up even in the worst case, and it is not the one with the biggest Street upside.",
-   "link": "https://247wallst.com/investing/2026/12/30/3-stocks-with-the-biggest-upside-to-wall-streets-price-targets/?.tsrc=rss",
-   "time": "2026-12-30T13:04:52+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "analyst"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:f8ab5ef2-f379-34de-966a-d6007ba4b3b3",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1467,23 +1515,6 @@
     "SPY"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:a88be6af-a1d6-4fb1-95ed-1057b452f30f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
-   "summary": "Broadcom (AVGO) is behind Oracle's (ORCL) $15.7 billion financing deal to purchase Jalapeño chips that Broadcom custom-designed with OpenAI, according to The Information. The reporting contradicts a Semafor report earlier this month that Nvidia (NVDA) was behind the financing.",
-   "link": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html?.tsrc=rss",
-   "time": "2026-12-30T12:59:58+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "deal"
-   ],
    "new": true
   },
   {
@@ -1677,21 +1708,6 @@
    "new": true
   },
   {
-   "id": "rss:1bb504e9-c8b4-3bfd-9145-084f494545e1",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Opinion: Hyperscalers Won’t Pay Memory Makers “$100B+ of Gross Margin.” Even Talk of In-House HBM Could Sink Micron",
-   "summary": "Key TakeawaysInvestor Kyle Samani says hyperscalers won’t pay memory makers $100 billion-plus of gross margin, and even talk of in-house HBM would crush memory stocks. Micron alone booked $107.",
-   "link": "https://www.tikr.com/blog/opinion-hyperscalers-wont-pay-memory-makers-100b-of-gross-margin-even-talk-of-in-house-hbm-could-sink-micron?ref=yahoofinance&tlnk=yf-261230-gmj8j4jq&.tsrc=rss",
-   "time": "2026-12-30T12:20:57+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:51b3bb37-e72e-3f6c-beb6-340cd6622292",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1732,21 +1748,6 @@
    "time": "2026-12-30T12:17:27+00:00",
    "touches": [
     "CSCO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:784fc2d6-dae3-3303-9360-70ffa046c493",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Bloom Energy Is Up 28% in a Month. Is SpaceX’s 4.3 GW Permit Filing Really That Good?",
-   "summary": "Key TakeawaysBloom Energy (BE) gained 27. 9% between November 27 and December 29 after SpaceX (SPCX) proposed installing 4.",
-   "link": "https://www.tikr.com/blog/bloom-energy-is-up-28-in-a-month-is-spacexs-4-3-gw-permit-filing-really-that-good?ref=yahoofinance&tlnk=yf-261230-97crq24p&.tsrc=rss",
-   "time": "2026-12-30T12:16:23+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -2146,21 +2147,6 @@
    "time": "2026-12-29T23:29:04+00:00",
    "touches": [
     "BA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:35fa03c1-24fd-3e42-8c1b-17f346c56021",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
-   "summary": "AMD is the safer pick while Nvidia has more upside potential.",
-   "link": "https://www.fool.com/investing/2026/12/29/amd-vs-nvidia-here-s-the-deciding-factor-on-which-is-the-better-buy-for-2027/?.tsrc=rss",
-   "time": "2026-12-29T23:25:02+00:00",
-   "touches": [
-    "AMD"
    ],
    "tags": [],
    "new": true
