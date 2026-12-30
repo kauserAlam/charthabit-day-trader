@@ -1,7 +1,42 @@
 {
- "checked": "2026-12-30T19:53:51.331756+00:00",
+ "checked": "2026-12-30T20:09:18.005517+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:481ec7f9-047c-3bb0-b48c-e749c405fef4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Elon Musk Says ‘Tesla Owners Are the Happiest’ After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets",
+   "summary": "Tesla (NASDAQ:TSLA) CEO Elon Musk spent December 30 praising Tesla's customers and factories on X, yet the stock remains far below where it began 2026. From a close of $449.72 on December 31, 2025, Tesla stock is down 15% year to date (YTD) to $382.82. The shares are down 0.4% in the afternoon as markets […]",
+   "link": "https://247wallst.com/investing/2026/12/30/elon-musk-says-tesla-owners-are-the-happiest-after-a-consumer-reports-win-tesla-stock-has-dropped-15-this-year-as-fed-minutes-rattle-markets/?.tsrc=rss",
+   "time": "2026-12-30T19:52:15+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "people",
+    "macro"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:f4bd102c-c6b2-3d55-bb10-d211931bf4c0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Elon Musk's SpaceX Reportedly Got Caught Using Claude to Make Grok Smarter. He Denies It.",
+   "summary": "A New York Times investigation says engineers circumvented access limits, prompting Anthropic to tighten controls and audit SpaceX's use of its AI models.",
+   "link": "https://www.ibtimes.com/spacex-used-anthropic-claude-train-grok-3811442?.tsrc=rss",
+   "time": "2026-12-30T19:48:53+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "legal"
+   ],
+   "new": true
+  },
   {
    "id": "rss:c5948428-496d-340e-b1c3-daddd8847120",
    "source": "Yahoo Finance",
@@ -31,6 +66,23 @@
    ],
    "tags": [
     "analyst"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:7cd43d50-db9e-3f5c-ad6c-2f751c49ba8b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Don’t wait: Buy these stocks before a 10–15% rally",
+   "summary": "With a potential 2027 market pivot ahead of January earnings, investors shouldn’t wait for a dip to put money to work. Argent Capital Management portfolio manager Jed Ellerbroek explains why he sees 10%–15% upside for the S&P 500—and why he’s buying Amazon (AMZN), Alphabet (GOOGL), Microsoft (MSFT), Broadcom (AVGO), Goldman Sachs (GS), and Charles Schwab (SCHW) now.",
+   "link": "https://www.thestreet.com/video/dont-wait-buy-these-stocks-before-a-10-15-rally?.tsrc=rss",
+   "time": "2026-12-30T19:41:19+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [
+    "earnings"
    ],
    "new": true
   },
@@ -831,36 +883,6 @@
    "new": true
   },
   {
-   "id": "rss:54ab1ffd-29b9-3417-9eee-78ad396d206c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Elon Musk Called AI ‘Labs’ ‘Extremely Pretentious’ This Morning. Now SpaceX Is Sliding 3% on a Report It Used Anthropic’s AI to Train Grok",
-   "summary": "Hours before a bombshell report landed, Elon Musk was mocking rival AI companies for playing scientist. Now SpaceX shareholders are asking whose homework Grok copied, and why a smaller space peer is falling even harder.",
-   "link": "https://247wallst.com/investing/2026/12/30/elon-musk-called-ai-labs-extremely-pretentious-this-morning-now-spacex-is-sliding-3-on-a-report-it-used-anthropics-ai-to-train-grok/?.tsrc=rss",
-   "time": "2026-12-30T16:57:28+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:c821338a-69e7-35ea-b5b4-6a96e8215d0e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Intuitive Machines Stock Is Down 43% in 2026, and SpaceX Just Moved Onto Its Turf",
-   "summary": "SpaceX wants to blanket the Moon with 605 communications satellites, and Intuitive Machines already depends on its rockets to reach lunar orbit. Is the smaller company's head start a shield, or is its biggest supplier about to become its toughest rival?",
-   "link": "https://247wallst.com/investing/2026/12/30/intuitive-machines-stock-is-down-43-in-2026-and-spacex-just-moved-onto-its-turf/?.tsrc=rss",
-   "time": "2026-12-30T16:57:23+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:bfe5d7ee-ee37-36f7-83f4-ec8929ab1832",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1394,8 +1416,7 @@
    "link": "https://finance.yahoo.com/markets/stocks/articles/wedbush-bullish-message-tsmc-stock-152355570.html?.tsrc=rss",
    "time": "2026-12-30T15:23:55+00:00",
    "touches": [
-    "AMD",
-    "AVGO"
+    "AMD"
    ],
    "tags": [],
    "new": true
