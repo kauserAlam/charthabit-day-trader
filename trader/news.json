@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T15:13:16.106907+00:00",
+ "checked": "2026-12-30T15:20:37.181938+00:00",
  "moves": [],
  "items": [
   {
@@ -511,6 +511,24 @@
    "time": "2026-12-30T14:05:01+00:00",
    "touches": [
     "SPCX"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:5e4043c5-d23d-3524-b366-6db2d4cd828c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "AMD Has Ripped 121% in a Year: Is It Too Late to Buy?",
+   "summary": "Key TakeawaysAMD is up 121% in a year and had made all of that gain by June, helped by Meta’s deal to deploy up to 6 gigawatts of its GPUs and a first-quarter beat. The stock has fallen 28% from its October intraday high even though AMD posted record third-quarter revenue of $13.",
+   "link": "https://www.tikr.com/blog/amd-has-ripped-121-in-a-year-is-it-too-late-to-buy?ref=yahoofinance&tlnk=yf-261230-3rw9379r&.tsrc=rss",
+   "time": "2026-12-30T14:04:52+00:00",
+   "touches": [
+    "AMD",
+    "META"
    ],
    "tags": [
     "deal"
@@ -1471,21 +1489,6 @@
    "new": true
   },
   {
-   "id": "rss:f6cbc2c2-7eed-331e-b5f1-4045c58ec89b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together",
-   "summary": "Five of tech's most powerful CEOs will share one witness table, and one of them just lost a courtroom fight to another. Zuckerberg's last trip to Capitol Hill left a revealing trail in Meta's stock, and this time the stakes look higher.",
-   "link": "https://247wallst.com/investing/2026/12/30/musk-altman-zuckerberg-pichai-and-amodei-are-headed-to-congress-together/?.tsrc=rss",
-   "time": "2026-12-30T12:13:10+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:586bca96-40c9-3054-81e5-14aefc7e7f68",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2196,24 +2199,6 @@
     "AMD"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:1df770c8-e86c-4cc0-b278-ca4955bf7c7c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Google’s reported hack raises risk in the AI race",
-   "summary": "Moor Insights & Strategy Founder, CEO & Chief Analyst, Patrick Moorhead, joins Deirdre Bosa Live to discuss Google's (GOOG, GOOGL) reported security breach, the vulnerability of unreleased AI models, and the broader security risks facing tech companies as the AI race intensifies.",
-   "link": "https://finance.yahoo.com/video/googles-reported-hack-raises-risk-in-the-ai-race-211749766.html?.tsrc=rss",
-   "time": "2026-12-29T21:12:47+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [
-    "people",
-    "risk"
-   ],
    "new": true
   },
   {
