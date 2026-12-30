@@ -1,7 +1,54 @@
 {
- "checked": "2026-12-30T18:52:19.274435+00:00",
+ "checked": "2026-12-30T19:07:44.394317+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:e32070b9-6fdf-4b38-bdf6-a800a5437a75",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Why Elon Musk's fanbase may be the key to winning the AI race",
+   "summary": "Yahoo Finance's Jake Conley and his panel of experts weigh in on Elon Musk's SpaceX (SPCX) ability to win the AI race. Today's Market Hang panel consists of Macro Talk News founder Hope King, Zacks Investment Research stock strategist Ethan Feller, Roundhill Investments ETF strategist Thomas DiFazio, and FAS Wealth Partners chief investment strategist Mike Rode.",
+   "link": "https://finance.yahoo.com/video/why-elon-musks-fanbase-may-be-the-key-to-winning-the-ai-race-190041485.html?.tsrc=rss",
+   "time": "2026-12-30T19:00:41+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f600ff4b-ae0d-3e44-bb2f-68314882cc12",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "‘To Be Clear, They Did Not Cut Us Off, I Cut Them Off,’ Says Elon Musk. Anthropic Is Up 66% in a Month as Rosenblatt Lifts Its Target",
+   "summary": "\"To be clear, they did not cut us off, I cut them off,\" Tesla (NASDAQ:TSLA) CEO Elon Musk wrote on X on December 30, disputing a New York Times report about Anthropic (NASDAQ:ANT). Musk's post sets his account against the newspaper's reporting on how Anthropic handled access to its Claude models at SpaceX (NASDAQ:SPCX) and […]",
+   "link": "https://247wallst.com/investing/2026/12/30/to-be-clear-they-did-not-cut-us-off-i-cut-them-off-says-elon-musk-anthropic-is-up-66-in-a-month-as-rosenblatt-lifts-its-target/?.tsrc=rss",
+   "time": "2026-12-30T18:55:15+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:dc1f5cde-b819-3125-b066-927c19fbc91e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "Cybersecurity ETF alternatives as the sector trades at overbought levels",
+   "summary": "Investing.com -- The cyberattack thesis has real support, but the ETF screen shows the trade is crowded. Every major cybersecurity ETF has a 14-day RSI between roughly 72 and 76. RSI above 70 is conventionally read as overbought.",
+   "link": "https://finance.yahoo.com/markets/options/articles/cybersecurity-etf-alternatives-sector-trades-184948430.html?.tsrc=rss",
+   "time": "2026-12-30T18:49:48+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:cd71a325-7582-3301-b1e1-711c937fcc7f",
    "source": "Yahoo Finance",
@@ -52,6 +99,36 @@
    "new": true
   },
   {
+   "id": "rss:bd5e68ef-1868-374b-bcba-aa1dbe0ba1bc",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "BA",
+   "title": "Nvidia Just Hit a Reality Check: Backlog vs. Circular AI Funding in 2027",
+   "summary": "In this market breakdown, 24/7 Wall St. Analysts Lee Jackson and Doug McIntyre discuss what is next for Nvidia heading into 2027. Despite fresh headlines such as Elon Musk’s claim regarding over 1.2 million operational Blackwell chips,  both contend that Nvidia’s supercharged multi-year run is likely cooling. Lee pushes back on triple-digit or $1,000-style moonshot expectations, comparing the setup to past mega-winners like Netflix which eventually moderated. They also examine circular AI financing tied to players like OpenAI and Anthropic, noting why shareholders might actually welcome tighter guardrails on balance-sheet checkbooks.",
+   "link": "https://247wallst.com/videos/nvidia-just-hit-a-reality-check-backlog-vs-circular-ai-funding-in-2027/?.tsrc=rss",
+   "time": "2026-12-30T18:25:37+00:00",
+   "touches": [
+    "BA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:69eb5705-4da3-3c74-9830-6ea511e53ff3",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "The China Bill “Stops Almost Any Export of Any Advanced Microchip.” Nvidia Holders Should Model China at Zero",
+   "summary": "Key TakeawaysA chip export bill becomes law on Jan. 1 without President Trump’s signature, and author Stephen Witt says it stops almost any advanced chip from reaching China.",
+   "link": "https://www.tikr.com/blog/the-china-bill-stops-almost-any-export-of-any-advanced-microchip-nvidia-holders-should-model-china-at-zero?ref=yahoofinance&tlnk=yf-261230-8m8pp424&.tsrc=rss",
+   "time": "2026-12-30T18:24:35+00:00",
+   "touches": [
+    "AMD"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:417b21d2-3b4f-3933-b1ce-11605bb5c280",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -79,6 +156,23 @@
     "SPCX"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:33c59663-57ce-3ec6-a42b-5b41093c9a42",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom’s Own Chips",
+   "summary": "Neither company bothered to name themselves in their latest filings, owing to the circularity of the deal.",
+   "link": "https://app.moby.co/home/news/news-broadcom-will-lend-oracle-157-billion-to-buy-broadcoms-own-chips?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "time": "2026-12-30T18:19:05+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [
+    "deal"
+   ],
    "new": true
   },
   {
@@ -360,6 +454,21 @@
    "tags": [
     "earnings"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:4fb7ec66-9810-3c56-9651-974b7b3ef165",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "What Do Palantir's Contract Liabilities Reveal About Future Growth?",
+   "summary": "PLTR's contract liabilities are rising even as revenues from its opening balance account for a smaller share of sales. What does this mean for growth?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/palantirs-contract-liabilities-reveal-future-175000693.html?.tsrc=rss",
+   "time": "2026-12-30T17:50:00+00:00",
+   "touches": [
+    "DDOG"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -797,8 +906,7 @@
    "link": "https://finance.yahoo.com/technology/ai/articles/top-midday-stories-spacex-covertly-163422215.html?.tsrc=rss",
    "time": "2026-12-30T16:34:22+00:00",
    "touches": [
-    "AVGO",
-    "SPCX"
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -878,23 +986,6 @@
     "AVGO"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:0f96694c-b5e2-3472-bea6-09ae25ad128e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Rocket Lab Is Down 65% From Its May High. What Will It Take to Get Back to $150?",
-   "summary": "Key TakeawaysRocket Lab is down 65% from its May 27 high after the $8 billion Iridium deal, a Neutron delay into 2027 and a selloff that also hit SpaceX. Getting back to $150 would put Rocket Lab’s market value near $101 billion.",
-   "link": "https://www.tikr.com/blog/rocket-lab-is-down-64-from-its-may-high-what-will-it-take-to-get-back-to-150?ref=yahoofinance&tlnk=yf-261230-m2285gmf&.tsrc=rss",
-   "time": "2026-12-30T16:23:31+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "deal"
-   ],
    "new": true
   },
   {
@@ -1275,21 +1366,6 @@
    "time": "2026-12-30T15:22:53+00:00",
    "touches": [
     "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:8ab71456-3a4a-3c73-a6e5-c50781d5794b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its Entire History — and It Still Wants to Go Public.",
-   "summary": "One private company is spending at a pace that public investors have never had to price, and Oracle, NVIDIA and Broadcom are tied to the bill. A rival that already went public is showing how wide the gap has become.",
-   "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/?.tsrc=rss",
-   "time": "2026-12-30T15:19:44+00:00",
-   "touches": [
-    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -1798,23 +1874,6 @@
    "new": true
   },
   {
-   "id": "rss:757699f8-82e8-374d-9fd0-f723c65ba3ee",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "PANW Stock Hits Record High In Premarket — StoneX Downgrades Shares Over Capital Allocation Strategy",
-   "summary": "StoneX expects Palo Alto’s revenue growth to moderate from around 38% in the first half of fiscal 2027 to 18% in the second half of the year.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/panw-stock-hits-record-high-in-premarket-stone-x-downgrades-shares-over-capital-allocation-strategy/cNdzG1ORaQ1?.tsrc=rss",
-   "time": "2026-12-30T13:10:39+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [
-    "analyst"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:66df1e75-cb77-338a-90e8-0f9f83f58919",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2063,21 +2122,6 @@
    "time": "2026-12-30T12:17:27+00:00",
    "touches": [
     "CSCO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:586bca96-40c9-3054-81e5-14aefc7e7f68",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "AMD Is Up 123% This Year While Intel Is Only Up 56%: Which Is the Better Buy?",
-   "summary": "Key TakeawaysAdvanced Micro Devices (AMD) gained 122. 7% in 2026 through December 29, supported by strong data center demand.",
-   "link": "https://www.tikr.com/blog/amd-is-up-123-this-year-while-intel-is-only-up-56-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-rq975f8r&.tsrc=rss",
-   "time": "2026-12-30T12:06:35+00:00",
-   "touches": [
-    "AMD"
    ],
    "tags": [],
    "new": true
@@ -3224,23 +3268,6 @@
     "QQQ"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:02d09178-f545-3b33-8c7f-a254186eb14a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "BA",
-   "title": "Archer Aviation (ACHR) Stock: Boeing Deal, Defense Expansion and Cash Burn Shape 2027 Outlook",
-   "summary": "For Archer Aviation (ACHR), 2026 was a year of technological breakthroughs, ambitious partnerships, and growing financial pressure. The electric aircraft developer moved closer to launching passenger operations, expanded its relationship with defense technology company Anduril, and announced plans to acquire three aerospace businesses from Boeing (BA). Yet investors have hardly celebrated these developments. ACHR stock has lost 42.5% of its value over the past three months and nearly 38% since i",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/archer-aviation-achr-stock-boeing-194504562.html?.tsrc=rss",
-   "time": "2026-12-28T19:45:04+00:00",
-   "touches": [
-    "BA"
-   ],
-   "tags": [
-    "deal"
-   ],
    "new": true
   },
   {
