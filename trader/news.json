@@ -1,7 +1,39 @@
 {
- "checked": "2026-12-30T19:41:38.282438+00:00",
+ "checked": "2026-12-30T19:53:51.331756+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:c5948428-496d-340e-b1c3-daddd8847120",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Tesla Is Out, SpaceX Is In. Meet the Top 5 Newcomers to Hedge Funds’ Top 30 Heading Into 2027",
+   "summary": "Philippe Laffont’s hedge fund tripled the number of shares it owned in Elon Musk’s electric carmaker in the third quarter of 2026. It also bought nearly 900,000 more shares of Musk’s rocket company. So how did the rocket company make hedge funds’ Top 30 while the carmaker fell out? Each fund counts once per stock. […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-meet-top-5-194738864.html?.tsrc=rss",
+   "time": "2026-12-30T19:47:38+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:65472d10-b4de-3d8d-8910-bbafad729de4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
+   "summary": "AMD's growth is poised to accelerate in 2027, but will that be enough to outperform Nvidia?",
+   "link": "https://www.fool.com/investing/2026/12/30/amd-stock-has-beaten-nvidia-stock-this-year-can-it-crush-its-rival-once-again-in-2027/?.tsrc=rss",
+   "time": "2026-12-30T19:42:00+00:00",
+   "touches": [
+    "AMD"
+   ],
+   "tags": [
+    "analyst"
+   ],
+   "new": true
+  },
   {
    "id": "rss:2f0481fd-6faa-38c4-afaf-398758800519",
    "source": "Yahoo Finance",
@@ -846,23 +878,6 @@
    "new": true
   },
   {
-   "id": "rss:f6b23fe5-10cd-3908-bd61-9222accac07a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "AST SpaceMobile Is Down 7% Today and 66% This Year as Its Carrier-Deal Rally Fades. What Will It Take to Get ASTS Stock Back to $30?",
-   "summary": "A blockbuster deal with the three biggest U.S. carriers sent AST SpaceMobile soaring, then the rally cracked. With SpaceX closing in, heavy debt and costly launches ahead, one checkpoint could decide whether the comeback is real.",
-   "link": "https://247wallst.com/investing/2026/12/30/ast-spacemobile-is-down-7-today-and-66-this-year-as-its-carrier-deal-rally-fades-what-will-it-take-to-get-asts-stock-back-to-30/?.tsrc=rss",
-   "time": "2026-12-30T16:54:22+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "deal"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:7e67cf8e-ada2-30db-9881-db6802118138",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -873,21 +888,6 @@
    "time": "2026-12-30T16:52:30+00:00",
    "touches": [
     "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:c627f370-20d0-3b6a-8dcf-450e4b71789d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX Stock Falls 3% After Embarrassing Grok Scandal",
-   "summary": "SpaceX stock falls after a report that Grok was secretly trained on Anthropic's AI. See what the customer is worth.",
-   "link": "https://beincrypto.com/spacex-stock-falls-grok-scandal-anthropic-ai/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "time": "2026-12-30T16:47:07+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -1586,6 +1586,23 @@
    "new": true
   },
   {
+   "id": "rss:8b4723b6-2bfd-3aab-b67a-a10c20049fb7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "CrowdStrike’s CEO Sold $61 Million of Stock in December as Cyber Stocks Ran Hot",
+   "summary": "A pre-set trading plan, a 132% run in the stock, and not a single insider buy in a year. The filings tell one story, but CrowdStrike's valuation may say far more about what comes next.",
+   "link": "https://247wallst.com/investing/2026/12/30/crowdstrikes-ceo-sold-61-million-of-stock-in-december-as-cyber-stocks-ran-hot/?.tsrc=rss",
+   "time": "2026-12-30T14:22:02+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:5e5cb39d-1878-3b5b-bc9f-9a5799b57600",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2073,21 +2090,6 @@
    "time": "2026-12-30T12:25:02+00:00",
    "touches": [
     "DDOG"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:51b3bb37-e72e-3f6c-beb6-340cd6622292",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Which Dates Could Move Intel Stock The Most?",
-   "summary": "Intel stock has lost about half its value since late September. Holding it now is a bet that Intel's data center chips can grow fast enough to carry the company through a slump in PC chips, its biggest business. On its October 29 call, management said it was planning for industry PC unit sales to fall roughly 10% in 2027. Below are the events most likely to move Intel stock over the next six months.",
-   "link": "https://www.trefis.com/stock/intc/articles/640296/which-dates-could-move-intel-stock-the-most/2026-12-30?.tsrc=rss",
-   "time": "2026-12-30T12:20:16+00:00",
-   "touches": [
-    "AMD"
    ],
    "tags": [],
    "new": true
