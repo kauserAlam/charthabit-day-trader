@@ -1,7 +1,23 @@
 {
- "checked": "2026-12-30T18:40:46.086094+00:00",
+ "checked": "2026-12-30T18:52:19.274435+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:cd71a325-7582-3301-b1e1-711c937fcc7f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Sector Update: Tech Stocks Fall Wednesday Afternoon",
+   "summary": "Tech stocks were lower Wednesday afternoon, with the State Street Technology Select Sector SPDR ETF",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-wednesday-183700935.html?.tsrc=rss",
+   "time": "2026-12-30T18:37:00+00:00",
+   "touches": [
+    "AVGO",
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:9da2830b-97cc-3855-b05e-d73859ded73f",
    "source": "Yahoo Finance",
@@ -727,14 +743,16 @@
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "SPCX",
-   "title": "SpaceX stopped using Anthropic's AI to train Grok after getting caught, NYT reports",
+   "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
    "summary": "SpaceX and Tesla engineers were told last month they could no longer use Anthropic's AI after the Claude maker discovered that SpaceX employees had been secretly using its models to train rival chatbot Grok, the New York Times reported Wednesday.",
-   "link": "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html?.tsrc=rss",
+   "link": "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html?.tsrc=rss",
    "time": "2026-12-30T16:40:29+00:00",
    "touches": [
     "SPCX"
    ],
-   "tags": [],
+   "tags": [
+    "deal"
+   ],
    "new": true
   },
   {
@@ -877,21 +895,6 @@
    "tags": [
     "deal"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:453ea51f-bc6d-337c-8c46-b0ecfabac170",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Musk denies Anthropic blocked SpaceX and Tesla, calls relationship \"very good\"",
-   "summary": "Shares of SpaceX fell more than 2.9% on Wednesday after the New York Times reported that Anthropic had blocked the company from using its artificial intelligence models, following allegations that SpaceX engineers used them to train its Grok chatbot.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/spacex-shares-fall-report-used-162321952.html?.tsrc=rss",
-   "time": "2026-12-30T16:23:21+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1360,21 +1363,6 @@
    "tags": [
     "macro"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:6d1c8927-bd3d-34dc-be11-357e255e564a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Opinion: “Don’t Hesitate. It’s Go Time,” per Morgan Stanley’s Mike Wilson. Is the Dip in Nvidia and Microsoft a Gift?",
-   "summary": "Key TakeawaysMorgan Stanley’s Mike Wilson told investors to buy on Nov. 30, and the bank re-aired the call on Dec.",
-   "link": "https://www.tikr.com/blog/opinion-dont-hesitate-its-go-time-per-morgan-stanleys-mike-wilson-is-the-dip-in-nvidia-and-microsoft-a-gift?ref=yahoofinance&tlnk=yf-261230-8rv8h86w&.tsrc=rss",
-   "time": "2026-12-30T14:51:25+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
    "new": true
   },
   {
