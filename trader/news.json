@@ -1,7 +1,22 @@
 {
- "checked": "2026-12-31T17:21:08.830220+00:00",
+ "checked": "2026-12-31T17:39:44.599137+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:1af78ec0-8b5d-3c5e-9751-2f2e70c69f1c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Musk: “SpaceX Will Build a Civilization on the Moon.” Critics Say SpaceX Is Why the US Is Losing. Who’s Right?",
+   "summary": "Key TakeawaysElon Musk answered critics who blame SpaceX for America’s slow return to the Moon by saying SpaceX “will build a civilization on the Moon. ”The critics’ story ran in September 2025, and Starship has slipped since, so they still have the calendar on their side.",
+   "link": "https://www.tikr.com/blog/musk-spacex-will-build-a-civilization-on-the-moon-critics-say-spacex-is-why-the-us-is-losing-whos-right?ref=yahoofinance&tlnk=yf-261231-wfjvjv6p&.tsrc=rss",
+   "time": "2026-12-31T17:12:45+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:208d85df-3592-3942-977f-3d507c2e3fb6",
    "source": "Yahoo Finance",
@@ -793,21 +808,6 @@
    "tags": [
     "people"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:96f72ca6-0785-3bbd-9786-0966c9bc434c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "‘I Cut Them Off,’ Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here’s What It Means for a 62-Year-Old With $150,000 in Anthropic",
-   "summary": "Elon Musk says he pulled the plug on Anthropic, not the other way around, yet the newly listed stock keeps climbing. For a retiree with a big stake, one headline could test how much risk a nest egg can absorb.",
-   "link": "https://247wallst.com/investing/2026/12/31/i-cut-them-off-says-elon-musk-anthropic-stock-is-up-43-in-a-month-heres-what-it-means-for-a-62-year-old-with-150000-in-anthropic/?.tsrc=rss",
-   "time": "2026-12-31T14:11:46+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
    "new": true
   },
   {
