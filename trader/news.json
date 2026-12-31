@@ -1,7 +1,99 @@
 {
- "checked": "2026-12-31T17:52:19.335793+00:00",
+ "checked": "2026-12-31T18:07:34.983222+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:171c3eb6-0b66-31e6-be43-2fba9c3f9124",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Meta Platforms’ (META) New AI Agent Muse Is Reinforcing Investor Confidence in Its AI Strategy",
+   "summary": "Loomis Sayles, an investment management company, released its Q3 2026 investor letter for the “Global Growth Fund.” The letter can be downloaded here. The Fund returned 5.62% in the quarter, outperforming the Russell 1000 Growth Index, which gained 0.92%. Year-to-date, the Fund declined 0.42%, compared to a 6.30% return for the index. Microsoft, Meta Platforms, […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-ai-agent-180220372.html?.tsrc=rss",
+   "time": "2026-12-31T18:02:20+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6a0bdb0e-48b0-3968-adda-740725817c7b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Microsoft Corporation (MSFT) Beats Expectations, Powered by Cloud Momentum",
+   "summary": "Loomis Sayles, an investment management company, released its Q3 2026 investor letter for the “Global Growth Fund.” The letter can be downloaded here. The Fund returned 5.62% in the quarter, outperforming the Russell 1000 Growth Index, which gained 0.92%. Year-to-date, the Fund declined 0.42%, compared to a 6.30% return for the index. Microsoft, Meta Platforms, […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-corporation-msft-beats-expectations-175837091.html?.tsrc=rss",
+   "time": "2026-12-31T17:58:37+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e7be1761-c1c3-36ea-b71f-4fda240db814",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout",
+   "summary": "A reported financing facility could hand Broadcom locked-in volume while Nvidia sits on the sidelines. But a $50 billion guarantee exposure and an unconfirmed link lurk beneath the bull case. Can the stock really deliver a 2027 breakout?",
+   "link": "https://247wallst.com/investing/2026/12/31/broadcoms-reported-15-7b-oracle-deal-locks-out-nvidia-buy-the-custom-silicon-breakout/?.tsrc=rss",
+   "time": "2026-12-31T17:55:08+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:5d182d79-fd1d-3628-b85d-8110d923ce3d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "If You Bought $1,000 of Facebook Stock in 2016 and Never Sold, Here’s What You’d Have Today",
+   "summary": "Meta rewarded patient shareholders, but not without a scandal, a costly rebrand, and a brutal 2022 slump. Now a $9.89 billion settlement and soaring AI spending raise a harder question about whether the next decade can match the last.",
+   "link": "https://247wallst.com/investing/2026/12/31/if-you-bought-1000-of-facebook-stock-in-2016-and-never-sold-heres-what-youd-have-today/?.tsrc=rss",
+   "time": "2026-12-31T17:47:53+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:24f686c4-4052-3c52-b4d8-e2843130446a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Hedge Funds Bought AMD’s Dip While Retail Fled—Why 2027 Forces a Re-Rating",
+   "summary": "Big funds held tight while everyday investors headed for the exits, and AMD's data center boom is reshaping the entire business. One steep valuation question, and a handful of catalysts, will decide whether 2027 rewards the patient.",
+   "link": "https://247wallst.com/investing/2026/12/31/hedge-funds-bought-amds-dip-while-retail-fled-why-2027-forces-a-re-rating/?.tsrc=rss",
+   "time": "2026-12-31T17:45:46+00:00",
+   "touches": [
+    "AMD"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:89a69b33-ce91-331a-9247-1b655debf678",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "Datadog vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?",
+   "summary": "Datadog grew revenue about 33% in the 12 months ended Sept. 30, while Synopsys generated about $3 billion in free cash flow in its latest fiscal year.",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/31/datadog-vs-synopsys-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "time": "2026-12-31T17:45:00+00:00",
+   "touches": [
+    "DDOG"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:8b9e3190-c58e-3586-9881-54a732a3830c",
    "source": "Yahoo Finance",
@@ -1400,7 +1492,6 @@
    "time": "2026-12-31T12:15:26+00:00",
    "touches": [
     "AMD",
-    "AVGO",
     "META"
    ],
    "tags": [],
@@ -1565,21 +1656,6 @@
    "new": true
   },
   {
-   "id": "rss:3fd7ba9d-b640-33de-82f6-e5871711bbe6",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Big Tech’s Capex Consensus Climbed $800 Billion This Year to “About $1.9 Trillion,” per Goldman. So Who Collects the Most?",
-   "summary": "Key TakeawaysWall Street’s capex consensus for Meta Platforms (META:NASDAQ), Alphabet (GOOG), Amazon (AMZN:NASDAQ), Microsoft (MSFT:NASDAQ) and Oracle across 2026 and 2027 rose about $800 billion this year, to about $1. 9 trillion, per Goldman Sachs.",
-   "link": "https://www.tikr.com/blog/big-tech-capex-nvidia-biggest-winner?ref=yahoofinance&tlnk=yf-261231-p2mxg7jh&.tsrc=rss",
-   "time": "2026-12-31T11:11:59+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:a79881ba-5b0b-39d0-9b60-b1a5b3e566b2",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1624,38 +1700,6 @@
    "time": "2026-12-31T11:06:34+00:00",
    "touches": [
     "AMD"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:1526b27f-1cda-3be0-bd73-4b8039bd6b99",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Google, Meta and TikTok Lose Major Legal Fight in California",
-   "summary": "Meta and Google Plan Appeal After Court Clears California's Teen Social Media Law",
-   "link": "https://finance.yahoo.com/media-advertising/articles/google-meta-tiktok-lose-major-110418841.html?.tsrc=rss",
-   "time": "2026-12-31T11:04:18+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "legal"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:1762b403-9035-3702-8652-0b7c96be439b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Silicon Valley's tech workers faced a new reality in 2026: AI boom, shrinking workforces",
-   "summary": "In 2026, more than 165,000 tech employees globally got laid off, up from 2025 and 2024, data from Layoffs.fyi show.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/ai-boom-brought-billions-investment-110000451.html?.tsrc=rss",
-   "time": "2026-12-31T11:00:00+00:00",
-   "touches": [
-    "META"
    ],
    "tags": [],
    "new": true
@@ -1866,21 +1910,6 @@
    "tags": [
     "risk"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:4ed87938-b2e8-3d97-ad5f-8d1d5d43359e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
-   "summary": "SemiAnalysis identified growing CPU demand from AI agents as potentially the “most underappreciated” side of the AI trade.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/amd-steal-spotlight-nvidia-intel-2027-semianalysis-ai-most-underappreciated-trade-taking-off/cN3GHcuRaXK?.tsrc=rss",
-   "time": "2026-12-31T04:43:31+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [],
    "new": true
   },
   {
