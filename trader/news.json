@@ -1,7 +1,69 @@
 {
- "checked": "2026-12-31T18:07:34.983222+00:00",
+ "checked": "2026-12-31T18:22:57.984413+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:20cd7bdd-a5b2-3ee7-b503-8be36e30aa00",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Tesla’s (TSLA) Global EV and Charging Infrastructure Supports Its Competitive Position",
+   "summary": "Loomis Sayles, an investment management company, released its Q3 2026 investor letter for the “Global Growth Fund.” The letter can be downloaded here. The Fund returned 5.62% in the quarter, outperforming the Russell 1000 Growth Index, which gained 0.92%. Year-to-date, the Fund declined 0.42%, compared to a 6.30% return for the index. Microsoft, Meta Platforms, […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-global-ev-charging-181104800.html?.tsrc=rss",
+   "time": "2026-12-31T18:11:04+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f8f0a00e-b3e3-339c-bb35-7ea9cbb885c9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "Sector Update: Tech Stocks Fall Thursday Afternoon",
+   "summary": "Tech stocks fell Thursday afternoon with the State Street Technology Select Sector SPDR ETF (XLK) dr",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-thursday-180957041.html?.tsrc=rss",
+   "time": "2026-12-31T18:09:57+00:00",
+   "touches": [
+    "DDOG"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:118a378c-d2f6-3cee-a1c0-b7effc9bc3d0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Fund Highlights Nvidia’s (NVDA) Unappreciated Free Cash Flow Growth Potential",
+   "summary": "Loomis Sayles, an investment management company, released its Q3 2026 investor letter for the “Global Growth Fund.” The letter can be downloaded here. The Fund returned 5.62% in the quarter, outperforming the Russell 1000 Growth Index, which gained 0.92%. Year-to-date, the Fund declined 0.42%, compared to a 6.30% return for the index. Microsoft, Meta Platforms, […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/fund-highlights-nvidia-nvda-unappreciated-180716424.html?.tsrc=rss",
+   "time": "2026-12-31T18:07:16+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:dbbb1f1e-75b9-31c1-875f-722c601e7fb6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
+   "summary": "While stocks stumbled through a brutal autumn, a plain currency fund quietly took the lead. Fed rate hikes fueled the surge, but a costly catch and a tax headache could change who wins in the end.",
+   "link": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/?.tsrc=rss",
+   "time": "2026-12-31T18:02:24+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [
+    "macro"
+   ],
+   "new": true
+  },
   {
    "id": "rss:171c3eb6-0b66-31e6-be43-2fba9c3f9124",
    "source": "Yahoo Finance",
@@ -1513,21 +1575,6 @@
    "new": true
   },
   {
-   "id": "rss:c1bd760c-363d-3f63-98a0-a339bb8ea535",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Which Magnificent Seven Stock Should You Own In 2027?",
-   "summary": "You have new money to invest, and you want one of the Magnificent Seven. Those are Nvidia, Apple, Microsoft, Alphabet, Amazon, Meta and Tesla. Do you buy Nvidia, which has lost 26% so far in 2026? Or Apple, which has gained 25.",
-   "link": "https://www.trefis.com/stock/nvda/articles/638633/which-magnificent-seven-stock-should-you-own-in-2027/2026-12-31?.tsrc=rss",
-   "time": "2026-12-31T12:10:47+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:037ef110-f519-32ce-8857-adfc82797870",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1542,23 +1589,6 @@
    ],
    "tags": [
     "risk"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:c34d929d-a6b2-3ba4-aa31-fbab8d2759d5",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "You Didn't Miss Clear Signs Before AppLovin's Run",
-   "summary": "If you watched AppLovin stock rise about 70% between September 30 and December 30, 2026, while the S&P 500 lost about 4%, you may think the signs were there and you missed them. The run followed a quarterly report that AppLovin said beat its own forecast mainly because of better ad models in mobile gaming. Only part of that was readable in advance. Management talked about growing beyond games for well over a year, but the figures it filed showed growth slowing every quarter right up to the run.",
-   "link": "https://www.trefis.com/stock/app/articles/640622/you-didn-t-miss-clear-signs-before-applovin-s-run/2026-12-31?.tsrc=rss",
-   "time": "2026-12-31T11:55:16+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "earnings"
    ],
    "new": true
   },
@@ -2592,23 +2622,6 @@
     "DDOG"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:ffd86ae5-6b10-3bdd-a38a-2983bb39af50",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Hormel Is The Second Highest-Yielding Dividend Aristocrat: Here’s What $5,000 Invested 10 Years Ago Is Worth Now",
-   "summary": "Sixty-one straight years of dividend hikes sound bulletproof, yet a decade of patient ownership left Hormel investors in a hole. Why a payout streak can hide a painful total return, and what might finally turn the story around.",
-   "link": "https://247wallst.com/investing/2026/12/30/hormel-is-the-second-highest-yielding-dividend-aristocrat-heres-what-5000-invested-10-years-ago-is-worth-now/?.tsrc=rss",
-   "time": "2026-12-30T16:30:42+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [
-    "capital"
-   ],
    "new": true
   },
   {
