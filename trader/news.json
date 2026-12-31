@@ -1,7 +1,22 @@
 {
- "checked": "2026-12-31T16:28:06.621761+00:00",
+ "checked": "2026-12-31T16:39:22.568300+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:bfac48e2-130a-3b58-99ed-ec1b2f0f3566",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Figma vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?",
+   "summary": "About 85% of Figma's monthly active users sit outside the United States, while Palantir's revenue grew 87% in the 12 months ended Sept. 30.",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/31/figma-vs-palantir-technologies-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "time": "2026-12-31T16:35:02+00:00",
+   "touches": [
+    "PLTR"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:db03e655-e25c-3c61-bfb2-055ea88d4ef0",
    "source": "Yahoo Finance",
@@ -17,6 +32,38 @@
    "tags": [
     "deal"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:e89f52d1-d8f9-3c1c-9e3b-f33670a66b9d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Musk Promised a Grok Beta Right After the Holiday. Grok 5 Beat the Year-End Clock, but the Public Still Waits",
+   "summary": "Key TakeawaysSpaceX opened a beta of its newest Grok model, now called Grok 5, to a select number of users on Dec. 30, after Elon Musk had promised at least a beta shortly after Christmas.",
+   "link": "https://www.tikr.com/blog/musk-promised-a-grok-beta-right-after-the-holiday-grok-5-beat-the-year-end-clock-but-the-public-still-waits?ref=yahoofinance&tlnk=yf-261231-78vvmjxc&.tsrc=rss",
+   "time": "2026-12-31T16:20:56+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:8b44ccab-53e0-34b8-b5ea-4d0681d1ef22",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Converting $1 Million Of QQQ? Spread It, Save $89,000",
+   "summary": "Many retirees hold the Nasdaq-100 fund (QQQ), which owns the largest companies on the Nasdaq stock market, in a traditional IRA. Every dollar taken out of that kind of account is taxed as income. A common view is that a dip is the time to move it into a Roth IRA, where withdrawals later come out tax-free. But the tax climbs steeply with the amount moved. So the room left in your tax bracket matters more than the price in deciding how much to move by December 31.",
+   "link": "https://www.trefis.com/stock/qqq/articles/640825/converting-1-million-of-qqq-five-years-can-save-89-000/2026-12-31?.tsrc=rss",
+   "time": "2026-12-31T16:15:05+00:00",
+   "touches": [
+    "AMD",
+    "QQQ",
+    "SPCX"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -248,6 +295,21 @@
    "new": true
   },
   {
+   "id": "rss:4bdd4d05-4c27-3f36-b88e-e0cc4b7a9918",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "NUVR Tumbles 22% in Three Months: Should You Buy the Dip?",
+   "summary": "Nuvera faces mounting financial pressures and legacy service declines, but fiber expansion and growing broadband adoption offer growth opportunities.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nuvr-tumbles-22-three-months-152300928.html?.tsrc=rss",
+   "time": "2026-12-31T15:23:00+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:06179809-b5c7-3308-bd65-59053ec19286",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -375,7 +437,8 @@
    "link": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/?.tsrc=rss",
    "time": "2026-12-31T15:02:57+00:00",
    "touches": [
-    "QQQ"
+    "QQQ",
+    "SPY"
    ],
    "tags": [],
    "new": true
@@ -799,12 +862,13 @@
    "id": "rss:e7653b49-d892-33ba-873b-a2add555bccf",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "PLTR",
+   "ticker": "CRWD",
    "title": "Dan Ives Sees Up to 51% Upside in Microsoft From Here",
    "summary": "Microsoft is the only one of Dan Ives's five favorite tech stocks sitting in the red this year, and he says investors are missing what most Azure customers haven't even started. Does the math behind his bold range hold up?",
    "link": "https://247wallst.com/investing/2026/12/31/dan-ives-sees-up-to-51-upside-in-microsoft-from-here/?.tsrc=rss",
    "time": "2026-12-31T13:52:27+00:00",
    "touches": [
+    "CRWD",
     "PLTR"
    ],
    "tags": [],
@@ -1234,21 +1298,6 @@
    "new": true
   },
   {
-   "id": "rss:f9fb3610-058c-3656-a080-e9633129a4cb",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "$10,000 Invested in Rocket Lab Stock the Day SpaceX Went Public Is Worth This Much Today",
-   "summary": "SpaceX's IPO was viewed as a potential bullish catalyst for Rocket Lab stock, but it didn't turn out that way.",
-   "link": "https://www.fool.com/investing/2026/12/31/10000-invested-in-rocket-lab-stock-the-day-spacex-went-public-is-worth-this-much-today/?.tsrc=rss",
-   "time": "2026-12-31T12:15:02+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:5535e7ce-8fa9-3294-8bdb-9445c0aad422",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1297,21 +1346,6 @@
    "new": true
   },
   {
-   "id": "rss:0fffb551-2634-3aec-9c81-7c1ff2b14a64",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Forget SpaceX: Amazon Could Win the Compute Anthropic Planned to Spend $3 Billion a Month On",
-   "summary": "Key TakeawaysThe New York Times reported that tensions with SpaceX complicate Anthropic’s planned $3 billion a month data-center lease, about $36 billion a year. Anthropic still needs the compute, and Amazon’s AWS looks best placed to take whatever moves.",
-   "link": "https://www.tikr.com/blog/forget-spacex-amazon-could-win-the-compute-anthropic-planned-to-spend-3-billion-a-month-on?ref=yahoofinance&tlnk=yf-261231-5h5g53pr&.tsrc=rss",
-   "time": "2026-12-31T12:06:48+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:c34d929d-a6b2-3ba4-aa31-fbab8d2759d5",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1326,21 +1360,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:90f3e2e5-67ff-37e8-bcee-87a669def45c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Elon Musk Tells Parents to Claim Next Tranche of SpaceX Shares Through Trump Accounts by This Date — Scott Bessent Calls It an ‘Amazing Gift’",
-   "summary": "Quick Read Elon Musk and SpaceX are donating additional shares to Trump Accounts after Treasury Secretary Scott Bessent said another 4 million accounts had been claimed, bringing the total eligible for the latest distribution to millions more American children. The...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-tells-parents-claim-114504892.html?.tsrc=rss",
-   "time": "2026-12-31T11:45:04+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1789,21 +1808,6 @@
    "new": true
   },
   {
-   "id": "rss:f8684c77-a2d3-3f49-a9fe-9f4cedf9c4fe",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Why AI hardware wins or loses before customers ever use it",
-   "summary": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
-   "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it?.tsrc=rss",
-   "time": "2026-12-31T02:03:00+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:4fa09011-72a7-3718-8cf5-2c68b5e7f6d4",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2012,21 +2016,6 @@
    "tags": [
     "analyst"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:e417d295-af99-3f36-9f96-504360df1ee1",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CRWD",
-   "title": "CrowdStrike Already Guards 127 Wyoming Agencies. Attacks Are Lifting the Stock",
-   "summary": "Shares rose 6.47% as a state emergency and a Google code theft kept cybersecurity demand in focus.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-already-guards-127-wyoming-221411105.html?.tsrc=rss",
-   "time": "2026-12-30T22:14:11+00:00",
-   "touches": [
-    "CRWD"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2279,6 +2268,23 @@
    "new": true
   },
   {
+   "id": "rss:bc1c33a3-19e7-3598-86f3-1c00144c15d1",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "5 Mega-Cap Stocks Hedge Funds Are Piling Into Ahead of 2027",
+   "summary": "Some of the biggest financial institutions believe that despite concerns relating to stock valuations and interest rates, as well as whether expenditure on AI will continue to be robust, there are further favorable conditions which may underpin further positive stock market performance in 2027. Strong company results, further investment in technology and favorable business prospects […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-mega-cap-stocks-hedge-202533337.html?.tsrc=rss",
+   "time": "2026-12-30T20:25:33+00:00",
+   "touches": [
+    "PLTR"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:c206773f-4c48-31b6-9263-e076c8101741",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2404,38 +2410,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:b4ef816e-0d99-35ca-b557-9d924612de5b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever",
-   "summary": "My $220 price target looked pretty awful for a while. What matters more is what sovereign AI could mean over the next decade.",
-   "link": "https://www.fool.com/investing/2026/12/30/after-the-rally-id-buy-this-artificial-intelligence-ai-stock-and-hold-it-forever/?.tsrc=rss",
-   "time": "2026-12-30T18:07:22+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [
-    "analyst"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:d12208ca-7ab1-3f32-bc12-6769e41e4789",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "Bill Ackman Warns of Growing AI Cybersecurity Threat",
-   "summary": "The billionaire investor wants security executives to work together against increasingly sophisticated cyberattacks.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/bill-ackman-warns-growing-ai-180240705.html?.tsrc=rss",
-   "time": "2026-12-30T18:02:40+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2597,21 +2571,6 @@
    "tags": [
     "capital"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:15eaa65a-1bab-3ddb-8b39-bbbb8ffb4e32",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "The Saudi Prince Who Got Rich on Citi Is Selling Citi Stock",
-   "summary": "Years ago, Prince Alwaleed's company was said to never sell its Citigroup shares. Now Kingdom Holding has quietly unloaded part of the position just as Citi wins a Saudi license, and the timing raises a question investors should weigh before January 14.",
-   "link": "https://247wallst.com/investing/2026/12/30/the-saudi-prince-who-got-rich-on-citi-is-selling-citi-stock/?.tsrc=rss",
-   "time": "2026-12-30T15:42:41+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -3291,21 +3250,6 @@
    "summary": "While Cathie Wood's flagship fund sputters, a smaller genomics sibling has quietly outrun the market on the back of a few tiny AI-driven stocks. Its past, its valuation, and its biggest winners now tell a more complicated story.",
    "link": "https://247wallst.com/investing/2026/12/29/cathie-woods-forgotten-fund-is-crushing-the-nasdaq/?.tsrc=rss",
    "time": "2026-12-29T14:33:37+00:00",
-   "touches": [
-    "QQQ"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e7e5e22d-d3ae-33a2-bcb0-b39f8f866c99",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "Case-Shiller Moderates, and Notes on Export Controls Act",
-   "summary": "Headline on the Case-Shiller 20-city month-over-month report is +0.2%, a decent bounce-back from the -0.5% reported the previous week.",
-   "link": "https://finance.yahoo.com/real-estate/articles/case-shiller-moderates-notes-export-143300409.html?.tsrc=rss",
-   "time": "2026-12-29T14:33:00+00:00",
    "touches": [
     "QQQ"
    ],
