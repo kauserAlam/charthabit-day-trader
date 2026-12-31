@@ -1,7 +1,37 @@
 {
- "checked": "2026-12-31T19:35:59.873707+00:00",
+ "checked": "2026-12-31T19:54:46.496885+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:8be44955-290a-3bc9-8ed1-f0a8d15dc24a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+   "summary": "Tech stocks fell late Thursday afternoon with the State Street Technology Select Sector SPDR ETF (XL",
+   "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-fall-afternoon-194944330.html?.tsrc=rss",
+   "time": "2026-12-31T19:49:44+00:00",
+   "touches": [
+    "DDOG"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6e8fe462-16ca-3d2c-b108-4ae92a4902c6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Amazon’s Starlink rival is running late. Its next ride is a SpaceX rocket.",
+   "summary": "Investing.com -- Amazon is building an internet-from-space service to take on Elon Musk’s Starlink. Next week, it’s counting on Musk’s rocket company for a lift.",
+   "link": "https://finance.yahoo.com/technology/articles/amazon-starlink-rival-running-next-194617230.html?.tsrc=rss",
+   "time": "2026-12-31T19:46:17+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:8132de29-a3f0-3c43-beb8-dc664daa76bb",
    "source": "Yahoo Finance",
@@ -885,21 +915,6 @@
    "summary": "SpaceX's Grok Used Rival AI to Train Its Models. Anthropic Gets Audit Rights",
    "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-cuts-off-anthropics-152845647.html?.tsrc=rss",
    "time": "2026-12-31T15:28:45+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:4bdd4d05-4c27-3f36-b88e-e0cc4b7a9918",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "NUVR Tumbles 22% in Three Months: Should You Buy the Dip?",
-   "summary": "Nuvera faces mounting financial pressures and legacy service declines, but fiber expansion and growing broadband adoption offer growth opportunities.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nuvr-tumbles-22-three-months-152300928.html?.tsrc=rss",
-   "time": "2026-12-31T15:23:00+00:00",
    "touches": [
     "SPCX"
    ],
