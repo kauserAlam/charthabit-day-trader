@@ -1,7 +1,102 @@
 {
- "checked": "2026-12-31T14:31:00.862346+00:00",
+ "checked": "2026-12-31T14:55:08.177853+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:e5752aee-110e-44a2-a563-268a8a70852b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Palantir stock closes at a record high, up 20% this year",
+   "summary": "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to discuss Palantir (PLTR) stock, which closed at a record high on Wednesday after William Blair said its Maven contract has passed $1 billion in annual run rate.",
+   "link": "https://finance.yahoo.com/video/palantir-stock-closes-at-a-record-high-up-20-this-year-144127963.html?.tsrc=rss",
+   "time": "2026-12-31T14:41:27+00:00",
+   "touches": [
+    "PLTR"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:362dcd60-7391-32e0-b107-2e5a66b49f25",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Musk Wants “300kW of Solar per Satellite” for Starmind, 1.4x the First Design. SpaceX’s Orbital AI Just Got Bigger",
+   "summary": "Key TakeawaysElon Musk said SpaceX will probably raise each Starmind satellite to about 300kW of solar, up from the 175kW of compute power in its first design. Bigger satellites mean far fewer of them per gigawatt, a real upgrade for SpaceX’s plan to put AI data centers in orbit.",
+   "link": "https://www.tikr.com/blog/musk-wants-300kw-of-solar-per-satellite-for-starmind-1-4x-the-first-design-spacexs-orbital-ai-just-got-bigger?ref=yahoofinance&tlnk=yf-261231-86jhhrfh&.tsrc=rss",
+   "time": "2026-12-31T14:37:54+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "analyst"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:a5229928-6fb4-36ed-9843-c1dcbceac660",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "FTSE 100 beats Wall Street as Nvidia scandal roils tech sector",
+   "summary": "The FTSE 100 has beaten the returns of the main stock market on Wall Street for a second year in a row as doubts grow about the ongoing AI spending boom.",
+   "link": "https://uk.finance.yahoo.com/news/ftse-100-beats-wall-street-143352592.html?.tsrc=rss",
+   "time": "2026-12-31T14:33:52+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:423cd681-b2bf-3a8a-b71e-760c26a7a809",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "3 AI Stocks That Could Double by 2028",
+   "summary": "Three chipmakers feed the same AI boom, yet one soared past 100% this year while another sank. Doubling again by 2028 demands very different things from each, and only one path looks believable.",
+   "link": "https://247wallst.com/investing/2026/12/31/3-ai-stocks-that-could-double-by-2028/?.tsrc=rss",
+   "time": "2026-12-31T14:33:06+00:00",
+   "touches": [
+    "AMD",
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:ed233de6-1805-3392-80ad-c2189b1fe6d9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "Retiring From Microsoft? Don't Roll Your Shares Over Yet",
+   "summary": "Say you are 60 and just retired from Microsoft. Your 401(k), the retirement account your employer runs, holds $800,000 of Microsoft stock.",
+   "link": "https://www.trefis.com/stock/msft/articles/640543/retiring-from-microsoft-don-t-roll-your-shares-over-yet/2026-12-31?.tsrc=rss",
+   "time": "2026-12-31T14:25:04+00:00",
+   "touches": [
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:308a9507-5d03-3d44-9296-f511b88c4284",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Google Can Soon Walk Away From Its $920 Million-a-Month SpaceX Deal on 90 Days’ Notice",
+   "summary": "SpaceX has built a long-term GPU bill on tenants who can leave in a single quarter. Google holds the exit option and a giant stake in the company, which makes its next move hard to predict.",
+   "link": "https://247wallst.com/investing/2026/12/31/google-can-soon-walk-away-from-its-920-million-a-month-spacex-deal-on-90-days-notice/?.tsrc=rss",
+   "time": "2026-12-31T14:22:31+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
   {
    "id": "rss:f61208d3-b194-3b96-acdb-3e75fbfe1046",
    "source": "Yahoo Finance",
@@ -33,6 +128,23 @@
    "new": true
   },
   {
+   "id": "rss:e450d00c-2224-3aaf-9404-cf65c6912408",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "EXCLUSIVE: Elon Musk’s Orbital AI Data Center Timeline Is Too Ambitious, Says Lonestar CEO",
+   "summary": "In February, Elon Musk predicted that space would become the cheapest place to run artificial intelligence within three years. The CEO of a company preparing to launch a data center aboard a SpaceX (NASDAQ:SPCX) rocket thinks Musk will need longer....",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64526893/musk-orbital-ai-lonestar-ceo?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "time": "2026-12-31T14:18:23+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:96f72ca6-0785-3bbd-9786-0966c9bc434c",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -42,8 +154,7 @@
    "link": "https://247wallst.com/investing/2026/12/31/i-cut-them-off-says-elon-musk-anthropic-stock-is-up-43-in-a-month-heres-what-it-means-for-a-62-year-old-with-150000-in-anthropic/?.tsrc=rss",
    "time": "2026-12-31T14:11:46+00:00",
    "touches": [
-    "SPCX",
-    "TSLA"
+    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -79,23 +190,6 @@
    "new": true
   },
   {
-   "id": "rss:faa66012-91b6-37a5-b529-ffe3fb249297",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Amazon Is Sitting on a $297 Billion Anthropic Jackpot",
-   "summary": "Amazon's Anthropic stake is about to flow into reported profit, yet not a dollar of it can be spent. Why the gap between paper gains and locked-up cash matters more than investors think as fourth-quarter earnings approach.",
-   "link": "https://247wallst.com/investing/2026/12/31/amazon-is-sitting-on-a-297-billion-anthropic-jackpot/?.tsrc=rss",
-   "time": "2026-12-31T14:07:26+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:7bcd25bd-a7f4-34cb-81e7-479bfaae289a",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -106,25 +200,8 @@
    "time": "2026-12-31T14:05:46+00:00",
    "touches": [
     "AMD",
-    "AMZN",
     "MSFT",
     "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:0312ae18-bdae-309f-9a0a-f41ad8b95542",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Why Should Amazon Stock Holders Watch This Number?",
-   "summary": "If you own Amazon.com, the number to watch is its free cash flow, the cash left over after the company pays for its buildings, servers and equipment. Over the twelve months to September, Amazon spent about $47 billion more than its business brought in, even though its sales and operating profit kept growing. So how much should that worry you.",
-   "link": "https://www.trefis.com/stock/amzn/articles/640758/why-should-amazon-stock-holders-watch-this-number/2026-12-31?.tsrc=rss",
-   "time": "2026-12-31T14:00:31+00:00",
-   "touches": [
-    "AMZN",
-    "META"
    ],
    "tags": [],
    "new": true
@@ -140,6 +217,21 @@
    "time": "2026-12-31T14:00:31+00:00",
    "touches": [
     "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:0312ae18-bdae-309f-9a0a-f41ad8b95542",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Why Should Amazon Stock Holders Watch This Number?",
+   "summary": "If you own Amazon.com, the number to watch is its free cash flow, the cash left over after the company pays for its buildings, servers and equipment. Over the twelve months to September, Amazon spent about $47 billion more than its business brought in, even though its sales and operating profit kept growing. So how much should that worry you.",
+   "link": "https://www.trefis.com/stock/amzn/articles/640758/why-should-amazon-stock-holders-watch-this-number/2026-12-31?.tsrc=rss",
+   "time": "2026-12-31T14:00:31+00:00",
+   "touches": [
+    "META"
    ],
    "tags": [],
    "new": true
@@ -205,7 +297,7 @@
    "time": "2026-12-31T13:52:27+00:00",
    "touches": [
     "AAPL",
-    "AMZN",
+    "CRWD",
     "MSFT",
     "PLTR"
    ],
@@ -266,13 +358,12 @@
    "id": "rss:72cdf14d-da35-36a5-b673-de9be30a9e5f",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "META",
    "title": "NIL Club Brought Subway, Meta and Amazon to College Athletes in 2026 and Added New Ways to Earn",
    "summary": "NIL Club, the name, image and likeness app developed by Atlanta-based YOKE, ran national campaigns for Subway, Meta and Amazon in 2026. It also gave college athletes new ways to earn without an agent and added partners that help with mental health and money. The work was built around the athletes who make up most college rosters but get no share of school revenue-sharing payments.",
    "link": "https://finance.yahoo.com/small-business/articles/nil-club-brought-subway-meta-134300711.html?.tsrc=rss",
    "time": "2026-12-31T13:43:00+00:00",
    "touches": [
-    "AMZN",
     "META"
    ],
    "tags": [],
@@ -312,29 +403,13 @@
    "id": "rss:6978101f-8759-39a5-bf28-5a58ced9fa9a",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "NVDA",
    "title": "Amazon Is Raising the Rent on Nvidia’s B200 Again. The GPU Glut Isn’t Here Yet",
    "summary": "Key TakeawaysAmazon is raising the price to reserve an Nvidia B200 on AWS by 10% to $15. 63 an hour from Jan.",
    "link": "https://www.tikr.com/blog/amazon-is-raising-the-rent-on-nvidias-b200-again-the-gpu-glut-isnt-here-yet?ref=yahoofinance&tlnk=yf-261231-754g2p37&.tsrc=rss",
    "time": "2026-12-31T13:38:17+00:00",
    "touches": [
-    "AMZN",
     "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:7d82cfda-3644-31c1-a8ea-590cbecde974",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Amazon Deprecates Ad-Pacing Metrics, Says Data Unreliable",
-   "summary": "As industry insiders struggle to find data within campaign reporting to determine performance, Amazon said it will remove 13 ad-pacing metrics from its API, without replacing them, but suggests alternatives.",
-   "link": "https://www.mediapost.com/publications/article/420427/amazon-removes-some-ad-pacing-metrics-says-data-i.html?.tsrc=rss",
-   "time": "2026-12-31T13:38:16+00:00",
-   "touches": [
-    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -358,13 +433,12 @@
    "id": "rss:5ecaff88-ae85-3c0c-b898-98deb8c4c4c4",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "META",
    "title": "Claude “Feels Pretty Clunky” Next to Meta’s Muse, per SaaStr’s Jason Lemkin. That’s Great News for Meta",
    "summary": "Key TakeawaysSaaStr’s Jason Lemkin used to call himself Claude’s biggest superfan. Now he says he uses Anthropic’s Claude only when he has to, because his Muse agent does more.",
    "link": "https://www.tikr.com/blog/claude-feels-pretty-clunky-next-to-metas-muse-per-saastrs-jason-lemkin-thats-great-news-for-meta?ref=yahoofinance&tlnk=yf-261231-v24g4vrq&.tsrc=rss",
    "time": "2026-12-31T13:37:49+00:00",
    "touches": [
-    "AMZN",
     "META"
    ],
    "tags": [],
@@ -374,13 +448,12 @@
    "id": "rss:9fc500de-d123-4424-9010-12bcb5930c4b",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "META",
    "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
    "summary": "Amazon has had quite the year despite being under the radar.",
    "link": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html?.tsrc=rss",
    "time": "2026-12-31T13:37:26+00:00",
    "touches": [
-    "AMZN",
     "META",
     "MSFT",
     "NVDA"
@@ -404,46 +477,16 @@
    "new": true
   },
   {
-   "id": "rss:d9c4628b-c854-33a1-8d7c-c6301365ed78",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Tesla 2027 valuation stress test: momentum rebuilds but premium remains demanding",
-   "summary": "Investing.com -- The setup for Tesla Inc (TSLA) heading into 2027 is neutral-to-cautious: improving technical momentum, but an extremely demanding valuation.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-2027-valuation-stress-test-133223944.html?.tsrc=rss",
-   "time": "2026-12-31T13:32:23+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:6ee4c2db-7a62-32fa-91bb-c4372a4c9048",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Oracle Stock Owners Face A $43 Billion Yearly Gap",
-   "summary": "When a company borrows billions to buy equipment for AI, the new loan looks like the thing to worry about. For Oracle, it is the smaller part of the story. Over the past year, the cash Oracle's business brought in covered only about half of what it spent building data centers, and borrowing and new shares paid for the rest. Oracle stock closed at about $113 on Wednesday. If you own it, that yearly gap is what you are counting on lenders and share buyers to keep filling, and it is also where an A",
-   "link": "https://www.trefis.com/stock/orcl/articles/640695/oracle-stock-owners-face-a-43-billion-yearly-gap/2026-12-31?.tsrc=rss",
-   "time": "2026-12-31T13:31:54+00:00",
-   "touches": [
-    "AMZN",
-    "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:fd6b3ea5-27a7-37b9-8218-79c990740e2f",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "PANW",
+   "ticker": "CRWD",
    "title": "Did SentinelOne Change As Much As Its Stock?",
    "summary": "SentinelOne stock gained about 158% in the year to December 30, while the S&P 500 rose about 6% over the same dates. Its biggest one-day jump, 20%, was on December 4, the first session after the company reported results for its quarter to October. If you own it, the question is how much the company changed this year, and how much of the rise is investors paying more for it.",
    "link": "https://www.trefis.com/stock/s/articles/640685/did-sentinelone-change-as-much-as-its-stock/2026-12-31?.tsrc=rss",
    "time": "2026-12-31T13:31:54+00:00",
    "touches": [
+    "CRWD",
     "PANW"
    ],
    "tags": [
@@ -452,15 +495,31 @@
    "new": true
   },
   {
+   "id": "rss:6ee4c2db-7a62-32fa-91bb-c4372a4c9048",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "Oracle Stock Owners Face A $43 Billion Yearly Gap",
+   "summary": "When a company borrows billions to buy equipment for AI, the new loan looks like the thing to worry about. For Oracle, it is the smaller part of the story. Over the past year, the cash Oracle's business brought in covered only about half of what it spent building data centers, and borrowing and new shares paid for the rest. Oracle stock closed at about $113 on Wednesday. If you own it, that yearly gap is what you are counting on lenders and share buyers to keep filling, and it is also where an A",
+   "link": "https://www.trefis.com/stock/orcl/articles/640695/oracle-stock-owners-face-a-43-billion-yearly-gap/2026-12-31?.tsrc=rss",
+   "time": "2026-12-31T13:31:54+00:00",
+   "touches": [
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:4b9b916a-5002-346b-97bf-45da3cfd821c",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "PLTR",
+   "ticker": "CRWD",
    "title": "CrowdStrike vs. Palantir: Cyber Survival vs. Cult Multiple—One Stock Is About to Get Re-Rated",
    "summary": "Both stocks just logged their tenth straight earnings beat, yet one quarter hides a warning sign in the fine print. A $43.9 billion merger and a nearly doubled top line set up a clash over which valuation can survive 2027.",
    "link": "https://247wallst.com/investing/2026/12/31/crowdstrike-vs-palantir-cyber-survival-vs-cult-multiple-one-stock-is-about-to-get-re-rated/?.tsrc=rss",
    "time": "2026-12-31T13:31:53+00:00",
    "touches": [
+    "CRWD",
     "PLTR"
    ],
    "tags": [
@@ -485,15 +544,31 @@
    "new": true
   },
   {
+   "id": "rss:9c8e81aa-3e5a-382e-8dd3-b3f45e2fa7a7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Is It Worth Investing in Palantir Technologies (PLTR) Based on Wall Street's Bullish Views?",
+   "summary": "According to the average brokerage recommendation (ABR), one should invest in Palantir Technologies (PLTR). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic. Would it be worth investing in the stock?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-palantir-technologies-pltr-133002231.html?.tsrc=rss",
+   "time": "2026-12-31T13:30:02+00:00",
+   "touches": [
+    "PLTR"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:7b08759b-3cfd-30ef-bd55-e626797eaa7b",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "PANW",
+   "ticker": "CRWD",
    "title": "Top cybersecurity stocks to watch for 2027: PANW, CRWD and FTNT",
    "summary": "Investing.com -- For 2027, the strongest mix of growth, platform breadth, and cash generation is:",
    "link": "https://finance.yahoo.com/markets/stocks/articles/top-cybersecurity-stocks-watch-2027-132818795.html?.tsrc=rss",
    "time": "2026-12-31T13:28:18+00:00",
    "touches": [
+    "CRWD",
     "PANW"
    ],
    "tags": [],
@@ -631,6 +706,40 @@
    "new": true
   },
   {
+   "id": "rss:470bf890-603f-313e-8086-708a927154bc",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CRWD",
+   "title": "Zscaler (ZS) Agrees CrowdStrike Deal, Is The Stock Now Too Expensive?",
+   "summary": "Zscaler (ZS) is back in focus after agreeing to be acquired by CrowdStrike in a stock deal that values the cybersecurity firm at about US$43.9b, tying investor outcomes to CrowdStrike’s future performance. The merger headlines land on top of an already strong run for Zscaler, with the share price at US$304.39 after a 1-day share price return of 3.64% and a 90-day share price return of 53.13%, while the 1-year total shareholder return of 35.33% points to momentum that has been building rather...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zscaler-zs-agrees-crowdstrike-deal-130759332.html?.tsrc=rss",
+   "time": "2026-12-31T13:07:59+00:00",
+   "touches": [
+    "CRWD"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:b31ef658-9cd0-3574-9f3c-a5415e4084ed",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Pressure Valuations",
+   "summary": "The Morning Bull - US Market Morning Update Thursday, Dec, 31 2026 US markets look set to open weaker, with futures pointing to a cautious, risk off tone. The dominant driver is elevated bond yields, as the 10 year Treasury remains near 5%, keeping the focus squarely on funding costs. The 10 year yield was recently reported at 5.06%, with some year end reports citing levels above 5.1%. That combination reflects persistent concern about inflation and policy rates, which keeps the equity risk...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130752277.html?.tsrc=rss",
+   "time": "2026-12-31T13:07:52+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [
+    "macro"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:d4f99532-c5d3-37c4-88eb-f5e67c9d45f2",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -661,23 +770,6 @@
    "new": true
   },
   {
-   "id": "rss:a72be168-8128-336e-9004-fcaabed3ecf8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "What Would $10,000 in Verizon Communications Look Like After Reinvesting Every Dividend for 15 Years?",
-   "summary": "Verizon just hit a 52-week high, yet Wall Street's consensus target sits below the price. One model sees a very different path ahead, but heavy debt could turn that dividend-fueled climb into a stumble.",
-   "link": "https://247wallst.com/investing/2026/12/31/what-would-10000-in-verizon-communications-look-like-after-reinvesting-every-dividend-for-15-years/?.tsrc=rss",
-   "time": "2026-12-31T13:03:52+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [
-    "capital"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:6089e9d6-5319-30b1-89eb-4f9d9c29a447",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -697,13 +789,12 @@
    "id": "rss:6711f0cf-0482-3f88-8075-cdce71324c22",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "MSFT",
    "title": "Oracle Ramps Up Data Center Expansion: Is More Revenue Growth Ahead?",
    "summary": "ORCL's faster data center rollout and surging cloud infrastructure revenues could pave the way for stronger growth despite mounting capital costs.",
    "link": "https://finance.yahoo.com/technology/articles/oracle-ramps-data-center-expansion-125200394.html?.tsrc=rss",
    "time": "2026-12-31T12:52:00+00:00",
    "touches": [
-    "AMZN",
     "MSFT",
     "NVDA"
    ],
@@ -714,12 +805,13 @@
    "id": "rss:74c4c92f-96ec-33a6-af83-0dab26f8d679",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "PANW",
+   "ticker": "CRWD",
    "title": "What Could Still Send BlackBerry Stock Higher?",
    "summary": "BlackBerry stock has gained more than 270% over the past year, and it ended Wednesday, December 30, at its highest close of that year. So the question for anyone who owns it, or is thinking of buying, is what could still push it meaningfully higher. The best candidate is software BlackBerry has already sold for cars that are not on the road yet. How does a sale like that turn into revenue.",
    "link": "https://www.trefis.com/stock/bb/articles/640704/what-could-still-send-blackberry-stock-higher/2026-12-31?.tsrc=rss",
    "time": "2026-12-31T12:50:46+00:00",
    "touches": [
+    "CRWD",
     "PANW"
    ],
    "tags": [],
@@ -772,7 +864,6 @@
    "time": "2026-12-31T12:45:01+00:00",
    "touches": [
     "AAPL",
-    "AMZN",
     "MSFT",
     "NVDA"
    ],
@@ -798,33 +889,19 @@
    "id": "rss:57881fc0-3a29-3047-bb4c-ca8bd2c6442b",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "PANW",
+   "ticker": "CRWD",
    "title": "Google AI Breach Echoes SolarWinds. Here’s What Cybersecurity Stocks Did in the Year After.",
    "summary": "Cyber stocks added roughly $100 billion after Google disclosed a Gemini code theft, and investors are betting the rally lasts. The last time a trusted tech vendor got breached this loudly, only one of three leaders came out ahead.",
    "link": "https://247wallst.com/investing/2026/12/31/google-ai-breach-echoes-solarwinds-heres-what-cybersecurity-stocks-did-in-the-year-after/?.tsrc=rss",
    "time": "2026-12-31T12:39:42+00:00",
    "touches": [
+    "CRWD",
     "PANW",
     "SPY"
    ],
    "tags": [
     "risk"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:bc30e7e0-b5f2-36f4-8217-e2f4652e167a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "This Week In E-Commerce - Alibaba Faces Legal Challenges Amid Alleged Business Ties",
-   "summary": "A recent development in the e-commerce sector involves a securities class action against Alibaba Group Holding Limited. This legal action, led by the firm Bragar Eagel & Squire, highlights allegations that Alibaba failed to disclose pivotal information about its business ties with individuals and entities linked to illegal activities. These claims include associations with suspected smuggling operations and potential reputational damage due to connections with a person alleged to be a Chinese...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/week-e-commerce-alibaba-faces-123727066.html?.tsrc=rss",
-   "time": "2026-12-31T12:37:27+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -869,36 +946,6 @@
    "time": "2026-12-31T12:30:00+00:00",
    "touches": [
     "AAPL"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e2ecfb11-0f10-370a-8163-702ad6142358",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Here’s How Much Amazon’s Anthropic Stake Is Worth Now",
-   "summary": "Amazon shareholders own more of this AI company than they might realize.",
-   "link": "https://www.fool.com/investing/2026/12/31/here-s-how-much-amazon-s-anthropic-stake-is-worth-now/?.tsrc=rss",
-   "time": "2026-12-31T12:27:01+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:d8a1fb4c-4880-384c-9ac1-907525e54104",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Why Has Target Stock Gone Up So Much?",
-   "summary": "Target stock returned about 68%, dividends included, in the year to Wednesday's close, while the S&P 500 returned about 8% over the same dates. The climb ran across the whole year as Target went from shrinking sales to growing ones, and on November 18 it raised its full-year sales outlook. If you own the stock, the question now is how much of that turnaround is solid, and which part of the case the rally has not touched.",
-   "link": "https://www.trefis.com/stock/tgt/articles/640670/why-has-target-stock-gone-up-so-much/2026-12-31?.tsrc=rss",
-   "time": "2026-12-31T12:20:22+00:00",
-   "touches": [
-    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -993,53 +1040,7 @@
    "touches": [
     "AAPL",
     "META",
-    "NVDA",
-    "TSLA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:fe307aa9-b132-3819-9c83-f7f20ae2a7ca",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Retiring Before Medicare? One Extra Dollar Can Cost $25,000",
-   "summary": "Say you and your spouse retire at 60. Until Medicare at 65, you buy your own health insurance. The government may pay part of the monthly premium.",
-   "link": "https://www.trefis.com/stock/voo/articles/640552/retiring-before-medicare-one-extra-dollar-can-cost-25-000/2026-12-31?.tsrc=rss",
-   "time": "2026-12-31T12:10:46+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:bc7615fe-6c0b-3cf9-a86b-39d8ef8066f3",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Amazon (AMZN) Stock Could Trade At A Discount To Cash Flow",
-   "summary": "Amazon.com has delivered a powerful run over the past few years, and with fresh headlines around AI partnerships, energy deals and data center expansion, the open question is whether the current share price lines up with the cash the business can generate. For anyone looking at Amazon.com stock today, the issue is less about the story and more about what those future cash flows are really worth. Over the last 3 years, Amazon.com has returned 83.1%, which puts real pressure on the valuation...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-stock-could-trade-121019619.html?.tsrc=rss",
-   "time": "2026-12-31T12:10:19+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:7264f039-20b9-3d33-b60f-c3620989db10",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Top EV and AV Bets to Turbocharge Your Portfolio in 2027",
-   "summary": "From next-generation EVs to advanced LiDAR systems, RIVN, LI and AEVA offer exposure to key technologies shaping the future of transportation.",
-   "link": "https://finance.yahoo.com/technology/articles/top-ev-av-bets-turbocharge-121000456.html?.tsrc=rss",
-   "time": "2026-12-31T12:10:00+00:00",
-   "touches": [
-    "TSLA"
+    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -1048,12 +1049,13 @@
    "id": "rss:037ef110-f519-32ce-8857-adfc82797870",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "PANW",
+   "ticker": "CRWD",
    "title": "3 Funds With Software Exposure After Wyoming's Cyberattack Emergency",
    "summary": "Two funds can both lean on software, yet one quietly puts nearly two thirds of its money into security tools while another spends almost half on application software that helps run everything from sales teams to data analytics. That gap matters after Wyoming’s cyberattack emergency, where AI driven hacks pushed investors to look harder at companies like CrowdStrike, Okta and Rubrik. If worried governments and banks actually increase cybersecurity budgets, IGV, HACK and IYW give you three very...",
    "link": "https://finance.yahoo.com/markets/stocks/articles/3-funds-software-exposure-wyomings-120945848.html?.tsrc=rss",
    "time": "2026-12-31T12:09:45+00:00",
    "touches": [
+    "CRWD",
     "PANW"
    ],
    "tags": [
@@ -1065,13 +1067,12 @@
    "id": "rss:56fc1891-47ba-3610-a953-47d04258f158",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "AVGO",
    "title": "Qualcomm Fell 13% in 3 Months: Two Wall Street Analysts Expect Roughly 80% Gains From Here",
    "summary": "Qualcomm's phone business is shrinking fast, yet two analysts see a data center and auto pivot that could change everything. Their bet hinges on a single quarter that will test whether the story holds up.",
    "link": "https://247wallst.com/investing/2026/12/31/qualcomm-fell-13-in-3-months-two-wall-street-analysts-expect-roughly-80-gains-from-here/?.tsrc=rss",
    "time": "2026-12-31T12:07:44+00:00",
    "touches": [
-    "AMZN",
     "AVGO",
     "NVDA"
    ],
@@ -1097,44 +1098,13 @@
    "id": "rss:0fffb551-2634-3aec-9c81-7c1ff2b14a64",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "SPCX",
    "title": "Forget SpaceX: Amazon Could Win the Compute Anthropic Planned to Spend $3 Billion a Month On",
    "summary": "Key TakeawaysThe New York Times reported that tensions with SpaceX complicate Anthropic’s planned $3 billion a month data-center lease, about $36 billion a year. Anthropic still needs the compute, and Amazon’s AWS looks best placed to take whatever moves.",
    "link": "https://www.tikr.com/blog/forget-spacex-amazon-could-win-the-compute-anthropic-planned-to-spend-3-billion-a-month-on?ref=yahoofinance&tlnk=yf-261231-5h5g53pr&.tsrc=rss",
    "time": "2026-12-31T12:06:48+00:00",
    "touches": [
-    "AMZN",
     "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:81a5a4ca-dcad-36b0-a67c-1884aa37c018",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Detroit's Dinosaurs Are Learning New Tricks -- About Time!",
-   "summary": "Don't look now, but analysts expect auto industry profits to rise faster than vehicle sales growth.",
-   "link": "https://www.fool.com/investing/2026/12/31/detroit-s-dinosaurs-are-learning-new-tricks-about-time/?.tsrc=rss",
-   "time": "2026-12-31T12:05:01+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:d6552c21-4998-371c-b7b8-748ef65e90e5",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Elon Musk’s Optimus has a customer problem Tesla can’t fix yet",
-   "summary": "Agility Robotics has $300 million in orders; Xpeng begins humanoid production in January, while Tesla has no named outside customer for its robot line.",
-   "link": "https://www.thestreet.com/technology/elon-musks-optimus-has-a-customer-problem-tesla-cant-fix-yet?.tsrc=rss",
-   "time": "2026-12-31T12:03:00+00:00",
-   "touches": [
-    "TSLA"
    ],
    "tags": [],
    "new": true
@@ -1229,21 +1199,6 @@
    "touches": [
     "AAPL",
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:097a3cf7-5280-38e4-9359-24268ab0fd86",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Latest News In Energy Transition - Powering The Future: $566M Cormorant Energy Storage Project",
-   "summary": "Intesa Sanpaolo's IMI Corporate & Investment Banking Division has announced its participation in a $566 million financing package for the Cormorant Energy Storage Project in California, spearheaded by Arevon Energy. This project, currently under construction, aims to create a 250-megawatt (MW), 1,000-megawatt-hour (MWh) energy storage system capable of powering over 321,000 homes during peak demand. The initiative underscores the critical role of energy storage in balancing electricity...",
-   "link": "https://finance.yahoo.com/energy/articles/latest-news-energy-transition-powering-113701598.html?.tsrc=rss",
-   "time": "2026-12-31T11:37:01+00:00",
-   "touches": [
-    "TSLA"
    ],
    "tags": [],
    "new": true
@@ -1353,8 +1308,7 @@
    "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-fires-back-anthropic-110947741.html?.tsrc=rss",
    "time": "2026-12-31T11:09:47+00:00",
    "touches": [
-    "SPCX",
-    "TSLA"
+    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -1373,6 +1327,23 @@
    ],
    "tags": [
     "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:2a5c604e-bdf7-3fdc-b3f8-ac32e83cda28",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CRWD",
+   "title": "Is Zscaler (ZS) Reasonably Priced Or Getting Stretched On Cash Flow?",
+   "summary": "Zscaler has delivered a strong run over the past few years, and with the stock last closing at US$304.39, the real question for you now is whether that price still lines up with the cash the business is expected to generate. Recent news around its agreed all stock sale to CrowdStrike, plus ongoing shareholder investigations into the proposed US$260.41 per share merger value, only sharpen that focus on what Zscaler’s cash flows may actually justify. Over the past 3 years, Zscaler has returned...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/zscaler-zs-reasonably-priced-getting-110708816.html?.tsrc=rss",
+   "time": "2026-12-31T11:07:08+00:00",
+   "touches": [
+    "CRWD"
+   ],
+   "tags": [
+    "deal"
    ],
    "new": true
   },
@@ -1410,21 +1381,6 @@
    "new": true
   },
   {
-   "id": "rss:5d9eb2f8-2e5c-3613-8336-31e499a4f339",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Can Tesla Stock Fall 40%?",
-   "summary": "Tesla stock closed at about $388 on Wednesday, roughly 16% below its highest close of the past year. That slide was Tesla's own, since the S&P 500 gained about 6% over the same year, so a market-wide sell-off now would come on top of it. In four of the 13 market sell-offs Tesla has lived through, the stock lost 40% or more from high to low. So if the market turns, how deep could Tesla go, and how long might you wait to get back.",
-   "link": "https://www.trefis.com/stock/tsla/articles/640640/can-tesla-stock-fall-40/2026-12-31?.tsrc=rss",
-   "time": "2026-12-31T11:00:20+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:10a526c7-9d75-44e8-8f82-5f2817b84733",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1436,8 +1392,7 @@
    "touches": [
     "AAPL",
     "META",
-    "SPCX",
-    "TSLA"
+    "SPCX"
    ],
    "tags": [
     "macro"
@@ -1524,12 +1479,14 @@
    "id": "rss:01a67065-ec6b-32f4-8f08-ed18647a949f",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "PANW",
+   "ticker": "CRWD",
    "title": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
    "summary": "Investing.com -- Cybersecurity stocks extended their rally in Thursday premarket trading, as a string of security incidents disclosed at major companies in recent days kept the threat of cyberattacks in focus.",
    "link": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-extend-rally-google-100739543.html?.tsrc=rss",
    "time": "2026-12-31T10:07:39+00:00",
    "touches": [
+    "CRWD",
+    "NET",
     "PANW"
    ],
    "tags": [],
@@ -1569,6 +1526,22 @@
    "new": true
   },
   {
+   "id": "rss:e91ea3ca-6b4b-3267-a2ee-3f3d01a59633",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Wall Street Is “Forecasting a 70% Rise” in Hyperscaler Spending for 2027. Microsoft and Meta Holders Foot the Bill",
+   "summary": "Key TakeawaysCNBC’s Frank Holland said Wall Street is forecasting a 70% rise in AI spending, and Microsoft, Meta, Alphabet and Amazon are the ones paying it. Analysts expect Microsoft’s free cash flow to fall by about half in fiscal 2027, to $33.",
+   "link": "https://www.tikr.com/blog/wall-street-is-forecasting-a-70-rise-in-hyperscaler-spending-for-2027-microsoft-and-meta-holders-foot-the-bill?ref=yahoofinance&tlnk=yf-261231-7c69wvhc&.tsrc=rss",
+   "time": "2026-12-31T08:23:14+00:00",
+   "touches": [
+    "META",
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:79ef481e-3dd7-33c4-bc11-2759eced0df9",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1578,8 +1551,7 @@
    "link": "https://www.tikr.com/blog/spacex-reportedly-used-anthropics-claude-to-train-grok-now-a-3-billion-a-month-lease-is-in-doubt?ref=yahoofinance&tlnk=yf-261231-v9mc6wg4&.tsrc=rss",
    "time": "2026-12-31T08:22:58+00:00",
    "touches": [
-    "SPCX",
-    "TSLA"
+    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -1695,21 +1667,6 @@
    "new": true
   },
   {
-   "id": "rss:efffa748-35c8-3f8f-a08f-f5d7dcd7188d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX Shoots For The Moon In 2026’s Final Weekly Space Race — SPCX Slips But Beats ECHO, RDW, RKLB, FLY, LUNR And ASTS",
-   "summary": "Rocket Lab completed all 26 missions successfully in 2026 and heads into 2027 with more than 100 launches booked ahead of Neutron’s upcoming debut.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/spacex-shoots-for-moon-2026-final-weekly-space-race-spcx-slips-beats-echo-rdw-rklb-fly-lunr-asts/cN3GvtdRaX1?.tsrc=rss",
-   "time": "2026-12-31T05:09:22+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:1a8e29ad-d677-3781-80e2-43931254e5e8",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1729,12 +1686,13 @@
    "id": "rss:cd342f18-e847-31a8-8429-0c0045684a08",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "PANW",
+   "ticker": "CRWD",
    "title": "Google Files an SEC Cyber Incident Report After a Hacker Stole Gemini Code. That’s a Bigger Problem for Anthropic",
    "summary": "Key TakeawaysAlphabet’s first SEC filing for a material cybersecurity incident says a hacker stole code from two Gemini AI models. Anthropic says it wasn’t compromised, but its growth depends more on keeping its models ahead.",
    "link": "https://www.tikr.com/blog/google-files-an-sec-cyber-incident-report-after-a-hacker-stole-gemini-code-thats-a-bigger-problem-for-anthropic?ref=yahoofinance&tlnk=yf-261231-58xwxcqf&.tsrc=rss",
    "time": "2026-12-31T04:58:22+00:00",
    "touches": [
+    "CRWD",
     "PANW"
    ],
    "tags": [
@@ -1759,21 +1717,6 @@
    "new": true
   },
   {
-   "id": "rss:99a91ce1-9071-3042-8c8f-9215571ccc14",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Jeff Bezos-backed Tesla rival gives buyers a July 2027 problem",
-   "summary": "Slate Auto’s $24,950 pickup is finally rolling off the line. A new order placed today may not reach a driveway until next summer.",
-   "link": "https://www.thestreet.com/automotive/jeff-bezos-backed-tesla-rival-gives-buyers-a-july-2027-problem?.tsrc=rss",
-   "time": "2026-12-31T04:33:00+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:6b3a4fae-e887-39e9-af0a-07f037205bbe",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1791,23 +1734,6 @@
    "new": true
   },
   {
-   "id": "rss:48c8d273-6a69-3f09-8a0c-ec55f02d3131",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’",
-   "summary": "Daniel Newman said SpaceX and Anthropic remain commercially intertwined despite AI training tensions.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/spcx-ant-stocks-futurum-ceo-anthropic-needs-space-x-right-now-ai-training-grok-elon-musk/cN3GuW0RaXW?.tsrc=rss",
-   "time": "2026-12-31T04:17:04+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:7ecf257f-9a47-372e-908f-8f57b95256c0",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1818,6 +1744,7 @@
    "time": "2026-12-31T04:09:37+00:00",
    "touches": [
     "AAPL",
+    "CRWD",
     "MSFT"
    ],
    "tags": [],
@@ -1827,12 +1754,13 @@
    "id": "rss:83ea3d65-7855-3d4b-a891-00dcfc5701d0",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "PANW",
+   "ticker": "NET",
    "title": "Gen Digital (GEN) Breaks New Ground With Shares at an All-Time High",
    "summary": "Gen Digital Inc. (NASDAQ:GEN) is one of the 10 Stocks Wall Street Is Betting on Ahead of 2027. Gen Digital climbed to a new all-time high on Wednesday, as investors loaded up on shares in cybersecurity stocks following hacking incidents involving Google Gemini and Anthropic. In intraday trading, the stock jumped to its highest price […]",
    "link": "https://finance.yahoo.com/markets/stocks/articles/gen-digital-gen-breaks-ground-040644184.html?.tsrc=rss",
    "time": "2026-12-31T04:06:44+00:00",
    "touches": [
+    "NET",
     "PANW"
    ],
    "tags": [
@@ -1856,39 +1784,6 @@
    "new": true
   },
   {
-   "id": "rss:3bd533a1-cdbd-33a4-956e-efb45d948dff",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "'I Cut Them Off': Elon Musk Says Tesla and SpaceX Lost Anthropic Access Over 'Tainted Data', but Got It Back Within Days",
-   "summary": "Space Exploration Technologies Corp. (NASDAQ:SPCX) and Tesla Inc. (NASDAQ:TSLA) CEO Elon Musk said Wednesday that he cut off access to Anthropic PBC (NASDAQ:ANT) models, not the other way around, in response to a report that his company’s engineers lost access after using them to help train Grok. ‘Tainted Data’ In a post on X, Musk said he briefly cut off access over what he described as “tainted data.” “To be clear, they did not cut us off; I cut them off.” Musk added that the dispute was resol",
-   "link": "https://finance.yahoo.com/technology/ai/articles/cut-them-off-elon-musk-024401743.html?.tsrc=rss",
-   "time": "2026-12-31T02:44:01+00:00",
-   "touches": [
-    "SPCX",
-    "TSLA"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:ee6e995a-71fd-3421-9cfc-ab755bece4bd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "US markets point to more losses with the S&P 500 on track for its longest losing streak since 2011",
-   "summary": "markets are pointing to more losses before the opening bell Thursday, with the S&P 500 heading for its fourth straight monthly drop in what would be its longest losing streak since 2011.Oil prices are sharply higher on a report that President Donald Trump is considering major military strikes on Iran as frustration grows in the administration over attacks on ships in the Strait of Hormuz.",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/tokyo-other-asian-markets-closed-021045077.html?.tsrc=rss",
-   "time": "2026-12-31T02:10:45+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:f8684c77-a2d3-3f49-a9fe-9f4cedf9c4fe",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1899,10 +1794,28 @@
    "time": "2026-12-31T02:03:00+00:00",
    "touches": [
     "AMD",
-    "META",
-    "MSFT"
+    "META"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:4fa09011-72a7-3718-8cf5-2c68b5e7f6d4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CRWD",
+   "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
+   "summary": "Zscaler CEO Jay Chaudhry said rising AI-powered cyberattacks prompted its proposed CrowdStrike merger.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/zscaler-ceo-ai-attacks-cybersecurity-crowdstrike-deal-hackers/cN3GpZTRaX4?.tsrc=rss",
+   "time": "2026-12-31T01:55:15+00:00",
+   "touches": [
+    "CRWD"
+   ],
+   "tags": [
+    "deal",
+    "people",
+    "risk"
+   ],
    "new": true
   },
   {
@@ -1936,20 +1849,19 @@
    "new": true
   },
   {
-   "id": "rss:7f099224-5d31-3365-9d5f-60f6003744a9",
+   "id": "rss:d065025a-92e8-3af4-86df-67965d9a3e20",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "MSFT",
-   "title": "What Is Microsoft (MSFT) Signaling With Mustafa Suleyman’s 15 AI Predictions?",
-   "summary": "Microsoft (NasdaqGS:MSFT) AI chief Mustafa Suleyman outlined 15 predictions for artificial intelligence in 2027. His outlook includes AI systems that can outperform humans in many tasks and automate large parts of office work. Suleyman also highlighted potential medical breakthroughs powered by AI and a higher risk of cyberattacks using advanced models. Suleyman's 2027 AI forecast only captures one side of how Microsoft is thinking about artificial intelligence right now. Ask Charlie which...",
-   "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-signaling-mustafa-suleyman-010955633.html?.tsrc=rss",
-   "time": "2026-12-31T01:09:55+00:00",
+   "ticker": "NET",
+   "title": "How AI Contract Wins At Cloudflare (NET) Has Changed Its Investment Story",
+   "summary": "Cloudflare recently signed a multi year AI computing contract valued at more than US$8.6b and reported 39% revenue growth in its third quarter, supported by plans for about US$2.3b of server capital spending. The AI deal effectively turns Cloudflare into a large scale infrastructure supplier for an external AI customer, concentrating resources and introducing new execution and capital allocation pressures alongside the growth opportunity. We will now look at how this large AI computing...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ai-contract-wins-cloudflare-net-011033032.html?.tsrc=rss",
+   "time": "2026-12-31T01:10:33+00:00",
    "touches": [
-    "MSFT"
+    "NET"
    ],
    "tags": [
-    "earnings",
-    "analyst"
+    "deal"
    ],
    "new": true
   },
@@ -1986,31 +1898,16 @@
    "new": true
   },
   {
-   "id": "rss:f36fc75d-f1e1-3206-a7f4-2f83cd3e2a74",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Elon Musk’s Nvidia post misses a big 2027 stock warning",
-   "summary": "His brief X defense skips a bigger test.",
-   "link": "https://www.thestreet.com/investing/stocks/elon-musk-nvidia-post-misses-2027-stock-warning?.tsrc=rss",
-   "time": "2026-12-31T00:37:00+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:2e6e0f01-f9e0-338c-96f0-90ecefb4d148",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "META",
+   "ticker": "CRWD",
    "title": "Aggressive: Hold AI Labs Liable “for the Rules They Are Already Breaking,” Demands Bill Gurley. Anthropic Is First Up",
    "summary": "Key TakeawaysAnthropic (ANT) announced it was removing a device-data collection test from Claude Desktop following user backlash. The test ran on fewer than 10% of individual Claude Desktop accounts.",
    "link": "https://www.tikr.com/blog/aggressive-hold-ai-labs-liable-for-the-rules-they-are-already-breaking-demands-bill-gurley-anthropic-is-first-up?ref=yahoofinance&tlnk=yf-261230-fpcxx9gx&.tsrc=rss",
    "time": "2026-12-31T00:31:46+00:00",
    "touches": [
-    "META"
+    "CRWD"
    ],
    "tags": [],
    "new": true
@@ -2050,80 +1947,17 @@
    "new": true
   },
   {
-   "id": "rss:cf940fcf-0a47-30dd-8fde-d9e939c85c96",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Longtime Tesla Skeptic Says Years Of Underperformance Are Fueling His Newfound Bull Case",
-   "summary": "“As a value investor, I LIKE the fact that TSLA has performed so badly – it’s one of the reasons I think it could outperform over the next year,” the bear-turned-bull said in a post on X.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/longtime-tesla-skeptic-says-years-of-underperformance-are-fueling-his-newfound-bull-case/cNdzikoRaX2?.tsrc=rss",
-   "time": "2026-12-30T23:50:36+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [
-    "analyst"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:50efeeb2-6870-30c6-a3f5-2a2ab9ced077",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Bad Timing for Tesla: Its Door Handle Probe Now Covers 3.7 Million Vehicles Across 5 Models",
-   "summary": "Key TakeawaysTesla (TSLA) faces an expanded U. S.",
-   "link": "https://www.tikr.com/blog/bad-timing-for-tesla-its-door-handle-probe-now-covers-3-7-million-vehicles-across-5-models?ref=yahoofinance&tlnk=yf-261230-jcx6x7x9&.tsrc=rss",
-   "time": "2026-12-30T23:36:28+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [
-    "legal"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:f6cfae04-0cb9-311f-b42a-9c1588cb1817",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "PANW",
+   "ticker": "CRWD",
    "title": "Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners",
    "summary": "Hedge funds have made roughly $6.7 billion in paper profits this December on long positions in ten cybersecurity stocks, including about $1.5 billion on Wednesday, S3 Partners said.",
    "link": "https://stocktwits.com/news-articles/markets/equity/gemini-code-theft-triggers-cybersecurity-stock-rally-crwd-okta-ftnt-panw-longs-up-nearly-1-b-says-s3-partners/cNdzLMARaXc?.tsrc=rss",
    "time": "2026-12-30T23:22:50+00:00",
    "touches": [
+    "CRWD",
     "PANW"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:f5b4b4e3-9d20-371d-a57b-dc3bb28bc38a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
-   "summary": "Nvidia, Alphabet, and Tesla could experience major rebounds.",
-   "link": "https://www.fool.com/investing/2026/12/30/the-biggest-stock-market-losers-of-2026-could-be-2027-s-winners-here-are-3-to-watch/?.tsrc=rss",
-   "time": "2026-12-30T23:21:01+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e8d72345-c0ef-3d74-a038-6c7673672a29",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Musk: Sun-Powered AI Could Be “Quadrillions More Than Human.” SpaceX’s Valuation Rides on Putting It in Orbit",
-   "summary": "Key TakeawaysElon Musk said AI running on a meaningful share of the sun’s power could be “quadrillions more than human,” and SpaceX plans its first data-center satellite launch for late 2027. Analysts expect SpaceX’s revenue to rise about 7x from 2026 to 2028 on compute it runs on the ground, so orbit sits beyond those estimates.",
-   "link": "https://www.tikr.com/blog/musk-sun-powered-ai-could-be-quadrillions-more-than-human-spacexs-valuation-rides-on-putting-it-in-orbit?ref=yahoofinance&tlnk=yf-261230-4wc282vf&.tsrc=rss",
-   "time": "2026-12-30T23:20:39+00:00",
-   "touches": [
-    "TSLA"
    ],
    "tags": [],
    "new": true
@@ -2139,21 +1973,6 @@
    "time": "2026-12-30T23:13:25+00:00",
    "touches": [
     "QQQ"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:934442e1-6210-3521-853f-3282d91d777e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Cathie Wood's $3.3 Million Tesla Stock Sale Hides a Big Twist",
-   "summary": "ARK Invest's sole Tuesday trade was tiny--yet the timing right before Saturday's delivery report says plenty",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-3-3-million-231249478.html?.tsrc=rss",
-   "time": "2026-12-30T23:12:49+00:00",
-   "touches": [
-    "TSLA"
    ],
    "tags": [],
    "new": true
@@ -2238,6 +2057,21 @@
    "new": true
   },
   {
+   "id": "rss:189b384b-5c65-358f-9b97-7afde78946e6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CRWD",
+   "title": "Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain",
+   "summary": "On Dec. 30, 2026, renewed fears of rate hikes pushed major indexes lower on thin holiday trading.",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/?.tsrc=rss",
+   "time": "2026-12-30T22:35:28+00:00",
+   "touches": [
+    "CRWD"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:76650d38-de1a-310e-8180-682fea6e237a",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2267,6 +2101,21 @@
    "tags": [
     "analyst"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:e417d295-af99-3f36-9f96-504360df1ee1",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CRWD",
+   "title": "CrowdStrike Already Guards 127 Wyoming Agencies. Attacks Are Lifting the Stock",
+   "summary": "Shares rose 6.47% as a state emergency and a Google code theft kept cybersecurity demand in focus.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-already-guards-127-wyoming-221411105.html?.tsrc=rss",
+   "time": "2026-12-30T22:14:11+00:00",
+   "touches": [
+    "CRWD"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -2366,6 +2215,21 @@
    "new": true
   },
   {
+   "id": "rss:3bdc07eb-e0eb-3dd4-a66c-39312698bda9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "Cloudflare Stock Rises 7.7%. A $7.9 Billion AI Contract Matters More",
+   "summary": "The shares gained with other security companies, but a December agreement could add over $1 billion of yearly revenue.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-stock-rises-7-7-215112321.html?.tsrc=rss",
+   "time": "2026-12-30T21:51:12+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:162b566f-8bfd-3bc5-97ac-7d6c6f3104bd",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2379,6 +2243,23 @@
     "AVGO"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6edb7122-8514-3c35-83a7-071bb095d790",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CRWD",
+   "title": "Why Zscaler Stock Now Moves Almost in Step With CrowdStrike",
+   "summary": "Zscaler rose 6.57%, leaving it close to the roughly $318 a share its all-share deal is worth today.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-zscaler-stock-now-moves-215015648.html?.tsrc=rss",
+   "time": "2026-12-30T21:50:15+00:00",
+   "touches": [
+    "CRWD"
+   ],
+   "tags": [
+    "deal"
+   ],
    "new": true
   },
   {
@@ -2400,12 +2281,13 @@
    "id": "rss:9dc64c61-09a3-3bb4-9cb5-6615c29d2d9e",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "PANW",
+   "ticker": "CRWD",
    "title": "6th Palm Beach CorpGov Forum: Complete 15 Panel Coverage",
    "summary": "CorpGov is pleased to share full coverage of the sixth annual Palm Beach CorpGov Forum, which took place on Nov. 4-5, 2026, at the Palm Beach Lake Pavilion and The Cove Club, along with a reception at Cucina Palm Beach. The Forum featured a VC-focused keynote panel on Wednesday evening and a full day of panels on […]",
    "link": "https://finance.yahoo.com/technology/ai/articles/6th-palm-beach-corpgov-forum-214209238.html?.tsrc=rss",
    "time": "2026-12-30T21:42:09+00:00",
    "touches": [
+    "CRWD",
     "PANW"
    ],
    "tags": [],
@@ -2462,12 +2344,13 @@
    "id": "rss:6b8ed25c-6f06-305f-a173-d8e8681df4f7",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "PANW",
+   "ticker": "CRWD",
    "title": "Why Cybersecurity Stocks Okta, CrowdStrike and Palo Alto Are Climbing Wednesday, and What Wall Street Sees Next",
    "summary": "Even Google got hacked over Christmas, and cybersecurity stocks are rising in response. The company said Tuesday that an attacker had stolen code from two of its Gemini AI models. On Wednesday, British industrial supplier RS Group warned that a separate cyber incident would hurt its sales and profit. Okta (NASDAQ:OKTA), CrowdStrike (NASDAQ:CRWD) and Palo Alto Networks (NASDAQ:PANW) are among the stocks moving higher. Okta is up about 4% in premarket trading, while CrowdStrike and Palo Alto are e",
    "link": "https://finance.yahoo.com/markets/stocks/articles/why-cybersecurity-stocks-okta-crowdstrike-210418879.html?.tsrc=rss",
    "time": "2026-12-30T21:04:18+00:00",
    "touches": [
+    "CRWD",
     "PANW"
    ],
    "tags": [
@@ -2479,12 +2362,13 @@
    "id": "rss:913102d5-22d1-36ee-8497-d6af8d63ac29",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "PANW",
+   "ticker": "NET",
    "title": "Sector Update: Tech Stocks Fall Late Afternoon",
    "summary": "Tech stocks were lower late Wednesday afternoon, with the State Street Technology Select Sector SPDR",
    "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-fall-afternoon-205856769.html?.tsrc=rss",
    "time": "2026-12-30T20:58:56+00:00",
    "touches": [
+    "NET",
     "PANW"
    ],
    "tags": [],
@@ -2666,6 +2550,23 @@
    "new": true
   },
   {
+   "id": "rss:2bad73b3-a83a-3d7d-a6ac-91d9fe2f77e7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "Cloudflare Doubled in 2026. Now Comes a $2.3 Billion Bill for Its Biggest AI Deal",
+   "summary": "Key TakeawaysCloudflare shares are up 100. 9% this year, far ahead of Akamai’s 43.",
+   "link": "https://www.tikr.com/blog/cloudflare-doubled-in-2026-now-comes-a-2-3-billion-bill-for-its-biggest-ai-deal?ref=yahoofinance&tlnk=yf-261230-qcccq632&.tsrc=rss",
+   "time": "2026-12-30T18:08:00+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:b4ef816e-0d99-35ca-b557-9d924612de5b",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2716,13 +2617,13 @@
    "id": "rss:4fb7ec66-9810-3c56-9651-974b7b3ef165",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "PLTR",
+   "ticker": "DDOG",
    "title": "What Do Palantir's Contract Liabilities Reveal About Future Growth?",
    "summary": "PLTR's contract liabilities are rising even as revenues from its opening balance account for a smaller share of sales. What does this mean for growth?",
    "link": "https://finance.yahoo.com/markets/stocks/articles/palantirs-contract-liabilities-reveal-future-175000693.html?.tsrc=rss",
    "time": "2026-12-30T17:50:00+00:00",
    "touches": [
-    "PLTR"
+    "DDOG"
    ],
    "tags": [],
    "new": true
@@ -2745,6 +2646,21 @@
    "new": true
   },
   {
+   "id": "rss:bff32b4a-ba82-30d8-8462-d06978e73884",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "Snowflake Was Left for Dead. Now It’s Up 40% in 2026, and Our Model Sees 46% More",
+   "summary": "Four straight quarters of accelerating growth pulled Snowflake out of the doghouse, yet a deep GAAP loss and a lofty valuation leave almost no room for error. Does the AI bet justify the price, or is the rally running ahead of reality?",
+   "link": "https://247wallst.com/investing/2026/12/30/snowflake-was-left-for-dead-now-its-up-40-in-2026-and-our-model-sees-46-more/?.tsrc=rss",
+   "time": "2026-12-30T16:33:03+00:00",
+   "touches": [
+    "DDOG"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:ffd86ae5-6b10-3bdd-a38a-2983bb39af50",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2759,6 +2675,21 @@
    "tags": [
     "capital"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:14c5c7db-f4cc-3dad-af93-b2277b769881",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "Why the Global X Cybersecurity ETF Jumped Nearly 6% Today",
+   "summary": "Every stock in this cybersecurity ETF is rising today. A grim wave of data breaches explains why.",
+   "link": "https://www.fool.com/investing/2026/12/30/why-the-global-x-cybersecurity-etf-jumped-nearly-6-today/?.tsrc=rss",
+   "time": "2026-12-30T16:09:17+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -2780,21 +2711,6 @@
    "new": true
   },
   {
-   "id": "rss:cc64cfb0-79b6-3c0b-84c5-debfdbc2948e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "Prediction: This Will Be Palantir's Stock Price at the End of 2027",
-   "summary": "The AI data analytics stock is making a comeback.",
-   "link": "https://www.fool.com/investing/2026/12/30/prediction-this-will-be-palantirs-stock-price-at-the-end-of-2027/?.tsrc=rss",
-   "time": "2026-12-30T15:59:02+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:15eaa65a-1bab-3ddb-8b39-bbbb8ffb4e32",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2807,6 +2723,40 @@
     "SPY"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d47b1c1c-745c-31c7-9c57-e92274b7cddb",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "Zscaler Soars 6%, Palo Alto Up 5% as FBI Probes Theft of Google’s Gemini Code",
+   "summary": "Key TakeawaysZscaler stock rose 6% today as security stocks rallied on a reported FBI probe into the theft of Google’s Gemini AI code. Palo Alto Networks and Cloudflare rose too, but Zscaler’s gain mostly tracks CrowdStrike, which is buying it with stock.",
+   "link": "https://www.tikr.com/blog/zscaler-soars-6-palo-alto-up-5-as-fbi-probes-theft-of-googles-gemini-code?ref=yahoofinance&tlnk=yf-261230-xp7r4mpv&.tsrc=rss",
+   "time": "2026-12-30T15:27:45+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [
+    "legal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:14923be5-a674-337c-926e-ab62bc1bc1b7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach",
+   "summary": "US cybersecurity stocks rose Wednesday following Alphabet's (GOOG, GOOGL) disclosure a day earlier t",
+   "link": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rise-alphabet-discloses-150744207.html?.tsrc=rss",
+   "time": "2026-12-30T15:07:44+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [
+    "risk"
+   ],
    "new": true
   },
   {
@@ -2880,6 +2830,151 @@
    "new": true
   },
   {
+   "id": "rss:a3bbd67e-adf7-3702-b665-7dfe3e13731e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "Wall Street Analysts Predict a 41.56% Upside in Datadog (DDOG): Here's  What You Should Know",
+   "summary": "The mean of analysts' price targets for Datadog (DDOG) points to a 41.6% upside in the stock. While this highly sought-after metric has not proven reasonably effective, strong agreement among analysts in raising earnings estimates does indicate an upside in the stock.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-predict-41-135501110.html?.tsrc=rss",
+   "time": "2026-12-30T13:55:01+00:00",
+   "touches": [
+    "DDOG"
+   ],
+   "tags": [
+    "earnings",
+    "analyst"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:032aaaeb-0e25-3696-b774-a5a9f97c0af7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "Palantir Is Up 17% in 2026 After an “Otherworldly” Quarter: Take Profits, or Buy More?",
+   "summary": "Key TakeawaysPalantir Technologies (PLTR) gained 17. 3% in 2026 through December 29 after raising its full-year revenue growth guidance from 61% to 91%.",
+   "link": "https://www.tikr.com/blog/palantir-is-up-17-in-2026-after-an-otherworldly-quarter-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261230-f5m6h7m9&.tsrc=rss",
+   "time": "2026-12-30T13:53:06+00:00",
+   "touches": [
+    "NET",
+    "PLTR"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:e57820c2-10a9-3ef3-8b0f-a704d21dcdc8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "Is Datadog (DDOG) a Buy as Wall Street Analysts Look Optimistic?",
+   "summary": "The average brokerage recommendation (ABR) for Datadog (DDOG) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/datadog-ddog-buy-wall-street-133003904.html?.tsrc=rss",
+   "time": "2026-12-30T13:30:03+00:00",
+   "touches": [
+    "DDOG"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5ade968c-9c45-3435-9181-15702ea52001",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "ServiceNow, Salesforce, and Datadog: three SaaS stocks to watch in 2027",
+   "summary": "Investing.com -- The SaaS reset is creating a sharper divide: durable platforms may benefit from AI, while feature vendors face pricing pressure. The shortlist is ServiceNow, Salesforce, and Datadog.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/servicenow-salesforce-datadog-three-saas-132056673.html?.tsrc=rss",
+   "time": "2026-12-30T13:20:56+00:00",
+   "touches": [
+    "DDOG"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:3a34d705-417b-397e-8512-a3b9bc279818",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "Cybersecurity stocks’ 2027 upside potential: Biggest names compared",
+   "summary": "Investing.com -- No major pure-play cybersecurity stock shows positive upside right now. All six sit above both the InvestingPro fair value and the analyst targets. The list was built from the top holdings of the First Trust NASDAQ Cybersecurity ETF, excluding Zscaler (ZS) — set to be acquired by CrowdStrike — as well as Cisco and Broadcom, which were treated as diversified tech rather than pure cyber.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-2027-upside-potential-125645088.html?.tsrc=rss",
+   "time": "2026-12-30T12:56:45+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:9c4625ed-6ec3-3789-809f-81cb33db0365",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "Datadog Stock's Slowdown Is Smaller Than It Looks",
+   "summary": "It is easy to read Datadog's forecast for the December quarter as a sign that its fast growth is fading, with the stock still about a third below its highest close of the past year. The forecast does call for slower growth, but Datadog built it by counting its largest customer only at the minimum that customer has agreed to spend. So the question for a buyer is how the rest of the business is growing, and what today's price asks of it.",
+   "link": "https://www.trefis.com/stock/ddog/articles/640152/datadog-stock-s-slowdown-is-smaller-than-it-looks/2026-12-30?.tsrc=rss",
+   "time": "2026-12-30T12:55:12+00:00",
+   "touches": [
+    "DDOG"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:1aa1cb4e-ce59-3cb7-9f29-8b130339e4bc",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "1 Glorious Growth Stock Down 33% to Buy Hand Over Fist in January",
+   "summary": "This company's expanding portfolio of software products are increasingly important in the artificial intelligence era.",
+   "link": "https://www.fool.com/investing/2026/12/30/1-glorious-growth-stock-down-33-buy-hand-over-fist-january/?.tsrc=rss",
+   "time": "2026-12-30T12:25:02+00:00",
+   "touches": [
+    "DDOG"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:eab0a6f2-fd95-4848-a707-358169a10e50",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "CrowdStrike and Datadog surge as SaaSpocalypse 2.0 leaves Salesforce and ServiceNow in the dust: Chart of the Day",
+   "summary": "AI is sorting software stocks into winners and losers, and the old guard is on the wrong side.",
+   "link": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html?.tsrc=rss",
+   "time": "2026-12-30T11:00:00+00:00",
+   "touches": [
+    "DDOG"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:a9e229c1-6841-3a46-80fe-273b6d781ff6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "DDOG Stock Has Rallied 43% — Analyst Says Datadog’s AI Opportunity Faces A New Challenge Heading Into 2027",
+   "summary": "Morningstar cut Datadog’s economic moat, warning that rising competition and autonomous AI agents threaten pricing power.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/ddog-stock-datadog-ai-opportunity-challenge-2027-saas/cNdyrC3RaQc?.tsrc=rss",
+   "time": "2026-12-30T07:52:29+00:00",
+   "touches": [
+    "DDOG"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:660976f9-e4a3-3add-853a-ee93b8884d79",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2922,6 +3017,23 @@
     "QQQ"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:7adb6387-d283-39bf-b946-0ec39afa7bc3",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "“Now It’s Time to Rein It In” on AI Spending, Says ServiceNow’s CFO. That’s a Problem for Anthropic",
+   "summary": "Key TakeawaysServiceNow CFO Gina Mastantuono says enterprises have moved past “token maxing” and are now matching cheaper models to each task. That’s a problem for Anthropic, whose quarterly revenue growth Barclays estimates slowed to about 14% in the fourth quarter, from about 47% in the third.",
+   "link": "https://www.tikr.com/blog/now-its-time-to-rein-it-in-on-ai-spending-says-servicenows-cfo-thats-a-problem-for-anthropic?ref=yahoofinance&tlnk=yf-261229-5vrp5756&.tsrc=rss",
+   "time": "2026-12-29T15:07:51+00:00",
+   "touches": [
+    "DDOG"
+   ],
+   "tags": [
+    "people"
+   ],
    "new": true
   },
   {
@@ -2985,6 +3097,179 @@
    "tags": [
     "macro"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:fcbc6e8a-8804-36d4-bf7f-de00bf05a24f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "Datadog, Inc. (DDOG) is Attracting Investor Attention: Here is What You Should Know",
+   "summary": "Datadog (DDOG) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/datadog-inc-ddog-attracting-investor-130005671.html?.tsrc=rss",
+   "time": "2026-12-29T13:00:05+00:00",
+   "touches": [
+    "DDOG"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:bb8fcff1-7742-372d-8168-89448022ca29",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "Cloudflare, Inc. (NET) is Attracting Investor Attention: Here is What You Should Know",
+   "summary": "Zacks.com users have recently been watching Cloudflare (NET) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-inc-net-attracting-investor-130003041.html?.tsrc=rss",
+   "time": "2026-12-29T13:00:03+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:99e60c27-aa71-3523-91e4-eb6bf94eff5c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "Cloudflare's Speedup Is Real, The Price Is The Risk",
+   "summary": "If you are looking at Cloudflare now, you see a stock that nearly doubled over the past year, and you may worry that you have missed it. The business has kept speeding up, so the run is not just excitement. The harder part is the price, because buyers today are paying for years more of fast growth from a company that still loses money under standard accounting rules.",
+   "link": "https://www.trefis.com/stock/net/articles/639719/cloudflare-s-speedup-is-real-the-price-is-the-risk/2026-12-29?.tsrc=rss",
+   "time": "2026-12-29T11:00:21+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5f8b66a6-1eb7-32c4-9d39-65495296aea2",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "AI Agents Would Need “Something Like 40x” More CPUs, Says Cloudflare’s CEO. That’s Great News for AMD and Arm",
+   "summary": "Key TakeawaysCloudflare (NET:NYSE)‘s CEO estimates CPU supply would need to rise about 40x if every knowledge worker had an AI agent running around the clock, and he calls that conservative. Bernstein’s forecast, a server CPU market 3.",
+   "link": "https://www.tikr.com/blog/ai-agents-40x-more-cpus-amd-arm-stock?ref=yahoofinance&tlnk=yf-261229-2g9x9cjr&.tsrc=rss",
+   "time": "2026-12-29T09:23:32+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [
+    "earnings",
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:4da082ba-80b6-3efb-bf8b-607bb80121f1",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "Vanguard Mid-Cap ETF's Decade Without Giants Cost $990,000",
+   "summary": "After a good month, would-be buyers worry they missed the move. The Vanguard Mid-Cap ETF (VO), which holds hundreds of mid-size US companies, rose about 3.6% over the past month. Its record says such months told buyers little. We think the bigger choice is that it owns none of the largest US companies, and over ten years that left its owners well behind an S&P 500 fund.",
+   "link": "https://www.trefis.com/stock/vo/articles/639010/1-million-in-vanguard-mid-cap-etf-980-000-behind-s-p-500/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T22:23:08+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d9a3fc1c-4c61-3092-9437-fb69b4e93d98",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "The Single Most Important Metric For Datadog (DDOG) Stock",
+   "summary": "The single most important number for Datadog stock is how fast revenue from its customers outside AI is growing. You may still see Datadog as a bet on a few big AI customers. The stock is about a third below its October 9 high, and the company's own forecast shows growth slowing in the three months to December. Yet growth from everyone else has sped up five quarters in a row. How big is that pickup.",
+   "link": "https://www.trefis.com/stock/ddog/articles/639163/the-single-most-important-metric-for-datadog-ddog-stock/2026-12-28?.tsrc=rss",
+   "time": "2026-12-28T16:25:05+00:00",
+   "touches": [
+    "DDOG",
+    "NET"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:4bff6071-1937-3746-abdb-3cd9d03854a6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "3 AI Software Stocks Investors Are Watching As Chip Controls Reshape Demand",
+   "summary": "Fresh criminal charges against Megaspeed and rising scrutiny on Nvidia’s chip flows to China are forcing investors to rethink how AI infrastructure gets built, funded and supplied. Supply chains are being rewired in real time, and capital tends to follow those shifts. This article walks through three stocks from our Developed-Market AI Infrastructure Enablers screener that appear positively exposed to this evolving export control story. The three stocks highlighted next are only a small...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-software-stocks-investors-080550790.html?.tsrc=rss",
+   "time": "2026-12-28T08:05:50+00:00",
+   "touches": [
+    "DDOG"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e0eb5025-7504-384f-833a-6eba05092b79",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "5 Stocks Jim Cramer Prefers Over Their Rivals",
+   "summary": "Jim Cramer has become more selective about the companies he wants to own heading into 2027. During the CNBC Investing Club’s December 10 monthly meeting, he discussed some of his unsuccessful investments this year and expressed a preference for owning the best companies in their respective industries rather than pursuing additional turnaround opportunities. His Charitable […]",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-prefers-191245305.html?.tsrc=rss",
+   "time": "2026-12-27T19:12:45+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:04e9f6e8-3ae0-3625-8fd9-6031b10a11f8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
+   "summary": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography New York, United States, Dec. 27, 2026 (GLOBE NEWSWIRE) -- Cryptography Consulting LLC today released the Post-Quantum Transition Guide, a free resource to help organizations plan their migration to post-quantum cryptography. The guide includes a read-only audit prompt and a companion skill for artifici",
+   "link": "https://finance.yahoo.com/technology/ai/articles/cryptography-consulting-releases-guide-help-083700000.html?.tsrc=rss",
+   "time": "2026-12-27T08:37:00+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e1dfd85e-05d6-39af-af46-c732d8518644",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "IonQ Is Up 38% in a Month After Cloudflare’s CEO Called the Post-Quantum Switch “Urgent.” Take Profits, or Buy More?",
+   "summary": "Key TakeawaysIonQ shares are up 38% in the past month, alongside Rigetti and D-Wave. An NSA encryption warning backed by Cloudflare and other tech companies, then a chip-led tech rally, lifted quantum stocks.",
+   "link": "https://www.tikr.com/blog/ionq-is-up-38-in-a-month-after-cloudflares-ceo-called-the-post-quantum-switch-urgent-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261225-2fpccf8c&.tsrc=rss",
+   "time": "2026-12-25T15:36:40+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:f1dc272f-4898-38c3-b21d-4219bd9d870d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "ServiceNow Lost Half Its Value, Not Its Customers",
+   "summary": "ServiceNow is the kind of stock people own for its steady subscriptions. Big companies pay for its software by the seat, and its renewal rate was 98% in the quarter that ended in September. The risk worth watching is that those companies could pay differently once AI does more of their work. Sales are still growing about as fast as a year earlier, yet the stock has lost about half its value over the past year.",
+   "link": "https://www.trefis.com/stock/now/articles/638405/servicenow-lost-half-its-value-not-its-customers/2026-12-24?.tsrc=rss",
+   "time": "2026-12-24T16:15:06+00:00",
+   "touches": [
+    "DDOG"
+   ],
+   "tags": [],
    "new": true
   }
  ],
