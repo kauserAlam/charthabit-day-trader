@@ -1,7 +1,22 @@
 {
- "checked": "2026-12-31T15:56:57.322830+00:00",
+ "checked": "2026-12-31T16:12:56.731040+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:2e890386-3e21-372d-bf4e-2ceb65befadf",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Rocket Lab Is Down 25% in 2026 as Investors Wait for Its First Neutron Launch. What Will It Take to Get RKLB Stock Back to $65?",
+   "summary": "A record operating year hasn't been enough to lift Rocket Lab (NASDAQ:RKLB). The market is still waiting on the company's Neutron rocket. Rocket Lab stock is down 25% in 2026 to $52.32 during the morning session. The shares are off 2% from the prior close, a small slide that adds to the annual loss. At […]",
+   "link": "https://247wallst.com/investing/2026/12/31/rocket-lab-is-down-25-in-2026-as-investors-wait-for-its-first-neutron-launch-what-will-it-take-to-get-rklb-stock-back-to-65/?.tsrc=rss",
+   "time": "2026-12-31T16:02:12+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:d1b4d470-3833-45b5-8dd1-f87f6dc34daf",
    "source": "Yahoo Finance",
@@ -20,6 +35,38 @@
    "new": true
   },
   {
+   "id": "rss:19689065-526c-3142-ac30-26d74eaa6ca3",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "$1 Million In Meta Hit $264,000 Before Doubling",
+   "summary": "If you have money to invest at year-end, the usual advice is to put it all in now, because time in the market beats timing the market. Meta Platforms is close to the hardest test of that advice. Someone who put $1 million into Meta Platforms at the last close of 2021 saw it shrink to about $264,000 within a year. Someone who spread the same money over 12 monthly buys ended with about twice as much. Still, for most start dates since late 2018, buying at once won. The real cost of a lump sum in on",
+   "link": "https://www.trefis.com/stock/meta/articles/640785/1-million-in-meta-hit-264-000-before-doubling/2026-12-31?.tsrc=rss",
+   "time": "2026-12-31T15:55:05+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:03e14719-397a-3143-b13d-067ca5e054c3",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "How Much Does a Couple Need Invested to Live on $7,000 a Month? After Social Security, About $800,000 Split Between a Vanguard Dividend Fund and Goldman’s GPIX",
+   "summary": "Social Security quietly handles nearly half of a $7,000 monthly retirement budget, but the leftover gap is where couples stumble. Two very different funds, one calm and one high-paying, each cover the other's weakness.",
+   "link": "https://247wallst.com/personal-finance/2026/12/31/how-much-does-a-couple-need-invested-to-live-on-7000-a-month-after-social-security-about-800000-split-between-a-vanguard-dividend-fund-and-goldmans-gpix/?.tsrc=rss",
+   "time": "2026-12-31T15:54:56+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:ce6ec614-f9ee-42ce-8a5a-a4bb456c6769",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -33,6 +80,73 @@
    ],
    "tags": [
     "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:afedc27d-5e71-321c-a898-4dfe88c09a04",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "What Next For Netskope Stock After The Jump?",
+   "summary": "Netskope stock rose 8.2% on Wednesday, December 30. The S&P 500 fell 0.8% that day, but several of the largest software stocks in its group rose too. The earnings calendar showed no report for the company from December 27 to 30, there was no S&P index change for it in those days, and it filed nothing with the SEC on December 30. The next fresh read on the business comes with its results for the quarter ending in January, which Netskope is expected to report in March 2027.",
+   "link": "https://www.trefis.com/stock/ntsk/articles/640803/what-next-for-netskope-stock-after-the-jump/2026-12-31?.tsrc=rss",
+   "time": "2026-12-31T15:50:05+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:777fc4e5-05de-392c-9970-f39f23e9e09d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX Faces Questions Over $120.5 Billion Anthropic Deal",
+   "summary": "A dispute over AI training has drawn attention to SpaceX's reliance on its largest cloud computing customer.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/spacex-faces-questions-over-120-154903205.html?.tsrc=rss",
+   "time": "2026-12-31T15:49:03+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:cfd30e64-f11a-3556-b54b-ceb4b9f08a96",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Cathie Wood Buys 81,680 Rocket Lab Shares, Cuts Lunar Stock",
+   "summary": "ARK Invest is increasing its exposure to Rocket Lab while reducing its position in Intuitive Machines.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-81-680-154800078.html?.tsrc=rss",
+   "time": "2026-12-31T15:48:00+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:070ee392-5b85-3256-ab52-c31941b3ad73",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CRWD",
+   "title": "Why SentinelOne's Losses Matter More Than Its Jump",
+   "summary": "When a stock jumps on a day the market falls, the first place to look is the company itself. SentinelOne rose 7.7% on Wednesday, December 30. The S&P 500 fell 0.8% that day. Yet neither the earnings calendar nor S&P's index announcements showed anything for the company from December 27 to December 30, and it filed nothing with the SEC on December 30. What it had was a good day for cybersecurity stocks, and it rose much further than they did. That session shows how hard this stock swings, but the",
+   "link": "https://www.trefis.com/stock/s/articles/640799/why-sentinelone-s-losses-matter-more-than-its-jump/2026-12-31?.tsrc=rss",
+   "time": "2026-12-31T15:45:23+00:00",
+   "touches": [
+    "CRWD",
+    "PANW"
+   ],
+   "tags": [
+    "earnings"
    ],
    "new": true
   },
@@ -149,6 +263,23 @@
    "new": true
   },
   {
+   "id": "rss:d8d00343-be04-4489-8625-fbb740df700d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "The S&P 500's P/E fell this year, but there's no stock clearance sale",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi argues the S&P 500 (^GSPC) is not cheap just because its forward P/E fell from 25.5 to 20.1 this year, warning about earnings estimates and Magnificent Seven AI spending.",
+   "link": "https://finance.yahoo.com/video/the-sp-500s-pe-fell-this-year-but-theres-no-stock-clearance-sale-150538685.html?.tsrc=rss",
+   "time": "2026-12-31T15:05:38+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:f9130c9e-f152-421f-9600-921dd047f718",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -231,6 +362,21 @@
     "legal",
     "people"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:0e542139-f91a-36ec-afd3-1eb623284e65",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "JNJ",
+   "title": "9 Big Funds Bought AstraZeneca Last Quarter, While 12 Sold. Who’s Right?",
+   "summary": "Key TakeawaysOf the 482 big funds that have filed 13Fs for the quarter ended Sept. 30, nine bought AstraZeneca and 12 sold, led by Parnassus Investments’ roughly $345 million add.",
+   "link": "https://www.tikr.com/blog/9-big-funds-bought-astrazeneca-last-quarter-while-12-sold-whos-right?ref=yahoofinance&tlnk=yf-261231-vwj388cg&.tsrc=rss",
+   "time": "2026-12-31T14:52:26+00:00",
+   "touches": [
+    "JNJ"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -1116,21 +1262,6 @@
    "new": true
   },
   {
-   "id": "rss:7a444507-2526-3fb2-b676-c9866c1aeea5",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Should You Buy Qualcomm Stock For Its Cash Yield?",
-   "summary": "Qualcomm produces more free cash flow for its price than most companies. That is the money left after a business pays to run and equip itself. Qualcomm's came to about 5% of its market value over the past year, against 4.3% for the median S&P 500 company. A yield like that marks either a business on sale or one the market expects to shrink, so which of those is Qualcomm.",
-   "link": "https://www.trefis.com/stock/qcom/articles/640647/should-you-buy-qualcomm-stock-for-its-cash-yield/2026-12-31?.tsrc=rss",
-   "time": "2026-12-31T12:00:15+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:c34d929d-a6b2-3ba4-aa31-fbab8d2759d5",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1370,33 +1501,17 @@
    "id": "rss:10a526c7-9d75-44e8-8f82-5f2817b84733",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "META",
+   "ticker": "SPCX",
    "title": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
    "summary": "From Jensen Huang's ouster to the S&P 500 rocketing to 9000, we have reasons to believe 2027 is going to be a wild year.",
    "link": "https://finance.yahoo.com/technology/article/6-predictions-for-2027-volatility-fed-woes-openai-booming-and-more-110000659.html?.tsrc=rss",
    "time": "2026-12-31T11:00:00+00:00",
    "touches": [
-    "META",
     "SPCX"
    ],
    "tags": [
     "macro"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:6272ad32-763c-38cd-a8e5-76819570c30b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Elon Musk Pushes Back on Report of Nvidia Giving SpaceX Special Treatment: ‘We’re Paying the Same Price as Everyone Else’",
-   "summary": "Quick Read Elon Musk disputed a report that Nvidia gives SpaceX preferential pricing and treatment for its AI chip purchases, saying SpaceX pays the same prices as other customers. The report highlights the scale of SpaceX’s planned Nvidia chip purchases...",
-   "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-pushes-back-report-104505755.html?.tsrc=rss",
-   "time": "2026-12-31T10:45:05+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1462,24 +1577,6 @@
    "new": true
   },
   {
-   "id": "rss:80063ef1-466d-30af-856c-2399fed6cd3f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes",
-   "summary": "Washington is tightening its grip on AI exports while investors retreat in a holiday-shortened week.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/new-chip-curbs-and-gemini-ai-hack-keep-tech-investors-on-alert-as-2026-closes/cN3bRhLRaXv?.tsrc=rss",
-   "time": "2026-12-31T09:17:36+00:00",
-   "touches": [
-    "META",
-    "SPCX"
-   ],
-   "tags": [
-    "risk"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:9bc865fa-977a-35cd-a5f0-325fc5d8bb7c",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1512,18 +1609,37 @@
    "new": true
   },
   {
-   "id": "rss:79ef481e-3dd7-33c4-bc11-2759eced0df9",
+   "id": "rss:830f442d-8887-3f28-8e61-f661c3e07024",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX Reportedly Used Anthropic’s Claude to Train Grok. Now a $3 Billion-a-Month Lease Is in Doubt",
-   "summary": "Key TakeawaysSpaceX stock fell 2. 3% today on a New York Times report that its engineers used Anthropic’s Claude to train Grok, and that Anthropic cut off SpaceX and Tesla engineers over it.",
-   "link": "https://www.tikr.com/blog/spacex-reportedly-used-anthropics-claude-to-train-grok-now-a-3-billion-a-month-lease-is-in-doubt?ref=yahoofinance&tlnk=yf-261231-v9mc6wg4&.tsrc=rss",
-   "time": "2026-12-31T08:22:58+00:00",
+   "ticker": "DDOG",
+   "title": "Datadog Is Up 51% in 2026: Take Profits, or Buy More?",
+   "summary": "Key TakeawaysDatadog stock gained 51. 3% in 2026 through Wednesday, beating rival Dynatrace’s 31% despite a sharp November sell-off.",
+   "link": "https://www.tikr.com/blog/datadog-is-up-51-in-2026-morningstar-just-cut-its-moat-to-narrow?ref=yahoofinance&tlnk=yf-261231-xv84cqrj&.tsrc=rss",
+   "time": "2026-12-31T08:21:23+00:00",
    "touches": [
-    "SPCX"
+    "DDOG"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:03f25e93-a876-3be9-93e6-c2cc9323bdc6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CRWD",
+   "title": "Palo Alto Networks Is Up 183% in 2026 and Just Hit a Record. StoneX Says Hold",
+   "summary": "Key TakeawaysPalo Alto Networks hit a record close on Wednesday after Alphabet disclosed a breach, even as StoneX downgraded the stock to hold on valuation. Revenue rose 39.",
+   "link": "https://www.tikr.com/blog/palo-alto-networks-is-up-183-in-2026-and-just-hit-a-record-stonex-says-hold?ref=yahoofinance&tlnk=yf-261231-vgv9988w&.tsrc=rss",
+   "time": "2026-12-31T08:17:53+00:00",
+   "touches": [
+    "CRWD",
+    "PANW"
+   ],
+   "tags": [
+    "analyst",
+    "risk"
+   ],
    "new": true
   },
   {
@@ -1896,21 +2012,6 @@
    "new": true
   },
   {
-   "id": "rss:e417d295-af99-3f36-9f96-504360df1ee1",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CRWD",
-   "title": "CrowdStrike Already Guards 127 Wyoming Agencies. Attacks Are Lifting the Stock",
-   "summary": "Shares rose 6.47% as a state emergency and a Google code theft kept cybersecurity demand in focus.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-already-guards-127-wyoming-221411105.html?.tsrc=rss",
-   "time": "2026-12-30T22:14:11+00:00",
-   "touches": [
-    "CRWD"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:9a5a84cd-63af-324c-8c16-e1896e703289",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1970,23 +2071,6 @@
     "NET"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:6edb7122-8514-3c35-83a7-071bb095d790",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CRWD",
-   "title": "Why Zscaler Stock Now Moves Almost in Step With CrowdStrike",
-   "summary": "Zscaler rose 6.57%, leaving it close to the roughly $318 a share its all-share deal is worth today.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-zscaler-stock-now-moves-215015648.html?.tsrc=rss",
-   "time": "2026-12-30T21:50:15+00:00",
-   "touches": [
-    "CRWD"
-   ],
-   "tags": [
-    "deal"
-   ],
    "new": true
   },
   {
@@ -2079,28 +2163,9 @@
    "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-fall-afternoon-205856769.html?.tsrc=rss",
    "time": "2026-12-30T20:58:56+00:00",
    "touches": [
-    "NET",
-    "PANW"
+    "NET"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e6a30211-192c-3f82-8ee7-a650e4d04ead",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "EigenQ Soars 26% in Second Day After SPAC Merger as CEO Pitches Quantum-Safe Security on CNBC",
-   "summary": "Key TakeawaysEigenQ shares jumped 26% in their second day on Nasdaq after its CEO pitched quantum-safe security on CNBC. The company is still working toward its first commercial sales, so the move rests on the story.",
-   "link": "https://www.tikr.com/blog/eigenq-soars-26-in-second-day-after-spac-merger-as-ceo-pitches-quantum-safe-security-on-cnbc?ref=yahoofinance&tlnk=yf-261230-cqpj8qp3&.tsrc=rss",
-   "time": "2026-12-30T20:43:41+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [
-    "deal",
-    "people"
-   ],
    "new": true
   },
   {
@@ -3061,21 +3126,6 @@
    "new": true
   },
   {
-   "id": "rss:234ed39a-3b85-3a4d-82e7-0b8217579a10",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "JNJ",
-   "title": "Johnson & Johnson to start paying out $5.5 billion settlement over talc cancer claims",
-   "summary": "Johnson & Johnson is advancing a $5.5 billion settlement to cover 70,000 lawsuits alleging its talc baby powder caused ovarian cancer.",
-   "link": "https://nypost.com/2026/12/29/business/johnson-johnson-to-start-paying-out-5-5-billion-settlement-over-talc-cancer-claims/?.tsrc=rss",
-   "time": "2026-12-29T21:09:09+00:00",
-   "touches": [
-    "JNJ"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:8cdf9fe2-d0a0-35fa-bf76-b483698ace34",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3601,21 +3651,6 @@
    "tags": [
     "capital"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:04e9f6e8-3ae0-3625-8fd9-6031b10a11f8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NET",
-   "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
-   "summary": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography New York, United States, Dec. 27, 2026 (GLOBE NEWSWIRE) -- Cryptography Consulting LLC today released the Post-Quantum Transition Guide, a free resource to help organizations plan their migration to post-quantum cryptography. The guide includes a read-only audit prompt and a companion skill for artifici",
-   "link": "https://finance.yahoo.com/technology/ai/articles/cryptography-consulting-releases-guide-help-083700000.html?.tsrc=rss",
-   "time": "2026-12-27T08:37:00+00:00",
-   "touches": [
-    "NET"
-   ],
-   "tags": [],
    "new": true
   },
   {
