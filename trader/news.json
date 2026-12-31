@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T22:08:03.034566+00:00",
+ "checked": "2026-12-31T22:38:40.094443+00:00",
  "moves": [],
  "items": [
   {
@@ -30,6 +30,25 @@
     "META"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:582a98fb-fd6f-324b-b734-2ac7ba375b6a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans “at Building Businesses” Before Zuckerberg Testifies",
+   "summary": "Key TakeawaysMeta Platforms (META) Chief AI Officer Alexandr Wang apologized for his language after remarks predicting AI would outperform humans in business became public on December 29. CEO Mark Zuckerberg is scheduled to testify before Congress on February 9, 2027.",
+   "link": "https://www.tikr.com/blog/bad-timing-for-meta-its-ai-chief-says-ai-will-beat-humans-at-building-businesses-before-zuckerberg-testifies?ref=yahoofinance&tlnk=yf-261231-m9cxr2m4&.tsrc=rss",
+   "time": "2026-12-31T21:20:27+00:00",
+   "touches": [
+    "AMD",
+    "META"
+   ],
+   "tags": [
+    "analyst",
+    "people"
+   ],
    "new": true
   },
   {
@@ -988,21 +1007,6 @@
    "new": true
   },
   {
-   "id": "rss:e89f52d1-d8f9-3c1c-9e3b-f33670a66b9d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Musk Promised a Grok Beta Right After the Holiday. Grok 5 Beat the Year-End Clock, but the Public Still Waits",
-   "summary": "Key TakeawaysSpaceX opened a beta of its newest Grok model, now called Grok 5, to a select number of users on Dec. 30, after Elon Musk had promised at least a beta shortly after Christmas.",
-   "link": "https://www.tikr.com/blog/musk-promised-a-grok-beta-right-after-the-holiday-grok-5-beat-the-year-end-clock-but-the-public-still-waits?ref=yahoofinance&tlnk=yf-261231-78vvmjxc&.tsrc=rss",
-   "time": "2026-12-31T16:20:56+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:d4170206-2730-3696-8b43-68df69db73bd",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1522,21 +1526,6 @@
    "new": true
   },
   {
-   "id": "rss:82eb122e-5d3f-3266-a2ad-879dc156b762",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "RDDT's Prospects Ride on AI Initiatives: Can It Beat GOOGL and META?",
-   "summary": "Reddit is using AI to improve ad targeting and product discovery as it competes with Meta and Alphabet. Its Q3 ad revenue rose 54% year over year.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/rddts-prospects-ride-ai-initiatives-140000194.html?.tsrc=rss",
-   "time": "2026-12-31T14:00:00+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:daba1ec3-ea81-4cbd-8053-2d33b2851b18",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1859,21 +1848,6 @@
    "summary": "Investing.com -- A screen of U.S.-listed chip stocks over $10B market cap with at least 10 covering analysts gave 23 matches. The 15 below are ranked by analyst_rec (1 = Strong Buy, 5 = Sell). The screener’s rating scale isn’t labeled, so lower means more bullish. Values are index snapshots and may lag live prices, with the last data around Dec 31, 2026.",
    "link": "https://finance.yahoo.com/markets/stocks/articles/analyst-data-reveals-wall-street-121839344.html?.tsrc=rss",
    "time": "2026-12-31T12:18:39+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:b5f920b4-3dae-3d05-8f10-35092eb966d0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Is AMD Worth 12 Times Hewlett Packard Enterprise?",
-   "summary": "AMD costs about 12 times as much as Hewlett Packard Enterprise (HPE). Yet each sells about $45 billion of goods and services a year. What do you get for the other 11.",
-   "link": "https://www.trefis.com/stock/amd/articles/637725/is-amd-worth-12-times-hewlett-packard-enterprise/2026-12-31?.tsrc=rss",
-   "time": "2026-12-31T12:15:26+00:00",
    "touches": [
     "AMD"
    ],
