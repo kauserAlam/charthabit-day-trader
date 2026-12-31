@@ -1,7 +1,182 @@
 {
- "checked": "2026-12-30T23:38:07.007212+00:00",
+ "checked": "2026-12-31T01:30:00.119664+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:621090bf-9273-3d2c-8066-e228fc483d2e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Is SpaceX the Best Space Stock for 2027? Not So Fast.",
+   "summary": "Space stocks are ending 2026 with two big headlines, and neither one tells the whole story heading into 2027.",
+   "link": "https://www.fool.com/investing/2026/12/30/is-spacex-the-best-space-stock-for-2027-not-so-fast/?.tsrc=rss",
+   "time": "2026-12-31T01:21:03+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:8264f104-3d4f-31bf-9bea-0202d3390261",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Broadcom vs. Dell Technologies: Which AI-Driven Stock Is a Better Buy for 2027?",
+   "summary": "Broadcom reported roughly $45 billion in annual free cash flow, while Dell Technologies' revenue rose about 72% to roughly $179 billion as AI server demand surged.",
+   "link": "https://www.fool.com/coverage/better-buy/2026/12/30/broadcom-vs-dell-technologies-which-ai-driven-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "time": "2026-12-31T01:20:03+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d065025a-92e8-3af4-86df-67965d9a3e20",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "How AI Contract Wins At Cloudflare (NET) Has Changed Its Investment Story",
+   "summary": "Cloudflare recently signed a multi year AI computing contract valued at more than US$8.6b and reported 39% revenue growth in its third quarter, supported by plans for about US$2.3b of server capital spending. The AI deal effectively turns Cloudflare into a large scale infrastructure supplier for an external AI customer, concentrating resources and introducing new execution and capital allocation pressures alongside the growth opportunity. We will now look at how this large AI computing...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ai-contract-wins-cloudflare-net-011033032.html?.tsrc=rss",
+   "time": "2026-12-31T01:10:33+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:88019677-9c7a-3620-8552-f4a4d77ec538",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Should You Buy Broadcom Stock After It Reportedly Agreed to Lend Oracle Up to $15.7 Billion?",
+   "summary": "If a customer has trouble paying the loan back, the chipmaker could have an even bigger problem on its hands.",
+   "link": "https://www.fool.com/investing/2026/12/30/should-you-buy-broadcom-stock-after-it-reportedly-agreed-to-lend-oracle-up-to-usd15-7-billion/?.tsrc=rss",
+   "time": "2026-12-31T00:52:01+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f36fc75d-f1e1-3206-a7f4-2f83cd3e2a74",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Elon Musk’s Nvidia post misses a big 2027 stock warning",
+   "summary": "His brief X defense skips a bigger test.",
+   "link": "https://www.thestreet.com/investing/stocks/elon-musk-nvidia-post-misses-2027-stock-warning?.tsrc=rss",
+   "time": "2026-12-31T00:37:00+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2e6e0f01-f9e0-338c-96f0-90ecefb4d148",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Aggressive: Hold AI Labs Liable “for the Rules They Are Already Breaking,” Demands Bill Gurley. Anthropic Is First Up",
+   "summary": "Key TakeawaysAnthropic (ANT) announced it was removing a device-data collection test from Claude Desktop following user backlash. The test ran on fewer than 10% of individual Claude Desktop accounts.",
+   "link": "https://www.tikr.com/blog/aggressive-hold-ai-labs-liable-for-the-rules-they-are-already-breaking-demands-bill-gurley-anthropic-is-first-up?ref=yahoofinance&tlnk=yf-261230-fpcxx9gx&.tsrc=rss",
+   "time": "2026-12-31T00:31:46+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:0b8f855f-64d8-3d6e-a8cd-fa9216083305",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CSCO",
+   "title": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
+   "summary": "Cisco Systems (NasdaqGS:CSCO) is seeing stronger cybersecurity inquiries after a Google AI breach exposed sensitive model training data in December 2026. Enterprise clients are requesting combined networking and security reviews from Cisco that cover AI data centers and model access controls. Channel partners report fresh interest in Cisco zero trust and workload protection tools specifically for AI development and inference environments. The surge in cybersecurity demand for Cisco following...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-sees-fresh-000931989.html?.tsrc=rss",
+   "time": "2026-12-31T00:09:31+00:00",
+   "touches": [
+    "CSCO"
+   ],
+   "tags": [
+    "risk"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:137e5828-b971-37b8-84da-ec77cf408a6b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CSCO",
+   "title": "Why Cisco Stock Bumped Higher Today",
+   "summary": "There were reports of major hacking incidents against Google and Anthropic.",
+   "link": "https://www.fool.com/investing/2026/12/30/why-cisco-stock-bumped-higher-today/?.tsrc=rss",
+   "time": "2026-12-31T00:06:30+00:00",
+   "touches": [
+    "CSCO"
+   ],
+   "tags": [
+    "risk"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:e9a8efb9-9afe-3f0f-b5fe-643e84bfb8df",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "QQQ",
+   "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
+   "summary": "Minutes from the Federal Reserve’s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP?.tsrc=rss",
+   "time": "2026-12-30T23:51:20+00:00",
+   "touches": [
+    "QQQ",
+    "SPCX",
+    "SPY"
+   ],
+   "tags": [
+    "macro"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:f6cfae04-0cb9-311f-b42a-9c1588cb1817",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners",
+   "summary": "Hedge funds have made roughly $6.7 billion in paper profits this December on long positions in ten cybersecurity stocks, including about $1.5 billion on Wednesday, S3 Partners said.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/gemini-code-theft-triggers-cybersecurity-stock-rally-crwd-okta-ftnt-panw-longs-up-nearly-1-b-says-s3-partners/cNdzLMARaXc?.tsrc=rss",
+   "time": "2026-12-30T23:22:50+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e8d72345-c0ef-3d74-a038-6c7673672a29",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Musk: Sun-Powered AI Could Be “Quadrillions More Than Human.” SpaceX’s Valuation Rides on Putting It in Orbit",
+   "summary": "Key TakeawaysElon Musk said AI running on a meaningful share of the sun’s power could be “quadrillions more than human,” and SpaceX plans its first data-center satellite launch for late 2027. Analysts expect SpaceX’s revenue to rise about 7x from 2026 to 2028 on compute it runs on the ground, so orbit sits beyond those estimates.",
+   "link": "https://www.tikr.com/blog/musk-sun-powered-ai-could-be-quadrillions-more-than-human-spacexs-valuation-rides-on-putting-it-in-orbit?ref=yahoofinance&tlnk=yf-261230-4wc282vf&.tsrc=rss",
+   "time": "2026-12-30T23:20:39+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:f839a6a6-9259-3896-a748-262f3cb9d3f4",
    "source": "Yahoo Finance",
@@ -753,6 +928,38 @@
    "new": true
   },
   {
+   "id": "rss:30bbcfba-c64e-354f-8296-7310f916e41c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Coinbase’s CEO Says SpaceX And Anthropic IPOs Were ‘Great For The Companies’ and ‘Not So Great For Average Investors Who Can Only Buy At IPO Prices’",
+   "summary": "Brian Armstrong, CEO of Coinbase, says many recent massive IPOs have been bad for everyday investors.",
+   "link": "https://www.barchart.com/story/news/9483601/coinbases-ceo-says-spacex-and-anthropic-ipos-were-great-for-the-companies-and-not-so-great-for-average-investors-who-can-only-buy-at-ipo-prices?.tsrc=rss",
+   "time": "2026-12-30T19:24:42+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:a27ccd87-296d-3d50-a972-b7c66d90579f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "Cyberattacks Pushed Wyoming Into a State of Emergency. CrowdStrike Stock Still Isn’t an Easy Buy.",
+   "summary": "CrowdStrike shares rose after Wyoming declared a cybersecurity state of emergency, adding to momentum from record quarterly net new ARR of $419.2 million, up 58%.",
+   "link": "https://www.barchart.com/story/news/9483545/cyberattacks-pushed-wyoming-into-a-state-of-emergency-crowdstrike-stock-still-isnt-an-easy-buy?.tsrc=rss",
+   "time": "2026-12-30T19:19:41+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:2f0481fd-6faa-38c4-afaf-398758800519",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -767,21 +974,6 @@
    "tags": [
     "capital"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:dff45aa6-5e6f-3393-bade-14776d5c66ff",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Not Good: UBS’s Bullish SpaceX Model Shows “Only a 14% Pre-Tax” Return on Capital in 2030, per Jim Chanos",
-   "summary": "Key TakeawaysSpaceX (SPCX) faces questions about its capital efficiency after short seller Jim Chanos said UBS’s bullish model implies a 14% pre-tax return on invested capital in 2030. Vertiv Holdings (VRT) reported organic orders more than doubling in the third quarter, while Rocket Lab (RKLB) raised the base price of several Neutron launches to $70 million.",
-   "link": "https://www.tikr.com/blog/not-good-ubss-bullish-spacex-model-shows-only-a-14-pre-tax-return-on-capital-in-2030-per-jim-chanos?ref=yahoofinance&tlnk=yf-261230-66vc625p&.tsrc=rss",
-   "time": "2026-12-30T19:12:33+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -812,38 +1004,6 @@
     "PANW"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e32070b9-6fdf-4b38-bdf6-a800a5437a75",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Why Elon Musk's fanbase may be the key to winning the AI race",
-   "summary": "Yahoo Finance's Jake Conley and his panel of experts weigh in on Elon Musk's SpaceX (SPCX) ability to win the AI race. Today's Market Hang panel consists of Macro Talk News founder Hope King, Zacks Investment Research stock strategist Ethan Feller, Roundhill Investments ETF strategist Thomas DiFazio, and FAS Wealth Partners chief investment strategist Mike Rode.",
-   "link": "https://finance.yahoo.com/video/why-elon-musks-fanbase-may-be-the-key-to-winning-the-ai-race-190041485.html?.tsrc=rss",
-   "time": "2026-12-30T19:00:41+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:f600ff4b-ae0d-3e44-bb2f-68314882cc12",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "‘To Be Clear, They Did Not Cut Us Off, I Cut Them Off,’ Says Elon Musk. Anthropic Is Up 66% in a Month as Rosenblatt Lifts Its Target",
-   "summary": "Two versions of a SpaceX access shutdown are colliding, and one involves accusations of tainted data and Grok training. As Anthropic's rally meets a billion-dollar compute deal, the real question is who benefits from the fight.",
-   "link": "https://247wallst.com/investing/2026/12/30/to-be-clear-they-did-not-cut-us-off-i-cut-them-off-says-elon-musk-anthropic-is-up-66-in-a-month-as-rosenblatt-lifts-its-target/?.tsrc=rss",
-   "time": "2026-12-30T18:55:15+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "deal"
-   ],
    "new": true
   },
   {
@@ -886,8 +1046,7 @@
    "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-wednesday-183700935.html?.tsrc=rss",
    "time": "2026-12-30T18:37:00+00:00",
    "touches": [
-    "AVGO",
-    "SPCX"
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -1127,21 +1286,6 @@
    "new": true
   },
   {
-   "id": "rss:3ac254b2-062c-3857-b51a-8ed31ef018c0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Oracle borrowing up to $16B to buy OpenAI’s Jalapeño chips: report",
-   "summary": "Broadcom has agreed to provide Oracle with a loan of up to $15.7 billion to finance the purchases under an arrangement that could see Oracle own the chips outright and lease them back to OpenAI, the report said.",
-   "link": "https://nypost.com/2026/12/30/business/oracle-borrowing-up-to-16b-to-buy-openais-jalapeno-chips-report/?.tsrc=rss",
-   "time": "2026-12-30T18:07:02+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:dc4b6105-ec61-3053-9d90-dad580597e54",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1196,8 +1340,7 @@
    "link": "https://247wallst.com/investing/2026/12/30/we-now-have-over-1-2m-blackwells-of-which-1m-are-gb300s-operational-says-elon-musk-nvidia-is-down-26-this-year-heres-what-it-means-for-a-62-year-old-with-200000-in-nvidia/?.tsrc=rss",
    "time": "2026-12-30T17:52:32+00:00",
    "touches": [
-    "AMD",
-    "AVGO"
+    "AMD"
    ],
    "tags": [],
    "new": true
@@ -1588,43 +1731,10 @@
    "link": "https://247wallst.com/investing/2026/12/30/arm-is-up-56-in-2026-but-slipped-this-week-our-model-sees-42-more-upside/?.tsrc=rss",
    "time": "2026-12-30T16:03:04+00:00",
    "touches": [
-    "AMD",
-    "META"
+    "AMD"
    ],
    "tags": [
     "analyst"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:7342549b-0224-3e68-90db-3ff082f4e33c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "Dan Ives Says Palo Alto Will Benefit From Strong Cybersecurity Spending in 2027. What This Means for PANW Stock.",
-   "summary": "Dan Ives of Yorkville Ives expects strong 2027 cybersecurity spending to carry Palo Alto Networks toward his $550 target, though the stock has more than doubled this year and already trades above the average Wall Street target.",
-   "link": "https://www.barchart.com/story/news/9481161/dan-ives-says-palo-alto-will-benefit-from-strong-cybersecurity-spending-in-2027-what-this-means-for-panw-stock?.tsrc=rss",
-   "time": "2026-12-30T16:02:39+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:1af15bb5-5421-379f-9378-dbb80767e6eb",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "Palo Alto, Anthropic, and NRG All Rise",
-   "summary": "Today's biggest winners and losers in the stock market. On this episode of Stock Movers: - Palo Alto Networks (PANW) shares are moving after they were cut to hold at StoneX, citing valuation and acquisitions. - Anthropic (ANT) shares are among AI stocks edging higher this morning despite concerns over a major AI hack at Google. - NRG Energy (NRG) is rising after it signed a 15-year power purchase agreement with a \"leading, investment-grade\" hyperscaler for about one gigawatt of power generation supported by its 1.2 gigawatt Texas natural gas project.",
-   "link": "https://finance.yahoo.com/video/palo-alto-anthropic-nrg-rise-160220675.html?.tsrc=rss",
-   "time": "2026-12-30T16:02:20+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [
-    "risk"
    ],
    "new": true
   },
@@ -2009,21 +2119,6 @@
    "summary": "A single unnamed executive says buyers are pulling back at the edge of Nvidia's sales channel, just as the chipmaker has $390 billion in supply promises to honor. Does the weakest Magnificent Seven stock have a real problem, or a bargain price?",
    "link": "https://247wallst.com/investing/2026/12/30/nvidia-stock-is-still-down-25-in-2026-and-now-its-distributors-are-seeing-cancellations/?.tsrc=rss",
    "time": "2026-12-30T13:37:34+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:490b9551-59d5-3730-bce8-8482caf4f18b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Buy, Sell Or Hold Lowe's Stock At $220?",
-   "summary": "If you own a home, you have probably shopped at Lowe's. If you own its stock, this has been a poor year. At $220, it is about 23% below its February high.",
-   "link": "https://www.trefis.com/stock/low/articles/639888/buy-sell-or-hold-lowe-s-stock-at-220/2026-12-30?.tsrc=rss",
-   "time": "2026-12-30T13:35:35+00:00",
    "touches": [
     "SPY"
    ],
@@ -2572,24 +2667,6 @@
    "new": true
   },
   {
-   "id": "rss:f447e4b0-9d4b-4c8c-8870-cacba104a71d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CSCO",
-   "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
-   "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights & Strategy, joins to discuss.",
-   "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html?.tsrc=rss",
-   "time": "2026-12-29T22:14:31+00:00",
-   "touches": [
-    "CSCO"
-   ],
-   "tags": [
-    "people",
-    "risk"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:4e9bdabd-878b-3213-8223-a5875f0fbd36",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2660,21 +2737,6 @@
    "time": "2026-12-29T20:21:00+00:00",
    "touches": [
     "BA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:3d2b39bf-fdef-3f6e-a84f-8e4cb20a4a13",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CSCO",
-   "title": "Cisco Stock Hits a Record as AI Sales Head Toward $9 Billion",
-   "summary": "Shares gain 1.70% while the hardware driving Cisco's growth leaves it with thinner margins on its products.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-ai-201026723.html?.tsrc=rss",
-   "time": "2026-12-29T20:10:26+00:00",
-   "touches": [
-    "CSCO"
    ],
    "tags": [],
    "new": true
@@ -3746,21 +3808,6 @@
    "summary": "Datadog has logged a strong share price run in recent years, and the real issue now is whether that move lines up with the cash flows the business is expected to generate. With the stock recently closing at US$195.20, the gap between market price and what its cash flows may support has become the key valuation puzzle for investors to solve. Over the past 3 years, Datadog has returned 57.9%, which puts real weight on the question of whether its underlying cash generation can keep supporting...",
    "link": "https://finance.yahoo.com/markets/stocks/articles/datadog-ddog-stock-could-undervalued-021038456.html?.tsrc=rss",
    "time": "2026-12-24T02:10:38+00:00",
-   "touches": [
-    "DDOG"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5d811317-903f-3ba0-88ce-f6ac663bfa12",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "DDOG",
-   "title": "Is AI Product Growth Altering The Investment Case For Datadog Stock (DDOG)?",
-   "summary": "In December 2026, Datadog shifted from the Russell Midcap and Midcap Growth indices into the Russell Top 200 and Top 200 Growth benchmarks, reflecting its inclusion in larger cap index cohorts. Alongside this index reshuffle, Datadog kept rolling out AI driven monitoring and security features while reporting revenue that increased every quarter over the past two years. We will look at how Datadog's investment narrative is shaped by this index move and its expanding AI focused observability...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ai-product-growth-altering-investment-010937674.html?.tsrc=rss",
-   "time": "2026-12-24T01:09:37+00:00",
    "touches": [
     "DDOG"
    ],

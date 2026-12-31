@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:38:06Z",
+ "generated_at": "2026-12-31T01:30:00Z",
  "phase": "after_close",
  "ran": [
   {
@@ -8,11 +8,7 @@
   },
   {
    "job": "news",
-   "seconds": 15.1
-  },
-  {
-   "job": "congress",
-   "seconds": 0.3
+   "seconds": 18.5
   }
  ],
  "errors": []
