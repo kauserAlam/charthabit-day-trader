@@ -1,7 +1,24 @@
 {
- "checked": "2026-12-31T16:50:14.282612+00:00",
+ "checked": "2026-12-31T17:05:43.715134+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:a10e706d-c719-3818-861a-d790134948c8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMGN",
+   "title": "These 3 Drugmakers Keep Raising Their Dividends and One Has Done It for 15 Straight Years",
+   "summary": "One drugmaker's payout ratio tops 300%, another's earnings are underwater, and a third trades above analyst targets. Yet all three keep raising dividends while they pay billions for their next growth wave. What does their cash flow reveal?",
+   "link": "https://247wallst.com/investing/2026/12/31/these-3-drugmakers-keep-raising-their-dividends-and-one-has-done-it-for-15-straight-years/?.tsrc=rss",
+   "time": "2026-12-31T16:47:55+00:00",
+   "touches": [
+    "AMGN"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
   {
    "id": "rss:5a466432-9815-3733-aa95-1332e61dffe7",
    "source": "Yahoo Finance",
