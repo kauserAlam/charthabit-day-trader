@@ -1,7 +1,56 @@
 {
- "checked": "2026-12-31T15:41:14.616055+00:00",
+ "checked": "2026-12-31T15:56:57.322830+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:d1b4d470-3833-45b5-8dd1-f87f6dc34daf",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
+   "summary": "Memory stocks like Micron led the AI trade for nearly all of the year until cybersecurity names caught up with one session to go.",
+   "link": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html?.tsrc=rss",
+   "time": "2026-12-31T15:55:36+00:00",
+   "touches": [
+    "AMD",
+    "CRWD",
+    "PANW"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:ce6ec614-f9ee-42ce-8a5a-a4bb456c6769",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
+   "summary": "Anthropic stock fell  roughly 6% in early trading Thursday as the AI developer signaled it would prioritize security, even at the expense of developing new models faster, while a rival touted its latest AI model.",
+   "link": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html?.tsrc=rss",
+   "time": "2026-12-31T15:51:17+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:6b23bc79-157d-3961-b7b8-83bee0aa0d8c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years",
+   "summary": "Some companies that order a key AI data center chip today may not get it until the end of 2028, according to research firm TrendForce.The chips clean up the signals AI servers send each other over fiber-optic cable. Only Broadcom...",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64531345/broadcom-marvell-ai-chip-shortage?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "time": "2026-12-31T15:45:06+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:b5ebbb4d-4242-3ae0-9f87-06c912dda99f",
    "source": "Yahoo Finance",
@@ -97,6 +146,25 @@
     "SPCX"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f9130c9e-f152-421f-9600-921dd047f718",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
+   "summary": "Yahoo Finance Executive Editor Brian Sozzi looks back on the floundering restaurant industry after a year full of franchise closures and bankruptcies for various fast food brands. Slatestone Wealth Partner and Chief Market Strategist, Kace Capital Advisors Founder and CEO Kenny Polcari, joins Sozzi for a 1-on-1 to discuss the past year in the markets, a look ahead to 2027, and what investing resolutions you can make for the future.",
+   "link": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html?.tsrc=rss",
+   "time": "2026-12-31T15:05:21+00:00",
+   "touches": [
+    "AVGO",
+    "META"
+   ],
+   "tags": [
+    "people",
+    "risk"
+   ],
    "new": true
   },
   {
@@ -228,6 +296,21 @@
    "time": "2026-12-31T14:41:27+00:00",
    "touches": [
     "PLTR"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:66ef0253-932f-348d-9bde-89a5ab1b2eb8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Opinion: Hyperscalers and SpaceX Leave Memory “in a Good Place by the Second Half of Next Year,” per Matt Bryson",
+   "summary": "Key TakeawaysWedbush analyst Matt Bryson said US cloud giants, AI model builders and SpaceX should leave memory makers in good shape by the second half of 2027, if AI demand holds. Micron’s figures back that timeline: about 80% of its fiscal 2027 volume is already committed, and analysts expect revenue to more than double in fiscal 2027.",
+   "link": "https://www.tikr.com/blog/opinion-hyperscalers-and-spacex-leave-memory-in-a-good-place-by-the-second-half-of-next-year-per-matt-bryson?ref=yahoofinance&tlnk=yf-261231-88pm3jgx&.tsrc=rss",
+   "time": "2026-12-31T14:37:59+00:00",
+   "touches": [
+    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -1246,8 +1329,7 @@
    "link": "https://finance.yahoo.com/technology/ai/articles/amd-stock-17-billion-ai-110634538.html?.tsrc=rss",
    "time": "2026-12-31T11:06:34+00:00",
    "touches": [
-    "AMD",
-    "AVGO"
+    "AMD"
    ],
    "tags": [],
    "new": true
@@ -1424,8 +1506,7 @@
    "link": "https://www.tikr.com/blog/metas-capex-should-hit-about-68-cents-of-every-revenue-dollar-next-year-vs-20-cents-in-2023?ref=yahoofinance&tlnk=yf-261231-mcxmgph6&.tsrc=rss",
    "time": "2026-12-31T08:23:16+00:00",
    "touches": [
-    "AMD",
-    "META"
+    "AMD"
    ],
    "tags": [],
    "new": true
@@ -1439,36 +1520,6 @@
    "summary": "Key TakeawaysSpaceX stock fell 2. 3% today on a New York Times report that its engineers used Anthropic’s Claude to train Grok, and that Anthropic cut off SpaceX and Tesla engineers over it.",
    "link": "https://www.tikr.com/blog/spacex-reportedly-used-anthropics-claude-to-train-grok-now-a-3-billion-a-month-lease-is-in-doubt?ref=yahoofinance&tlnk=yf-261231-v9mc6wg4&.tsrc=rss",
    "time": "2026-12-31T08:22:58+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:1f152532-b7d6-3c2b-878d-2bbb3076d1f8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "AST SpaceMobile Is Down 12% in a Week. What Will It Take to Get ASTS Stock Back to $28?",
-   "summary": "Key TakeawaysAST SpaceMobile is down 12% in the past week. It now trades below where it stood before a venture of AT&T, Verizon and T-Mobile picked it as its first satellite partner on Dec.",
-   "link": "https://www.tikr.com/blog/ast-spacemobile-is-down-12-in-a-week-what-will-it-take-to-get-asts-stock-back-to-28?ref=yahoofinance&tlnk=yf-261231-vcmhjw9p&.tsrc=rss",
-   "time": "2026-12-31T08:22:47+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:7d8643a2-bf59-3188-a019-6d2a997453f2",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Could SpaceX Actually Climb 49%? Or Is Stifel Totally Wrong?",
-   "summary": "Key TakeawaysStifel has a Buy rating and a $225 target on SpaceX, 49% above the Dec. 30 close, after raising the target from $190 on Dec.",
-   "link": "https://www.tikr.com/blog/could-spacex-actually-climb-49-or-is-stifel-totally-wrong?ref=yahoofinance&tlnk=yf-261231-vcq73wq8&.tsrc=rss",
-   "time": "2026-12-31T08:11:16+00:00",
    "touches": [
     "SPCX"
    ],
@@ -1532,8 +1583,7 @@
    "link": "https://beincrypto.com/6-stocks-vaneck-ai-bottleneck-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
    "time": "2026-12-31T05:00:00+00:00",
    "touches": [
-    "AMD",
-    "AVGO"
+    "AMD"
    ],
    "tags": [],
    "new": true
@@ -1891,22 +1941,6 @@
    "new": true
   },
   {
-   "id": "rss:f5e379a5-f532-4d7e-9444-cfe5571f866f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
-   "summary": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill.",
-   "link": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html?.tsrc=rss",
-   "time": "2026-12-30T22:05:00+00:00",
-   "touches": [
-    "AMD",
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:5169de89-65e0-33d7-87a9-e4afe945564b",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1974,13 +2008,12 @@
    "id": "rss:9dc64c61-09a3-3bb4-9cb5-6615c29d2d9e",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "CRWD",
+   "ticker": "PANW",
    "title": "6th Palm Beach CorpGov Forum: Complete 15 Panel Coverage",
    "summary": "CorpGov is pleased to share full coverage of the sixth annual Palm Beach CorpGov Forum, which took place on Nov. 4-5, 2026, at the Palm Beach Lake Pavilion and The Cove Club, along with a reception at Cucina Palm Beach. The Forum featured a VC-focused keynote panel on Wednesday evening and a full day of panels on […]",
    "link": "https://finance.yahoo.com/technology/ai/articles/6th-palm-beach-corpgov-forum-214209238.html?.tsrc=rss",
    "time": "2026-12-30T21:42:09+00:00",
    "touches": [
-    "CRWD",
     "PANW"
    ],
    "tags": [],
@@ -2209,21 +2242,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:a27ccd87-296d-3d50-a972-b7c66d90579f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "Cyberattacks Pushed Wyoming Into a State of Emergency. CrowdStrike Stock Still Isn’t an Easy Buy.",
-   "summary": "CrowdStrike shares rose after Wyoming declared a cybersecurity state of emergency, adding to momentum from record quarterly net new ARR of $419.2 million, up 58%.",
-   "link": "https://www.barchart.com/story/news/9483545/cyberattacks-pushed-wyoming-into-a-state-of-emergency-crowdstrike-stock-still-isnt-an-easy-buy?.tsrc=rss",
-   "time": "2026-12-30T19:19:41+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [],
    "new": true
   },
   {
