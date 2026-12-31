@@ -1,7 +1,112 @@
 {
- "checked": "2026-12-31T21:07:52.957385+00:00",
+ "checked": "2026-12-31T22:08:03.034566+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:7c2cb2e2-ccf8-37ef-8aba-45cc77055ef5",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "RKLB, LUNR: Cathie Wood Loads Up on One Space Stock, Trims the Other",
+   "summary": "On Wednesday, Cathie Wood’s ARK Invest bought 81,680 shares of Rocket Lab (RKLB), according to its daily trade disclosures. At the same time, ARK sold 516,418 shares of Intuitive Machines (LUNR). Wood Buys RKLB Shares ARK bought 58,572 Rocket Lab shares through ARK Autonomous Technology & Robotics ETF (ARKQ), and 23,108 shares through the ARK Space & Defense Innovation ETF (ARKX). Cathie Wood’s ARK Invest has been buying more Rocket Lab shares as the stock pulls back in late 2026. The stock is d",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/rklb-lunr-cathie-wood-loads-215101813.html?.tsrc=rss",
+   "time": "2026-12-31T21:51:01+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:3a730969-3a0f-4a14-a4b4-a2e1f3ac4175",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "The 2027 AI trade: Buy intelligence, question infrastructure",
+   "summary": "Octahedron Capital Founder & CIO Ram Parameswaran joins Deirdre Bosa Live to break down his AI investing playbook for 2027, where he sees the biggest opportunities and why he's favoring AI intelligence while questioning the infrastructure trade.",
+   "link": "https://finance.yahoo.com/video/the-2027-ai-trade-buy-intelligence-question-infrastructure-212812917.html?.tsrc=rss",
+   "time": "2026-12-31T21:28:12+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:18271714-23bd-36ba-9f29-53e7b18babd7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom",
+   "summary": "Key TakeawaysBroadcom (AVGO) reportedly agreed to lend Oracle (ORCL) up to $15. 7 billion at a fixed 5.",
+   "link": "https://www.tikr.com/blog/broadcom-reportedly-agrees-to-lend-oracle-up-to-15-7-billion-for-openais-chips-as-nvidia-pushes-back-thats-more-openai-risk-for-broadcom?ref=yahoofinance&tlnk=yf-261231-7gmvh9jw&.tsrc=rss",
+   "time": "2026-12-31T21:20:25+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:7a0b12be-5049-3db1-87e4-5d0022630186",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Why Credo Technology Group Holding (CRDO) Is Getting Attention Today",
+   "summary": "Why this boardroom shift matters for Credo Technology Group Holding Credo Technology Group Holding (CRDO) has refreshed its board, bringing in veteran semiconductor executive David Jeffrey Richardson as an independent director while co founder Yat Tung Lam steps off the board and moves into a regional operating role. Richardson’s resume stretches from senior leadership at LSI Corporation, now part of Broadcom, to earlier roles at Intel, Altera, Chips and Technologies, and Amdahl. That mix of...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-credo-technology-group-holding-210835166.html?.tsrc=rss",
+   "time": "2026-12-31T21:08:35+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:00111f4f-4aa6-351f-9aa7-9992d5c19fc2",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
+   "summary": "Broadcom (NasdaqGS: AVGO) and Marvell are facing severe supply constraints for AI data center chips produced by TSMC. Customers are reportedly being quoted delivery lead times of up to two years for certain Broadcom and Marvell AI accelerators. The bottleneck is linked to limited high end capacity at TSMC and slower than expected expansion of advanced manufacturing facilities. The extended Broadcom AI chip wait times matter, but investors should weigh them alongside the rest of the...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html?.tsrc=rss",
+   "time": "2026-12-31T21:07:56+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:a478919a-01d2-3110-b0a2-e65f1af36fb2",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Is Advanced Micro Devices (AMD) Undervalued After AI Demand Surged?",
+   "summary": "Advanced Micro Devices has delivered a huge run in recent years, and with the stock last closing at US$473.05, the immediate question for investors is whether that price can be backed up by the cash the business is expected to generate. Over the past 3 years, AMD has returned 249.6%, which puts a lot of future cash flow assumptions under the microscope for anyone buying in today. Recent AI focused partnerships, software gains on existing GPUs, and record data center demand all feed into...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-undervalued-210747090.html?.tsrc=rss",
+   "time": "2026-12-31T21:07:47+00:00",
+   "touches": [
+    "AMD"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:1280027e-d838-3cd8-a61a-0e27a509a74e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Gary Gensler on IPO Market Outlook for 2027",
+   "summary": "Gary Gensler says the IPO market was sharply divided: a handful of major offerings - including SpaceX, Anthropic and South Korea's SK Hynix - accounted for about 80% of IPO dollar volume, while activity across the rest of the market was weak. He noted that more than 10,000 private-equity- and venture-capital-backed companies are awaiting an exit, with many still private after a long period. He speaks with Carol Massar & Romaine Bostick on \"Bloomberg Markets.\"",
+   "link": "https://finance.yahoo.com/video/gary-gensler-ipo-market-outlook-205319926.html?.tsrc=rss",
+   "time": "2026-12-31T20:53:19+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:d334d0cd-2425-3915-ac82-6a4dee12689b",
    "source": "Yahoo Finance",
@@ -924,8 +1029,7 @@
    "time": "2026-12-31T16:15:05+00:00",
    "touches": [
     "AMD",
-    "QQQ",
-    "SPCX"
+    "QQQ"
    ],
    "tags": [],
    "new": true
@@ -943,39 +1047,6 @@
     "AVGO"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:d6ee43c7-b41f-396c-9b7a-39d784980743",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX (SPCX) Stock Looks Fully Valued After Its 9% Rise",
-   "summary": "Space Exploration Technologies has climbed 9.5% over the past month, helped by a stream of AI heavy headlines, which puts fresh focus on whether the current share price lines up with what its balance sheet actually supports. With the stock last closing at US$151.0, the immediate question for you as an investor is how that market value stacks up against the company’s book value and the broader industry average. A 9.5% gain over the past 30 days puts recent optimism front and center, and...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-stock-looks-fully-160729611.html?.tsrc=rss",
-   "time": "2026-12-31T16:07:29+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:2e890386-3e21-372d-bf4e-2ceb65befadf",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Rocket Lab Is Down 25% in 2026 as Investors Wait for Its First Neutron Launch. What Will It Take to Get RKLB Stock Back to $65?",
-   "summary": "Rocket Lab posted record revenue and a $3.57 billion backlog, yet its shares keep sliding. One unflown rocket, a CEO who admits his past dates were wrong, and a costly acquisition now decide whether investors get their money back.",
-   "link": "https://247wallst.com/investing/2026/12/31/rocket-lab-is-down-25-in-2026-as-investors-wait-for-its-first-neutron-launch-what-will-it-take-to-get-rklb-stock-back-to-65/?.tsrc=rss",
-   "time": "2026-12-31T16:02:12+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "deal",
-    "people"
-   ],
    "new": true
   },
   {
@@ -1483,21 +1554,6 @@
    "new": true
   },
   {
-   "id": "rss:ec174323-bb53-3bfa-8b20-d568bc6998e2",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Chip Stocks vs. Washington: Why the Worst May Already Be Priced In",
-   "summary": "Markets don't trade on headlines, they trade on the gap between expectations and reality.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-vs-washington-why-135900314.html?.tsrc=rss",
-   "time": "2026-12-31T13:59:00+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:5b9b6c88-7305-3db2-be75-abbeb1ffb23b",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1510,24 +1566,6 @@
     "SPY"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:899a39aa-3630-33aa-83ee-ce3d2da67fc5",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Does Broadcom Inc. (AVGO) Have the Potential to Rally 25.93% as Wall Street Analysts Expect?",
-   "summary": "The average of price targets set by Wall Street analysts indicates a potential upside of 25.9% in Broadcom Inc. (AVGO). While the effectiveness of this highly sought-after metric is questionable, the positive trend in earnings estimate revisions might translate into an upside in the stock.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/does-broadcom-inc-avgo-potential-135501477.html?.tsrc=rss",
-   "time": "2026-12-31T13:55:01+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [
-    "earnings",
-    "analyst"
-   ],
    "new": true
   },
   {
@@ -1556,25 +1594,7 @@
    "link": "https://www.tikr.com/blog/broadcom-is-only-up-13-in-2026-but-its-adjusted-earnings-grew-72-time-to-buy?ref=yahoofinance&tlnk=yf-261231-mhm5cx4x&.tsrc=rss",
    "time": "2026-12-31T13:51:11+00:00",
    "touches": [
-    "AMD",
-    "AVGO"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:8efa0f21-9172-31bc-92f9-92a903bb2f5e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "28 Funds Dumped Alphabet While 14 Piled Into Meta—Quit Buying the Loser’s Dip",
-   "summary": "Two tech giants missed earnings for nearly identical reasons, yet the biggest hedge funds treated them like opposites. Third-quarter filings reveal where Druckenmiller, Loeb and Coatue moved their money, and what a bargain valuation may be hiding.",
-   "link": "https://247wallst.com/investing/2026/12/31/28-funds-dumped-alphabet-while-14-piled-into-meta-quit-buying-the-losers-dip/?.tsrc=rss",
-   "time": "2026-12-31T13:45:44+00:00",
-   "touches": [
-    "META"
+    "AMD"
    ],
    "tags": [
     "earnings"
@@ -1854,21 +1874,6 @@
    "summary": "AMD costs about 12 times as much as Hewlett Packard Enterprise (HPE). Yet each sells about $45 billion of goods and services a year. What do you get for the other 11.",
    "link": "https://www.trefis.com/stock/amd/articles/637725/is-amd-worth-12-times-hewlett-packard-enterprise/2026-12-31?.tsrc=rss",
    "time": "2026-12-31T12:15:26+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5535e7ce-8fa9-3294-8bdb-9445c0aad422",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Intel Faces PC Market Weakness: Can AI PCs Drive a Recovery?",
-   "summary": "INTC's AI PC revenues rise 35% as its client business weakened. Can growing adoption counter a shrinking PC market and a steep fourth-quarter decline?",
-   "link": "https://finance.yahoo.com/technology/articles/intel-faces-pc-market-weakness-121300618.html?.tsrc=rss",
-   "time": "2026-12-31T12:13:00+00:00",
    "touches": [
     "AMD"
    ],
@@ -3719,21 +3724,6 @@
    "tags": [
     "capital"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:e9d03cf3-5054-3c10-aafd-78aab9ac9b14",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CVS",
-   "title": "CVS Health (CVS) Rises Higher Than Market: Key Facts",
-   "summary": "In the most recent trading session, CVS Health (CVS) closed at $80.43, indicating a +1.37% shift from the previous trading day.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cvs-health-cvs-rises-higher-214503044.html?.tsrc=rss",
-   "time": "2026-12-24T21:45:03+00:00",
-   "touches": [
-    "CVS"
-   ],
-   "tags": [],
    "new": true
   }
  ],
