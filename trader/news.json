@@ -1,7 +1,55 @@
 {
- "checked": "2026-12-31T13:44:28.800331+00:00",
+ "checked": "2026-12-31T13:59:50.977584+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:8efa0f21-9172-31bc-92f9-92a903bb2f5e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "28 Funds Dumped Alphabet While 14 Piled Into Meta—Quit Buying the Loser’s Dip",
+   "summary": "Two tech giants missed earnings for nearly identical reasons, yet the biggest hedge funds treated them like opposites. Third-quarter filings reveal where Druckenmiller, Loeb and Coatue moved their money, and what a bargain valuation may be hiding.",
+   "link": "https://247wallst.com/investing/2026/12/31/28-funds-dumped-alphabet-while-14-piled-into-meta-quit-buying-the-losers-dip/?.tsrc=rss",
+   "time": "2026-12-31T13:45:44+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:96a07226-fd69-370f-b69e-8b4ce6c82de5",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "Before 2027 Begins: This Year's Unpredictable Moments",
+   "summary": "Let's look back at 2026's wildest advertising moments and most-read stories, beginning with buzz around possible initial public offerings and ads arriving in conversational assistants, triggering unexpected twists and turns throughout the industry.",
+   "link": "https://www.mediapost.com/publications/article/420416/before-2027-begins-this-years-unpredictable-mome.html?.tsrc=rss",
+   "time": "2026-12-31T13:44:09+00:00",
+   "touches": [
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:72cdf14d-da35-36a5-b673-de9be30a9e5f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "NIL Club Brought Subway, Meta and Amazon to College Athletes in 2026 and Added New Ways to Earn",
+   "summary": "NIL Club, the name, image and likeness app developed by Atlanta-based YOKE, ran national campaigns for Subway, Meta and Amazon in 2026. It also gave college athletes new ways to earn without an agent and added partners that help with mental health and money. The work was built around the athletes who make up most college rosters but get no share of school revenue-sharing payments.",
+   "link": "https://finance.yahoo.com/small-business/articles/nil-club-brought-subway-meta-134300711.html?.tsrc=rss",
+   "time": "2026-12-31T13:43:00+00:00",
+   "touches": [
+    "AMZN",
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:163f2df9-048a-378b-8118-a84af6b8a7d2",
    "source": "Yahoo Finance",
@@ -13,6 +61,67 @@
    "time": "2026-12-31T13:39:02+00:00",
    "touches": [
     "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:00abb30d-892a-3e55-ba34-8bd927d635f9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "JEPI Paid About $162,700 on $500,000 Over Four Years. SPYI Paid About $264,100, and Its Shares Grew More Too",
+   "summary": "Two covered-call funds, same index, same monthly checks, yet one retiree ended up far ahead. The difference hides in how each fund sells options, and in a tax quirk that could matter even more than the yield.",
+   "link": "https://247wallst.com/personal-finance/2026/12/31/jepi-paid-about-162700-on-500000-over-four-years-spyi-paid-about-264100-and-its-shares-grew-more-too/?.tsrc=rss",
+   "time": "2026-12-31T13:38:54+00:00",
+   "touches": [
+    "AAPL"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:7d82cfda-3644-31c1-a8ea-590cbecde974",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Amazon Removes Some Ad-Pacing Metrics, Says Data Is Unreliable",
+   "summary": "As industry insiders struggle to find data within campaign reporting to determine performance, Amazon said it will remove 13 ad-pacing metrics from its API, without replacing them, but suggests alternatives.",
+   "link": "https://www.mediapost.com/publications/article/420427/amazon-removes-some-ad-pacing-metrics-says-data-i.html?.tsrc=rss",
+   "time": "2026-12-31T13:38:16+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d5a8c724-b45b-3dbe-aaa7-f65bf1e39eaa",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "One Mystery Customer Accounts for 68% of What Broadcom Is Owed",
+   "summary": "Broadcom's annual report hides a buyer it refuses to name, and that buyer's unpaid bills have ballooned in a single year. Wall Street shrugged, but the next filing could decide whether the calm was justified.",
+   "link": "https://247wallst.com/investing/2026/12/31/one-mystery-customer-accounts-for-68-of-what-broadcom-is-owed/?.tsrc=rss",
+   "time": "2026-12-31T13:37:59+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5ecaff88-ae85-3c0c-b898-98deb8c4c4c4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Claude “Feels Pretty Clunky” Next to Meta’s Muse, per SaaStr’s Jason Lemkin. That’s Great News for Meta",
+   "summary": "Key TakeawaysSaaStr’s Jason Lemkin used to call himself Claude’s biggest superfan. Now he says he uses Anthropic’s Claude only when he has to, because his Muse agent does more.",
+   "link": "https://www.tikr.com/blog/claude-feels-pretty-clunky-next-to-metas-muse-per-saastrs-jason-lemkin-thats-great-news-for-meta?ref=yahoofinance&tlnk=yf-261231-v24g4vrq&.tsrc=rss",
+   "time": "2026-12-31T13:37:49+00:00",
+   "touches": [
+    "AMZN",
+    "META"
    ],
    "tags": [],
    "new": true
@@ -63,6 +172,39 @@
     "TSLA"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6ee4c2db-7a62-32fa-91bb-c4372a4c9048",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Oracle Stock Owners Face A $43 Billion Yearly Gap",
+   "summary": "When a company borrows billions to buy equipment for AI, the new loan looks like the thing to worry about. For Oracle, it is the smaller part of the story. Over the past year, the cash Oracle's business brought in covered only about half of what it spent building data centers, and borrowing and new shares paid for the rest. Oracle stock closed at about $113 on Wednesday. If you own it, that yearly gap is what you are counting on lenders and share buyers to keep filling, and it is also where an A",
+   "link": "https://www.trefis.com/stock/orcl/articles/640695/oracle-stock-owners-face-a-43-billion-yearly-gap/2026-12-31?.tsrc=rss",
+   "time": "2026-12-31T13:31:54+00:00",
+   "touches": [
+    "AMZN",
+    "MSFT"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:fd6b3ea5-27a7-37b9-8218-79c990740e2f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "Did SentinelOne Change As Much As Its Stock?",
+   "summary": "SentinelOne stock gained about 158% in the year to December 30, while the S&P 500 rose about 6% over the same dates. Its biggest one-day jump, 20%, was on December 4, the first session after the company reported results for its quarter to October. If you own it, the question is how much the company changed this year, and how much of the rise is investors paying more for it.",
+   "link": "https://www.trefis.com/stock/s/articles/640685/did-sentinelone-change-as-much-as-its-stock/2026-12-31?.tsrc=rss",
+   "time": "2026-12-31T13:31:54+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [
+    "earnings"
+   ],
    "new": true
   },
   {
@@ -128,6 +270,23 @@
    ],
    "tags": [
     "macro"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:b1e90c15-1500-3a43-8e02-bbc21be2bed2",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers",
+   "summary": "One sentence buried in a 257-page complaint accuses someone in the chip supply chain of taking money to wave data centers through. Wall Street shrugged, but the real danger may sit with a partner that never got sued.",
+   "link": "https://247wallst.com/investing/2026/12/31/super-micro-lawsuit-claims-an-nvidia-inspector-was-paid-off-to-pass-data-centers/?.tsrc=rss",
+   "time": "2026-12-31T13:22:21+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "legal"
    ],
    "new": true
   },
@@ -285,6 +444,23 @@
    "time": "2026-12-31T13:00:31+00:00",
    "touches": [
     "AMD",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6711f0cf-0482-3f88-8075-cdce71324c22",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Oracle Ramps Up Data Center Expansion: Is More Revenue Growth Ahead?",
+   "summary": "ORCL's faster data center rollout and surging cloud infrastructure revenues could pave the way for stronger growth despite mounting capital costs.",
+   "link": "https://finance.yahoo.com/technology/articles/oracle-ramps-data-center-expansion-125200394.html?.tsrc=rss",
+   "time": "2026-12-31T12:52:00+00:00",
+   "touches": [
+    "AMZN",
+    "MSFT",
     "NVDA"
    ],
    "tags": [],
@@ -869,8 +1045,7 @@
    "link": "https://finance.yahoo.com/markets/stocks/articles/3-ai-stocks-watch-balance-114700825.html?.tsrc=rss",
    "time": "2026-12-31T11:47:00+00:00",
    "touches": [
-    "MSFT",
-    "NVDA"
+    "MSFT"
    ],
    "tags": [],
    "new": true
@@ -886,21 +1061,6 @@
    "time": "2026-12-31T11:45:04+00:00",
    "touches": [
     "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:add055e6-dd89-3e37-a937-5487ce709552",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Hyperscale Data's Alliance Cloud Services Announces Existing Neocloud Customer Has Completed First Installation of NVIDIA B300 Servers at Michigan Data Center",
-   "summary": "Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center company (\"Hyperscale Data\" or the \"Company\"), today announced that an existing neocloud customer (the \"Existing Customer\") of its indirect wholly owned subsidiary, Alliance Cloud Services, LLC (\"ACS\"), has completed the first installation of its NVIDIA B300 servers at the Company's Michigan data center (the \"Michigan Campus\").",
-   "link": "https://finance.yahoo.com/technology/ai/articles/hyperscale-datas-alliance-cloud-services-114500938.html?.tsrc=rss",
-   "time": "2026-12-31T11:45:00+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -1031,31 +1191,15 @@
    "new": true
   },
   {
-   "id": "rss:8212bd2a-c608-3542-a42c-ae52c4379e4c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "7 Stocks to Buy for 2027",
-   "summary": "The new year brings new opportunities.",
-   "link": "https://www.fool.com/investing/2026/12/31/7-stocks-to-buy-for-2027/?.tsrc=rss",
-   "time": "2026-12-31T11:13:02+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:3fd7ba9d-b640-33de-82f6-e5871711bbe6",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "META",
    "title": "Big Tech’s Capex Consensus Climbed $800 Billion This Year to “About $1.9 Trillion,” per Goldman. So Who Collects the Most?",
    "summary": "Key TakeawaysWall Street’s capex consensus for Meta Platforms (META:NASDAQ), Alphabet (GOOG), Amazon (AMZN:NASDAQ), Microsoft (MSFT:NASDAQ) and Oracle across 2026 and 2027 rose about $800 billion this year, to about $1. 9 trillion, per Goldman Sachs.",
    "link": "https://www.tikr.com/blog/big-tech-capex-nvidia-biggest-winner?ref=yahoofinance&tlnk=yf-261231-p2mxg7jh&.tsrc=rss",
    "time": "2026-12-31T11:11:59+00:00",
    "touches": [
-    "AMZN",
     "META",
     "MSFT"
    ],
@@ -1180,33 +1324,15 @@
    "new": true
   },
   {
-   "id": "rss:df927de1-ab21-4383-9738-2f5a99c3d048",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "The cost-of-living problem retail can solve: Fmr Walmart Intl CEO",
-   "summary": "Kathryn McLay went from a 17-year-old auditor in Australia to running Walmart International and leading Sam's Club, growing its sales from $59 billion to $84 billion in under four years. Now, fresh off her exit from the retail giant, she sits down with Yahoo Finance Executive Editor Brian Sozzi to spill how it happened, the mindset she had to break, and the merchant obsession behind the products you can't stop putting in your cart.",
-   "link": "https://finance.yahoo.com/video/cost-living-problem-retail-solve-110000848.html?.tsrc=rss",
-   "time": "2026-12-31T11:00:00+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:1762b403-9035-3702-8652-0b7c96be439b",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AMZN",
+   "ticker": "META",
    "title": "The AI boom brought billions in investment. Tech layoffs still surged in 2026",
    "summary": "In 2026, more than 165,000 tech employees globally got laid off, up from 2025 and 2024, data from Layoffs.fyi show.",
    "link": "https://finance.yahoo.com/technology/ai/articles/ai-boom-brought-billions-investment-110000451.html?.tsrc=rss",
    "time": "2026-12-31T11:00:00+00:00",
    "touches": [
-    "AMZN",
     "META"
    ],
    "tags": [],
@@ -1306,6 +1432,22 @@
    "new": true
   },
   {
+   "id": "rss:79ef481e-3dd7-33c4-bc11-2759eced0df9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX Reportedly Used Anthropic’s Claude to Train Grok. Now a $3 Billion-a-Month Lease Is in Doubt",
+   "summary": "Key TakeawaysSpaceX stock fell 2. 3% today on a New York Times report that its engineers used Anthropic’s Claude to train Grok, and that Anthropic cut off SpaceX and Tesla engineers over it.",
+   "link": "https://www.tikr.com/blog/spacex-reportedly-used-anthropics-claude-to-train-grok-now-a-3-billion-a-month-lease-is-in-doubt?ref=yahoofinance&tlnk=yf-261231-v9mc6wg4&.tsrc=rss",
+   "time": "2026-12-31T08:22:58+00:00",
+   "touches": [
+    "SPCX",
+    "TSLA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:1f152532-b7d6-3c2b-878d-2bbb3076d1f8",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1331,21 +1473,6 @@
    "time": "2026-12-31T08:11:16+00:00",
    "touches": [
     "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:1c0b1bd5-0933-32d9-9ea2-38ec43ac1a63",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "MacKenzie Scott revealed $7.2 billion in giving last December. This year she’s silent—so we did the math on her 2026 total",
-   "summary": "Scott hasn't published her usual year-end essay, so Fortune tracked down the gifts her recipients have made public.",
-   "link": "https://finance.yahoo.com/small-business/articles/mackenzie-scott-revealed-7-2-080400027.html?.tsrc=rss",
-   "time": "2026-12-31T08:04:00+00:00",
-   "touches": [
-    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -1704,21 +1831,6 @@
    "new": true
   },
   {
-   "id": "rss:621090bf-9273-3d2c-8066-e228fc483d2e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Is SpaceX the Best Space Stock for 2027? Not So Fast.",
-   "summary": "Space stocks are ending 2026 with two big headlines, and neither one tells the whole story heading into 2027.",
-   "link": "https://www.fool.com/investing/2026/12/30/is-spacex-the-best-space-stock-for-2027-not-so-fast/?.tsrc=rss",
-   "time": "2026-12-31T01:21:03+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:8264f104-3d4f-31bf-9bea-0202d3390261",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1834,13 +1946,12 @@
    "id": "rss:e9a8efb9-9afe-3f0f-b5fe-643e84bfb8df",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AAPL",
+   "ticker": "QQQ",
    "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
    "summary": "Minutes from the Federal Reserve’s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027.",
    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP?.tsrc=rss",
    "time": "2026-12-30T23:51:20+00:00",
    "touches": [
-    "AAPL",
     "QQQ",
     "SPY"
    ],
@@ -1929,46 +2040,15 @@
    "new": true
   },
   {
-   "id": "rss:3fa95e01-9390-333b-83f6-d0488061e0c8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?",
-   "summary": "Microsoft still has a strong outlook despite a weak 2026.",
-   "link": "https://www.fool.com/investing/2026/12/30/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up/?.tsrc=rss",
-   "time": "2026-12-30T23:20:02+00:00",
-   "touches": [
-    "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e9f607de-ee45-33ad-a839-0a093f8fce3c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "Google Could Match Nvidia's AI Chip Production in 2027",
-   "summary": "Some of Nvidia's biggest customers are exploring alternatives to its AI processors.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/google-could-match-nvidias-ai-231510180.html?.tsrc=rss",
-   "time": "2026-12-30T23:15:10+00:00",
-   "touches": [
-    "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:f839a6a6-9259-3896-a748-262f3cb9d3f4",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "MSFT",
+   "ticker": "QQQ",
    "title": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
    "summary": "Investors Are Betting Big on These 5 Tech Stocks for a 2027 Comeback",
    "link": "https://finance.yahoo.com/markets/options/articles/nvidia-microsoft-alphabet-just-got-231325292.html?.tsrc=rss",
    "time": "2026-12-30T23:13:25+00:00",
    "touches": [
-    "MSFT",
     "QQQ"
    ],
    "tags": [],
@@ -2035,23 +2115,6 @@
     "AMD"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:59a6bd70-49c6-3e7f-9b2f-0abf2aaf5ba0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "Roundhill CEO Delivers Blunt Warning to Tesla Stock Investors",
-   "summary": "Tesla's $20 Billion AI Gamble Puts Stock on Track for First Loss Since 2022",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/roundhill-ceo-delivers-blunt-warning-230719712.html?.tsrc=rss",
-   "time": "2026-12-30T23:07:19+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [
-    "people"
-   ],
    "new": true
   },
   {
@@ -2324,40 +2387,6 @@
    "new": true
   },
   {
-   "id": "rss:30739543-eee0-3d8f-8ca2-dda6b9f723ff",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
-   "summary": "US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead. The Nasdaq 100 Index and the S&P 500 Index closed down 0.7% and 0.8%, respectively. The Philadelphia Semiconductor Index, known as the SOX, dipped 1.5%. SpaceX retreated 2.3% after the New York Times reported engineers at the company covertly used Anthropic PBC's artificial intelligence models to train its Grok chatbot, pushing Anthropic to cut off access. Meta dropped 2.3% after Alexandr Wang, one of Mark Zuckerberg's highest-profile hires, apologized for remarks he made disparaging human intelligence.",
-   "link": "https://finance.yahoo.com/video/us-stocks-fall-third-day-212436391.html?.tsrc=rss",
-   "time": "2026-12-30T21:24:36+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "macro"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:14e2efbc-28df-3dc9-9082-9fc785a47978",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Snap Soars 6% on Landmark Teen Safety Settlement of Up to $500 Million: “An Important Step Forward”",
-   "summary": "Key TakeawaysSnap shares jumped 6% after it agreed to pay about $350 million over eight years, or about $500 million if every state joins, to settle teen-safety claims. That’s small next to Meta’s August deal of up to $18.",
-   "link": "https://www.tikr.com/blog/snap-soars-6-on-landmark-teen-safety-settlement-of-up-to-500-million-an-important-step-forward?ref=yahoofinance&tlnk=yf-261230-3657p8m2&.tsrc=rss",
-   "time": "2026-12-30T21:21:14+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "deal"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:3891093e-6166-4c5d-986c-392da451f635",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2425,13 +2454,12 @@
    "id": "rss:913102d5-22d1-36ee-8497-d6af8d63ac29",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AVGO",
+   "ticker": "PANW",
    "title": "Sector Update: Tech Stocks Fall Late Afternoon",
    "summary": "Tech stocks were lower late Wednesday afternoon, with the State Street Technology Select Sector SPDR",
    "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-fall-afternoon-205856769.html?.tsrc=rss",
    "time": "2026-12-30T20:58:56+00:00",
    "touches": [
-    "AVGO",
     "PANW"
    ],
    "tags": [],
@@ -2520,13 +2548,12 @@
    "id": "rss:bc1c33a3-19e7-3598-86f3-1c00144c15d1",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "META",
+   "ticker": "PLTR",
    "title": "5 Mega-Cap Stocks Hedge Funds Are Piling Into Ahead of 2027",
    "summary": "Some of the biggest financial institutions believe that despite concerns relating to stock valuations and interest rates, as well as whether expenditure on AI will continue to be robust, there are further favorable conditions which may underpin further positive stock market performance in 2027. Strong company results, further investment in technology and favorable business prospects […]",
    "link": "https://finance.yahoo.com/markets/stocks/articles/5-mega-cap-stocks-hedge-202533337.html?.tsrc=rss",
    "time": "2026-12-30T20:25:33+00:00",
    "touches": [
-    "META",
     "PLTR"
    ],
    "tags": [
@@ -2607,21 +2634,6 @@
    "summary": "AI now enables attacks \"on an industrial scale,\" France's prime minister warned. Cybersecurity stocks are jumping.",
    "link": "https://finance.yahoo.com/markets/article/ai-threats-send-crowdstrike-okta-and-other-cybersecurity-stocks-higher-191155957.html?.tsrc=rss",
    "time": "2026-12-30T19:11:55+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:3e636a4f-8530-3dc5-8090-b8b9b46c68f5",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "Will AI Security Demand Change Palo Alto Networks Stock Narrative",
-   "summary": "Cognizant recently added Palo Alto Networks’ Prisma AIRS to its Secure AI Services to give enterprise clients end to end protection across AI build, deployment, governance and runtime operations. The rollout, tested against eight real world AI security use cases, positions Prisma AIRS as core plumbing for securing models, agents, data pipelines and identities without forcing customers to rip out existing controls. We will now look at how this deeper Prisma AIRS adoption could reshape Palo...",
-   "link": "https://finance.yahoo.com/technology/ai/articles/ai-security-demand-change-palo-190659613.html?.tsrc=rss",
-   "time": "2026-12-30T19:06:59+00:00",
    "touches": [
     "PANW"
    ],
