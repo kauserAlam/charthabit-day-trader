@@ -1,7 +1,106 @@
 {
- "checked": "2026-12-31T13:59:50.977584+00:00",
+ "checked": "2026-12-31T14:15:03.858348+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:0312ae18-bdae-309f-9a0a-f41ad8b95542",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Why Should Amazon Stock Holders Watch This Number?",
+   "summary": "If you own Amazon.com, the number to watch is its free cash flow, the cash left over after the company pays for its buildings, servers and equipment. Over the twelve months to September, Amazon spent about $47 billion more than its business brought in, even though its sales and operating profit kept growing. So how much should that worry you.",
+   "link": "https://www.trefis.com/stock/amzn/articles/640758/why-should-amazon-stock-holders-watch-this-number/2026-12-31?.tsrc=rss",
+   "time": "2026-12-31T14:00:31+00:00",
+   "touches": [
+    "AMZN",
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:085c3855-1dd9-373a-97af-04ce3370fc88",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Server Supply, Not PCs, Could Lift Intel Stock",
+   "summary": "It is easy to assume that Intel stock needs a PC recovery before it can climb again, because PC chips are still Intel's biggest business. Intel doesn't expect one soon: it is planning for industry PC unit sales to fall roughly 10% in 2027. Yet on its October 29 call, it said demand for its data center chips was running ahead of what its factories can supply. We think the case for a big rise in Intel stock runs through how many server chips Intel can make, not through PCs.",
+   "link": "https://www.trefis.com/stock/intc/articles/640708/server-supply-not-pcs-could-lift-intel-stock/2026-12-31?.tsrc=rss",
+   "time": "2026-12-31T14:00:31+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:daba1ec3-ea81-4cbd-8053-2d33b2851b18",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "What Apple needs to do — and not just say — about AI in 2027",
+   "summary": "On its last earnings call, Apple talked about artificial intelligence more than it has in years. In 2027, the tech giant will have to prove it can do more than talk.",
+   "link": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html?.tsrc=rss",
+   "time": "2026-12-31T14:00:00+00:00",
+   "touches": [
+    "AAPL",
+    "META"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:5b9b6c88-7305-3db2-be75-abbeb1ffb23b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes.",
+   "summary": "A fund that copies an index is passive. But the S&P 500 isn't built by a formula alone. That matters for what you actually own.",
+   "link": "https://www.fool.com/investing/2026/12/31/sp-500-isnt-as-passive-as-most-investors-think-what-happens-behind-scenes/?.tsrc=rss",
+   "time": "2026-12-31T13:55:02+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:7b176124-18c7-3dfe-8ed5-dcb636928e21",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "These 2 ETFs Offer Very Different Ways to Play Apple in 2027",
+   "summary": "One fund sells away Apple's upside for weekly paychecks. The other doubles every daily swing. A retiree eyeing the same stock has to decide which trade-off hurts less, and the past year's results may surprise you.",
+   "link": "https://247wallst.com/investing/etf/2026/12/31/these-2-etfs-offer-very-different-ways-to-play-apple-in-2027/?.tsrc=rss",
+   "time": "2026-12-31T13:53:22+00:00",
+   "touches": [
+    "AAPL"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:e7653b49-d892-33ba-873b-a2add555bccf",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Dan Ives Sees Up to 51% Upside in Microsoft From Here",
+   "summary": "Microsoft is the only one of Dan Ives's five favorite tech stocks sitting in the red this year, and he says investors are missing what most Azure customers haven't even started. Does the math behind his bold range hold up?",
+   "link": "https://247wallst.com/investing/2026/12/31/dan-ives-sees-up-to-51-upside-in-microsoft-from-here/?.tsrc=rss",
+   "time": "2026-12-31T13:52:27+00:00",
+   "touches": [
+    "AAPL",
+    "AMZN",
+    "MSFT",
+    "PLTR"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:8efa0f21-9172-31bc-92f9-92a903bb2f5e",
    "source": "Yahoo Finance",
@@ -85,7 +184,7 @@
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "AMZN",
-   "title": "Amazon Removes Some Ad-Pacing Metrics, Says Data Is Unreliable",
+   "title": "Amazon Deprecates Ad-Pacing Metrics, Says Data Unreliable",
    "summary": "As industry insiders struggle to find data within campaign reporting to determine performance, Amazon said it will remove 13 ad-pacing metrics from its API, without replacing them, but suggests alternatives.",
    "link": "https://www.mediapost.com/publications/article/420427/amazon-removes-some-ad-pacing-metrics-says-data-i.html?.tsrc=rss",
    "time": "2026-12-31T13:38:16+00:00",
@@ -991,21 +1090,6 @@
    "new": true
   },
   {
-   "id": "rss:1f671668-e3a3-32b3-a5fb-931178704cd7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Amazon’s Anthropic Stake Is Worth About $535 Billion, More Than Its 2027 Capex. Time to Buy Amazon?",
-   "summary": "Key TakeawaysCounting its convertible notes, Amazon (AMZN:NASDAQ)‘s Anthropic stake was worth about $535 billion at Anthropic (ANT:NASDAQ)‘s Dec. 30 close, more than analysts expect Amazon to spend on capex in 2027.",
-   "link": "https://www.tikr.com/blog/amazon-anthropic-stake-value-stock-buy?ref=yahoofinance&tlnk=yf-261231-7v58j9jh&.tsrc=rss",
-   "time": "2026-12-31T11:50:44+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:94fb1000-3dbc-3a87-99e6-97c82712366e",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1077,21 +1161,6 @@
    "touches": [
     "AAPL",
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:909a5652-33fe-330a-81d5-86258547733c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Prediction: Amazon Will Be a $4 Trillion Company in 2027",
-   "summary": "Amazon's path to $4 trillion is clear.",
-   "link": "https://www.fool.com/investing/2026/12/31/prediction-amazon-will-be-a-usd4-trillion-company-in-2027/?.tsrc=rss",
-   "time": "2026-12-31T11:40:02+00:00",
-   "touches": [
-    "AMZN"
    ],
    "tags": [],
    "new": true
@@ -1936,8 +2005,7 @@
    "link": "https://247wallst.com/investing/2026/12/30/jim-cramer-has-been-picking-stocks-for-decades-but-says-your-first-10000-belongs-in-an-index-fund/?.tsrc=rss",
    "time": "2026-12-31T00:07:19+00:00",
    "touches": [
-    "AAPL",
-    "MSFT"
+    "AAPL"
    ],
    "tags": [],
    "new": true
@@ -1946,12 +2014,13 @@
    "id": "rss:e9a8efb9-9afe-3f0f-b5fe-643e84bfb8df",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "QQQ",
+   "ticker": "AAPL",
    "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
    "summary": "Minutes from the Federal Reserve’s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027.",
    "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP?.tsrc=rss",
    "time": "2026-12-30T23:51:20+00:00",
    "touches": [
+    "AAPL",
     "QQQ",
     "SPY"
    ],
@@ -2305,8 +2374,7 @@
    "time": "2026-12-30T21:50:36+00:00",
    "touches": [
     "AMD",
-    "AVGO",
-    "META"
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -2357,21 +2425,6 @@
    "new": true
   },
   {
-   "id": "rss:db2effd1-a102-3488-8bfd-bcd7bf245b51",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Why Broadcom’s $15.7B AI Loan Deserves a Closer Look",
-   "summary": "Most people who own Broadcom picture its AI chip business simply. A big tech company orders custom chips, Broadcom ships them, and the cash comes in. Broadcom's own annual report complicates that picture. It says that in October the company agreed to lend a customer up to $15.7 billion so that customer could buy its AI racks. Broadcom can afford that loan, but its books already show sales running ahead of the cash that pays for them, and that gap is what an owner should watch now.",
-   "link": "https://www.trefis.com/stock/avgo/articles/640270/broadcom-sells-ai-chips-faster-than-buyers-pay/2026-12-30?.tsrc=rss",
-   "time": "2026-12-30T21:33:00+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:5f533ee9-7677-3e5a-bc6d-927f0df467a5",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2382,21 +2435,6 @@
    "time": "2026-12-30T21:32:35+00:00",
    "touches": [
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:3891093e-6166-4c5d-986c-392da451f635",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "The AI race is becoming a custom chip race",
-   "summary": "Deirdre Bosa opens up her show, \"Deirdre Bosa Live,\" with a look at why custom artificial intelligence (AI) chips are becoming just as important as the models they power. Bosa highlights Google's (GOOG, GOOGL) Gemini 4 Neon and the moves Oracle (ORCL) and OpenAI (OPAI.PVT) are making to develop their own chips, examining how custom silicon is becoming a critical competitive advantage in the AI race.",
-   "link": "https://finance.yahoo.com/video/the-ai-race-is-becoming-a-custom-chip-race-211552261.html?.tsrc=rss",
-   "time": "2026-12-30T21:15:52+00:00",
-   "touches": [
-    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -2579,23 +2617,6 @@
    "new": true
   },
   {
-   "id": "rss:285fc9de-a775-3cb4-97a5-b6d1c5a6ba0a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Netflix Stock Fell A Third, Its Business Did Not",
-   "summary": "You might think of Netflix as a streaming business whose fast-growth years are behind it. The shares lost about a third of their value over the past year, the worst result among the five companies in Netflix's peer group. Yet Netflix keeps more of its sales as operating profit than any of the others except Apple, and its shares are the second cheapest of the five on earnings. We think the price treats a slowdown as a decline that Netflix's results don't show.",
-   "link": "https://www.trefis.com/stock/nflx/articles/640151/netflix-stock-fell-a-third-its-business-did-not/2026-12-30?.tsrc=rss",
-   "time": "2026-12-30T20:17:08+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:73454e5b-337c-316d-b3c6-1cb015e47341",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2641,36 +2662,6 @@
    "new": true
   },
   {
-   "id": "rss:166aea25-ab6e-43bb-8436-0d13db2c56e8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Biggest AI takeaways from 2026 and a 2027 look-ahead for pharma and industrial stocks",
-   "summary": "Yahoo Finance's Jake Conley and his panel of experts weigh in on what the biggest AI themes and stories of 2026 were and what they could foreshadow for 2027.  The panel considers whether AI's rapid gains now suggest an \"existential\" risk for the first time, threatening jobs such as accounting, while AI-driven cyberattack risks emerge in banking. Today's Market Hang panel consists of Macro Talk News founder Hope King, Zacks Investment Research stock strategist Ethan Feller, Roundhill Investments ETF strategist Thomas DiFazio, and FAS Wealth Partners chief investment strategist Mike Rode.",
-   "link": "https://finance.yahoo.com/video/biggest-ai-takeaways-from-2026-and-a-2027-look-ahead-for-pharma-and-industrial-stocks-184335608.html?.tsrc=rss",
-   "time": "2026-12-30T18:43:35+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:673dffd3-4117-33bd-a3cd-ad6ca1409c7d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "PUBG maker-backed app store making shopping easier",
-   "summary": "Gamers outside Korea can now pay in stablecoins on an app store.",
-   "link": "https://www.thestreet.com/crypto/markets/pubg-maker-backed-app-store-making-shopping-easier?.tsrc=rss",
-   "time": "2026-12-30T18:30:00+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:86532eae-3ab0-3605-91c8-df026ea13104",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2698,21 +2689,6 @@
    "time": "2026-12-30T18:17:39+00:00",
    "touches": [
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5819c6bb-421b-30ad-839b-92877233c984",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Where Investors Are Moving Their Money After Bitcoin Just Crashed From $120K to $48K",
-   "summary": "Bitcoin is trending in the wrong direction as 2026 comes to a close. 24/7 Wall St. Analysts Lee Jackson and Doug McIntyre are breaking down some of the reasons for this, and discussing where many investors are opting to put their money instead. Comparing a potential crypto collapse to the dot-com crash, when even giants like Apple, Amazon, and Nvidia fell into the single digits, the two discuss what happens if massive amounts of digital wealth suddenly need a new home. Sharing a Warren Buffett-style skepticism toward digital assets altogether, Lee also explains why losing investor trust would trigger a massive \"credibility bomb\" that could take years to rebuild.",
-   "link": "https://247wallst.com/videos/where-investors-are-moving-their-money-after-bitcoin-just-crashed-from-120k-to-48k/?.tsrc=rss",
-   "time": "2026-12-30T18:16:00+00:00",
-   "touches": [
-    "AAPL"
    ],
    "tags": [],
    "new": true
@@ -2877,21 +2853,6 @@
    "new": true
   },
   {
-   "id": "rss:189c0668-81d3-31b6-afc4-61134127ffc9",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "These 2 ETFs Offer Very Different Ways to Play Palantir in 2027",
-   "summary": "Palantir climbed over the past year, yet one fund built on the stock lost money while another kept paying weekly cash. The mechanics behind that split could decide which path fits an investor nearing retirement.",
-   "link": "https://247wallst.com/investing/etf/2026/12/30/these-2-etfs-offer-very-different-ways-to-play-palantir-in-2027/?.tsrc=rss",
-   "time": "2026-12-30T15:26:21+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:b6f6de2e-082a-3674-8c84-c8c93ad332a6",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2941,21 +2902,6 @@
    "tags": [
     "macro"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:5f7f836b-ca4e-3fe4-8290-227e4daf52ab",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Trainers Earn $47,160. NFL Stars Earn Millions. Will AI Split Office Pay Too?",
-   "summary": "Machines lift the heavy things now, and strength alone doesn't pay well. A typical fitness trainer earns $47,160 a year. The very best athletes still earn millions. Now AI can do some office work. Could your pay split the same way, with a few paid very well and most paid less.",
-   "link": "https://www.trefis.com/stock/spy/articles/638881/trainers-earn-47-160-nfl-stars-earn-millions-will-ai-split-office-pay-too/2026-12-30?.tsrc=rss",
-   "time": "2026-12-30T14:40:07+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
    "new": true
   },
   {
