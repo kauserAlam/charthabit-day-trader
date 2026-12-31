@@ -1,7 +1,68 @@
 {
- "checked": "2026-12-31T20:37:19.898017+00:00",
+ "checked": "2026-12-31T20:52:31.230635+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:d334d0cd-2425-3915-ac82-6a4dee12689b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Palantir Stock at a Record High: Strong Business, Steep Price",
+   "summary": "A William Blair analyst says Palantir's Pentagon software program now brings in more than $1 billion a year. Here's how that compares with the business model surrounding it and the share price.",
+   "link": "https://www.fool.com/investing/2026/12/31/palantir-stock-at-a-record-high-strong-business-steep-price/?.tsrc=rss",
+   "time": "2026-12-31T20:47:39+00:00",
+   "touches": [
+    "PLTR"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:849ce05e-e1f1-3c09-8b00-c3116b93fae9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027",
+   "summary": "AMD is beating Intel where it counts, and it is the cheaper stock, too.",
+   "link": "https://www.fool.com/investing/2026/12/31/amd-vs-intel-here-s-the-1-i-d-buy-heading-into-2027/?.tsrc=rss",
+   "time": "2026-12-31T20:44:02+00:00",
+   "touches": [
+    "AMD"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:abfcb30e-92c8-33a3-86be-2f042b30f518",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem",
+   "summary": "Key TakeawaysBroadcom (AVGO) reportedly agreed to lend a customer up to $15. 7 billion to purchase OpenAI’s custom Jalapeño chips.",
+   "link": "https://www.tikr.com/blog/openais-own-chips-just-got-15-7-billion-of-broadcom-financing-amd-has-a-big-problem?ref=yahoofinance&tlnk=yf-261231-rhrj9pm3&.tsrc=rss",
+   "time": "2026-12-31T20:37:15+00:00",
+   "touches": [
+    "AMD",
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e34557db-58e3-39ac-8d2c-75574ab8cfb2",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Musk: Grok Is “Exceeding All Publicly Released Frontier Models” on Some Tests. Grok 5’s Beta Must Prove It",
+   "summary": "Key TakeawaysOn Dec. 30, Elon Musk said SpaceX’s new Grok model beats every publicly released frontier model on some of Tesla’s and SpaceX’s own engineering benchmarks.",
+   "link": "https://www.tikr.com/blog/musk-grok-is-exceeding-all-publicly-released-frontier-models-on-some-tests-grok-5s-beta-must-prove-it?ref=yahoofinance&tlnk=yf-261231-cx8ff392&.tsrc=rss",
+   "time": "2026-12-31T20:20:56+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:c3671033-da67-3c6b-a5cd-3084dee79cbb",
    "source": "Yahoo Finance",
@@ -967,23 +1028,6 @@
    "new": true
   },
   {
-   "id": "rss:ce6ec614-f9ee-42ce-8a5a-a4bb456c6769",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
-   "summary": "Anthropic stock fell  roughly 6% in early trading Thursday as the AI developer signaled it would prioritize security, even at the expense of developing new models faster, while a rival touted its latest AI model.",
-   "link": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html?.tsrc=rss",
-   "time": "2026-12-31T15:51:17+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:afedc27d-5e71-321c-a898-4dfe88c09a04",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1538,21 +1582,6 @@
    "new": true
   },
   {
-   "id": "rss:d5a8c724-b45b-3dbe-aaa7-f65bf1e39eaa",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "One Mystery Customer Accounts for 68% of What Broadcom Is Owed",
-   "summary": "Broadcom's annual report hides a buyer it refuses to name, and that buyer's unpaid bills have ballooned in a single year. Wall Street shrugged, but the next filing could decide whether the calm was justified.",
-   "link": "https://247wallst.com/investing/2026/12/31/one-mystery-customer-accounts-for-68-of-what-broadcom-is-owed/?.tsrc=rss",
-   "time": "2026-12-31T13:37:59+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:c379d452-a4c0-4ae6-9aed-0e3835c810d4",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1992,21 +2021,6 @@
    "new": true
   },
   {
-   "id": "rss:a432d944-dbc3-356b-aef3-7373e114f4ea",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",
-   "summary": "AMD's $8.5 Billion Data Center Business Could Be Just the Beginning as 2027 Growth Accelerates",
-   "link": "https://finance.yahoo.com/technology/ai/articles/amd-stock-17-billion-ai-110634538.html?.tsrc=rss",
-   "time": "2026-12-31T11:06:34+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:715271f9-73d5-3582-b138-5e2413342b48",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2017,21 +2031,6 @@
    "time": "2026-12-31T10:43:00+00:00",
    "touches": [
     "PANW"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:058b80b1-1ef9-3ce2-b8d6-eee7f421c0c8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027",
-   "summary": "Three leading AI stocks have pulled back from their highs, and Wall Street sees big upside for them in the new year.",
-   "link": "https://www.fool.com/investing/2026/12/31/wall-street-sees-up-to-74-upside-in-3-ai-stocks-for-2027/?.tsrc=rss",
-   "time": "2026-12-31T10:22:02+00:00",
-   "touches": [
-    "AMD"
    ],
    "tags": [],
    "new": true
@@ -2564,23 +2563,6 @@
     "AMGN"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:426ea06d-5981-340e-a243-480b6f01f62d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "Oracle Is Down 40% in 2026 While Palantir Is Up 28%: Which Is the Better Buy?",
-   "summary": "Key TakeawaysOracle stock is down 40% in 2026 and trades at about 13x forward earnings, while Palantir is up 28% and trades at about 90x. Palantir’s revenue grew 96% last quarter, about twice as fast as Snowflake’s, and Palantir trades at a lower multiple than Snowflake.",
-   "link": "https://www.tikr.com/blog/oracle-is-down-40-in-2026-while-palantir-is-up-28-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-79g655w4&.tsrc=rss",
-   "time": "2026-12-30T20:20:40+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [
-    "earnings"
-   ],
    "new": true
   },
   {
