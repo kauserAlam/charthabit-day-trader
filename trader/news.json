@@ -1,7 +1,37 @@
 {
- "checked": "2026-12-31T19:54:46.496885+00:00",
+ "checked": "2026-12-31T20:06:22.965503+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:21f6b7f8-a2c7-39dc-87ef-71d31e11e2b8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "How the Mag 7 became the Lag 7 in 2026",
+   "summary": "Investing.com -- An investor who put $1,000 into each of the Magnificent Seven stocks at the start of 2026 would have gone into the year’s final trading day with a $31 loss.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html?.tsrc=rss",
+   "time": "2026-12-31T20:00:52+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:8096a50b-9a08-3c29-aa8c-dce187551d27",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Millions of Kids Just Got 2 Free Shares of SpaceX. Here's What Parents Should Do Next.",
+   "summary": "A surprise stock gift could be most valuable as a nudge to start investing for the long haul.",
+   "link": "https://www.fool.com/investing/2026/12/31/millions-of-kids-just-got-2-free-shares-of-spacex-here-s-what-parents-should-do-next/?.tsrc=rss",
+   "time": "2026-12-31T19:50:02+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:8be44955-290a-3bc9-8ed1-f0a8d15dc24a",
    "source": "Yahoo Finance",
@@ -219,6 +249,23 @@
     "SPCX"
    ],
    "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:1f0287a3-01f6-4298-9c53-222162a4d8b7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Big investing ideas for 2027 & inflation will be the biggest headache for the new year",
+   "summary": "Yahoo Finance's Julie Hyman and a panel of financial experts discuss why inflation could remain a persistent challenge for the Federal Reserve in 2027 and how it could complicate the central bank's interest rate decisions. Today's Market Hang panel includes Alumni Ventures Managing Partner Laura Rippy; Plancorp Wealth Management Director of Investment Strategy Callie Cox; and Epistrophy Capital Research Chief Market Strategist, \"The Quiet Period\" author, and \"The Drill Down\" podcast host Cory Johnson.",
+   "link": "https://finance.yahoo.com/video/big-investing-ideas-for-2027--inflation-will-be-the-biggest-headache-for-the-new-year-183849063.html?.tsrc=rss",
+   "time": "2026-12-31T18:38:49+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "macro"
+   ],
    "new": true
   },
   {
@@ -842,21 +889,6 @@
    "new": true
   },
   {
-   "id": "rss:cfd30e64-f11a-3556-b54b-ceb4b9f08a96",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Cathie Wood Buys 81,680 Rocket Lab Shares, Cuts Lunar Stock",
-   "summary": "ARK Invest is increasing its exposure to Rocket Lab while reducing its position in Intuitive Machines.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-81-680-154800078.html?.tsrc=rss",
-   "time": "2026-12-31T15:48:00+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:070ee392-5b85-3256-ab52-c31941b3ad73",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -904,21 +936,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:b5ebbb4d-4242-3ae0-9f87-06c912dda99f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Elon Musk Cuts Off Anthropic's AI at SpaceX and Tesla After Grok Training Dispute",
-   "summary": "SpaceX's Grok Used Rival AI to Train Its Models. Anthropic Gets Audit Rights",
-   "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-cuts-off-anthropics-152845647.html?.tsrc=rss",
-   "time": "2026-12-31T15:28:45+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2594,21 +2611,6 @@
     "earnings",
     "capital"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:cbee35d3-0ff5-3df7-aea8-aabff9249141",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
-   "summary": "Stocks keep climbing while Treasurys pay more than the S&P 500 earns. Morgan Stanley's Andrew Sheets says that gap leaves one thing standing between investors and a painful repricing, and retirees holding both assets should know what it is.",
-   "link": "https://247wallst.com/investing/2026/12/30/the-10-year-treasury-yield-is-above-5-and-morgan-stanley-has-a-warning-for-stock-investors/?.tsrc=rss",
-   "time": "2026-12-30T18:17:39+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
    "new": true
   },
   {
