@@ -1,7 +1,52 @@
 {
- "checked": "2026-12-31T19:20:10.140397+00:00",
+ "checked": "2026-12-31T19:35:59.873707+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:8132de29-a3f0-3c43-beb8-dc664daa76bb",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks",
+   "summary": "Investing.com -- Airline and cruise stocks tumbled Thursday as oil prices jumped 6% on the last trading day of 2026, reviving fears that rising fuel bills will eat into profits on trips already booked for next year.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html?.tsrc=rss",
+   "time": "2026-12-31T19:26:05+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:eb3acf9e-9000-37ab-93a1-02b8e47f6cb9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "If Starship Launches Every 5 Days Like Morgan Stanley Predicts, Here's What a $10,000 Investment in SpaceX Could Be Worth by 2030",
+   "summary": "SpaceX's launch business isn't a big moneymaker, but it's still a crucial part of the company's long-term growth.",
+   "link": "https://www.fool.com/investing/2026/12/31/if-starship-launches-every-5-days-like-morgan-stanley-predicts-heres-what-a-10000-investment-in-spacex-could-be-worth-by-2030/?.tsrc=rss",
+   "time": "2026-12-31T19:20:02+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:3a13f462-f01b-3116-aefa-84da94e0485a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Netflix Stock At Half Off Was Never The Bottom",
+   "summary": "When a famous stock loses half its value, buying it can look easy, because great companies come back. Netflix's own record mostly backs that up: it has fallen by half five times since 2002 and climbed back to its old high every time. What the record does not back is buying the moment the price first looks like half off. In all five falls the stock kept dropping after that point, and in three of them it lost more than half of what was left. Netflix now sits about 53% below its June 2025 record hi",
+   "link": "https://www.trefis.com/stock/nflx/articles/640788/netflix-stock-at-half-off-was-never-the-bottom/2026-12-31?.tsrc=rss",
+   "time": "2026-12-31T19:10:02+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:ec6eab18-3fbd-4d45-8678-74a21b3d13f8",
    "source": "Yahoo Finance",
@@ -16,6 +61,23 @@
    ],
    "tags": [
     "risk"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:26c3dc8c-3d13-38da-bf41-edae9ea46851",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.",
+   "summary": "Even another extraordinary year of earnings growth would leave the software company's stock looking expensive at today's price.",
+   "link": "https://www.fool.com/investing/2026/12/31/palantir-stock-just-hit-a-record-high-here-s-the-big-software-stock-i-think-has-an-easier-2027-ahead/?.tsrc=rss",
+   "time": "2026-12-31T19:07:01+00:00",
+   "touches": [
+    "PLTR"
+   ],
+   "tags": [
+    "earnings"
    ],
    "new": true
   },
@@ -920,8 +982,7 @@
    "link": "https://finance.yahoo.com/markets/article/anthropic-stock-is-off-to-the-best-start-of-any-giant-us-ipo-since-1999-150812910.html?.tsrc=rss",
    "time": "2026-12-31T15:08:12+00:00",
    "touches": [
-    "META",
-    "SPCX"
+    "META"
    ],
    "tags": [],
    "new": true
@@ -1314,21 +1375,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:72cdf14d-da35-36a5-b673-de9be30a9e5f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "NIL Club Brought Subway, Meta and Amazon to College Athletes in 2026 and Added New Ways to Earn",
-   "summary": "NIL Club, the name, image and likeness app developed by Atlanta-based YOKE, ran national campaigns for Subway, Meta and Amazon in 2026. It also gave college athletes new ways to earn without an agent and added partners that help with mental health and money. The work was built around the athletes who make up most college rosters but get no share of school revenue-sharing payments.",
-   "link": "https://finance.yahoo.com/small-business/articles/nil-club-brought-subway-meta-134300711.html?.tsrc=rss",
-   "time": "2026-12-31T13:43:00+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2518,23 +2564,6 @@
    "new": true
   },
   {
-   "id": "rss:86532eae-3ab0-3605-91c8-df026ea13104",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "Palantir CEO Alex Karp Warns the AI Boom Could Spark a Backlash if Only Billionaires Get Rich. What It Means for PLTR Stock.",
-   "summary": "Karp wants AI wealth shared more widely, and with PLTR near its high, I'd buy in small amounts rather than all at once.",
-   "link": "https://www.barchart.com/story/news/9483118/palantir-ceo-alex-karp-warns-the-ai-boom-could-spark-a-backlash-if-only-billionaires-get-rich-what-it-means-for-pltr-stock?.tsrc=rss",
-   "time": "2026-12-30T18:29:03+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:fc40a1eb-79ff-3567-ab27-b8681edf979f",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2614,21 +2643,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:bd4c6c95-1a43-3d1b-b5ea-372d7fbabedd",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Eaton Has a $20 Billion Backlog and Its Worst Quarter in a Decade",
-   "summary": "Record sales, a raised outlook and orders stacking up faster than ever, yet Eaton's stock keeps sliding. One political shock and a crowded AI trade are testing whether the backlog can protect a premium valuation.",
-   "link": "https://247wallst.com/investing/2026/12/30/eaton-has-a-20-billion-backlog-and-its-worst-quarter-in-a-decade/?.tsrc=rss",
-   "time": "2026-12-30T18:02:07+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
    "new": true
   },
   {
