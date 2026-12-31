@@ -1,20 +1,70 @@
 {
- "checked": "2026-12-31T16:12:56.731040+00:00",
+ "checked": "2026-12-31T16:28:06.621761+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:db03e655-e25c-3c61-bfb2-055ea88d4ef0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Beyond SpaceX. This Space Stock Is Building a Space Empire of Its Own.",
+   "summary": "Rocket Lab's latest acquisition makes it a much more formidable player in the rapidly growing space economy.",
+   "link": "https://www.fool.com/investing/2026/12/31/beyond-spacex-this-space-stock-is-building-a-space-empire-of-its-own/?.tsrc=rss",
+   "time": "2026-12-31T16:21:02+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:fe79be28-3972-3584-baa3-9da108761d27",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "OpenAI Is Getting Its Own Chips. CoreWeave Holds Up to $22.4 Billion of Its Contracts",
+   "summary": "Key TakeawaysBroadcom is lending OpenAI’s new landlord up to $15. 7 billion to buy Jalapeño, the chip Broadcom custom-designed with OpenAI, The Information reported.",
+   "link": "https://www.tikr.com/blog/openai-is-getting-its-own-chips-coreweave-holds-up-to-22-4-billion-of-its-contracts?ref=yahoofinance&tlnk=yf-261231-prqg257c&.tsrc=rss",
+   "time": "2026-12-31T16:12:30+00:00",
+   "touches": [
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d6ee43c7-b41f-396c-9b7a-39d784980743",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX (SPCX) Stock Looks Fully Valued After Its 9% Rise",
+   "summary": "Space Exploration Technologies has climbed 9.5% over the past month, helped by a stream of AI heavy headlines, which puts fresh focus on whether the current share price lines up with what its balance sheet actually supports. With the stock last closing at US$151.0, the immediate question for you as an investor is how that market value stacks up against the company’s book value and the broader industry average. A 9.5% gain over the past 30 days puts recent optimism front and center, and...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-stock-looks-fully-160729611.html?.tsrc=rss",
+   "time": "2026-12-31T16:07:29+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:2e890386-3e21-372d-bf4e-2ceb65befadf",
    "source": "Yahoo Finance",
    "kind": "headline",
    "ticker": "SPCX",
    "title": "Rocket Lab Is Down 25% in 2026 as Investors Wait for Its First Neutron Launch. What Will It Take to Get RKLB Stock Back to $65?",
-   "summary": "A record operating year hasn't been enough to lift Rocket Lab (NASDAQ:RKLB). The market is still waiting on the company's Neutron rocket. Rocket Lab stock is down 25% in 2026 to $52.32 during the morning session. The shares are off 2% from the prior close, a small slide that adds to the annual loss. At […]",
+   "summary": "Rocket Lab posted record revenue and a $3.57 billion backlog, yet its shares keep sliding. One unflown rocket, a CEO who admits his past dates were wrong, and a costly acquisition now decide whether investors get their money back.",
    "link": "https://247wallst.com/investing/2026/12/31/rocket-lab-is-down-25-in-2026-as-investors-wait-for-its-first-neutron-launch-what-will-it-take-to-get-rklb-stock-back-to-65/?.tsrc=rss",
    "time": "2026-12-31T16:02:12+00:00",
    "touches": [
     "SPCX"
    ],
-   "tags": [],
+   "tags": [
+    "deal",
+    "people"
+   ],
    "new": true
   },
   {
@@ -166,6 +216,23 @@
    "new": true
   },
   {
+   "id": "rss:0baad28a-fb4b-3c2f-bce7-7ca924bdad6c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Chip Stocks Trade as if Earnings Will “Actually Go Negative,” per Cameron Dawson. Nvidia’s Estimates Say They’ll More Than Double",
+   "summary": "Key TakeawaysOn CNBC’s Closing Bell, NewEdge Wealth’s Cameron Dawson said the semiconductor index’s 13x multiple only makes sense if chip earnings fall, while consensus has them doubling by 2028. Nvidia trades at 9.",
+   "link": "https://www.tikr.com/blog/chip-stocks-trade-as-if-earnings-will-actually-go-negative-per-cameron-dawson-nvidias-estimates-say-theyll-more-than-double?ref=yahoofinance&tlnk=yf-261231-7hj9v247&.tsrc=rss",
+   "time": "2026-12-31T15:36:49+00:00",
+   "touches": [
+    "AMD"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:b5ebbb4d-4242-3ae0-9f87-06c912dda99f",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -308,8 +375,7 @@
    "link": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/?.tsrc=rss",
    "time": "2026-12-31T15:02:57+00:00",
    "touches": [
-    "QQQ",
-    "SPY"
+    "QQQ"
    ],
    "tags": [],
    "new": true
@@ -733,13 +799,12 @@
    "id": "rss:e7653b49-d892-33ba-873b-a2add555bccf",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "CRWD",
+   "ticker": "PLTR",
    "title": "Dan Ives Sees Up to 51% Upside in Microsoft From Here",
    "summary": "Microsoft is the only one of Dan Ives's five favorite tech stocks sitting in the red this year, and he says investors are missing what most Azure customers haven't even started. Does the math behind his bold range hold up?",
    "link": "https://247wallst.com/investing/2026/12/31/dan-ives-sees-up-to-51-upside-in-microsoft-from-here/?.tsrc=rss",
    "time": "2026-12-31T13:52:27+00:00",
    "touches": [
-    "CRWD",
     "PLTR"
    ],
    "tags": [],
@@ -1232,21 +1297,6 @@
    "new": true
   },
   {
-   "id": "rss:56fc1891-47ba-3610-a953-47d04258f158",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Qualcomm Fell 13% in 3 Months: Two Wall Street Analysts Expect Roughly 80% Gains From Here",
-   "summary": "Qualcomm's phone business is shrinking fast, yet two analysts see a data center and auto pivot that could change everything. Their bet hinges on a single quarter that will test whether the story holds up.",
-   "link": "https://247wallst.com/investing/2026/12/31/qualcomm-fell-13-in-3-months-two-wall-street-analysts-expect-roughly-80-gains-from-here/?.tsrc=rss",
-   "time": "2026-12-31T12:07:44+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:0fffb551-2634-3aec-9c81-7c1ff2b14a64",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1402,21 +1452,6 @@
    "new": true
   },
   {
-   "id": "rss:2aad317f-713e-3269-af8c-6d8ed81c3de5",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Elon Musk Fires Back at Anthropic Report With Stunning 130 Trillion Claim",
-   "summary": "Elon Musk Calls 130 Trillion Token Defense Enough to Dismiss Grok Firestorm",
-   "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-fires-back-anthropic-110947741.html?.tsrc=rss",
-   "time": "2026-12-31T11:09:47+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:a79881ba-5b0b-39d0-9b60-b1a5b3e566b2",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1495,23 +1530,6 @@
     "META"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:10a526c7-9d75-44e8-8f82-5f2817b84733",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
-   "summary": "From Jensen Huang's ouster to the S&P 500 rocketing to 9000, we have reasons to believe 2027 is going to be a wild year.",
-   "link": "https://finance.yahoo.com/technology/article/6-predictions-for-2027-volatility-fed-woes-openai-booming-and-more-110000659.html?.tsrc=rss",
-   "time": "2026-12-31T11:00:00+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "macro"
-   ],
    "new": true
   },
   {
@@ -1886,21 +1904,6 @@
    "new": true
   },
   {
-   "id": "rss:5d8c46dd-8291-3ac1-ab2d-28e8d72416fe",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers",
-   "summary": "OpenAI hardware chief Richard Ho told Semafor that AI-driven optimization could eventually push the company to build its own chip fabrication plants.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/open-ai-reportedly-weighs-full-vertical-integration-as-ai-reshapes-silicon-and-data-centers/cNdzLKLRaXT?.tsrc=rss",
-   "time": "2026-12-30T23:09:28+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:7fdab36b-0516-394b-9adb-c01c000a86d6",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2009,6 +2012,21 @@
    "tags": [
     "analyst"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:e417d295-af99-3f36-9f96-504360df1ee1",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CRWD",
+   "title": "CrowdStrike Already Guards 127 Wyoming Agencies. Attacks Are Lifting the Stock",
+   "summary": "Shares rose 6.47% as a state emergency and a Google code theft kept cybersecurity demand in focus.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-already-guards-127-wyoming-221411105.html?.tsrc=rss",
+   "time": "2026-12-30T22:14:11+00:00",
+   "touches": [
+    "CRWD"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -2261,23 +2279,6 @@
    "new": true
   },
   {
-   "id": "rss:bc1c33a3-19e7-3598-86f3-1c00144c15d1",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PLTR",
-   "title": "5 Mega-Cap Stocks Hedge Funds Are Piling Into Ahead of 2027",
-   "summary": "Some of the biggest financial institutions believe that despite concerns relating to stock valuations and interest rates, as well as whether expenditure on AI will continue to be robust, there are further favorable conditions which may underpin further positive stock market performance in 2027. Strong company results, further investment in technology and favorable business prospects […]",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/5-mega-cap-stocks-hedge-202533337.html?.tsrc=rss",
-   "time": "2026-12-30T20:25:33+00:00",
-   "touches": [
-    "PLTR"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:c206773f-4c48-31b6-9263-e076c8101741",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2420,6 +2421,21 @@
    "tags": [
     "analyst"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:d12208ca-7ab1-3f32-bc12-6769e41e4789",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PLTR",
+   "title": "Bill Ackman Warns of Growing AI Cybersecurity Threat",
+   "summary": "The billionaire investor wants security executives to work together against increasingly sophisticated cyberattacks.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/bill-ackman-warns-growing-ai-180240705.html?.tsrc=rss",
+   "time": "2026-12-30T18:02:40+00:00",
+   "touches": [
+    "PLTR"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -2581,6 +2597,21 @@
    "tags": [
     "capital"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:15eaa65a-1bab-3ddb-8b39-bbbb8ffb4e32",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "The Saudi Prince Who Got Rich on Citi Is Selling Citi Stock",
+   "summary": "Years ago, Prince Alwaleed's company was said to never sell its Citigroup shares. Now Kingdom Holding has quietly unloaded part of the position just as Citi wins a Saudi license, and the timing raises a question investors should weigh before January 14.",
+   "link": "https://247wallst.com/investing/2026/12/30/the-saudi-prince-who-got-rich-on-citi-is-selling-citi-stock/?.tsrc=rss",
+   "time": "2026-12-30T15:42:41+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -3683,21 +3714,6 @@
    "tags": [
     "deal"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:f1dc272f-4898-38c3-b21d-4219bd9d870d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "DDOG",
-   "title": "ServiceNow Lost Half Its Value, Not Its Customers",
-   "summary": "ServiceNow is the kind of stock people own for its steady subscriptions. Big companies pay for its software by the seat, and its renewal rate was 98% in the quarter that ended in September. The risk worth watching is that those companies could pay differently once AI does more of their work. Sales are still growing about as fast as a year earlier, yet the stock has lost about half its value over the past year.",
-   "link": "https://www.trefis.com/stock/now/articles/638405/servicenow-lost-half-its-value-not-its-customers/2026-12-24?.tsrc=rss",
-   "time": "2026-12-24T16:15:06+00:00",
-   "touches": [
-    "DDOG"
-   ],
-   "tags": [],
    "new": true
   }
  ],

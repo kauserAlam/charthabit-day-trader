@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-31T16:08:41Z",
+  "created_at": "2026-12-31T16:24:11Z",
   "mode": "orb",
-  "as_of": "2026-12-31 11:08 ET",
+  "as_of": "2026-12-31 11:24 ET",
   "universe": 5895,
-  "scanned": 1399,
+  "scanned": 1315,
   "failed": 0,
-  "unconfirmed": 485,
+  "unconfirmed": 439,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -79,6 +79,32 @@
       "bar_index": 3,
       "or_high": 263.95,
       "or_low": 262.86,
+      "pct_over": 0.04
+    },
+    {
+      "symbol": "CME",
+      "setups": [
+        "orb"
+      ],
+      "price": 325.34,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 325.28,
+      "or_low": 323.69,
+      "pct_over": 0.02
+    },
+    {
+      "symbol": "CNC",
+      "setups": [
+        "orb"
+      ],
+      "price": 65.0,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 64.98,
+      "or_low": 64.09,
       "pct_over": 0.04
     },
     {
@@ -693,6 +719,19 @@
       "pct_over": 0.07
     },
     {
+      "symbol": "PAAS",
+      "setups": [
+        "orb"
+      ],
+      "price": 33.47,
+      "at": "10:20 AM",
+      "bar_start": "10:15",
+      "bar_index": 9,
+      "or_high": 33.46,
+      "or_low": 32.74,
+      "pct_over": 0.04
+    },
+    {
       "symbol": "TSEM",
       "setups": [
         "orb"
@@ -730,6 +769,19 @@
       "or_high": 25.42,
       "or_low": 21.83,
       "pct_over": 1.32
+    },
+    {
+      "symbol": "EQH",
+      "setups": [
+        "orb"
+      ],
+      "price": 50.05,
+      "at": "11:20 AM",
+      "bar_start": "11:15",
+      "bar_index": 21,
+      "or_high": 50.01,
+      "or_low": 49.47,
+      "pct_over": 0.07
     }
   ]
 }
