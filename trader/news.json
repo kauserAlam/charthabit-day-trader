@@ -1,7 +1,118 @@
 {
- "checked": "2026-12-31T14:15:03.858348+00:00",
+ "checked": "2026-12-31T14:31:00.862346+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:f61208d3-b194-3b96-acdb-3e75fbfe1046",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher.",
+   "summary": "The chipmaker's stock is cheap compared to its historical valuation levels, yet its growth outlook is strong.",
+   "link": "https://www.fool.com/investing/2026/12/31/wall-street-thinks-nvidia-will-hit-usd233-in-2027-i-think-it-will-go-far-higher/?.tsrc=rss",
+   "time": "2026-12-31T14:20:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:b630f5f9-b2a3-3535-b867-297a62e9d15c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Starlink, Explained: The Engine Behind SpaceX Stock",
+   "summary": "Starlink is a key part of the bullish scenario for Space Exploration Technologies stock over the near, medium, and long term.",
+   "link": "https://www.fool.com/investing/2026/12/31/starlink-explained-the-engine-behind-spacex-stock/?.tsrc=rss",
+   "time": "2026-12-31T14:20:02+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:96f72ca6-0785-3bbd-9786-0966c9bc434c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "‘I Cut Them Off,’ Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here’s What It Means for a 62-Year-Old With $150,000 in Anthropic",
+   "summary": "Elon Musk says he pulled the plug on Anthropic, not the other way around, yet the newly listed stock keeps climbing. For a retiree with a big stake, one headline could test how much risk a nest egg can absorb.",
+   "link": "https://247wallst.com/investing/2026/12/31/i-cut-them-off-says-elon-musk-anthropic-stock-is-up-43-in-a-month-heres-what-it-means-for-a-62-year-old-with-150000-in-anthropic/?.tsrc=rss",
+   "time": "2026-12-31T14:11:46+00:00",
+   "touches": [
+    "SPCX",
+    "TSLA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:544560f3-530a-316f-881b-dac196f107c8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Dell Is Down 40% From Its September High. What Will It Take to Get Back to $590?",
+   "summary": "Key TakeawaysDell is down 40% from its Sept. 18 high in an AI-hardware selloff that also hit Nvidia and Super Micro, even after it raised its fiscal 2027 revenue guide to $202 billion.",
+   "link": "https://www.tikr.com/blog/dell-is-down-40-from-its-september-high-what-will-it-take-to-get-back-to-590?ref=yahoofinance&tlnk=yf-261231-qx3mjmqw&.tsrc=rss",
+   "time": "2026-12-31T14:09:41+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:1612daf8-d2e6-3b00-809e-22dcb7410d43",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Musk’s Data Centers “Use Less Water Than 3 In-N-Outs,” per SemiAnalysis’s Dylan Patel. That Eases SpaceX’s Local Fights",
+   "summary": "Key TakeawaysDylan Patel of SemiAnalysis says all of Elon Musk’s data centers use less water than three In-N-Out restaurants, if you count the cows that supply the restaurants. That helps SpaceX answer the water objection as opposition grows, and low-water cooling gear is part of what one cooling-equipment seller sells.",
+   "link": "https://www.tikr.com/blog/musks-data-centers-use-less-water-than-3-in-n-outs-per-semianalysiss-dylan-patel-that-eases-spacexs-local-fights?ref=yahoofinance&tlnk=yf-261231-vr5xvfpr&.tsrc=rss",
+   "time": "2026-12-31T14:07:34+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:faa66012-91b6-37a5-b529-ffe3fb249297",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Amazon Is Sitting on a $297 Billion Anthropic Jackpot",
+   "summary": "Amazon's Anthropic stake is about to flow into reported profit, yet not a dollar of it can be spent. Why the gap between paper gains and locked-up cash matters more than investors think as fourth-quarter earnings approach.",
+   "link": "https://247wallst.com/investing/2026/12/31/amazon-is-sitting-on-a-297-billion-anthropic-jackpot/?.tsrc=rss",
+   "time": "2026-12-31T14:07:26+00:00",
+   "touches": [
+    "AMZN"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:7bcd25bd-a7f4-34cb-81e7-479bfaae289a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "‘AMD Venice Will Blow the Rest of the Market Out of the Water,’ Says SemiAnalysis’ Sagar Kumathe. AMD Is Up 118% This Year as AI Agents Lift CPU Demand",
+   "summary": "AI agents are quietly driving a boom in a part of the chip market most investors overlooked. One analyst says a single AMD server processor will leave rivals behind, but tight supply and a stock that has surged could complicate the story.",
+   "link": "https://247wallst.com/investing/2026/12/31/amd-venice-will-blow-the-rest-of-the-market-out-of-the-water-says-semianalysis-sagar-kumathe-amd-is-up-118-this-year-as-ai-agents-lift-cpu-demand/?.tsrc=rss",
+   "time": "2026-12-31T14:05:46+00:00",
+   "touches": [
+    "AMD",
+    "AMZN",
+    "MSFT",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:0312ae18-bdae-309f-9a0a-f41ad8b95542",
    "source": "Yahoo Finance",
@@ -102,6 +213,24 @@
    "new": true
   },
   {
+   "id": "rss:c1026eab-5aa5-3de3-b53e-de3536b35063",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Broadcom Is Only Up 13% in 2026, but Its Adjusted Earnings Grew 72%. Time to Buy?",
+   "summary": "Key TakeawaysBroadcom stock is up 13% in 2026, well behind Micron and AMD, even though its fiscal 2026 revenue rose 67% to $106. 5 billion and its adjusted EPS rose 72%.",
+   "link": "https://www.tikr.com/blog/broadcom-is-only-up-13-in-2026-but-its-adjusted-earnings-grew-72-time-to-buy?ref=yahoofinance&tlnk=yf-261231-mhm5cx4x&.tsrc=rss",
+   "time": "2026-12-31T13:51:11+00:00",
+   "touches": [
+    "AMD",
+    "AVGO"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
    "id": "rss:8efa0f21-9172-31bc-92f9-92a903bb2f5e",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -175,6 +304,22 @@
    "time": "2026-12-31T13:38:54+00:00",
    "touches": [
     "AAPL"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:6978101f-8759-39a5-bf28-5a58ced9fa9a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMZN",
+   "title": "Amazon Is Raising the Rent on Nvidia’s B200 Again. The GPU Glut Isn’t Here Yet",
+   "summary": "Key TakeawaysAmazon is raising the price to reserve an Nvidia B200 on AWS by 10% to $15. 63 an hour from Jan.",
+   "link": "https://www.tikr.com/blog/amazon-is-raising-the-rent-on-nvidias-b200-again-the-gpu-glut-isnt-here-yet?ref=yahoofinance&tlnk=yf-261231-754g2p37&.tsrc=rss",
+   "time": "2026-12-31T13:38:17+00:00",
+   "touches": [
+    "AMZN",
+    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -995,22 +1140,6 @@
    "new": true
   },
   {
-   "id": "rss:77f49214-fa8a-37a4-bb00-be02f4919879",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "SuperQ Quantum Computing (CSE: QBTQ) to Showcase Advancements at CES 2027 Foundry",
-   "summary": "Calgary, Alberta — December 31, 2026 — Leads & Copy — SuperQ Quantum Computing Inc. (CSE: QBTQ.CN) (OTCQB: QBTQF) (FSE: 25X), a developer of hybrid quantum-classical computing and cybersecurity technologies, will be showcased at the Consumer Electronics Show (CES) Foundry in Las Vegas, Nevada...",
-   "link": "https://canadianmarkets.news/superq-quantum-computing-cse-qbtq-to-showcase-advancements-at-ces-2027-foundry/?.tsrc=rss",
-   "time": "2026-12-31T12:01:57+00:00",
-   "touches": [
-    "AMZN",
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:7a444507-2526-3fb2-b676-c9866c1aeea5",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1022,52 +1151,6 @@
    "touches": [
     "AAPL",
     "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:c8485c0e-0c0a-376d-9c81-86b02b405b1e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "Is Whole Foods open on New Year's Day 2027?",
-   "summary": "The Amazon-owned grocery chain is adjusting its store hours for the New Year’s Eve and New Year’s Day holidays.",
-   "link": "https://www.thestreet.com/retail/is-whole-foods-open-on-new-years-day-2027?.tsrc=rss",
-   "time": "2026-12-31T12:00:00+00:00",
-   "touches": [
-    "AMZN"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:37f2a71c-30ca-3091-8ee2-ca76fa0643d8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMZN",
-   "title": "SuperQ Quantum to Be Featured at CES 2027 Foundry; Unveiling Next-Generation Hardware, Software and Commercial Partnerships",
-   "summary": "Calgary, Alberta--(Newsfile Corp. - December 31, 2026) - SuperQ Quantum Computing Inc. (CSE: QBTQ) (OTCQB: QBTQF) (FSE: 25X) (\"SuperQ Quantum\", \"SuperQ\", or the \"Company\"), a builder of hybrid quantum-classical computing and cybersecurity technologies, is pleased to announce that it will be featured at the Consumer Electronics Show (CES) Foundry in Las Vegas, Nevada, taking place January 6-9, 2027. Located at the Fontainebleau, the CES Foundry serves as the dedicated hub where leading artificial",
-   "link": "https://finance.yahoo.com/technology/ai/articles/superq-quantum-featured-ces-2027-120000392.html?.tsrc=rss",
-   "time": "2026-12-31T12:00:00+00:00",
-   "touches": [
-    "AMZN",
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:a6f31fff-8a93-322a-8c6b-4085015005a2",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Michael Burry Says the AI Bubble “Has Been Busted.” Gavin Baker Says Nvidia Is Cheap on Any Metric. Who’s Right?",
-   "summary": "Key TakeawaysMichael Burry says the AI bubble has burst and sees AI capital spending peaking within a year, while Gavin Baker says Nvidia (NVDA:NASDAQ) valued like dot-com Cisco would be worth $25 trillion to $30 trillion. At 9.",
-   "link": "https://www.tikr.com/blog/michael-burry-vs-gavin-baker-nvidia-stock?ref=yahoofinance&tlnk=yf-261231-h27v5jh6&.tsrc=rss",
-   "time": "2026-12-31T11:56:50+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -1100,21 +1183,6 @@
    "time": "2026-12-31T11:50:27+00:00",
    "touches": [
     "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:91a906a7-c8f6-3274-865f-18ed1aa58fe6",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Prediction: Nvidia Stock Will Be Worth This Much by Year-End 2027",
-   "summary": "Congressional scrutiny of Jensen Huang could matter more than the company's blowout growth.",
-   "link": "https://www.fool.com/investing/2026/12/31/prediction-nvidia-stock-will-be-worth-this-much-by-year-end-2027/?.tsrc=rss",
-   "time": "2026-12-31T11:50:01+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -1806,38 +1874,6 @@
    "new": true
   },
   {
-   "id": "rss:56b8ff37-e3c1-323e-9ddc-7024f5de3e7d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
-   "summary": "Both stocks have similar upside potential, according to analysts, but one company may face more challenges in 2027.",
-   "link": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/?.tsrc=rss",
-   "time": "2026-12-31T02:33:02+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:74593e9f-9246-3f61-bb05-84eccf4ebf31",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Why Did Trade.xyz Take Off in 2026? One Founder Says Crypto Users Prefer Stocks",
-   "summary": "Superluminal founder Doug Colkitt says one reason Trade.xyz took off is that crypto people don’t want to own crypto anymore. Holler CEO Nick O’Neill points to demand from traders outside the US. From Unchained, the no-hype resource for all things crypto.",
-   "link": "https://unchainedcrypto.com/why-did-trade-xyz-take-off-in-2026-one-founder-says-crypto-users-prefer-stocks/?.tsrc=rss",
-   "time": "2026-12-31T02:15:00+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:ee6e995a-71fd-3421-9cfc-ab755bece4bd",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1865,21 +1901,6 @@
     "AMD",
     "META",
     "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:4dde9b32-3b6e-3a27-b889-37b8895740f5",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Starlink Is “Sucking Up All the Oxygen,” but Carriers Need a Hedge, per Steve Grasso. Time to Buy AST SpaceMobile?",
-   "summary": "Key TakeawaysAST SpaceMobile (ASTS) closed at $25. 19 on December 30, down 65.",
-   "link": "https://www.tikr.com/blog/starlink-is-sucking-up-all-the-oxygen-but-carriers-need-a-hedge-per-steve-grasso-time-to-buy-ast-spacemobile?ref=yahoofinance&tlnk=yf-261231-99fmg7h6&.tsrc=rss",
-   "time": "2026-12-31T01:37:58+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -1989,8 +2010,7 @@
    "link": "https://www.tikr.com/blog/aggressive-hold-ai-labs-liable-for-the-rules-they-are-already-breaking-demands-bill-gurley-anthropic-is-first-up?ref=yahoofinance&tlnk=yf-261230-fpcxx9gx&.tsrc=rss",
    "time": "2026-12-31T00:31:46+00:00",
    "touches": [
-    "META",
-    "MSFT"
+    "META"
    ],
    "tags": [],
    "new": true
@@ -2136,24 +2156,6 @@
     "TSLA"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:8e05ea78-997d-3adc-bf0b-22791073011b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "TSLA",
-   "title": "What Tesla (TSLA)'s Door Handle Safety Probe Means For Shareholders",
-   "summary": "U.S. regulators have expanded a National Highway Traffic Safety Administration engineering analysis into Tesla’s electronic door handles to about 3.7 million vehicles, covering all five core models where a 12 volt battery failure may leave exterior handles inoperative and occupants potentially unable to exit quickly. The widened probe introduces a possible recall scenario that could pressure Tesla’s warranty costs, require redesign work on future models and influence consumer perceptions of...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-door-handle-safety-231216363.html?.tsrc=rss",
-   "time": "2026-12-30T23:12:16+00:00",
-   "touches": [
-    "TSLA"
-   ],
-   "tags": [
-    "legal",
-    "risk"
-   ],
    "new": true
   },
   {
@@ -2410,21 +2412,6 @@
    "new": true
   },
   {
-   "id": "rss:46e5cc05-a2c7-3d8b-aac2-6b5e500c0498",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "A “Shortage of DSP Chips” Is Credo’s Opening Against Marvell’s Estimated 60% to 70% Share",
-   "summary": "Key TakeawaysCredo Technology (CRDO) has an opening as shortages squeeze a high-end optical DSP market where Marvell Technology (MRVL) holds an estimated 60% to 70% share. Broadcom (AVGO) accounts for another 20% to 30% of the market, while Applied Optoelectronics (AAOI) has qualified two 1.",
-   "link": "https://www.tikr.com/blog/a-shortage-of-dsp-chips-is-credos-opening-against-marvells-estimated-60-to-70-share?ref=yahoofinance&tlnk=yf-261230-w9c656fg&.tsrc=rss",
-   "time": "2026-12-30T21:36:38+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:5f533ee9-7677-3e5a-bc6d-927f0df467a5",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2499,21 +2486,6 @@
    "time": "2026-12-30T20:58:56+00:00",
    "touches": [
     "PANW"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:6efbf7f3-4412-3039-b2d4-27c7f3009121",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
-   "summary": "Broadcom is a top AI stock pick for 2027.",
-   "link": "https://www.fool.com/investing/2026/12/30/not-nvidia-not-amd-this-is-the-ai-computing-stock-i-m-eyeing-in-2027/?.tsrc=rss",
-   "time": "2026-12-30T20:50:02+00:00",
-   "touches": [
-    "AMD"
    ],
    "tags": [],
    "new": true
@@ -2614,21 +2586,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:73454e5b-337c-316d-b3c6-1cb015e47341",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Nvidia’s AI Chip Dominance Faces a 2027 Inference Test",
-   "summary": "Nvidia's revenue keeps climbing, yet its biggest customers are quietly building chips of their own. As AI shifts from training models to running them, which of four chipmakers stands to gain, and who should worry?",
-   "link": "https://247wallst.com/investing/2026/12/30/nvidias-ai-chip-dominance-faces-a-2027-inference-test/?.tsrc=rss",
-   "time": "2026-12-30T20:15:32+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [],
    "new": true
   },
   {
