@@ -1,7 +1,40 @@
 {
- "checked": "2026-12-31T17:39:44.599137+00:00",
+ "checked": "2026-12-31T17:52:19.335793+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:8b9e3190-c58e-3586-9881-54a732a3830c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "A Year in Interviews: 6 Industry Leaders Who Helped Explain Private Markets in 2026",
+   "summary": "Private markets faced significant changes in 2026, as investors navigated growing private credit concerns, AI-driven opportunities, shifting venture capital valuations and rising corporate distress. Throughout the year, Benzinga spoke with executives, investors and industry experts about the trends reshaping the...",
+   "link": "https://www.benzinga.com/markets/private-markets/26/12/64536962/a-year-in-interviews-6-industry-leaders-who-helped-explain-private-markets-in-2026?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "time": "2026-12-31T17:39:54+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:956cea25-9712-31ce-b529-23ee1e8eaba8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
+   "summary": "The Fed's latest minutes quietly put a new worry on the downside list, and it points straight at the biggest customers in the AI trade. Nvidia's results still look strong, so what exactly is the market pricing in?",
+   "link": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/?.tsrc=rss",
+   "time": "2026-12-31T17:32:07+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [
+    "earnings",
+    "macro"
+   ],
+   "new": true
+  },
   {
    "id": "rss:1af78ec0-8b5d-3c5e-9751-2f2e70c69f1c",
    "source": "Yahoo Finance",
@@ -791,23 +824,6 @@
     "SPCX"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:e450d00c-2224-3aaf-9404-cf65c6912408",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "EXCLUSIVE: Elon Musk’s Orbital AI Data Center Timeline Is Too Ambitious, Says Lonestar CEO",
-   "summary": "In February, Elon Musk predicted that space would become the cheapest place to run artificial intelligence within three years. The CEO of a company preparing to launch a data center aboard a SpaceX (NASDAQ:SPCX) rocket thinks Musk will need longer....",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64526893/musk-orbital-ai-lonestar-ceo?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-   "time": "2026-12-31T14:18:23+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "people"
-   ],
    "new": true
   },
   {
@@ -2596,24 +2612,6 @@
     "NET"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:89ff35cf-47c1-3853-b40b-825e10e32e4f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build",
-   "summary": "Cybersecurity stocks were among the top gainers on Wednesday after Alphabet disclosed a breach involving its Gemini AI models a day ago.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-market-santa-rally-hopes-struggle-ahead-of-fed-minutes-bitcoin-tracks-first-gain-in-5-sessions-oil-falls-on-high-inventory-build/cNdzd70RaQA?.tsrc=rss",
-   "time": "2026-12-30T16:08:08+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [
-    "risk",
-    "macro"
-   ],
    "new": true
   },
   {
