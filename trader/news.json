@@ -1,7 +1,37 @@
 {
- "checked": "2026-12-31T17:05:43.715134+00:00",
+ "checked": "2026-12-31T17:21:08.830220+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:208d85df-3592-3942-977f-3d507c2e3fb6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "QQQ",
+   "title": "Exchange-Traded Funds Drop as US Equities Fall After Midday",
+   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-drop-us-170159430.html?.tsrc=rss",
+   "time": "2026-12-31T17:01:59+00:00",
+   "touches": [
+    "QQQ"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5f392c8a-bcc6-30ec-81ef-5fcc754d4421",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX Has Been Paying Its Rival Anthropic to Help Run Grok Bot",
+   "summary": "Anthropic is SpaceX's biggest customer, Grok's direct rival, and now a paid supplier behind its flagship assistant. When one company sits on both sides of the ledger, who really holds the leverage?",
+   "link": "https://247wallst.com/investing/2026/12/31/spacex-has-been-paying-its-rival-anthropic-to-help-run-grok-bot/?.tsrc=rss",
+   "time": "2026-12-31T16:57:58+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:a10e706d-c719-3818-861a-d790134948c8",
    "source": "Yahoo Finance",
@@ -30,6 +60,21 @@
    "time": "2026-12-31T16:37:42+00:00",
    "touches": [
     "QQQ"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:40fb673d-51ed-3097-bbea-e9388765ca7d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "JNJ",
+   "title": "Jim Cramer: J&J Has a “AAA Balance Sheet, Maybe the Only One.” That Makes a $5.5 Billion Talc Bill Affordable",
+   "summary": "Key TakeawaysJohnson & Johnson will pay at least $5. 5 billion to settle about 70,000 ovarian cancer claims over its talc products, starting with $3 billion in early 2027.",
+   "link": "https://www.tikr.com/blog/jim-cramer-jj-has-a-aaa-balance-sheet-maybe-the-only-one-that-makes-a-5-5-billion-talc-bill-affordable?ref=yahoofinance&tlnk=yf-261231-j276j3f2&.tsrc=rss",
+   "time": "2026-12-31T16:36:44+00:00",
+   "touches": [
+    "JNJ"
    ],
    "tags": [],
    "new": true
@@ -792,21 +837,6 @@
    "touches": [
     "QQQ",
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:1612daf8-d2e6-3b00-809e-22dcb7410d43",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Musk’s Data Centers “Use Less Water Than 3 In-N-Outs,” per SemiAnalysis’s Dylan Patel. That Eases SpaceX’s Local Fights",
-   "summary": "Key TakeawaysDylan Patel of SemiAnalysis says all of Elon Musk’s data centers use less water than three In-N-Out restaurants, if you count the cows that supply the restaurants. That helps SpaceX answer the water objection as opposition grows, and low-water cooling gear is part of what one cooling-equipment seller sells.",
-   "link": "https://www.tikr.com/blog/musks-data-centers-use-less-water-than-3-in-n-outs-per-semianalysiss-dylan-patel-that-eases-spacexs-local-fights?ref=yahoofinance&tlnk=yf-261231-vr5xvfpr&.tsrc=rss",
-   "time": "2026-12-31T14:07:34+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -3131,21 +3161,6 @@
    "new": true
   },
   {
-   "id": "rss:c7e14048-70dd-3da1-b30b-b44c2781f6d8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "JNJ",
-   "title": "J&J moves forward with $5.5 billion talc settlement",
-   "summary": "Johnson & Johnson said it will make an initial $3 billion payment early next year under a prior settlement over claims that its talc products can cause cancer.",
-   "link": "https://www.cbsnews.com/news/johnson-johnson-talc-settlement-ovarian-cancer-claims/?.tsrc=rss",
-   "time": "2026-12-29T21:23:01+00:00",
-   "touches": [
-    "JNJ"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:8cdf9fe2-d0a0-35fa-bf76-b483698ace34",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3190,21 +3205,6 @@
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:f8da607f-e021-373b-8e49-dbb9e3a4b816",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "Exchange-Traded Funds Lower as US Equities Fall After Midday",
-   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I",
-   "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-180840526.html?.tsrc=rss",
-   "time": "2026-12-29T18:08:40+00:00",
-   "touches": [
-    "QQQ"
-   ],
-   "tags": [],
    "new": true
   },
   {
