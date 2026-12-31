@@ -1,7 +1,22 @@
 {
- "checked": "2026-12-31T18:54:14.527129+00:00",
+ "checked": "2026-12-31T19:04:55.413185+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:da0d16cd-f9c6-3956-a933-4fc30fed35a0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Epoch AI Ranks SpaceX’s Colossus 2 No. 1, 45% Ahead of OpenAI’s Stargate. Musk Says the Count Is Too Low",
+   "summary": "Key TakeawaysEpoch AI estimates SpaceX’s Colossus 2 site at about 1. 475 million H100 equivalents, first in its data and about 45% ahead of OpenAI’s Stargate site in Abilene, Texas.",
+   "link": "https://www.tikr.com/blog/epoch-ai-ranks-spacexs-colossus-2-no-1-45-ahead-of-openais-stargate-musk-says-the-count-is-too-low?ref=yahoofinance&tlnk=yf-261231-f6hjx432&.tsrc=rss",
+   "time": "2026-12-31T18:45:34+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:4b1db23d-c536-38a4-aa55-1494fd71af9b",
    "source": "Yahoo Finance",
@@ -979,23 +994,6 @@
     "SPCX"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:362dcd60-7391-32e0-b107-2e5a66b49f25",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Musk Wants “300kW of Solar per Satellite” for Starmind, 1.4x the First Design. SpaceX’s Orbital AI Just Got Bigger",
-   "summary": "Key TakeawaysElon Musk said SpaceX will probably raise each Starmind satellite to about 300kW of solar, up from the 175kW of compute power in its first design. Bigger satellites mean far fewer of them per gigawatt, a real upgrade for SpaceX’s plan to put AI data centers in orbit.",
-   "link": "https://www.tikr.com/blog/musk-wants-300kw-of-solar-per-satellite-for-starmind-1-4x-the-first-design-spacexs-orbital-ai-just-got-bigger?ref=yahoofinance&tlnk=yf-261231-86jhhrfh&.tsrc=rss",
-   "time": "2026-12-31T14:37:54+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "analyst"
-   ],
    "new": true
   },
   {
