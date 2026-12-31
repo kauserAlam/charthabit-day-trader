@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "JNJ",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-31",
+  "status": "triggered",
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 257.77,
+  "level": 257.72,
+  "interval": "5m",
+  "opening_range": {
+    "high": 257.72,
+    "low": 256.9,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-31T15:10:05Z",
+  "reason": "the 9:55 bar closed above the range high"
+}
