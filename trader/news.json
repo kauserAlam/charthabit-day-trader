@@ -1,7 +1,22 @@
 {
- "checked": "2026-12-31T16:39:22.568300+00:00",
+ "checked": "2026-12-31T16:50:14.282612+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:5a466432-9815-3733-aa95-1332e61dffe7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "QQQ",
+   "title": "Can the S&P 500 (SPX) Hit 8,800 in 2027? Here’s Why Evercore Sees Growth Stocks and NVDA Leading",
+   "summary": "U.S. equities could gain momentum in 2027, led by a shift toward growth stocks, according to an Evercore note. The analyst sees potential upside of 18% for the S&P 500 (SPX), taking the index to 8,800. “The outlook for US equities in 2027 is set to accelerate, with potential upside of +18% to 8,800 on the S&P,” the note said. Nvidia (NVDA) also features prominently in the outlook, despite falling 26.7% year to date. Evercore calls the chipmaker a “pivotal stock” for 2027, pointing to “strong bul",
+   "link": "https://finance.yahoo.com/news/p-500-spx-hit-8-163742007.html?.tsrc=rss",
+   "time": "2026-12-31T16:37:42+00:00",
+   "touches": [
+    "QQQ"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:bfac48e2-130a-3b58-99ed-ec1b2f0f3566",
    "source": "Yahoo Finance",
@@ -13,6 +28,36 @@
    "time": "2026-12-31T16:35:02+00:00",
    "touches": [
     "PLTR"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2bd04a29-ad8e-33f0-813b-1a62c6a8f892",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Tesla Could Be Closer to Its Next Big Move Than Investors Realize",
+   "summary": "Tesla is heading toward a losing year, yet robotaxis, Megapacks and humanoid robots are starting to reshape the business. What would it take for investors to value the company very differently in 2027, and is the math even plausible?",
+   "link": "https://247wallst.com/investing/2026/12/31/tesla-could-be-closer-to-its-next-big-move-than-investors-realize/?.tsrc=rss",
+   "time": "2026-12-31T16:33:04+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:4b51be94-612a-3cee-94e1-811f87f96c3f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "JNJ",
+   "title": "Abbott Stock Turned $100,000 Into $87,000 In Five Years",
+   "summary": "Abbott Laboratories is the kind of stock people keep for decades and stop worrying about. Over 20 years that trust paid off, because $100,000 in Abbott grew to about $774,000. The same money in an S&P 500 fund, which holds the 500 largest US companies, grew to about $741,000. The last five years tell a different story, and they show that a good company can still be the wrong home for money you will live on soon.",
+   "link": "https://www.trefis.com/stock/abt/articles/640883/abbott-stock-every-100-000-held-since-2021-is-now-87-000/2026-12-31?.tsrc=rss",
+   "time": "2026-12-31T16:30:04+00:00",
+   "touches": [
+    "JNJ"
    ],
    "tags": [],
    "new": true
@@ -45,6 +90,22 @@
    "time": "2026-12-31T16:20:56+00:00",
    "touches": [
     "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d4170206-2730-3696-8b43-68df69db73bd",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CRWD",
+   "title": "Rubrik Stock Is Cheaper Than Palo Alto On Sales",
+   "summary": "When Washington tells everyone to replace old encryption faster, it's easy to assume every cybersecurity stock wins. It's just as easy to assume that a stock like Rubrik, up about 115% in 2026, must be the one priced for perfection. Set it next to Palo Alto Networks, though, and Rubrik is the cheaper of the two for the sales and growth you get. Its weak spot is cash. Rubrik still hands its staff more in stock each year than it brings in as free cash, and that is the number that will tell you whe",
+   "link": "https://www.trefis.com/stock/rbrk/articles/640822/rubrik-stock-is-cheaper-than-palo-alto-on-sales/2026-12-31?.tsrc=rss",
+   "time": "2026-12-31T16:20:05+00:00",
+   "touches": [
+    "CRWD",
+    "PANW"
    ],
    "tags": [],
    "new": true
@@ -920,21 +981,6 @@
    "time": "2026-12-31T13:43:00+00:00",
    "touches": [
     "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:163f2df9-048a-378b-8118-a84af6b8a7d2",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "If I Had $5,000 to Invest for 2027, Here's the \"Magnificent Seven\" Stock I'd Buy Instead of SpaceX",
-   "summary": "Alphabet (Google) might have a better chance of delivering positive returns for investors next year than SpaceX.",
-   "link": "https://www.fool.com/investing/2026/12/31/if-usd5-000-invest-2027-here-s-magnificent-seven-stock-buy-instead-spacex/?.tsrc=rss",
-   "time": "2026-12-31T13:39:02+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -1972,21 +2018,6 @@
    "new": true
   },
   {
-   "id": "rss:189b384b-5c65-358f-9b97-7afde78946e6",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CRWD",
-   "title": "Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain",
-   "summary": "On Dec. 30, 2026, renewed fears of rate hikes pushed major indexes lower on thin holiday trading.",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/?.tsrc=rss",
-   "time": "2026-12-30T22:35:28+00:00",
-   "touches": [
-    "CRWD"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:76650d38-de1a-310e-8180-682fea6e237a",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2139,24 +2170,6 @@
    ],
    "tags": [
     "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:6b8ed25c-6f06-305f-a173-d8e8681df4f7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "Why Cybersecurity Stocks Okta, CrowdStrike and Palo Alto Are Climbing Wednesday, and What Wall Street Sees Next",
-   "summary": "Even Google got hacked over Christmas, and cybersecurity stocks are rising in response. The company said Tuesday that an attacker had stolen code from two of its Gemini AI models. On Wednesday, British industrial supplier RS Group warned that a separate cyber incident would hurt its sales and profit. Okta (NASDAQ:OKTA), CrowdStrike (NASDAQ:CRWD) and Palo Alto Networks (NASDAQ:PANW) are among the stocks moving higher. Okta is up about 4% in premarket trading, while CrowdStrike and Palo Alto are e",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-cybersecurity-stocks-okta-crowdstrike-210418879.html?.tsrc=rss",
-   "time": "2026-12-30T21:04:18+00:00",
-   "touches": [
-    "CRWD",
-    "PANW"
-   ],
-   "tags": [
-    "risk"
    ],
    "new": true
   },
@@ -3239,21 +3252,6 @@
    "tags": [
     "people"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:cd7575fb-f1b9-3ddd-b26e-0c1d23733762",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "Cathie Wood’s Forgotten Fund Is Crushing the Nasdaq",
-   "summary": "While Cathie Wood's flagship fund sputters, a smaller genomics sibling has quietly outrun the market on the back of a few tiny AI-driven stocks. Its past, its valuation, and its biggest winners now tell a more complicated story.",
-   "link": "https://247wallst.com/investing/2026/12/29/cathie-woods-forgotten-fund-is-crushing-the-nasdaq/?.tsrc=rss",
-   "time": "2026-12-29T14:33:37+00:00",
-   "touches": [
-    "QQQ"
-   ],
-   "tags": [],
    "new": true
   },
   {
