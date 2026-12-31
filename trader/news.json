@@ -1,7 +1,40 @@
 {
- "checked": "2026-12-31T18:41:46.514164+00:00",
+ "checked": "2026-12-31T18:54:14.527129+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:4b1db23d-c536-38a4-aa55-1494fd71af9b",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Is SpaceX Stock a Buy for 2027?",
+   "summary": "The stock's value proposition could change quickly if the company meets its sales growth projections.",
+   "link": "https://www.fool.com/investing/2026/12/31/is-spacex-stock-a-buy-for-2027/?.tsrc=rss",
+   "time": "2026-12-31T18:42:01+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:d68e7a14-9f2b-389f-bc48-fe5b8b36fb65",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "House Democrat has 3 blunt words for SpaceX and Anthropic",
+   "summary": "SpaceX and Anthropic just picked up a February date that no earnings calendar shows. The wording hints at what comes next.",
+   "link": "https://www.thestreet.com/technology/spacex-anthropic-3-blunt-words-house-democrat?.tsrc=rss",
+   "time": "2026-12-31T18:33:00+00:00",
+   "touches": [
+    "META",
+    "SPCX"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
   {
    "id": "rss:09c9b865-5ff0-3e7f-b8fa-ca17514c99ff",
    "source": "Yahoo Finance",
@@ -982,38 +1015,6 @@
    "new": true
   },
   {
-   "id": "rss:308a9507-5d03-3d44-9296-f511b88c4284",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Google Can Soon Walk Away From Its $920 Million-a-Month SpaceX Deal on 90 Days’ Notice",
-   "summary": "SpaceX has built a long-term GPU bill on tenants who can leave in a single quarter. Google holds the exit option and a giant stake in the company, which makes its next move hard to predict.",
-   "link": "https://247wallst.com/investing/2026/12/31/google-can-soon-walk-away-from-its-920-million-a-month-spacex-deal-on-90-days-notice/?.tsrc=rss",
-   "time": "2026-12-31T14:22:31+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "deal"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:b630f5f9-b2a3-3535-b867-297a62e9d15c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Starlink, Explained: The Engine Behind SpaceX Stock",
-   "summary": "Starlink is a key part of the bullish scenario for Space Exploration Technologies stock over the near, medium, and long term.",
-   "link": "https://www.fool.com/investing/2026/12/31/starlink-explained-the-engine-behind-spacex-stock/?.tsrc=rss",
-   "time": "2026-12-31T14:20:02+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:8cfdce17-99a6-3a16-b7f7-414583b8c6d1",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1571,8 +1572,7 @@
    "link": "https://www.trefis.com/stock/amd/articles/637725/is-amd-worth-12-times-hewlett-packard-enterprise/2026-12-31?.tsrc=rss",
    "time": "2026-12-31T12:15:26+00:00",
    "touches": [
-    "AMD",
-    "META"
+    "AMD"
    ],
    "tags": [],
    "new": true
