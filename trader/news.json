@@ -1,7 +1,41 @@
 {
- "checked": "2026-12-31T20:06:22.965503+00:00",
+ "checked": "2026-12-31T20:22:08.245268+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:d6d1defd-aa83-3272-b3b5-38d7484fba77",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "JNJ",
+   "title": "My Top 3 Dividend Stocks to Buy for 2027 and Hold Forever",
+   "summary": "These Dividend Kings are built to reward patient investors for decades.",
+   "link": "https://www.fool.com/investing/2026/12/31/my-top-3-dividend-stocks-to-buy-for-2027-and-hold-forever/?.tsrc=rss",
+   "time": "2026-12-31T20:08:02+00:00",
+   "touches": [
+    "JNJ"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:50cae20f-ef63-3fc8-a1e3-98c30bc95b0a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
+   "summary": "The US economy may be growing at just 0.8% a year, by the Atlanta Fed's latest estimate. You might expect the Fed to cut interest rates. It is raising them. In most past cases like this, stocks fell hard.",
+   "link": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31?.tsrc=rss",
+   "time": "2026-12-31T20:05:12+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [
+    "macro"
+   ],
+   "new": true
+  },
   {
    "id": "rss:21f6b7f8-a2c7-39dc-87ef-71d31e11e2b8",
    "source": "Yahoo Finance",
@@ -11,6 +45,21 @@
    "summary": "Investing.com -- An investor who put $1,000 into each of the Magnificent Seven stocks at the start of 2026 would have gone into the year’s final trading day with a $31 loss.",
    "link": "https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html?.tsrc=rss",
    "time": "2026-12-31T20:00:52+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:c80c6a05-e160-34d9-b10d-b90456553eab",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "$20 Of 'Home Alone' Era Groceries Costs $48 Now",
+   "summary": "In \"Home Alone,\" eight-year-old Kevin buys his own groceries for just under twenty dollars. The film opened in November 1990. Groceries that cost you $20 then cost about $48 today. But the average worker's hourly pay rose even more.",
+   "link": "https://www.trefis.com/stock/spy/articles/638630/20-of-home-alone-era-groceries-costs-48-now/2026-12-31?.tsrc=rss",
+   "time": "2026-12-31T20:00:07+00:00",
    "touches": [
     "SPY"
    ],
@@ -93,6 +142,21 @@
    "new": true
   },
   {
+   "id": "rss:1e9e307f-b086-38a9-8b58-0415238fb1bf",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "Top Analyst Reports for Chevron, Palo Alto Networks & Intel",
+   "summary": "Chevron, Palo Alto Networks and Intel offer promising growth opportunities, backed by portfolio expansion, AI-driven demand and operational improvements.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-chevron-palo-191500271.html?.tsrc=rss",
+   "time": "2026-12-31T19:15:00+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:3a13f462-f01b-3116-aefa-84da94e0485a",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -168,6 +232,23 @@
    "time": "2026-12-31T19:02:05+00:00",
    "touches": [
     "META"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:a332f8a0-cfc8-3623-87d8-f7b5f4cf076f",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Elon Musk Says SpaceX’s Starship Could Outlaunch the Entire World in Just One Day by 2030",
+   "summary": "Quick Read Elon Musk predicts SpaceX’s Starship could deliver more cargo to orbit in a single day by 2030 than all other launch providers combined deliver in an entire year. The forecast follows Starship’s successful recovery of both its booster...",
+   "link": "https://finance.yahoo.com/technology/articles/elon-musk-says-spacex-starship-190004215.html?.tsrc=rss",
+   "time": "2026-12-31T19:00:04+00:00",
+   "touches": [
+    "SPCX"
    ],
    "tags": [
     "earnings"
@@ -868,23 +949,6 @@
    ],
    "tags": [
     "earnings"
-   ],
-   "new": true
-  },
-  {
-   "id": "rss:777fc4e5-05de-392c-9970-f39f23e9e09d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX Faces Questions Over $120.5 Billion Anthropic Deal",
-   "summary": "A dispute over AI training has drawn attention to SpaceX's reliance on its largest cloud computing customer.",
-   "link": "https://finance.yahoo.com/technology/ai/articles/spacex-faces-questions-over-120-154903205.html?.tsrc=rss",
-   "time": "2026-12-31T15:49:03+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "deal"
    ],
    "new": true
   },
@@ -2346,23 +2410,6 @@
    "new": true
   },
   {
-   "id": "rss:5169de89-65e0-33d7-87a9-e4afe945564b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "You Haven't Missed Cisco, But The Bar Is High",
-   "summary": "If you have watched Cisco Systems stock this year, it probably feels like you missed it. The shares have returned about 27% over the past three months, dividends included, and on Tuesday they closed at their highest price of the past year. The business behind that run is real, but this price pays for Cisco to beat its own forecast, so its next report decides whether you are late.",
-   "link": "https://www.trefis.com/stock/csco/articles/640297/you-haven-t-missed-cisco-but-the-bar-is-high/2026-12-30?.tsrc=rss",
-   "time": "2026-12-30T21:55:48+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:3bdc07eb-e0eb-3dd4-a66c-39312698bda9",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2495,36 +2542,6 @@
    "summary": "You may be wondering whether to sell some stocks before the new year. The S&P 500, an index of 500 large US companies, is not ending 2026 at a high. On December 29, it was 5.4% below its October 6, 2026 record.",
    "link": "https://www.trefis.com/stock/spy/articles/639884/the-s-p-500-is-ending-2026-5-below-its-record-should-you-sell-before-2027/2026-12-30?.tsrc=rss",
    "time": "2026-12-30T20:35:03+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:abb42777-e203-362d-a2c8-4a038319d1d8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other",
-   "summary": "One Goldman unit trimmed its memory bets just as another told investors to buy Micron after a seven-day slide. Both claim to see the supply picture clearly, and only one can be right about what 2028 brings.",
-   "link": "https://247wallst.com/investing/2026/12/30/goldman-is-cutting-memory-stocks-with-one-hand-and-calling-micron-a-buy-with-the-other/?.tsrc=rss",
-   "time": "2026-12-30T20:32:27+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:3a317af6-575c-3dfb-9973-b895336064d9",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Borrowing Mistakes Are Rarest Around 53. How Do You Stay Sharp?",
-   "summary": "When are people best with loans and credit cards? At about age 53, according to a large study. After that, costly mistakes slowly creep back up.",
-   "link": "https://www.trefis.com/stock/spy/articles/638875/money-mistakes-are-rarest-at-53-how-do-you-stay-sharp/2026-12-30?.tsrc=rss",
-   "time": "2026-12-30T20:30:55+00:00",
    "touches": [
     "SPY"
    ],
@@ -3204,21 +3221,6 @@
    "new": true
   },
   {
-   "id": "rss:47c3f684-1ba9-3309-9eee-37cc9fbdfef5",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "JNJ",
-   "title": "Johnson & Johnson (JNJ) Could Be 8% Above Fair Value After Talc Settlement Progress",
-   "summary": "Johnson & Johnson (JNJ) is moving ahead with a US$5.5b settlement covering tens of thousands of talc related lawsuits, a step that could reshape how investors view its legal overhang. Recent price action has been choppy. The 7 day share price return of 2.11% comes after a 30 day share price decline of 5.70%, yet the year to date share price return of 25.30% and 1 year total shareholder return of 28.22% point to momentum that has been building over a longer stretch, helped by news such as the...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-could-8-231308197.html?.tsrc=rss",
-   "time": "2026-12-29T23:13:08+00:00",
-   "touches": [
-    "JNJ"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:634c0553-2a8b-374c-95af-52b5a1a7b281",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -3764,23 +3766,6 @@
     "CVS"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:d0e6159f-897f-3738-afab-2e6eb3ea4d02",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMGN",
-   "title": "Should RNA Drug Partnership Require Action From Amgen (AMGN) Investors?",
-   "summary": "Amgen disclosed a multiyear research and license agreement with Soufflé Therapeutics to co develop siRNA medicines beyond liver targets, anchored by a US$500 million upfront payment, a planned US$150 million to US$200 million equity stake, and potential milestones that bring total deal value to up to US$7.1b. The collaboration terms give both Amgen and Soufflé rights to pick their own targets, share potential royalties, and combine Soufflé’s REMEDY delivery engine with Amgen’s human biology...",
-   "link": "https://finance.yahoo.com/healthcare/articles/rna-drug-partnership-require-action-201712482.html?.tsrc=rss",
-   "time": "2026-12-24T20:17:12+00:00",
-   "touches": [
-    "AMGN"
-   ],
-   "tags": [
-    "deal"
-   ],
    "new": true
   }
  ],
