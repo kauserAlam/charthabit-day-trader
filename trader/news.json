@@ -1,7 +1,55 @@
 {
- "checked": "2026-12-31T20:22:08.245268+00:00",
+ "checked": "2026-12-31T20:37:19.898017+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:c3671033-da67-3c6b-a5cd-3084dee79cbb",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Roth Conversions: Your Tax Bracket Is Only A Start",
+   "summary": "If you have stopped working, or will soon, and much of your savings sits in a traditional IRA, the last days of the year decide this year's Roth conversion. What moves before the year ends counts as this year's income. The common advice is to convert up to the top of your tax bracket. That is a start, but the right amount also turns on your low-income years, Medicare, and what your children would pay on an inherited IRA.",
+   "link": "https://www.trefis.com/stock/spy/articles/640824/roth-conversion-sweet-spot-medicare-costs-more-above-218-000/2026-12-31?.tsrc=rss",
+   "time": "2026-12-31T20:15:06+00:00",
+   "touches": [
+    "AVGO",
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f6f7f243-49c9-3a23-85be-0ccad869f2e6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "AI Boom Or Bust? Plan $1 Million For Both",
+   "summary": "Say you have $1 million, and you are about to live on it. In 2027, AI stocks could boom or break. Prices could cool or keep rising. No one knows which. So we tested a plain mix of stocks, Treasuries and a little gold.",
+   "link": "https://www.trefis.com/stock/spy/articles/638767/when-tech-stocks-fell-in-2022-stocks-vs-a-mix-with-treasuries-and-gold/2026-12-31?.tsrc=rss",
+   "time": "2026-12-31T20:10:24+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:324095e1-e346-373f-bf41-1358a0a04fc4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "What Is Driving Palo Alto Networks (PANW) Shares Higher On AI Cyberattack Fears?",
+   "summary": "Palo Alto Networks (NasdaqGS:PANW) trades higher as cybersecurity stocks rally after the Google Gemini AI code theft disclosure. Investors point to a sharp rise in AI-driven cyberattacks following the Gemini breach as a catalyst for fresh security demand. Public agencies and large enterprises are reported to be accelerating cybersecurity budgets, expanding the addressable market for Palo Alto Networks and peers. The surge linked to the Google Gemini code theft only tells part of the Palo...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/driving-palo-alto-networks-panw-200911996.html?.tsrc=rss",
+   "time": "2026-12-31T20:09:11+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [
+    "risk"
+   ],
+   "new": true
+  },
   {
    "id": "rss:d6d1defd-aa83-3272-b3b5-38d7484fba77",
    "source": "Yahoo Finance",
@@ -1267,6 +1315,22 @@
    "new": true
   },
   {
+   "id": "rss:f3e3fb6d-d5d7-39d3-a239-74940a1cb4e1",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Michael Burry Declares Broadcom a ‘Natural Winner’ Amid Nvidia Woes. What This Means for AVGO Stock.",
+   "summary": "The popular investor believes the market is discounting the growth story around the custom chipmaker.",
+   "link": "https://www.barchart.com/story/news/9494126/michael-burry-declares-broadcom-a-natural-winner-amid-nvidia-woes-what-this-means-for-avgo-stock?.tsrc=rss",
+   "time": "2026-12-31T14:30:03+00:00",
+   "touches": [
+    "AMD",
+    "AVGO"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:8cfdce17-99a6-3a16-b7f7-414583b8c6d1",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1641,21 +1705,6 @@
    "new": true
   },
   {
-   "id": "rss:d4f99532-c5d3-37c4-88eb-f5e67c9d45f2",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AVGO",
-   "title": "Broadcom Will Lend Oracle Up to $15.7 Billion at 5.5% for Its Own Chips. That’s a Hidden Chip Discount",
-   "summary": "Key TakeawaysBroadcom has reportedly agreed to lend Oracle up to $15. 7 billion at a fixed 5.",
-   "link": "https://www.tikr.com/blog/broadcom-will-lend-oracle-up-to-15-7-billion-at-5-5-for-its-own-chips-thats-a-hidden-chip-discount?ref=yahoofinance&tlnk=yf-261231-57pxq92v&.tsrc=rss",
-   "time": "2026-12-31T13:07:51+00:00",
-   "touches": [
-    "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:6089e9d6-5319-30b1-89eb-4f9d9c29a447",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1696,8 +1745,7 @@
    "link": "https://247wallst.com/investing/2026/12/31/nvidia-stock-at-400-or-150-heres-the-bull-and-bear-case/?.tsrc=rss",
    "time": "2026-12-31T12:47:53+00:00",
    "touches": [
-    "AMD",
-    "AVGO"
+    "AMD"
    ],
    "tags": [
     "people"
@@ -2038,21 +2086,6 @@
    "new": true
   },
   {
-   "id": "rss:09ff6445-e150-33d7-9871-3f136ab3591e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Meta’s Capex Should Hit About 68 Cents of Every Revenue Dollar Next Year, vs. 20 Cents in 2023",
-   "summary": "Key TakeawaysAnalysts expect Meta to spend about 68 cents of every revenue dollar on capex in 2027, up from 20 cents in 2023. Revenue growth won’t bring that down soon: consensus still has capex above 60 cents of each dollar in 2028.",
-   "link": "https://www.tikr.com/blog/metas-capex-should-hit-about-68-cents-of-every-revenue-dollar-next-year-vs-20-cents-in-2023?ref=yahoofinance&tlnk=yf-261231-mcxmgph6&.tsrc=rss",
-   "time": "2026-12-31T08:23:16+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:830f442d-8887-3f28-8e61-f661c3e07024",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2363,23 +2396,6 @@
    "new": true
   },
   {
-   "id": "rss:1b22284e-b2bd-3676-8ebb-cdc72bae3b96",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "StoneX Downgrades Palo Alto Networks Stock and Drops Its $400 Target",
-   "summary": "The firm moved to Hold over valuation, yet the shares rose 5.21% as security companies rallied for a second day.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/stonex-downgrades-palo-alto-networks-221524542.html?.tsrc=rss",
-   "time": "2026-12-30T22:15:24+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [
-    "analyst"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:9a5a84cd-63af-324c-8c16-e1896e703289",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2435,21 +2451,6 @@
    "time": "2026-12-30T21:45:05+00:00",
    "touches": [
     "PLTR"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5f533ee9-7677-3e5a-bc6d-927f0df467a5",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
-   "summary": "Baidu's balance sheet says the market is paying nothing for its search engine, cloud business, and robotaxis. So why does the stock keep sinking, and what could keep that cash out of shareholders' hands?",
-   "link": "https://247wallst.com/investing/2026/12/30/baidu-stock-trades-for-less-than-its-net-cash-and-investments-buy-the-dip/?.tsrc=rss",
-   "time": "2026-12-30T21:32:35+00:00",
-   "touches": [
-    "SPY"
    ],
    "tags": [],
    "new": true
@@ -2529,21 +2530,6 @@
    "time": "2026-12-30T20:36:10+00:00",
    "touches": [
     "CVS"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:4bb149ed-0d9a-3c09-8278-b2da48258c83",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?",
-   "summary": "You may be wondering whether to sell some stocks before the new year. The S&P 500, an index of 500 large US companies, is not ending 2026 at a high. On December 29, it was 5.4% below its October 6, 2026 record.",
-   "link": "https://www.trefis.com/stock/spy/articles/639884/the-s-p-500-is-ending-2026-5-below-its-record-should-you-sell-before-2027/2026-12-30?.tsrc=rss",
-   "time": "2026-12-30T20:35:03+00:00",
-   "touches": [
-    "SPY"
    ],
    "tags": [],
    "new": true
