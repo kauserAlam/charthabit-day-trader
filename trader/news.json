@@ -1,7 +1,104 @@
 {
- "checked": "2026-12-31T19:04:55.413185+00:00",
+ "checked": "2026-12-31T19:20:10.140397+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:ec6eab18-3fbd-4d45-8678-74a21b3d13f8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "DDOG",
+   "title": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs",
+   "summary": "Past hacks at Okta, SolarWinds, and F5 show what can happen next.",
+   "link": "https://finance.yahoo.com/markets/article/datadog-stock-hit-after-a-reported-breach-as-hackers-come-for-the-cybersecurity-watchdogs-190936936.html?.tsrc=rss",
+   "time": "2026-12-31T19:09:36+00:00",
+   "touches": [
+    "DDOG"
+   ],
+   "tags": [
+    "risk"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:5c34c543-5a2a-3036-b71a-5003e477483d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "QQQ",
+   "title": "Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress",
+   "summary": "President Donald Trump signed the Connected Vehicle Security Act of 2026 (H.R. 8730) into law on Wednesday, Dec. 30, to keep Chinese cars out of the U.S. market for at least 15 years, a White House official told Reuters. Even so, Chinese electric vehicle stocks showed little stress on Thursday, Dec. 31. BYD (BYDDF) closed up 1.10% at HK$59.90 in Hong Kong’s half-day session, while NIO (NIO) closed up 0.1% in Hong Kong and ticked 0.79% higher to $2.55 in early U.S. pre-market trading, TipRanks da",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html?.tsrc=rss",
+   "time": "2026-12-31T19:06:49+00:00",
+   "touches": [
+    "QQQ",
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:52239cbf-3c00-3d3b-8021-f04f3f206f04",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
+   "summary": "Five giants are racing to build AI data centers faster than their cash can follow, and the biggest spender trades at the cheapest multiple of the group. One earnings report in February could show whether investors still trust the payoff.",
+   "link": "https://247wallst.com/investing/2026/12/31/big-techs-1-2-trillion-spending-bill-for-2027-beats-the-rest-of-the-sp-500-put-together/?.tsrc=rss",
+   "time": "2026-12-31T19:02:05+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:021a829f-5f18-30d0-b79f-e7afae5dfd27",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Trump Media Is Up 4% Today but Still Down 87% in 2026 After the Nuclear Fusion Pivot. What Will It Take to Get DJT Stock Back to $2?",
+   "summary": "Trump Media shares have cratered since the fusion pivot, and a doubled share count looms. Three levers could decide whether DJT ever reclaims its December footing, and one of them hinges on how TAE's ambitions get paid for.",
+   "link": "https://247wallst.com/investing/2026/12/31/trump-media-is-up-4-today-but-still-down-87-in-2026-after-the-nuclear-fusion-pivot-what-will-it-take-to-get-djt-stock-back-to-2/?.tsrc=rss",
+   "time": "2026-12-31T18:55:30+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:fd6cdeb6-9556-368b-9272-362d9d33e6ed",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Prediction: The 1 Energy Stock That SpaceX's AI Spending Will Make a Winner By 2030.",
+   "summary": "SpaceX’s potential deal with Bloom Energy could be a game changer for the SOFC maker.",
+   "link": "https://www.fool.com/investing/2026/12/31/prediction-the-1-energy-stock-that-spacexs-ai-spending-will-make-a-winner-by-2030/?.tsrc=rss",
+   "time": "2026-12-31T18:55:02+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:0c4e88c9-8c99-3fb3-a4a0-ec2f71e89ba7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder",
+   "summary": "Key TakeawaysA memory maker filed to buy $6. 9 billion of ASML DUV scanners for delivery through 2028, on top of an $8.",
+   "link": "https://www.tikr.com/blog/sk-hynix-orders-another-7-billion-of-asml-machines-15-billion-this-year-microns-tight-supply-story-just-got-harder?ref=yahoofinance&tlnk=yf-261231-q498j9hg&.tsrc=rss",
+   "time": "2026-12-31T18:51:23+00:00",
+   "touches": [
+    "AMD"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:da0d16cd-f9c6-3956-a933-4fc30fed35a0",
    "source": "Yahoo Finance",
@@ -28,6 +125,38 @@
    "time": "2026-12-31T18:42:01+00:00",
    "touches": [
     "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:4de4cca3-b5ae-3085-ab6e-a5ff5bd1398e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Texas’s Governor-Elect Vows to Block Data Center Permits. That’s a Risk for SpaceX’s $24 Billion Starbase Campus",
+   "summary": "Key TakeawaysTexas Gov. -elect Gina Hinojosa has pledged to block data center permits unless they’re a good deal for Texans, and nearly 70 gas-plant air permits have been filed since the election.",
+   "link": "https://www.tikr.com/blog/texass-governor-elect-vows-to-block-data-center-permits-thats-a-risk-for-spacexs-24-billion-starbase-campus?ref=yahoofinance&tlnk=yf-261231-662jm8wp&.tsrc=rss",
+   "time": "2026-12-31T18:36:39+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:54188ecc-79cd-37f0-a3b0-ebbf4aff72b9",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AVGO",
+   "title": "Arista Is Up 74% in 2026 at Record Highs: Take Profits, or Buy More?",
+   "summary": "Key TakeawaysArista Networks is up 74. 2% in 2026 near record highs, though Cisco did even better at 80.",
+   "link": "https://www.tikr.com/blog/arista-is-up-74-in-2026-at-record-highs-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261231-pc9mqv48&.tsrc=rss",
+   "time": "2026-12-31T18:36:36+00:00",
+   "touches": [
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -932,23 +1061,6 @@
    "new": true
   },
   {
-   "id": "rss:7448d426-200a-3caa-845a-d30390ad7653",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX Lost Anthropic’s AI for Grok “After Getting Caught.” TeraWulf, Anthropic’s $19 Billion Landlord, Could Win",
-   "summary": "Key TakeawaysThe New York Times reported that SpaceX engineers training Grok lost access to Anthropic’s AI after secretly using it for that work, which could strain a compute deal worth roughly $3 billion a month to SpaceX. TeraWulf holds a 20-year Anthropic lease worth about $19 billion, and it stands to gain if Anthropic moves more of its computing to independent landlords.",
-   "link": "https://www.tikr.com/blog/spacex-lost-anthropics-ai-for-grok-after-getting-caught-terawulf-anthropics-19-billion-landlord-could-win?ref=yahoofinance&tlnk=yf-261231-53vjm5mj&.tsrc=rss",
-   "time": "2026-12-31T14:51:21+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "deal"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:7c240350-66a6-383c-b162-08b28720ea8c",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -977,21 +1089,6 @@
    "time": "2026-12-31T14:41:27+00:00",
    "touches": [
     "PLTR"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:66ef0253-932f-348d-9bde-89a5ab1b2eb8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Opinion: Hyperscalers and SpaceX Leave Memory “in a Good Place by the Second Half of Next Year,” per Matt Bryson",
-   "summary": "Key TakeawaysWedbush analyst Matt Bryson said US cloud giants, AI model builders and SpaceX should leave memory makers in good shape by the second half of 2027, if AI demand holds. Micron’s figures back that timeline: about 80% of its fiscal 2027 volume is already committed, and analysts expect revenue to more than double in fiscal 2027.",
-   "link": "https://www.tikr.com/blog/opinion-hyperscalers-and-spacex-leave-memory-in-a-good-place-by-the-second-half-of-next-year-per-matt-bryson?ref=yahoofinance&tlnk=yf-261231-88pm3jgx&.tsrc=rss",
-   "time": "2026-12-31T14:37:59+00:00",
-   "touches": [
-    "SPCX"
    ],
    "tags": [],
    "new": true
@@ -1245,36 +1342,6 @@
    "time": "2026-12-31T13:37:59+00:00",
    "touches": [
     "AVGO"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:5ecaff88-ae85-3c0c-b898-98deb8c4c4c4",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Claude “Feels Pretty Clunky” Next to Meta’s Muse, per SaaStr’s Jason Lemkin. That’s Great News for Meta",
-   "summary": "Key TakeawaysSaaStr’s Jason Lemkin used to call himself Claude’s biggest superfan. Now he says he uses Anthropic’s Claude only when he has to, because his Muse agent does more.",
-   "link": "https://www.tikr.com/blog/claude-feels-pretty-clunky-next-to-metas-muse-per-saastrs-jason-lemkin-thats-great-news-for-meta?ref=yahoofinance&tlnk=yf-261231-v24g4vrq&.tsrc=rss",
-   "time": "2026-12-31T13:37:49+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:9fc500de-d123-4424-9010-12bcb5930c4b",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
-   "summary": "Amazon has had quite the year despite being under the radar.",
-   "link": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html?.tsrc=rss",
-   "time": "2026-12-31T13:37:26+00:00",
-   "touches": [
-    "META"
    ],
    "tags": [],
    "new": true
@@ -1554,8 +1621,7 @@
    "link": "https://finance.yahoo.com/markets/stocks/articles/analyst-data-reveals-wall-street-121839344.html?.tsrc=rss",
    "time": "2026-12-31T12:18:39+00:00",
    "touches": [
-    "AMD",
-    "AVGO"
+    "AMD"
    ],
    "tags": [],
    "new": true
@@ -1921,21 +1987,6 @@
    "time": "2026-12-31T05:25:39+00:00",
    "touches": [
     "PLTR"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:1a8e29ad-d677-3781-80e2-43931254e5e8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "VanEck Reveals 6 Stocks To Watch For 2027",
-   "summary": "6 stocks to watch as VanEck names power AI’s biggest bottleneck in 2027, with debt costs deciding who gains.",
-   "link": "https://beincrypto.com/6-stocks-vaneck-ai-bottleneck-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "time": "2026-12-31T05:00:00+00:00",
-   "touches": [
-    "AMD"
    ],
    "tags": [],
    "new": true
@@ -2593,23 +2644,6 @@
     "DDOG"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:bfe5d7ee-ee37-36f7-83f4-ec8929ab1832",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "4 S&P 500 Consumer Staples Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
-   "summary": "While the S&P 500 climbed, four packaged food giants lost double digits, and each one now carries a dated catalyst and a dividend under pressure. Only one has the clearest path back, and its stock fell the least of the group's strongest operators.",
-   "link": "https://247wallst.com/investing/2026/12/30/4-sp-500-consumer-staples-dividend-stocks-that-struggled-in-2026-and-can-rebound-in-2027/?.tsrc=rss",
-   "time": "2026-12-30T16:56:49+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [
-    "capital"
-   ],
    "new": true
   },
   {
