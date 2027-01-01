@@ -1,7 +1,213 @@
 {
- "checked": "2026-12-31T22:38:40.094443+00:00",
+ "checked": "2027-01-01T01:30:14.346978+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:34671c91-2ad2-36fe-94ff-f15e95579856",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CRWD",
+   "title": "Anthropic Sinks 6% as Musk Ships Grok 5 Beta and Amodei Makes Security “Its Top Priority”",
+   "summary": "Key TakeawaysAnthropic shares fell 6% after CEO Dario Amodei made security its top priority for the new year, as a rival opened the beta of a new model. Moving top capabilities staff to security could slow model releases, giving rivals time to catch up.",
+   "link": "https://www.tikr.com/blog/anthropic-sinks-6-as-musk-ships-grok-5-beta-and-amodei-makes-security-its-top-priority?ref=yahoofinance&tlnk=yf-261231-xxcrh2gg&.tsrc=rss",
+   "time": "2027-01-01T01:13:12+00:00",
+   "touches": [
+    "CRWD"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:7581148e-0368-3f95-899a-689cb6cc4a00",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
+   "summary": "Interestingly, the faster-growing of these two chipmakers also looks less expensive based on next year's expected earnings.",
+   "link": "https://www.fool.com/investing/2026/12/31/intel-stock-is-up-about-50-in-2026-and-amd-s-has-more-than-doubled-my-choice-between-them-for-2027-comes-down-to-price/?.tsrc=rss",
+   "time": "2027-01-01T00:56:02+00:00",
+   "touches": [
+    "AMD"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:e14d66cb-cc7b-35e0-93b7-28f99bd1bbd3",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
+   "summary": "Key TakeawaysElon Musk said SpaceX’s Grok 4. 8 beats Google’s first Gemini 4 Neon on several benchmarks, but SpaceX probably needs its 3.",
+   "link": "https://www.tikr.com/blog/musk-on-googles-gemini-we-probably-need-the-3-6t-to-match-neon-2-thats-a-win-for-alphabet?ref=yahoofinance&tlnk=yf-261231-chm4p4m8&.tsrc=rss",
+   "time": "2027-01-01T00:20:24+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:2a3ef44a-7f8d-3e19-878f-cbbbbabdb675",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+   "summary": "Space Exploration Technologies is getting the chips it needs at a critical time in its AI data center infrastructure expansion.",
+   "link": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss",
+   "time": "2027-01-01T00:05:01+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:185b8aa8-fa59-386e-8860-2f1fd2a7cbbd",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Shots Fired: “There Is No Satellite Competitor,” Says Verizon’s CEO. Is He Underestimating Starlink?",
+   "summary": "Key TakeawaysVerizon Communications (VZ) closed at $51. 16 on December 31.",
+   "link": "https://www.tikr.com/blog/shots-fired-there-is-no-satellite-competitor-says-verizons-ceo-is-he-underestimating-starlink?ref=yahoofinance&tlnk=yf-261231-jxg7qvxq&.tsrc=rss",
+   "time": "2026-12-31T23:42:07+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:eb5f37ed-0319-3574-8355-c0f50f025715",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Elon Musk has a lot riding on Anthropic, and now it shows",
+   "summary": "Musk answered allegations that SpaceX used Claude models to train Grok.",
+   "link": "https://www.thestreet.com/investing/elon-musk-spacex-used-anthropic-claude-to-train-grok?.tsrc=rss",
+   "time": "2026-12-31T23:17:00+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:566b28c6-0bdf-3f3b-9f24-0f31ba39f6dc",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
+   "summary": "AI data center deals reshape the story for Corning Corning (GLW) is back in focus after securing multi year optical connectivity agreements with Meta Platforms and Amazon, each estimated at US$6b, tied to AI driven data center build outs. Those long term commitments point to sizable demand visibility for Corning’s optical communications segment, and they arrive as the stock has already moved sharply higher in 2026 on AI infrastructure spending themes. Corning’s share price has cooled in the...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html?.tsrc=rss",
+   "time": "2026-12-31T23:13:31+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:bdc3c3af-bfd1-33ae-a80c-310598b2beda",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "PANW",
+   "title": "Bill Ackman Warns of “a Massive Global Cyber Security Problem.” That’s Great News for Palo Alto",
+   "summary": "Key TakeawaysPalo Alto Networks (PANW) closed at $514. 17 on December 31 after Bill Ackman warned that AI is intensifying cybersecurity threats.",
+   "link": "https://www.tikr.com/blog/bill-ackman-warns-of-a-massive-global-cyber-security-problem-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-mgrj722c&.tsrc=rss",
+   "time": "2026-12-31T22:59:46+00:00",
+   "touches": [
+    "PANW"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5d32e90c-d6ef-3d8d-9f90-e836bdcf67ac",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
+   "summary": "Investors in Vanguard's popular index fund have missed out on surprisingly little so far.",
+   "link": "https://www.fool.com/investing/2026/12/31/your-s-and-p-500-index-fund-doesn-t-own-spacex-or-anthropic-here-s-my-estimate-of-the-cost-so-far-on-every-usd10-000/?.tsrc=rss",
+   "time": "2026-12-31T22:53:01+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:240813e9-8bc6-3ebc-9713-b408722736a6",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
+   "summary": "Today, Dec. 31, 2026, Nvidia shares slid as investors weighed semiconductor chip export-compliance scrutiny.",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/?.tsrc=rss",
+   "time": "2026-12-31T22:39:21+00:00",
+   "touches": [
+    "AMD"
+   ],
+   "tags": [
+    "legal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:411eca03-614c-4bef-b9cd-e17c7e2abac8",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Anthropic's privacy problem just hit Wall Street",
+   "summary": "Anthropic (ANT) shares are sinking on the last trading day of 2026 as claims that Claude's desktop app sent private chat titles to a third-party tracker spill from X onto Wall Street. It's awkward timing for the \"safety-first\" lab, just hours after CEO Dario Amodei pledged to make security a top priority in 2027. Deirdre Bosa argues that public-company life means privacy blunders now hit the tape, but Anthropic (ANT) still ends the year as the company everyone else is chasing.",
+   "link": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html?.tsrc=rss",
+   "time": "2026-12-31T22:07:29+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:aaa95909-cda6-3ec8-839d-3c896e9e2e58",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NET",
+   "title": "Cloudflare (NET) Falls More Steeply Than Broader Market: What Investors Need to Know",
+   "summary": "Cloudflare (NET) closed at $410.41 in the latest trading session, marking a -1.58% move from the prior day.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-net-falls-more-steeply-220005672.html?.tsrc=rss",
+   "time": "2026-12-31T22:00:05+00:00",
+   "touches": [
+    "NET"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e8a176c2-6129-3f6b-b8b2-c53e8efb1354",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "CRWD",
+   "title": "These Were the Hottest S&P 500 Stocks of 2026",
+   "summary": "Tech names dominate the list of the S&P 500's top 25 stocks of 2026, but some of the winners might surprise you.",
+   "link": "https://www.kiplinger.com/investing/stocks/these-were-the-hottest-stocks-of-2026?.tsrc=rss",
+   "time": "2026-12-31T21:57:36+00:00",
+   "touches": [
+    "CRWD",
+    "PANW"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:7c2cb2e2-ccf8-37ef-8aba-45cc77055ef5",
    "source": "Yahoo Finance",
@@ -11,6 +217,21 @@
    "summary": "On Wednesday, Cathie Wood’s ARK Invest bought 81,680 shares of Rocket Lab (RKLB), according to its daily trade disclosures. At the same time, ARK sold 516,418 shares of Intuitive Machines (LUNR). Wood Buys RKLB Shares ARK bought 58,572 Rocket Lab shares through ARK Autonomous Technology & Robotics ETF (ARKQ), and 23,108 shares through the ARK Space & Defense Innovation ETF (ARKX). Cathie Wood’s ARK Invest has been buying more Rocket Lab shares as the stock pulls back in late 2026. The stock is d",
    "link": "https://finance.yahoo.com/markets/stocks/articles/rklb-lunr-cathie-wood-loads-215101813.html?.tsrc=rss",
    "time": "2026-12-31T21:51:01+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:f4367803-3c3d-3307-a88e-a810ee56b66c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Musk: “Dynamic Looping Is Next” for Grok. That’s Good News for SpaceX’s Serving Bill",
+   "summary": "Key TakeawaysOn Dec. 26, Elon Musk said SpaceX’s next step after Grok 4.",
+   "link": "https://www.tikr.com/blog/musk-dynamic-looping-is-next-for-grok-thats-good-news-for-spacexs-serving-bill?ref=yahoofinance&tlnk=yf-261231-xfgpfx8g&.tsrc=rss",
+   "time": "2026-12-31T21:50:23+00:00",
    "touches": [
     "SPCX"
    ],
@@ -624,12 +845,26 @@
    "link": "https://www.thestreet.com/technology/spacex-anthropic-3-blunt-words-house-democrat?.tsrc=rss",
    "time": "2026-12-31T18:33:00+00:00",
    "touches": [
-    "META",
-    "SPCX"
+    "META"
    ],
    "tags": [
     "earnings"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:7219bc00-31d8-3294-b4e1-1203f62d9cdc",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "KHC, PINS, AMD: Checking In on November's Unusual Options Bets",
+   "summary": "We revisit November's unusual options trades for Kraft Heinz, Pinterest, and AMD, which involved a Bear Call Spread, a long LEAPS call, a Covered Call, and a high-risk, high-reward Double Call Diagonal Spread.",
+   "link": "https://www.barchart.com/story/news/9497476/khc-pins-amd-checking-in-on-november-s-unusual-options-bets?.tsrc=rss",
+   "time": "2026-12-31T18:30:02+00:00",
+   "touches": [
+    "AMD"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -820,21 +1055,6 @@
    "new": true
   },
   {
-   "id": "rss:8b9e3190-c58e-3586-9881-54a732a3830c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "A Year in Interviews: 6 Industry Leaders Who Helped Explain Private Markets in 2026",
-   "summary": "Private markets faced significant changes in 2026, as investors navigated growing private credit concerns, AI-driven opportunities, shifting venture capital valuations and rising corporate distress. Throughout the year, Benzinga spoke with executives, investors and industry experts about the trends reshaping the...",
-   "link": "https://www.benzinga.com/markets/private-markets/26/12/64536962/a-year-in-interviews-6-industry-leaders-who-helped-explain-private-markets-in-2026?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-   "time": "2026-12-31T17:39:54+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:956cea25-9712-31ce-b529-23ee1e8eaba8",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -853,21 +1073,6 @@
    "new": true
   },
   {
-   "id": "rss:1af78ec0-8b5d-3c5e-9751-2f2e70c69f1c",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Musk: “SpaceX Will Build a Civilization on the Moon.” Critics Say SpaceX Is Why the US Is Losing. Who’s Right?",
-   "summary": "Key TakeawaysElon Musk answered critics who blame SpaceX for America’s slow return to the Moon by saying SpaceX “will build a civilization on the Moon. ”The critics’ story ran in September 2025, and Starship has slipped since, so they still have the calendar on their side.",
-   "link": "https://www.tikr.com/blog/musk-spacex-will-build-a-civilization-on-the-moon-critics-say-spacex-is-why-the-us-is-losing-whos-right?ref=yahoofinance&tlnk=yf-261231-wfjvjv6p&.tsrc=rss",
-   "time": "2026-12-31T17:12:45+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:208d85df-3592-3942-977f-3d507c2e3fb6",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -883,16 +1088,16 @@
    "new": true
   },
   {
-   "id": "rss:5f392c8a-bcc6-30ec-81ef-5fcc754d4421",
+   "id": "rss:1ecce4c2-b838-3b19-bdcf-53f35b26702e",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX Has Been Paying Its Rival Anthropic to Help Run Grok Bot",
-   "summary": "Anthropic is SpaceX's biggest customer, Grok's direct rival, and now a paid supplier behind its flagship assistant. When one company sits on both sides of the ledger, who really holds the leverage?",
-   "link": "https://247wallst.com/investing/2026/12/31/spacex-has-been-paying-its-rival-anthropic-to-help-run-grok-bot/?.tsrc=rss",
-   "time": "2026-12-31T16:57:58+00:00",
+   "ticker": "AVGO",
+   "title": "Why Samsung Could Be the Next Big Catalyst for Broadcom Stock",
+   "summary": "Wedbush believes Broadcom's reported Samsung packaging tests could help secure capacity for next-generation AI chips.",
+   "link": "https://www.barchart.com/story/news/9496388/why-samsung-could-be-the-next-big-catalyst-for-broadcom-stock?.tsrc=rss",
+   "time": "2026-12-31T16:47:58+00:00",
    "touches": [
-    "SPCX"
+    "AVGO"
    ],
    "tags": [],
    "new": true
@@ -960,21 +1165,6 @@
    "new": true
   },
   {
-   "id": "rss:2bd04a29-ad8e-33f0-813b-1a62c6a8f892",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Tesla Could Be Closer to Its Next Big Move Than Investors Realize",
-   "summary": "Tesla is heading toward a losing year, yet robotaxis, Megapacks and humanoid robots are starting to reshape the business. What would it take for investors to value the company very differently in 2027, and is the math even plausible?",
-   "link": "https://247wallst.com/investing/2026/12/31/tesla-could-be-closer-to-its-next-big-move-than-investors-realize/?.tsrc=rss",
-   "time": "2026-12-31T16:33:04+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:4b51be94-612a-3cee-94e1-811f87f96c3f",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -987,23 +1177,6 @@
     "JNJ"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:db03e655-e25c-3c61-bfb2-055ea88d4ef0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Beyond SpaceX. This Space Stock Is Building a Space Empire of Its Own.",
-   "summary": "Rocket Lab's latest acquisition makes it a much more formidable player in the rapidly growing space economy.",
-   "link": "https://www.fool.com/investing/2026/12/31/beyond-spacex-this-space-stock-is-building-a-space-empire-of-its-own/?.tsrc=rss",
-   "time": "2026-12-31T16:21:02+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [
-    "deal"
-   ],
    "new": true
   },
   {
@@ -1511,38 +1684,6 @@
    "new": true
   },
   {
-   "id": "rss:0312ae18-bdae-309f-9a0a-f41ad8b95542",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Why Should Amazon Stock Holders Watch This Number?",
-   "summary": "If you own Amazon.com, the number to watch is its free cash flow, the cash left over after the company pays for its buildings, servers and equipment. Over the twelve months to September, Amazon spent about $47 billion more than its business brought in, even though its sales and operating profit kept growing. So how much should that worry you.",
-   "link": "https://www.trefis.com/stock/amzn/articles/640758/why-should-amazon-stock-holders-watch-this-number/2026-12-31?.tsrc=rss",
-   "time": "2026-12-31T14:00:31+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:daba1ec3-ea81-4cbd-8053-2d33b2851b18",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "What Apple needs to do — and not just say — about AI in 2027",
-   "summary": "On its last earnings call, Apple talked about artificial intelligence more than it has in years. In 2027, the tech giant will have to prove it can do more than talk.",
-   "link": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html?.tsrc=rss",
-   "time": "2026-12-31T14:00:00+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [
-    "earnings"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:5b9b6c88-7305-3db2-be75-abbeb1ffb23b",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1807,51 +1948,6 @@
    "tags": [
     "risk"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:200bafe8-f394-3c76-9d09-4d801075eafa",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Astera Labs and Intel Are Down 55%+ From Their Highs: Which Is the Better Buy?",
-   "summary": "Key TakeawaysAstera Labs and Intel both sit about 60% below their June 30 highs, though both are still up for 2026. Analysts expect Astera’s revenue to grow 138% in 2026, against 17% for Intel, whose server sales are rising along with AMD’s.",
-   "link": "https://www.tikr.com/blog/astera-labs-and-intel-are-down-55-from-their-highs-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-7338ppc6&.tsrc=rss",
-   "time": "2026-12-31T12:37:08+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:2720df46-2d6c-31b2-9023-87ae9034bdca",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Advanced Micro Devices vs. Taiwan Semiconductor Manufacturing: Which Stock Is a Better Buy for 2027?",
-   "summary": "Advanced Micro Devices grew revenue 41.9% over its latest 12 months, while Taiwan Semi turned about 51.1% of its revenue into net income.",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/31/advanced-micro-devices-vs-taiwan-semiconductor-manufacturing-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-   "time": "2026-12-31T12:34:02+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:576ddf71-c5c3-398b-88d4-1c54ad1ecbd0",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "Analyst data reveals Wall Street’s top consensus chip stock buys for 2027",
-   "summary": "Investing.com -- A screen of U.S.-listed chip stocks over $10B market cap with at least 10 covering analysts gave 23 matches. The 15 below are ranked by analyst_rec (1 = Strong Buy, 5 = Sell). The screener’s rating scale isn’t labeled, so lower means more bullish. Values are index snapshots and may lag live prices, with the last data around Dec 31, 2026.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/analyst-data-reveals-wall-street-121839344.html?.tsrc=rss",
-   "time": "2026-12-31T12:18:39+00:00",
-   "touches": [
-    "AMD"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2196,25 +2292,6 @@
    "new": true
   },
   {
-   "id": "rss:4fa09011-72a7-3718-8cf5-2c68b5e7f6d4",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CRWD",
-   "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
-   "summary": "Zscaler CEO Jay Chaudhry said rising AI-powered cyberattacks prompted its proposed CrowdStrike merger.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/zscaler-ceo-ai-attacks-cybersecurity-crowdstrike-deal-hackers/cN3GpZTRaX4?.tsrc=rss",
-   "time": "2026-12-31T01:55:15+00:00",
-   "touches": [
-    "CRWD"
-   ],
-   "tags": [
-    "deal",
-    "people",
-    "risk"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:d065025a-92e8-3af4-86df-67965d9a3e20",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2229,21 +2306,6 @@
    "tags": [
     "deal"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:2e6e0f01-f9e0-338c-96f0-90ecefb4d148",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "CRWD",
-   "title": "Aggressive: Hold AI Labs Liable “for the Rules They Are Already Breaking,” Demands Bill Gurley. Anthropic Is First Up",
-   "summary": "Key TakeawaysAnthropic (ANT) announced it was removing a device-data collection test from Claude Desktop following user backlash. The test ran on fewer than 10% of individual Claude Desktop accounts.",
-   "link": "https://www.tikr.com/blog/aggressive-hold-ai-labs-liable-for-the-rules-they-are-already-breaking-demands-bill-gurley-anthropic-is-first-up?ref=yahoofinance&tlnk=yf-261230-fpcxx9gx&.tsrc=rss",
-   "time": "2026-12-31T00:31:46+00:00",
-   "touches": [
-    "CRWD"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2262,21 +2324,6 @@
    "tags": [
     "macro"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:f6cfae04-0cb9-311f-b42a-9c1588cb1817",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners",
-   "summary": "Hedge funds have made roughly $6.7 billion in paper profits this December on long positions in ten cybersecurity stocks, including about $1.5 billion on Wednesday, S3 Partners said.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/gemini-code-theft-triggers-cybersecurity-stock-rally-crwd-okta-ftnt-panw-longs-up-nearly-1-b-says-s3-partners/cNdzLMARaXc?.tsrc=rss",
-   "time": "2026-12-30T23:22:50+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -2322,23 +2369,6 @@
     "QQQ"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:6d435d14-f2f8-3695-aa74-ecf405061ce8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "PANW",
-   "title": "Palo Alto Networks Stock Climbs to Record High Despite Rare StoneX Downgrade",
-   "summary": "StoneX Sounds Alarm on Palo Alto Stock as Shares Smash 52-Week High",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stock-climbs-225556264.html?.tsrc=rss",
-   "time": "2026-12-30T22:55:56+00:00",
-   "touches": [
-    "PANW"
-   ],
-   "tags": [
-    "analyst"
-   ],
    "new": true
   },
   {
@@ -3666,21 +3696,6 @@
    "tags": [
     "capital"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:e0eb5025-7504-384f-833a-6eba05092b79",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NET",
-   "title": "5 Stocks Jim Cramer Prefers Over Their Rivals",
-   "summary": "Jim Cramer has become more selective about the companies he wants to own heading into 2027. During the CNBC Investing Club’s December 10 monthly meeting, he discussed some of his unsuccessful investments this year and expressed a preference for owning the best companies in their respective industries rather than pursuing additional turnaround opportunities. His Charitable […]",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-prefers-191245305.html?.tsrc=rss",
-   "time": "2026-12-27T19:12:45+00:00",
-   "touches": [
-    "NET"
-   ],
-   "tags": [],
    "new": true
   },
   {
