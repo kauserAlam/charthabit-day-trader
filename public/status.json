@@ -1,22 +1,14 @@
 {
- "generated_at": "2027-01-01T05:22:30Z",
+ "generated_at": "2027-01-01T09:22:42Z",
  "phase": "closed",
  "ran": [
   {
    "job": "clock",
-   "seconds": 0.1
-  },
-  {
-   "job": "daily",
-   "seconds": 115.0
+   "seconds": 0.0
   },
   {
    "job": "news",
-   "seconds": 13.1
-  },
-  {
-   "job": "earnings",
-   "seconds": 6.1
+   "seconds": 43.2
   },
   {
    "job": "congress",
@@ -24,6 +16,10 @@
   }
  ],
  "errors": [
+  {
+   "job": "news",
+   "message": "TimeoutError: The read operation timed out"
+  },
   {
    "job": "ptr",
    "message": "ptr: HTTP 404 for https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2027FD.zip"
