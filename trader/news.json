@@ -1,7 +1,230 @@
 {
- "checked": "2027-01-01T21:23:56.506763+00:00",
+ "checked": "2027-01-02T01:23:57.408444+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:fd0dace4-74f6-3d0e-86a2-c2254630b69e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Inflation Is Running Hot. 3 Ways Retirees Can Protect Their Income in 2027.",
+   "summary": "Give your retirement portfolio some breathing room.",
+   "link": "https://www.fool.com/retirement/2027/01/01/inflation-is-running-hot-3-ways-retirees-can-protect-their-income-in-2027/?.tsrc=rss",
+   "time": "2027-01-02T00:28:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "macro"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:652ca561-dd42-38b2-9c1d-4d4c3320de6c",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Corning Will “Triple Production” at Harrodsburg and Grow Its Workforce 50%, Says Its CEO",
+   "summary": "Key TakeawaysCorning (GLW) closed at $102. 44 on December 31.",
+   "link": "https://www.tikr.com/blog/corning-will-triple-production-at-harrodsburg-and-grow-its-workforce-50-says-its-ceo?ref=yahoofinance&tlnk=yf-270101-98m939jh&.tsrc=rss",
+   "time": "2027-01-02T00:19:24+00:00",
+   "touches": [
+    "AAPL"
+   ],
+   "tags": [
+    "people"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:aba5c0e3-fcbf-35cc-bcea-9c92380fb0ce",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
+   "summary": "California voters just drew a line under a high-stakes tax fight, and that matters for some of the most closely watched technology stocks on your screen. With wealth taxes off the table for now and new limits on how future levies can be designed, the risk calculus for big California-linked platforms has shifted. This article unpacks that story and walks through three large-cap tech stocks that look especially exposed to this policy reset. The three stocks covered next are just a starting...",
+   "link": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html?.tsrc=rss",
+   "time": "2027-01-02T00:12:31+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:e89e129a-9646-371d-9309-fbf4a99a0a1e",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "QQQ",
+   "title": "Invesco QQQ's Unluckiest Buyers Waited Almost 15 Years to Break Even. Here's What $100 a Month Starting the Same Day Is Worth Now.",
+   "summary": "A steady climb would have left an investor buying shares every month with far less money.",
+   "link": "https://www.fool.com/investing/2027/01/01/invesco-qqq-s-unluckiest-buyers-waited-almost-15-years-to-break-even-here-s-what-usd100-a-month-starting-the-same-day-is-worth-now/?.tsrc=rss",
+   "time": "2027-01-01T23:40:02+00:00",
+   "touches": [
+    "QQQ"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5b854a5a-1582-3754-9e60-05ba9aa4781d",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AMD",
+   "title": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
+   "summary": "Lisa Su bet the company on a turnaround when few believed in it, and patient shareholders got paid far beyond what the market delivered. Now a steep valuation and a quiet portfolio risk raise a harder question about what to do next.",
+   "link": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/?.tsrc=rss",
+   "time": "2027-01-01T23:07:49+00:00",
+   "touches": [
+    "AMD",
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:8609b640-871a-3510-8f50-7f2c0d2148c5",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+   "summary": "Despite the Jensen Huang debacle and concerns over whether Nvidia violated export controls, Nvidia actually raised its forward guidance in November.",
+   "link": "https://www.fool.com/investing/2027/01/01/prediction-nvidia-will-cut-forward-guidance-within-the-first-few-months-of-2027/?.tsrc=rss",
+   "time": "2027-01-01T22:53:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:81af80e0-0173-3ce8-bbc9-c678272413a0",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
+   "summary": "Key TakeawaysNvidia (NVDA) closed at $134. 85 on December 31.",
+   "link": "https://www.tikr.com/blog/warning-for-nvidia-investors-not-a-single-analyst-has-cut-its-2028-revenue-forecast-per-cameron-dawson?ref=yahoofinance&tlnk=yf-270101-5h2mh6hg&.tsrc=rss",
+   "time": "2027-01-01T22:50:16+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:e12aa4b2-8270-33b7-a373-7f2a16820275",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
+   "summary": "Steve Ballmer was 24 when he left Stanford's business school for a $50,000 job at Microsoft, then about 30 people. His parents did not know what software was. Here is the deal he took, the dinner that kept him there, what the stake is worth now, and a retiree's version of the same choice.",
+   "link": "https://247wallst.com/investing/2027/01/01/steve-ballmer-was-24-in-1980-when-he-told-his-parents-he-was-leaving-stanford-for-a-software-company-his-father-asked-what-software-was-his-microsoft-stake-is-now-worth-about-150-billion/?.tsrc=rss",
+   "time": "2027-01-01T22:23:00+00:00",
+   "touches": [
+    "MSFT"
+   ],
+   "tags": [
+    "deal"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:92628c39-ef20-3c54-abf7-a0a39da194d5",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "Laugh at the Shoes All You Want. $1,000 in Crocs a Decade Ago Is Now Worth More Than $17,000",
+   "summary": "Crocs turned a mocked foam clog into one of the market's great comeback stories, yet a closer look at the timeline reveals a stretch where investors barely gained. Where did the momentum go, and is the stock cheap or a trap?",
+   "link": "https://247wallst.com/investing/2027/01/01/laugh-at-the-shoes-all-you-want-1000-in-crocs-a-decade-ago-is-now-worth-more-than-17000/?.tsrc=rss",
+   "time": "2027-01-01T21:55:40+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:5e0b7fe8-51a3-3283-98ad-1d2ccff99e70",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027",
+   "summary": "Understanding moats and using a circle of competency can go a long way.",
+   "link": "https://www.fool.com/investing/2027/01/01/what-warren-buffett-s-investing-philosophy-can-teach-stock-buyers-in-2027/?.tsrc=rss",
+   "time": "2027-01-01T21:35:01+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:aac39cc7-b882-3cd4-aa8d-bbd4e40b6343",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Prediction: A $1,000 Investment in IonQ Today Will Be Worth This Much by the End of 2027 (In a Best-Case Scenario)",
+   "summary": "The top quantum computing stock still has room to run.",
+   "link": "https://www.fool.com/investing/2027/01/01/prediction-a-usd1-000-investment-in-ionq-today-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/?.tsrc=rss",
+   "time": "2027-01-01T21:35:01+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:48eb4b8a-32e8-3202-a082-7d6bfa4f70c5",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPY",
+   "title": "You’re About to Pull Out Your W-2s. $1,000 in H&R Block Five Years Ago Has More Than Doubled",
+   "summary": "H&R Block's stock swung from a spring slump driven by AI fears to a November high, yet one window of returns stands out. Can a tax-prep giant trading at a bargain multiple keep outrunning the market while robots eye its simplest returns?",
+   "link": "https://247wallst.com/investing/2027/01/01/youre-about-to-pull-out-your-w-2s-1000-in-hr-block-five-years-ago-has-more-than-doubled/?.tsrc=rss",
+   "time": "2027-01-01T21:33:45+00:00",
+   "touches": [
+    "SPY"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:0f9ea1ba-aaa6-375c-939d-c8f58baddc79",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Meta (META) Stock Looks Like A Bargain On Earnings",
+   "summary": "Meta Platforms has delivered a strong multi year run while staying at the center of the AI build out and regulatory spotlight, which raises a simple question for you as an investor. Is the current share price mainly reflecting its earnings power or is it leaning more on hope about what those profits could become. Over the past 5 years Meta Platforms has returned 113.7%, putting real weight on whether that share price now lines up with what the business actually earns. Heavy AI and data...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/meta-meta-stock-looks-bargain-210755065.html?.tsrc=rss",
+   "time": "2027-01-01T21:07:55+00:00",
+   "touches": [
+    "META"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:28a91a03-f890-3539-8819-3578d0beaf95",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
+   "summary": "Apple Inc. has delivered a strong share price run over the past few years, and with the stock closing at US$337.33 most recently, the question for you is whether that price still lines up with the cash the business is expected to generate. Apple has returned 100.9% over the past 5 years, which puts a lot of long term optimism about its future cash flows into focus. Recent headlines around AI spending, memory costs and geopolitics all feed directly into expectations for Apple’s margins and...",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-210645981.html?.tsrc=rss",
+   "time": "2027-01-01T21:06:45+00:00",
+   "touches": [
+    "AAPL"
+   ],
+   "tags": [],
+   "new": true
+  },
   {
    "id": "rss:a67a146f-4664-3306-a515-1ffd3690de74",
    "source": "Yahoo Finance",
@@ -435,6 +658,21 @@
    "new": true
   },
   {
+   "id": "rss:338980cf-5e13-3426-bd00-87c528307715",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "AAPL",
+   "title": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money",
+   "summary": "In two prior Barchart articles, I discussed shorting out-of-the-money Apple puts, and specifically, vertical AAPL put credit spreads. It's worked out well—over 5% each time for 2 months. It's worth repeating.",
+   "link": "https://www.barchart.com/story/news/9506594/apple-stock-is-treading-water-but-this-aapl-play-has-made-serious-money?.tsrc=rss",
+   "time": "2027-01-01T17:29:44+00:00",
+   "touches": [
+    "AAPL"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
    "id": "rss:7090b7dd-672c-3884-bae4-7b4492794d57",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -449,21 +687,6 @@
    "tags": [
     "people"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:f5ce4b27-62ce-3533-81f0-fc9e19f3af5e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "3 Quantum Computing Stocks That Could Help Make You a Fortune",
-   "summary": "Quantum computing could become a huge industry, and I think these three companies, each betting on a different kind of quantum machine, give investors three ways to win if it does.",
-   "link": "https://www.fool.com/investing/2027/01/01/3-quantum-computing-stocks-that-could-help-make-you-a-fortune/?.tsrc=rss",
-   "time": "2027-01-01T17:20:02+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -482,21 +705,6 @@
    "new": true
   },
   {
-   "id": "rss:e0623844-1f2c-3981-86ae-6b69d9c5d2cc",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "3 Rare Earth Stocks as US Supply Chains Shift Away From China",
-   "summary": "Washington is tightening the screws on advanced chips going to China, and the ripple effects reach far beyond Nvidia and ASML. Supply security for rare earths and other critical minerals suddenly looks less like a niche topic and more like a front line issue. This article walks through three stocks from a Non China Rare Earth and Critical Mineral Producers screener that are directly exposed to this shift, and why they may deserve a closer look now. The three stocks highlighted next are only a...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/3-rare-earth-stocks-us-170858900.html?.tsrc=rss",
-   "time": "2027-01-01T17:08:58+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:1391c5d9-7354-3bdd-a463-52eb131455f0",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -508,8 +716,7 @@
    "touches": [
     "AMD",
     "AVGO",
-    "META",
-    "NVDA"
+    "META"
    ],
    "tags": [],
    "new": true
@@ -526,7 +733,6 @@
    "touches": [
     "AMD",
     "AVGO",
-    "NVDA",
     "SPCX"
    ],
    "tags": [
@@ -546,21 +752,6 @@
    "time": "2027-01-01T17:01:02+00:00",
    "touches": [
     "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:ed920bd1-a96a-34ed-a68f-83cd56277375",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "3 Reasons to Buy Viking Therapeutics Before 2027 -- and 1 Reason to Wait",
-   "summary": "Investors need to take a measured view of the company's prospects with VK2735, but that doesn't mean the stock isn't attractive.",
-   "link": "https://www.fool.com/investing/2027/01/01/3-reasons-to-buy-viking-therapeutics-before-2027-and-1-reason-to-wait/?.tsrc=rss",
-   "time": "2027-01-01T16:50:02+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -591,23 +782,7 @@
    "time": "2027-01-01T16:35:02+00:00",
    "touches": [
     "AMZN",
-    "NVDA",
     "TSLA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:f3e66b87-8fec-33b3-9d99-b355b2ff980f",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Britain's Warren Buffett, Chris Hohn, Holds Just 12 Stocks in The Children's Investment Fund. Here Are the Most Interesting Ones.",
-   "summary": "The billionaire investor runs a concentrated portfolio that is ideal for long-term buy-and-hold investors to consider.",
-   "link": "https://www.fool.com/investing/2027/01/01/britains-warren-buffett-chris-hohn-holds-just-12-stocks-in-the-childrens-investment-fund-here-are-the-most-interesting-ones/?.tsrc=rss",
-   "time": "2027-01-01T16:35:02+00:00",
-   "touches": [
-    "NVDA"
    ],
    "tags": [],
    "new": true
@@ -626,23 +801,6 @@
     "AVGO"
    ],
    "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:f5502c61-34cd-3576-9956-824234ea35b8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes",
-   "summary": "History has an uncanny ability to forecast the future on Wall Street.",
-   "link": "https://www.fool.com/investing/2027/01/01/wall-street-entering-2027-with-15-trillion-bubble-not-ai-bursting-before-our-eyes/?.tsrc=rss",
-   "time": "2027-01-01T16:26:02+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [
-    "earnings"
-   ],
    "new": true
   },
   {
@@ -1809,21 +1967,6 @@
    "new": true
   },
   {
-   "id": "rss:8881ac68-2855-3614-83f4-4d4c0bebedf7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "Microsoft Stock And Other Cash Rich Tech Names For Higher Rates",
-   "summary": "Higher for longer rates, sticky geopolitical risks and a wide spread of 2027 market forecasts have turned stock picking into a story of resilience rather than excitement. That shift creates a window for investors who care about balance sheet strength and durable cash generation before the crowd chases the next AI headline. This article walks through three large cap stocks exposed to these macro currents and explains why they may still earn a place on your watchlist. The stocks below are just...",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-other-cash-rich-081100703.html?.tsrc=rss",
-   "time": "2027-01-01T08:11:00+00:00",
-   "touches": [
-    "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:9070ba51-aaaa-3a42-98b8-d906656544e8",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1985,21 +2128,6 @@
    "new": true
   },
   {
-   "id": "rss:59e87ee6-7fac-3971-a663-af949a69446e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?",
-   "summary": "MercadoLibre posted about $38.5 billion in revenue over the 12 months ended Sept. 30, 2026, while Shopify reported about $14.2 billion over the same span.",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/31/mercadolibre-vs-shopify-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-   "time": "2026-12-31T22:36:02+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:411eca03-614c-4bef-b9cd-e17c7e2abac8",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2126,21 +2254,6 @@
    "new": true
   },
   {
-   "id": "rss:6f2cdd9a-e9c2-32e1-8eaf-4e9efcf3da7e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AAPL",
-   "title": "Apple’s $249 AirPods may be causing an unexpected iPhone problem",
-   "summary": "Some iPhone owners report losing more than 100GB of storage space after connecting their wireless earbuds.",
-   "link": "https://www.thestreet.com/investing/apple-airpods-pro3-may-cause-unexpected-iphone-storage-problem?.tsrc=rss",
-   "time": "2026-12-31T20:47:00+00:00",
-   "touches": [
-    "AAPL"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:849ce05e-e1f1-3c09-8b00-c3116b93fae9",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2223,13 +2336,12 @@
    "id": "rss:21f6b7f8-a2c7-39dc-87ef-71d31e11e2b8",
    "source": "Yahoo Finance",
    "kind": "headline",
-   "ticker": "AAPL",
+   "ticker": "SPY",
    "title": "How the Mag 7 became the Lag 7 in 2026",
    "summary": "Investing.com -- An investor who put $1,000 into each of the Magnificent Seven stocks at the start of 2026 would have gone into the year’s final trading day with a $31 loss.",
    "link": "https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html?.tsrc=rss",
    "time": "2026-12-31T20:00:52+00:00",
    "touches": [
-    "AAPL",
     "SPY"
    ],
    "tags": [],
@@ -2251,36 +2363,6 @@
    "new": true
   },
   {
-   "id": "rss:8132de29-a3f0-3c43-beb8-dc664daa76bb",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPY",
-   "title": "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks",
-   "summary": "Investing.com -- Airline and cruise stocks tumbled Thursday as oil prices jumped 6% on the last trading day of 2026, reviving fears that rising fuel bills will eat into profits on trips already booked for next year.",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html?.tsrc=rss",
-   "time": "2026-12-31T19:26:05+00:00",
-   "touches": [
-    "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:3a13f462-f01b-3116-aefa-84da94e0485a",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "META",
-   "title": "Netflix Stock At Half Off Was Never The Bottom",
-   "summary": "When a famous stock loses half its value, buying it can look easy, because great companies come back. Netflix's own record mostly backs that up: it has fallen by half five times since 2002 and climbed back to its old high every time. What the record does not back is buying the moment the price first looks like half off. In all five falls the stock kept dropping after that point, and in three of them it lost more than half of what was left. Netflix now sits about 53% below its June 2025 record hi",
-   "link": "https://www.trefis.com/stock/nflx/articles/640788/netflix-stock-at-half-off-was-never-the-bottom/2026-12-31?.tsrc=rss",
-   "time": "2026-12-31T19:10:02+00:00",
-   "touches": [
-    "META"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:5c34c543-5a2a-3036-b71a-5003e477483d",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -2290,23 +2372,7 @@
    "link": "https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html?.tsrc=rss",
    "time": "2026-12-31T19:06:49+00:00",
    "touches": [
-    "QQQ",
-    "SPY"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:0c4e88c9-8c99-3fb3-a4a0-ec2f71e89ba7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "AMD",
-   "title": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder",
-   "summary": "Key TakeawaysA memory maker filed to buy $6. 9 billion of ASML DUV scanners for delivery through 2028, on top of an $8.",
-   "link": "https://www.tikr.com/blog/sk-hynix-orders-another-7-billion-of-asml-machines-15-billion-this-year-microns-tight-supply-story-just-got-harder?ref=yahoofinance&tlnk=yf-261231-q498j9hg&.tsrc=rss",
-   "time": "2026-12-31T18:51:23+00:00",
-   "touches": [
-    "AMD"
+    "QQQ"
    ],
    "tags": [],
    "new": true
@@ -2759,21 +2825,6 @@
    "tags": [
     "deal"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:660976f9-e4a3-3add-853a-ee93b8884d79",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "QQQ",
-   "title": "QQQ Is Ending 2026 Up 10% — Martin Varsavsky Explains How The Fund Delivered 4.6x Returns In 9 Years",
-   "summary": "Martin Varsavsky, a Google-backed serial entrepreneur, said in a post on X that if an investor had put $1 million into the Invesco QQQ Trust at the start of 2018, it would now be worth $4.6 million, implying around an 18.5% return a year.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/qqq-is-ending-2026-up-10-martin-varsavsky-explains-how-the-fund-delivered-4-6x-returns-in-9-years/cNdynvhRafp?.tsrc=rss",
-   "time": "2026-12-30T04:40:59+00:00",
-   "touches": [
-    "QQQ"
-   ],
-   "tags": [],
    "new": true
   }
  ],
