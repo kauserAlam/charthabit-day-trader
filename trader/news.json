@@ -1,7 +1,102 @@
 {
- "checked": "2027-01-02T01:23:57.408444+00:00",
+ "checked": "2027-01-02T05:26:15.104579+00:00",
  "moves": [],
  "items": [
+  {
+   "id": "rss:b09bb24a-cfcf-314f-b0f8-428146691a98",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Vanguard's Growth ETF Finished 2026 Within a Penny of Where It Started. Here's Why I Think That's Good News for Buyers.",
+   "summary": "Investors are getting considerably more earnings for their money when it comes to some of the fund's biggest holdings.",
+   "link": "https://www.fool.com/investing/2027/01/01/vanguard-s-growth-etf-finished-2026-within-a-penny-of-where-it-started-here-s-why-i-think-that-s-good-news-for-buyers/?.tsrc=rss",
+   "time": "2027-01-02T04:32:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [
+    "earnings"
+   ],
+   "new": true
+  },
+  {
+   "id": "rss:e65d9921-54bf-3432-bdb4-e4f26d011b15",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "Elon Musk Says Starship Will Enable ‘Radical Breakthroughs’ in Space Exploration, Calls Rivals’ Goals ‘Simply Too Low’",
+   "summary": "Quick Read Elon Musk says SpaceX’s Starship could transform space exploration by enabling larger, more powerful scientific instruments in orbit and beyond, where they would face fewer atmospheric and environmental limitations than equipment on Earth. Musk also criticized other aerospace...",
+   "link": "https://finance.yahoo.com/technology/articles/elon-musk-says-starship-enable-033006813.html?.tsrc=rss",
+   "time": "2027-01-02T03:30:06+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:c93b47ec-293c-3d28-bdbf-22044c18d5aa",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
+   "summary": "History is clear: Nvidia's stock skyrockets following a down year.",
+   "link": "https://www.fool.com/investing/2027/01/01/nvidia-is-down-28-for-2026-heres-what-history-says-about-the-year-after-a-down-year/?.tsrc=rss",
+   "time": "2027-01-02T03:20:02+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:88d7604c-b8de-3d1c-8bb3-5143eab33da7",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "SPCX",
+   "title": "SpaceX Is ‘All In’ on Orbital AI Data Centers, but Former Executive Questions Elon Musk’s Vision: ‘It’s Hard to Make Them Cost-Competitive’",
+   "summary": "Quick Read SpaceX is pursuing Elon Musk’s vision of building AI data centers in orbit, using solar power and satellite networks to expand computing capacity beyond Earth. Former SpaceX executive Bryon Hargis questioned whether the concept can compete economically with...",
+   "link": "https://finance.yahoo.com/technology/ai/articles/spacex-orbital-ai-data-centers-023004615.html?.tsrc=rss",
+   "time": "2027-01-02T02:30:04+00:00",
+   "touches": [
+    "SPCX"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:c0f89c1e-25fd-39f2-9576-88cab3dd106a",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "NVDA",
+   "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+   "summary": "She walked away from Wall Street’s biggest winner.",
+   "link": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026?.tsrc=rss",
+   "time": "2027-01-02T02:17:00+00:00",
+   "touches": [
+    "NVDA"
+   ],
+   "tags": [],
+   "new": true
+  },
+  {
+   "id": "rss:ad047d39-031a-38ad-9544-b8b28ba3d947",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "MSFT",
+   "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+   "summary": "One of these companies has a particularly good reason to consider a split, but recent history gives investors little reason to get excited about one.",
+   "link": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/?.tsrc=rss",
+   "time": "2027-01-02T01:41:01+00:00",
+   "touches": [
+    "MSFT",
+    "NVDA"
+   ],
+   "tags": [
+    "capital"
+   ],
+   "new": true
+  },
   {
    "id": "rss:fd0dace4-74f6-3d0e-86a2-c2254630b69e",
    "source": "Yahoo Finance",
@@ -114,6 +209,23 @@
    "tags": [
     "earnings"
    ],
+   "new": true
+  },
+  {
+   "id": "rss:76325202-d12d-30e4-8a42-d6888b8fa5f4",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "ticker": "META",
+   "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+   "summary": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX are on New York’s new AI registry. Their individual incident reports won’t be made public.",
+   "link": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html?.tsrc=rss",
+   "time": "2027-01-01T22:37:00+00:00",
+   "touches": [
+    "META",
+    "MSFT",
+    "SPCX"
+   ],
+   "tags": [],
    "new": true
   },
   {
@@ -529,21 +641,6 @@
    "new": true
   },
   {
-   "id": "rss:aef0d6fa-9138-3fe8-b6ed-6ed186ed9d5d",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
-   "summary": "If you’re investing for the long-term future, “today” is almost always a good day to buy the S&P 500.",
-   "link": "https://www.fool.com/investing/2027/01/01/worried-that-the-market-is-overvalued-history-says-this-is-the-smartest-long-term-move/?.tsrc=rss",
-   "time": "2027-01-01T18:05:02+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:308ae5a8-52f0-3761-be02-1d2c9149d7f5",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -570,8 +667,7 @@
    "touches": [
     "AAPL",
     "AMZN",
-    "MSFT",
-    "NVDA"
+    "MSFT"
    ],
    "tags": [],
    "new": true
@@ -634,27 +730,11 @@
    "time": "2027-01-01T17:45:43+00:00",
    "touches": [
     "AAPL",
-    "MSFT",
-    "NVDA"
+    "MSFT"
    ],
    "tags": [
     "earnings"
    ],
-   "new": true
-  },
-  {
-   "id": "rss:77b2e970-b5b3-3a55-8d3f-e1530eccf505",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "NVDA",
-   "title": "Trump’s Best Big Stock Buy of 2026 Nearly Tripled",
-   "summary": "One disclosed purchase in the president's accounts left dozens of others behind, yet the stock has since shed a third of its peak value. Does the AI server boom still have room to run, or has the easy money already been made?",
-   "link": "https://247wallst.com/investing/2027/01/01/trumps-best-big-stock-buy-of-2026-nearly-tripled/?.tsrc=rss",
-   "time": "2027-01-01T17:43:49+00:00",
-   "touches": [
-    "NVDA"
-   ],
-   "tags": [],
    "new": true
   },
   {
@@ -1812,24 +1892,6 @@
    "new": true
   },
   {
-   "id": "rss:1c5f2328-87fc-3c6f-8833-0ad87d81406e",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "MSFT",
-   "title": "The Compute Gap Is “Still Hugely Under-Appreciated,” Says Microsoft’s AI CEO. That’s Great News for Nvidia",
-   "summary": "Key TakeawaysNvidia (NVDA) closed at $134. 85 on December 31.",
-   "link": "https://www.tikr.com/blog/the-compute-gap-is-still-hugely-under-appreciated-says-microsofts-ai-ceo-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-270101-3mpfp6ww&.tsrc=rss",
-   "time": "2027-01-01T11:10:30+00:00",
-   "touches": [
-    "MSFT",
-    "NVDA"
-   ],
-   "tags": [
-    "people"
-   ],
-   "new": true
-  },
-  {
    "id": "rss:3f28f0e0-013e-3c6f-baca-2f19b0d4e2a5",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1905,21 +1967,6 @@
    "new": true
   },
   {
-   "id": "rss:b9ab077c-e6ed-3cc2-9e6f-e7164e033cb3",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Robinhood Is the Broker Behind Trump Accounts, Now at $13 Billion After Musk’s SpaceX Gift",
-   "summary": "Key TakeawaysSpaceX and Elon Musk put two SpaceX shares into each of 9. 2 million claimed Trump Accounts, and deposits in the program have passed $13 billion since July 4.",
-   "link": "https://www.tikr.com/blog/robinhood-is-the-broker-behind-trump-accounts-now-at-13-billion-after-musks-spacex-gift?ref=yahoofinance&tlnk=yf-270101-f8r3rfjq&.tsrc=rss",
-   "time": "2027-01-01T10:13:44+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:d20e9634-2934-3cb3-bc6e-8cf4bce35e5a",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1935,21 +1982,6 @@
    "new": true
   },
   {
-   "id": "rss:06eaf7a8-79a5-3f6f-b601-7b4b040b04d7",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "SpaceX Is Building Itself “Into the Next Biggest Hyperscaler,” per Dan Ives. Jim Chanos Sees a Neocloud. Who’s Right?",
-   "summary": "Key TakeawaysSpaceX (SPCX) closed at $152. 34 on December 31.",
-   "link": "https://www.tikr.com/blog/spacex-is-building-itself-into-the-next-biggest-hyperscaler-per-dan-ives-jim-chanos-sees-a-neocloud-whos-right?ref=yahoofinance&tlnk=yf-270101-48973mg9&.tsrc=rss",
-   "time": "2027-01-01T09:23:53+00:00",
-   "touches": [
-    "SPCX"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
    "id": "rss:a8837cce-c9e2-3ec6-a4e6-e7742a70abfa",
    "source": "Yahoo Finance",
    "kind": "headline",
@@ -1960,23 +1992,7 @@
    "time": "2027-01-01T08:35:01+00:00",
    "touches": [
     "AAPL",
-    "AVGO",
-    "MSFT"
-   ],
-   "tags": [],
-   "new": true
-  },
-  {
-   "id": "rss:9070ba51-aaaa-3a42-98b8-d906656544e8",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "ticker": "SPCX",
-   "title": "Is SpaceX Worth $2.1 Trillion? 1 Reason Why It Is.",
-   "summary": "SpaceX's AI division is booming.",
-   "link": "https://www.fool.com/investing/2027/01/01/is-spacex-worth-usd2-1-trillion-1-reason-why-it-is/?.tsrc=rss",
-   "time": "2027-01-01T07:20:02+00:00",
-   "touches": [
-    "SPCX"
+    "AVGO"
    ],
    "tags": [],
    "new": true
